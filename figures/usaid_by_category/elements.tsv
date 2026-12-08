@@ -1,0 +1,170 @@
+element	image	kind	text	record_ids
+f1.kicker	figure	kicker	USAID's money by the government's own categories, fiscal years 2001-2025	span.first,span.last
+f1.kicker_r	figure	kicker	From ForeignAssistance.gov's complete file	
+f1.title	figure	title	In fiscal 2023, more of USAID's money was filed under one sector, Macroeconomic Foundation for Growth, than under all of Humanitarian Assistance: $16.1 billion against $9.4 billion obligated	sec.25.name,cat.7.name,yr.2023.s25,yr.2023.cat.7
+f1.sub	figure	subtitle	It happened in 2 of the 25 fiscal years from 2001 to 2025: 2023 and 2025, and in both the sector's money filed for Ukraine alone was larger than all of Humanitarian Assistance. Over the whole span Health is the government's largest category for USAID: 29 cents of every dollar of the $483.2 billion obligated for activities USAID managed.	r4.gt_ha.n,r4.span.nyears,span.first,span.last,r4.gt_ha.years,cat.7.name,cat.3.name,q.ruling.largest,largest.cents,tot.obl,r4.ukr_gt_ha.years,largest.id
+f1.panelB	figure	panel	Year by year: one sector of Economic Development beside all of Humanitarian Assistance, in dollars obligated	cat.5.name,cat.7.name
+f1.B.leg.s25	figure	legend	hatched: Macroeconomic Foundation for Growth	sec.25.name
+f1.B.leg.ukr	figure	legend	dark hatch: the part of it filed for Ukraine	ukr.s25
+f1.B.leg.7	figure	legend	Humanitarian Assistance	cat.7.name
+f1.B.tick.5	figure	axis	$5B	
+f1.B.tick.10	figure	axis	$10B	
+f1.B.tick.15	figure	axis	$15B	
+f1.B.year.2001	figure	axis_year	2001	yr.2001.tot
+f1.B.share.2001	figure	value	10%	yr.2001.ha_share
+f1.B.sharetag.2001	figure	callout	lowest	ha.low.fy
+f1.B.tot.2001	figure	value	$7.0B	yr.2001.tot
+f1.B.year.2002	figure	axis_year	2002	yr.2002.tot
+f1.B.share.2002	figure	value	17%	yr.2002.ha_share
+f1.B.tot.2002	figure	value	$9.3B	yr.2002.tot
+f1.B.year.2003	figure	axis_year	2003	yr.2003.tot
+f1.B.share.2003	figure	value	24%	yr.2003.ha_share
+f1.B.tot.2003	figure	value	$11.9B	yr.2003.tot
+f1.B.year.2004	figure	axis_year	2004	yr.2004.tot
+f1.B.share.2004	figure	value	11%	yr.2004.ha_share
+f1.B.tot.2004	figure	value	$12.1B	yr.2004.tot
+f1.B.year.2005	figure	axis_year	2005	yr.2005.tot
+f1.B.share.2005	figure	value	22%	yr.2005.ha_share
+f1.B.tot.2005	figure	value	$11.5B	yr.2005.tot
+f1.B.year.2006	figure	axis_year	2006	yr.2006.tot
+f1.B.share.2006	figure	value	20%	yr.2006.ha_share
+f1.B.tot.2006	figure	value	$10.4B	yr.2006.tot
+f1.B.year.2007	figure	axis_year	2007	yr.2007.tot
+f1.B.share.2007	figure	value	17%	yr.2007.ha_share
+f1.B.tot.2007	figure	value	$11.8B	yr.2007.tot
+f1.B.year.2008	figure	axis_year	2008	yr.2008.tot
+f1.B.share.2008	figure	value	22%	yr.2008.ha_share
+f1.B.tot.2008	figure	value	$13.8B	yr.2008.tot
+f1.B.year.2009	figure	axis_year	2009	yr.2009.tot
+f1.B.share.2009	figure	value	19%	yr.2009.ha_share
+f1.B.tot.2009	figure	value	$16.4B	yr.2009.tot
+f1.B.year.2010	figure	axis_year	2010	yr.2010.tot
+f1.B.share.2010	figure	value	18%	yr.2010.ha_share
+f1.B.tot.2010	figure	value	$17.5B	yr.2010.tot
+f1.B.year.2011	figure	axis_year	2011	yr.2011.tot
+f1.B.share.2011	figure	value	16%	yr.2011.ha_share
+f1.B.tot.2011	figure	value	$15.9B	yr.2011.tot
+f1.B.year.2012	figure	axis_year	2012	yr.2012.tot
+f1.B.share.2012	figure	value	14%	yr.2012.ha_share
+f1.B.tot.2012	figure	value	$18.3B	yr.2012.tot
+f1.B.year.2013	figure	axis_year	2013	yr.2013.tot
+f1.B.share.2013	figure	value	15%	yr.2013.ha_share
+f1.B.tot.2013	figure	value	$17.3B	yr.2013.tot
+f1.B.year.2014	figure	axis_year	2014	yr.2014.tot
+f1.B.share.2014	figure	value	19%	yr.2014.ha_share
+f1.B.tot.2014	figure	value	$17.8B	yr.2014.tot
+f1.B.year.2015	figure	axis_year	2015	yr.2015.tot
+f1.B.share.2015	figure	value	22%	yr.2015.ha_share
+f1.B.tot.2015	figure	value	$19.4B	yr.2015.tot
+f1.B.year.2016	figure	axis_year	2016	yr.2016.tot
+f1.B.share.2016	figure	value	19%	yr.2016.ha_share
+f1.B.tot.2016	figure	value	$19.4B	yr.2016.tot
+f1.B.year.2017	figure	axis_year	2017	yr.2017.tot
+f1.B.share.2017	figure	value	26%	yr.2017.ha_share
+f1.B.tot.2017	figure	value	$20.6B	yr.2017.tot
+f1.B.year.2018	figure	axis_year	2018	yr.2018.tot
+f1.B.share.2018	figure	value	26%	yr.2018.ha_share
+f1.B.tot.2018	figure	value	$20.1B	yr.2018.tot
+f1.B.year.2019	figure	axis_year	2019	yr.2019.tot
+f1.B.share.2019	figure	value	29%	yr.2019.ha_share
+f1.B.tot.2019	figure	value	$21.2B	yr.2019.tot
+f1.B.year.2020	figure	axis_year	2020	yr.2020.tot
+f1.B.share.2020	figure	value	26%	yr.2020.ha_share
+f1.B.tot.2020	figure	value	$26.2B	yr.2020.tot
+f1.B.year.2021	figure	axis_year	2021	yr.2021.tot
+f1.B.share.2021	figure	value	28%	yr.2021.ha_share
+f1.B.tot.2021	figure	value	$29.7B	yr.2021.tot
+f1.B.year.2022	figure	axis_year	2022	yr.2022.tot
+f1.B.share.2022	figure	value	30%	yr.2022.ha_share
+f1.B.sharetag.2022	figure	callout	highest	ha.high.fy
+f1.B.tot.2022	figure	value	$41.5B	yr.2022.tot
+f1.B.year.2023	figure	axis_year	2023	yr.2023.tot
+f1.B.share.2023	figure	value	22%	yr.2023.ha_share
+f1.B.tot.2023	figure	value	$42.4B	yr.2023.tot
+f1.B.year.2024	figure	axis_year	2024	yr.2024.tot
+f1.B.share.2024	figure	value	28%	yr.2024.ha_share
+f1.B.tot.2024	figure	value	$35.4B	yr.2024.tot
+f1.B.v.s25.2025	figure	value	$5.1B	yr.2025.s25
+f1.B.v.ha.2025	figure	value	$2.4B	yr.2025.cat.7
+f1.B.year.2025	figure	axis_year	2025	yr.2025.tot
+f1.B.share.2025	figure	value	15%	yr.2025.ha_share
+f1.B.tot.2025	figure	value	$16.4B	yr.2025.tot
+f1.B.sharehead	figure	label	Humanitarian Assistance's share of each year's total	cat.7.name
+f1.B.tothead	figure	label	Each year's total, all 9 categories	span.ncat
+f1.B.call1	figure	callout	Hatched: Macroeconomic Foundation for Growth,	sec.25.name
+f1.B.call1b	figure	callout	which holds budget support to governments ($9.3 billion of it described by the activities	bs.gloss.both,bs.b.s25.matched,bs.branch,bs.b.s25.budget_support,bs.b.s25.cash_transfer,bs.b.top.2
+f1.B.call1c	figure	callout	themselves as budget support or a cash transfer).	bs.gloss.both,bs.b.s25.matched,bs.branch,bs.b.s25.budget_support,bs.b.s25.cash_transfer,bs.b.top.2
+f1.B.call2	figure	callout	From 2022 to 2025 it holds $36.0 billion; $30.8 billion of that is filed for Ukraine,	s25.2022_2025,ukr.s25,ukr.s25.2022,ukr.s25.2025
+f1.B.call2b	figure	callout	$30.2 billion of it with the World Bank Group as the partner.	bs.c.wbg,bs.c.name
+f1.B.call3	figure	callout	In 2023 alone: $16.1 billion of it, against $9.4 billion of Humanitarian Assistance.	yr.2023.s25,yr.2023.cat.7,cat.7.name
+f1.B.call5	figure	callout	"Its largest activity that year, ""Macroeconomic Support"": $14.4 billion,"	act4.name,act4.2023.obl,act4.gt_ha
+f1.B.call5b	figure	callout	"""to support macroeconomic assistance for the Government of Ukraine""."	act4.desc,act4.2023.obl
+f1.B.call4	figure	callout	Shaded: the 2 years of 25 in which the sector is larger than all of Humanitarian Assistance, 2023 and 2025.	r4.gt_ha.n,r4.span.nyears,cat.7.name,r4.gt_ha.years
+f1.panelA	figure	panel	The whole span, 2001 to 2025: all 9 categories, largest first	span.first,span.last,span.ncat
+f1.A.colhead	figure	axis_head	Share of the whole	
+f1.A.name.3	figure	label	Health	cat.3.name
+f1.A.amt.3	figure	value	$140.8 billion	cat.3.obl
+f1.A.share.3	figure	value	29%	cat.3.share
+f1.A.sub.3	figure	label	Largest sectors: HIV/AIDS $72.9 billion, Maternal and Child Health $17.6 billion, Family Planning and Reproductive Health $11.2 billion	sec.11.name,sec.11.obl,sec.16.name,sec.16.obl,sec.17.name,sec.17.obl
+f1.A.name.7	figure	label	Humanitarian Assistance	cat.7.name
+f1.A.amt.7	figure	value	$107.4 billion	cat.7.obl
+f1.A.share.7	figure	value	22%	cat.7.share
+f1.A.sub.7	figure	label	Its two sectors: Protection, Assistance and Solutions $102.8 billion; Disaster Readiness $4.6 billion	sec.37.name,sec.37.obl,sec.38.name,sec.38.obl
+f1.A.name.5	figure	label	Economic Development	cat.5.name
+f1.A.amt.5	figure	value	$98.2 billion	cat.5.obl
+f1.A.share.5	figure	value	20%	cat.5.share
+f1.A.sub.5	figure	label	Hatched, $45.5 billion: Macroeconomic Foundation for Growth, which holds budget support to governments ($9.3 billion of it described by the activities themselves	sec.25.obl,sec.25.name,bs.gloss.both,bs.b.s25.matched,bs.branch,bs.b.s25.budget_support,bs.b.s25.cash_transfer,bs.b.top.2
+f1.A.sub.5c	figure	label	as budget support or a cash transfer).	bs.gloss.both,bs.b.s25.matched,bs.branch,bs.b.s25.budget_support,bs.b.s25.cash_transfer,bs.b.top.2
+f1.A.sub.5b	figure	label	Other sectors $52.7 billion, largest Agriculture $19.1 billion and Infrastructure $13.3 billion	ed.rest,sec.29.name,sec.29.obl,sec.28.name,sec.28.obl
+f1.A.name.8	figure	label	Program Support	cat.8.name
+f1.A.amt.8	figure	value	$52.0 billion	cat.8.obl
+f1.A.share.8	figure	value	11%	cat.8.share
+f1.A.sub.8	figure	label	USAID's administrative costs, monitoring and evaluation: the sectors Direct Administrative Costs $51.7 billion and Monitoring and Evaluation $0.3 billion	q.ruling.ps_gloss,sec.41.name,sec.41.obl,sec.42.name,sec.42.obl
+f1.A.name.2	figure	label	Democracy, Human Rights, and Governance	cat.2.name
+f1.A.amt.2	figure	value	$35.2 billion	cat.2.obl
+f1.A.share.2	figure	value	7%	cat.2.share
+f1.A.sub.2	figure	label	Largest sector: Good Governance $19.8 billion	sec.8.name,sec.8.obl
+f1.A.name.4	figure	label	Education and Social Services	cat.4.name
+f1.A.amt.4	figure	value	$30.9 billion	cat.4.obl
+f1.A.share.4	figure	value	6%	cat.4.share
+f1.A.sub.4	figure	label	Largest sectors: Basic Education $14.0 billion, Social Assistance $5.9 billion, Social Services $5.4 billion	sec.20.name,sec.20.obl,sec.24.name,sec.24.obl,sec.23.name,sec.23.obl
+f1.A.name.1	figure	label	Peace and Security	cat.1.name
+f1.A.amt.1	figure	value	$12.5 billion	cat.1.obl
+f1.A.share.1	figure	value	3%	cat.1.share
+f1.A.sub.1	figure	label	Largest sectors: Conflict Mitigation and Reconciliation $8.5 billion, Counter-Narcotics $2.3 billion	sec.6.name,sec.6.obl,sec.4.name,sec.4.obl
+f1.A.name.6	figure	label	Environment	cat.6.name
+f1.A.amt.6	figure	value	$6.1 billion	cat.6.obl
+f1.A.share.6	figure	value	1%	cat.6.share
+f1.A.sub.6	figure	label	Sectors: Clean Productive Environment $4.1 billion, Natural Resources and Biodiversity $2.0 billion	sec.36.name,sec.36.obl,sec.35.name,sec.35.obl
+f1.A.name.9	figure	label	Multi-sector	cat.9.name
+f1.A.amt.9	figure	value	$2.5 million	cat.9.obl
+f1.A.share.9	figure	value	less than 0.01%	cat.9.share
+f1.A.sub.9	figure	label	One sector, Multi-sector - Unspecified: too small to draw at this scale	sec.52.name
+f1.A.ps3.a	figure	callout	These three together: $49.6 billion,	r4.ps3.obl,cat.4.obl,cat.1.obl,cat.6.obl
+f1.A.ps3.b	figure	callout	less than Program Support's $52.0 billion,	cat.8.name,cat.8.obl,r4.ps3.lt_ps
+f1.A.ps3.c	figure	callout	which is 11 cents of every dollar.	r4.ps.cents,cat.8.share
+f1.foot.not	figure	foot	"Not shown: fiscal year 2000 (86% of USAID's $6.8 billion that year is filed under Macroeconomic Foundation for Growth; the site says data before 2001 ""did not contain detailed, activity-level information, nor did it contain disbursements""); fiscal years 2026 and 2027 (the file's latest transaction is dated June 1, 2026); activities USAID funded but another agency managed. Multi-sector holds $2.5 million. Shares are rounded to whole percents."	yr.2000.s25_pct,yr.2000.obl,sec.25.name,src.latest_date,cat.9.name,cat.9.obl,q.site.pre2001,yr.2027.rows,span.first
+f1.foot.withheld	figure	foot	The partner named in the call-out, for the $30.8 billion filed for Ukraine: The government withholds the partner's name for 0.07% of these dollars.	ukr.s25,q.ruling.withheld,bs.c.withheld_pct,bs.c.withheld
+f1.foot.req	figure	required	Categories are the U.S. government's own: ForeignAssistance.gov labels each activity with a US Category and a US Sector. A label says how an activity was filed, not what was done. Amounts are obligations: money committed for activities USAID managed, fiscal years 2001 to 2025, in the dollars of each year (not adjusted for inflation), from the file the site built on September 2, 2026.	q.required
+f1.foot.src	figure	source	Source: ForeignAssistance.gov, the complete dataset (us_foreign_aid_complete.csv) as the site built it on September 2, 2026, 3,990,705 rows; every number recomputed by script from that file.	src.build_date,src.rows,src.sha256
+f2.kicker	figure_2	kicker	USAID's money by the government's own categories: one category's sectors	
+f2.kicker_r	figure_2	kicker	From ForeignAssistance.gov's complete file	
+f2.title	figure_2	title	Democracy, Human Rights, and Governance: $35.2 billion of what USAID managed from 2001 to 2025, in the government's own 5 sectors	cat.2.name,cat.2.obl,span.first,span.last,drg.nsec
+f2.sub	figure_2	subtitle	Obligations for activities USAID managed, by the US Sector ForeignAssistance.gov gives each activity within the US Category Democracy, Human Rights, and Governance (7% of the whole $483.2 billion). Below them, apart and not added: one purpose code the same activities also carry.	cat.2.name,cat.2.share,tot.obl
+f2.panelA	figure_2	panel	The category's 5 sectors, as the government names them	drg.nsec
+f2.A.name.8	figure_2	label	Good Governance	sec.8.name
+f2.A.amt.8	figure_2	value	$19.8 billion	sec.8.obl
+f2.A.name.10	figure_2	label	Civil Society	sec.10.name
+f2.A.amt.10	figure_2	value	$6.9 billion	sec.10.obl
+f2.A.name.7	figure_2	label	Rule of Law and Human Rights	sec.7.name
+f2.A.amt.7	figure_2	value	$5.0 billion	sec.7.obl
+f2.A.name.9	figure_2	label	Political Competition and Consensus-Building	sec.9.name
+f2.A.amt.9	figure_2	value	$3.5 billion	sec.9.obl
+f2.A.name.46	figure_2	label	Democracy, Human Rights, and Governance - General	sec.46.name
+f2.A.amt.46	figure_2	value	$0: no USAID-managed activity is filed here	sec.46.obl
+f2.B.head	figure_2	panel	Apart, not added to the sectors above: a purpose code	
+f2.B.line	figure_2	value	"Purpose code 15153, ""Media and free flow of information"": $1.2 billion, 0.25% of all USAID-managed obligations from 2001 to 2025"	p15153.name,p15153.obl,p15153.share,span.first,span.last,tot.obl
+f2.B.where	figure_2	label	A second label on some of the same dollars: 99.3% of it is filed under the sectors Civil Society and Good Governance, so it is not added to them.	p15153.in_cs_gg,sec.10.name,sec.8.name
+f2.B.label	figure_2	required	These are the government's labels. A label says how an activity was filed, not what was done; the work described in the USAID Files is not all filed under these labels, and most money under them is other work.	q.ruling.label
+f2.foot.req	figure_2	required	Categories are the U.S. government's own: ForeignAssistance.gov labels each activity with a US Category and a US Sector. A label says how an activity was filed, not what was done. Amounts are obligations: money committed for activities USAID managed, fiscal years 2001 to 2025, in the dollars of each year (not adjusted for inflation), from the file the site built on September 2, 2026.	q.required
+f2.foot.src	figure_2	source	Source: ForeignAssistance.gov, the complete dataset (us_foreign_aid_complete.csv) as the site built it on September 2, 2026, 3,990,705 rows; every number recomputed by script from that file.	src.build_date,src.rows,src.sha256

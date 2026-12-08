@@ -1,0 +1,27 @@
+claim_id	claim	numbers_and_names	rests_on
+R01	USAID obligated $177.30 billion in fiscal years 2001 to 2025 to organisations also on the Gates Foundation's list of committed grants (dated 1994 to 2026).	$177.30 billion ; 2001 ; 2025 ; 1994 ; 2026	WHOLE:usas ; 1.whole ; S:owner_spans
+R02	The 40 largest hold 90.4%.	40 ; 90.4%	STORY:top40_share ; 1.whole
+R03	For 23 of them the government's largest category is Health; for 13, Humanitarian Assistance.	23 ; 13 ; Health ; Humanitarian Assistance	STORY:topcat_count:Health ; STORY:topcat_count:Humanitarian Assistance ; 1.k.health ; 1.k.humanitarian_assistance
+R04	The post above says USAID awarded billions to 621 Gates Foundation grantees or partners.	621 ; Gates Foundation grantees or partners	BENZ:text ; S:post621
+R05	848 organizations are on both.	848	WHOLE:n_orgs
+R06	Then I had them ranked by what USAID obligated, fiscal years 2001 to 2025, and colored by the category the government itself filed the money under.	2001 ; 2025	1.whole
+R07	It is the World Bank, and its biggest channel is three awards for Ukraine.	Ukraine	1.r1c1.name ; CH:R0001-C1:total
+R08	$30.21 billion.	$30.21 billion	CH:R0001-C1:total
+R09	The government filed every dollar of it under Macroeconomic Foundation for Growth.	Macroeconomic Foundation for Growth	CH:R0001-C1:seg:mfg ; CH:R0001-C1:reached_pct ; 1.k.mfg
+R10	"Its largest activity, in the government's words: ""Macroeconomic Support""."	Macroeconomic Support	CH:R0001-C1:act_name
+R11	Right under it: the World Food Programme, the Global Fund, Gavi.	World Food Programme ; Global Fund	ORG:R0002:name ; ORG:R0003:name ; ORG:R0004:name
+R12	USAID obligated $34.22 billion to it.	$34.22 billion	ORG:R0002:total
+R13	The government filed 96.4% of the reached part under Humanitarian Assistance.	96.4% ; Humanitarian Assistance	ORG:R0002:topcat_share ; ORG:R0002:topcat
+R14	The Gates Foundation's list commits $183.6 million to it.	$183.6 million	ORG:R0002:gates
+R15	"USAID obligated $7.21 billion, and its largest activity, as the government names it, is ""Contribution for COVID-19 response""."	$7.21 billion ; Contribution for COVID-19 response	ORG:R0004:total ; ORG:R0004:act_name
+R16	"The foundation's list commits $6.46 billion to ""GAVI Alliance""."	$6.46 billion ; GAVI Alliance	ORG:R0004:gates ; ORG:R0004:name
+R17	Further down, the World Health Organization.	World Health Organization	ORG:R0009:name
+R18	Here the foundation's column is longer than USAID's bar.		ORG:R0009:gates ; ORG:R0009:total
+R19	And on the second image, PATH.	PATH	ORG:R0033:name
+R20	The list's sum is several times USAID's.		ORG:R0033:gates ; ORG:R0033:total
+R21	Of the money the government's file reaches for these organizations, Health and Humanitarian Assistance are two thirds.	Health ; Humanitarian Assistance	STRIP:shared:Health:pct ; STRIP:shared:Humanitarian Assistance:pct
+R22	Program Support, USAID's administrative costs, monitoring and evaluation, is a sliver.	USAID's administrative costs, monitoring and evaluation	STRIP:shared:Program Support:pct ; S:program_support_gloss
+R23	The other 807 organizations on both lists.	807	OTHER:n
+R24	USAID obligated $17.02 billion to them.	$17.02 billion	OTHER:total
+R25	The Gates Foundation's list commits $27.32 billion to them.	$27.32 billion	OTHER:gates
+R26	Every amount on the right is the foundation's own list, committed, under the name the list prints, for grants dated 1994 to 2026.	1994 ; 2026	S:owner_spans

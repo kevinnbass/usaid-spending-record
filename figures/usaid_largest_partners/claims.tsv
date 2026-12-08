@@ -1,0 +1,15 @@
+claim_id	claim	record_ids
+C01	Of the $483.2 billion obligated for activities USAID managed in fiscal years 2001-2025, 47.7% was obligated to 40 named partners.	tot.obl,span.first,span.last,top.pct
+C02	For 18.0%, the government's file withholds the partner's name.	wh.red.pct
+C03	Every dollar obligated for activities USAID managed in fiscal years 2001 to 2025, all $483.2 billion of it.	span.first,span.last,tot.obl
+C04	The World Food Program, with $45.9 billion obligated, filed mostly under Humanitarian Assistance.	p01.name,p01.obl_words
+C05	The World Bank Group, with $32.1 billion obligated.	p02.name,p02.obl_words
+C06	Its largest activity, as the government names it: "Macroeconomic Support". Ukraine, the last four fiscal years on the chart.	p02.act.name,p02.act.cty
+C07	Third is a foreign government, the Government of Jordan.	p03.name
+C08	Its largest activity in the file's words: "Cash Transfer".	p03.act.name
+C09	The file names USAID as a partner of USAID: "U.S. Government - U.S. Agency for International Development", with $26.6 billion obligated.	usg.u1.name,usg.u1.obl_words
+C10	So its own agencies stand apart on image 2, in one bar, with $42.8 billion obligated.	usg.obl_words
+C11	For $86.8 billion obligated, the file withholds the partner's name.	wh.red.obl_words
+C12	"NGO - International Redacted." "Enterprise - United States Redacted." Each of those two labels alone is larger than every named partner below the second row.	wh.r1.name,wh.r2.name
+C13	Together the redacted labels hold 18.0% of everything USAID managed.	wh.red.pct
+C14	Of the top 40, 11 are filed as Enterprises. Chemonics International, Inc. sits fourth.	cnt.pcat.enterprises.n,p04.name

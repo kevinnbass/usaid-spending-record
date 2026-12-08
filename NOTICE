@@ -1,0 +1,14 @@
+NOTICE
+
+The data in this repository are public records compiled from the sources each figure's sources.tsv names: USAspending.gov's
+award files (USAID), ForeignAssistance.gov's complete file, the Gates Foundation's Committed Grants Database, the catalogue
+of the USAID Files and one of its documents (a USAID data sheet), and a public post on X. Names, places, websites, award
+numbers and amounts are given as the sources print them.
+
+Files too large to include are named in each sources.tsv by public address, date saved and the sha256 of the copy read;
+the six small USAspending files of fiscal years 2001 to 2006 are included whole under the two Gates figures' sources/.
+
+The code, the records and the figures are by the repository's author. Their licence is to be stated by him; until then,
+no licence is granted beyond what the law allows without one.
+
+No font is included. The figures use Inter (Rasmus Andersson; SIL Open Font License 1.1), installed on the system.

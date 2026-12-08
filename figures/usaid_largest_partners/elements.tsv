@@ -1,0 +1,362 @@
+image	element_id	kind	text	record_ids
+1	1.kick	kicker	USAID'S IMPLEMENTING PARTNERS, RANKED · FISCAL YEARS 2001-2025 · 1 OF 2	span.first,span.last
+1	1.title	title	47.7% of the $483.2 billion obligated for activities USAID managed was obligated to 40 named partners. For 18.0%, the file withholds the partner's name.	top.pct,tot.obl,wh.red.pct
+1	1.sub	subtitle	Every dollar of obligations for activities USAID managed, fiscal years 2001 to 2025, by the implementing partner as ForeignAssistance.gov's complete file names it (name and id as printed; none merged). Each bar is coloured by the US Category the government filed the dollars under. The U.S. government's own agencies are not ranked. Rows 21 to 40, the other named partners, the U.S. government's own agencies and the labels that withhold a name: image 2.	span.first,span.last
+1	1.strip.head	strip	The whole: $483.2 billion obligated, fiscal years 2001 to 2025, in five parts	tot.obl,span.first,span.last
+1	1.strip.top.pct	strip	47.7%	top.pct
+1	1.strip.top.lab	strip	40 largest named partners, $230.56B	top.obl,top.pct
+1	1.strip.rest.pct	strip	23.0%	rest.pct
+1	1.strip.rest.lab	strip	the other 3,436 named partners, $111.00B	rest.obl,rest.pct,rest.n
+1	1.strip.usg.lab	strip	the U.S. government's own agencies, $42.78B: 8.9%	usg.obl,usg.pct
+1	1.strip.red.lab	strip	name withheld ("Redacted"), $86.82B: 18.0%	wh.red.obl,wh.red.pct
+1	1.strip.unn.lab	strip	labels that name no partner, $12.02B: 2.5%	wh.unn.obl,wh.unn.pct
+1	1.key.0.t	key	Humanitarian Assistance	cat.0.name
+1	1.key.1.t	key	Health	cat.1.name
+1	1.key.2.t	key	Economic Development	cat.2.name
+1	1.key.3.t	key	Education and Social Services	cat.3.name
+1	1.key.4.t	key	Democracy, Human Rights, and Governance	cat.4.name
+1	1.key.5.t	key	Peace and Security	cat.5.name
+1	1.key.6.t	key	Environment	cat.6.name
+1	1.key.7.t	key	Program Support	cat.7.name
+1	1.key.8.t	key	Multi-sector	cat.8.name
+1	1.key.note	note	Under each name: the partner category and sub-category as the file prints them, then its largest US Category. Under each bar: its largest activity as the file names it (largest country, fiscal years, obligations).	
+1	1.axis.t	axis	Obligations, fiscal years 2001 to 2025, by US Category	span.first,span.last
+1	1.axis.0	axis	$0B	
+1	1.axis.5	axis	$5B	
+1	1.axis.10	axis	$10B	
+1	1.axis.15	axis	$15B	
+1	1.axis.20	axis	$20B	
+1	1.axis.25	axis	$25B	
+1	1.axis.30	axis	$30B	
+1	1.axis.35	axis	$35B	
+1	1.axis.40	axis	$40B	
+1	1.axis.45	axis	$45B	
+1	1.r01.rank	rank	1	p01.id
+1	1.r01.name	name	World Food Program	p01.name
+1	1.r01.pcat	pcat	Multilateral - United Nations · largest: Humanitarian Assistance 96.5%	p01.pcat,p01.psub,p01.topcat,p01.topcat_pct
+1	1.r01.amt	amount	$45.91B	p01.obl
+1	1.r01.pct	share	9.5%	p01.pct
+1	1.r01.act	activity	Largest activity: "ITSH Freight Cost of USAID Title II Food Aid for Direct Support Cost", Sudan (former) (41.1%) and others, FY2001-2010, $791.9M	p01.act.name,p01.act.cty,p01.act.cty_pct,p01.act.fy1,p01.act.fy2,p01.act.obl
+1	1.r02.rank	rank	2	p02.id
+1	1.r02.name	name	World Bank Group	p02.name
+1	1.r02.pcat	pcat	Multilateral - World Bank Group · largest: Economic Development 96.0%	p02.pcat,p02.psub,p02.topcat,p02.topcat_pct
+1	1.r02.amt	amount	$32.08B	p02.obl
+1	1.r02.pct	share	6.6%	p02.pct
+1	1.r02.act	activity	Largest activity: "Macroeconomic Support", Ukraine, FY2022-2025, $27.51B	p02.act.name,p02.act.cty,p02.act.fy1,p02.act.fy2,p02.act.obl
+1	1.r03.rank	rank	3	p03.id
+1	1.r03.name	name	Government of Jordan	p03.name
+1	1.r03.pcat	pcat	Government - Non United States · largest: Economic Development 72.4%	p03.pcat,p03.psub,p03.topcat,p03.topcat_pct
+1	1.r03.amt	amount	$11.16B	p03.obl
+1	1.r03.pct	share	2.3%	p03.pct
+1	1.r03.act	activity	Largest activity: "Cash Transfer", Jordan, FY2008-2013, $1.45B	p03.act.name,p03.act.cty,p03.act.fy1,p03.act.fy2,p03.act.obl
+1	1.r04.rank	rank	4	p04.id
+1	1.r04.name	name	Chemonics International, Inc.	p04.name
+1	1.r04.pcat	pcat	Enterprises - United States · largest: Economic Development 30.9%	p04.pcat,p04.psub,p04.topcat,p04.topcat_pct
+1	1.r04.amt	amount	$10.39B	p04.obl
+1	1.r04.pct	share	2.2%	p04.pct
+1	1.r04.act	activity	Largest activity: "Global Health Supply Chain - Procurement and Supply Management (GSHC-PSM) IDIQ - Family Planning/Reproductive Health (PRH) Task Order", World (53.0%) and others, FY2015-2025, $816.1M	p04.act.name,p04.act.cty,p04.act.cty_pct,p04.act.fy1,p04.act.fy2,p04.act.obl
+1	1.r05.rank	rank	5	p05.id
+1	1.r05.name	name	Global Fund to Fight AIDS, Tuberculosis and Malaria	p05.name
+1	1.r05.pcat	pcat	Multilateral - Other · largest: Health 100.0%	p05.pcat,p05.psub,p05.topcat,p05.topcat_pct
+1	1.r05.amt	amount	$9.59B	p05.obl
+1	1.r05.pct	share	2.0%	p05.pct
+1	1.r05.act	activity	Largest activity: "Contribution to the Global Fund to Fight AIDS, Tuberculosis and Malaria (GFATM)", World, FY2006-2017, $9.59B	p05.act.name,p05.act.cty,p05.act.fy1,p05.act.fy2,p05.act.obl
+1	1.r06.rank	rank	6	p06.id
+1	1.r06.name	name	Catholic Relief Services	p06.name
+1	1.r06.pcat	pcat	Church and Faith Based - United States · largest: Humanitarian Assistance 68.2%	p06.pcat,p06.psub,p06.topcat,p06.topcat_pct
+1	1.r06.amt	amount	$8.18B	p06.obl
+1	1.r06.pct	share	1.7%	p06.pct
+1	1.r06.act	activity	Largest activity: "Title II Emergency Program", Ethiopia, FY2019-2023, $422.0M	p06.act.name,p06.act.cty,p06.act.fy1,p06.act.fy2,p06.act.obl
+1	1.r07.rank	rank	7	p07.id
+1	1.r07.name	name	FHI 360	p07.name
+1	1.r07.pcat	pcat	NGO - International · largest: Health 77.0%	p07.pcat,p07.psub,p07.topcat,p07.topcat_pct
+1	1.r07.amt	amount	$7.99B	p07.obl
+1	1.r07.pct	share	1.7%	p07.pct
+1	1.r07.act	activity	Largest activity: "Strengthening Integrated Delivery of HIV/AIDS Services (SIDHAS)", Nigeria, FY2011-2020, $439.4M	p07.act.name,p07.act.cty,p07.act.fy1,p07.act.fy2,p07.act.obl
+1	1.r08.rank	rank	8	p08.id
+1	1.r08.name	name	Global Alliance for Vaccines and Immunization	p08.name
+1	1.r08.pcat	pcat	Multilateral - Other · largest: Health 100.0%	p08.pcat,p08.psub,p08.topcat,p08.topcat_pct
+1	1.r08.amt	amount	$7.93B	p08.obl
+1	1.r08.pct	share	1.6%	p08.pct
+1	1.r08.act	activity	Largest activity: "Contribution for COVID-19 response", World, FY2021, $4.00B	p08.act.name,p08.act.cty,p08.act.fy1,p08.act.fy2,p08.act.obl
+1	1.r09.rank	rank	9	p09.id
+1	1.r09.name	name	Development Alternatives, Inc.	p09.name
+1	1.r09.pcat	pcat	Enterprises - United States · largest: Economic Development 41.9%	p09.pcat,p09.psub,p09.topcat,p09.topcat_pct
+1	1.r09.amt	amount	$7.30B	p09.obl
+1	1.r09.pct	share	1.5%	p09.pct
+1	1.r09.act	activity	Largest activity: "Prosper Africa Trade and Investment (PATI) Activity", Sub-Saharan Africa Region (28.1%) and others, FY2021-2025, $360.7M	p09.act.name,p09.act.cty,p09.act.cty_pct,p09.act.fy1,p09.act.fy2,p09.act.obl
+1	1.r10.rank	rank	10	p10.id
+1	1.r10.name	name	JSI Research & Training Institute, Inc.	p10.name
+1	1.r10.pcat	pcat	NGO - United States · largest: Health 95.1%	p10.pcat,p10.psub,p10.topcat,p10.topcat_pct
+1	1.r10.amt	amount	$6.20B	p10.obl
+1	1.r10.pct	share	1.3%	p10.pct
+1	1.r10.act	activity	Largest activity: "Deliver Project for Malaria", Nigeria (14.6%) and others, FY2011-2016, $1.10B	p10.act.name,p10.act.cty,p10.act.cty_pct,p10.act.fy1,p10.act.fy2,p10.act.obl
+1	1.r11.rank	rank	11	p11.id
+1	1.r11.name	name	United Nations Children's Fund	p11.name
+1	1.r11.pcat	pcat	Multilateral - United Nations · largest: Humanitarian Assistance 55.8%	p11.pcat,p11.psub,p11.topcat,p11.topcat_pct
+1	1.r11.amt	amount	$5.25B	p11.obl
+1	1.r11.pct	share	1.1%	p11.pct
+1	1.r11.act	activity	Largest activity: "UNICEF MCH Umbrella Grant", World (27.6%) and others, FY2007-2021, $472.9M	p11.act.name,p11.act.cty,p11.act.cty_pct,p11.act.fy1,p11.act.fy2,p11.act.obl
+1	1.r12.rank	rank	12	p12.id
+1	1.r12.name	name	Abt Associates, Inc.	p12.name
+1	1.r12.pcat	pcat	Enterprises - United States · largest: Health 85.4%	p12.pcat,p12.psub,p12.topcat,p12.topcat_pct
+1	1.r12.amt	amount	$5.18B	p12.obl
+1	1.r12.pct	share	1.1%	p12.pct
+1	1.r12.act	activity	Largest activity: "PMI VectorLink Project", Uganda (15.1%) and others, FY2017-2023, $632.1M	p12.act.name,p12.act.cty,p12.act.cty_pct,p12.act.fy1,p12.act.fy2,p12.act.obl
+1	1.r13.rank	rank	13	p13.id
+1	1.r13.name	name	RTI International	p13.name
+1	1.r13.pcat	pcat	Universities and Research Institutes - United States · largest: Education and Social Services 30.4%	p13.pcat,p13.psub,p13.topcat,p13.topcat_pct
+1	1.r13.amt	amount	$4.83B	p13.obl
+1	1.r13.pct	share	1.0%	p13.pct
+1	1.r13.act	activity	Largest activity: "Efficiency and Accountability of Government", Iraq, FY2003-2006, $322.0M	p13.act.name,p13.act.cty,p13.act.fy1,p13.act.fy2,p13.act.obl
+1	1.r14.rank	rank	14	p14.id
+1	1.r14.name	name	Partnership for Supply Chain Management	p14.name
+1	1.r14.pcat	pcat	NGO - United States · largest: Health 100.0%	p14.pcat,p14.psub,p14.topcat,p14.topcat_pct
+1	1.r14.amt	amount	$3.97B	p14.obl
+1	1.r14.pct	share	0.8%	p14.pct
+1	1.r14.act	activity	Largest activity: "Supply Chain Management System (SCMS) - Task Order 3", World (95.8%) and others, FY2009-2016, $3.27B	p14.act.name,p14.act.cty,p14.act.cty_pct,p14.act.fy1,p14.act.fy2,p14.act.obl
+1	1.r15.rank	rank	15	p15.id
+1	1.r15.name	name	International Organisation for Migration	p15.name
+1	1.r15.pcat	pcat	Multilateral - Other · largest: Humanitarian Assistance 51.3%	p15.pcat,p15.psub,p15.topcat,p15.topcat_pct
+1	1.r15.amt	amount	$3.59B	p15.obl
+1	1.r15.pct	share	0.7%	p15.pct
+1	1.r15.act	activity	Largest activity: "PERSI II - IOM (Pakistan Transition Initiative)", Pakistan, FY2008-2017, $167.9M	p15.act.name,p15.act.cty,p15.act.fy1,p15.act.fy2,p15.act.obl
+1	1.r16.rank	rank	16	p16.id
+1	1.r16.name	name	Government of Israel	p16.name
+1	1.r16.pcat	pcat	Government - Non United States · largest: Economic Development 75.0%	p16.pcat,p16.psub,p16.topcat,p16.topcat_pct
+1	1.r16.amt	amount	$3.37B	p16.obl
+1	1.r16.pct	share	0.7%	p16.pct
+1	1.r16.act	activity	Largest activity: "SUPPORT POLICY REFORM FOR FINANCIAL STABILITY", Israel, FY2003-2006, $1.67B	p16.act.name,p16.act.cty,p16.act.fy1,p16.act.fy2,p16.act.obl
+1	1.r17.rank	rank	17	p17.id
+1	1.r17.name	name	Management Sciences for Health	p17.name
+1	1.r17.pcat	pcat	NGO - United States · largest: Health 96.2%	p17.pcat,p17.psub,p17.topcat,p17.topcat_pct
+1	1.r17.amt	amount	$3.20B	p17.obl
+1	1.r17.pct	share	0.7%	p17.pct
+1	1.r17.act	activity	Largest activity: "Systems for Improved Access to Pharmaceuticals and Services (SIAPS)", World (14.2%) and others, FY2011-2018, $242.1M	p17.act.name,p17.act.cty,p17.act.cty_pct,p17.act.fy1,p17.act.fy2,p17.act.obl
+1	1.r18.rank	rank	18	p18.id
+1	1.r18.name	name	CARE International	p18.name
+1	1.r18.pcat	pcat	NGO - United States · largest: Humanitarian Assistance 33.9%	p18.pcat,p18.psub,p18.topcat,p18.topcat_pct
+1	1.r18.amt	amount	$3.14B	p18.obl
+1	1.r18.pct	share	0.7%	p18.pct
+1	1.r18.act	activity	Largest activity: "Crisis Assistance and Recovery", Somalia (42.7%) and others, FY2007-2015, $106.8M	p18.act.name,p18.act.cty,p18.act.cty_pct,p18.act.fy1,p18.act.fy2,p18.act.obl
+1	1.r19.rank	rank	19	p19.id
+1	1.r19.name	name	World Vision	p19.name
+1	1.r19.pcat	pcat	NGO - International · largest: Humanitarian Assistance 54.6%	p19.pcat,p19.psub,p19.topcat,p19.topcat_pct
+1	1.r19.amt	amount	$3.11B	p19.obl
+1	1.r19.pct	share	0.6%	p19.pct
+1	1.r19.act	activity	Largest activity: "CORE Group Polio Project", World (39.4%) and others, FY2017-2025, $161.6M	p19.act.name,p19.act.cty,p19.act.cty_pct,p19.act.fy1,p19.act.fy2,p19.act.obl
+1	1.r20.rank	rank	20	p20.id
+1	1.r20.name	name	Jhpiego Corporation	p20.name
+1	1.r20.pcat	pcat	NGO - United States · largest: Health 97.7%	p20.pcat,p20.psub,p20.topcat,p20.topcat_pct
+1	1.r20.amt	amount	$3.00B	p20.obl
+1	1.r20.pct	share	0.6%	p20.pct
+1	1.r20.act	activity	Largest activity: "Maternal and Child Survival Program (MCSP - formerly RMNCH)", World (15.0%) and others, FY2014-2019, $556.7M	p20.act.name,p20.act.cty,p20.act.cty_pct,p20.act.fy1,p20.act.fy2,p20.act.obl
+1	1.foot.req	foot	Categories are the U.S. government's own: ForeignAssistance.gov labels each activity with a US Category and a US Sector. A label says how an activity was filed, not what was done. Amounts are obligations: money committed for activities USAID managed, fiscal years 2001 to 2025, in the dollars of each year (not adjusted for inflation), from the file the site built on September 2, 2026. The government withholds the partner's name for 18.0% of these dollars.	span.first,span.last,src.build_date,wh.red.pct
+1	1.foot.not	foot	Partners are ranked by Implementing Partner ID with the name the file prints for it; in these years each id has one name and each name one id, so nothing is merged. The file also prints bodies close to a ranked one under ids of their own (for example "7 ids of the sub-category Multilateral - World Bank Group"); merged, their obligations would be $34.49B at the same rank. Labels that withhold or do not give a name are never ranked, nor are the U.S. government's own agencies (sub-category "Government - United States"); foreign governments (sub-category "Government - Non United States") are bodies a reader takes as partners and are ranked. An obligation is a commitment in USAID's books, not a payment; the file does not show what any partner did with the money.	mg.world_bank_group.n,mg.world_bank_group.obl
+1	1.foot.src	foot	Source: ForeignAssistance.gov, the complete dataset (us_foreign_aid_complete.csv) as the site built it on September 2, 2026, 3,990,705 rows; Managing Agency USAID, transaction type Obligations; every number recomputed by script from that file.	src.build_date,src.rows
+2	2.kick	kicker	USAID'S IMPLEMENTING PARTNERS, RANKED · FISCAL YEARS 2001-2025 · 2 OF 2	span.first,span.last
+2	2.title	title	Rows 21 to 40; $111.00B was obligated to the other 3,436 named partners; apart: the U.S. government's own agencies, $42.78B, and $86.82B sits under labels that withhold the partner's name	rest.n,rest.obl,usg.obl,wh.red.obl
+2	2.sub	subtitle	Same dollar scale as image 1. Obligations for activities USAID managed, fiscal years 2001 to 2025, coloured by the US Category the government filed them under.	span.first,span.last
+2	2.key.0.t	key	Humanitarian Assistance	cat.0.name
+2	2.key.1.t	key	Health	cat.1.name
+2	2.key.2.t	key	Economic Development	cat.2.name
+2	2.key.3.t	key	Education and Social Services	cat.3.name
+2	2.key.4.t	key	Democracy, Human Rights, and Governance	cat.4.name
+2	2.key.5.t	key	Peace and Security	cat.5.name
+2	2.key.6.t	key	Environment	cat.6.name
+2	2.key.7.t	key	Program Support	cat.7.name
+2	2.key.8.t	key	Multi-sector	cat.8.name
+2	2.key.9.t	key	name withheld: the same colours, hatched	
+2	2.key.note	note	Under each name: the partner category and sub-category as the file prints them, then its largest US Category. Under each bar: its largest activity as the file names it (largest country, fiscal years, obligations).	
+2	2.axis.t	axis	Obligations, fiscal years 2001 to 2025, by US Category	span.first,span.last
+2	2.axis.0	axis	$0B	
+2	2.axis.5	axis	$5B	
+2	2.axis.10	axis	$10B	
+2	2.axis.15	axis	$15B	
+2	2.axis.20	axis	$20B	
+2	2.axis.25	axis	$25B	
+2	2.axis.30	axis	$30B	
+2	2.axis.35	axis	$35B	
+2	2.axis.40	axis	$40B	
+2	2.axis.45	axis	$45B	
+2	2.r21.rank	rank	21	p21.id
+2	2.r21.name	name	Save the Children Federation, Inc.	p21.name
+2	2.r21.pcat	pcat	NGO - International · largest: Humanitarian Assistance 34.4%	p21.pcat,p21.psub,p21.topcat,p21.topcat_pct
+2	2.r21.amt	amount	$3.00B	p21.obl
+2	2.r21.pct	share	0.6%	p21.pct
+2	2.r21.act	activity	Largest activity: "Resources towards Elimination of Child Vulnerability (REVE for Vulnerable Children)", Cote d'Ivoire, FY2015-2024, $85.5M	p21.act.name,p21.act.cty,p21.act.fy1,p21.act.fy2,p21.act.obl
+2	2.r22.rank	rank	22	p22.id
+2	2.r22.name	name	ARD, Inc.	p22.name
+2	2.r22.pcat	pcat	Enterprises - United States · largest: Economic Development 31.2%	p22.pcat,p22.psub,p22.topcat,p22.topcat_pct
+2	2.r22.amt	amount	$2.90B	p22.obl
+2	2.r22.pct	share	0.6%	p22.pct
+2	2.r22.act	activity	Largest activity: "Areas for Municipal Alternative Development (ADAM)", Colombia (61.1%) and others, FY2006-2011, $189.2M	p22.act.name,p22.act.cty,p22.act.cty_pct,p22.act.fy1,p22.act.fy2,p22.act.obl
+2	2.r23.rank	rank	23	p23.id
+2	2.r23.name	name	World Health Organisation	p23.name
+2	2.r23.pcat	pcat	Multilateral - United Nations · largest: Health 70.8%	p23.pcat,p23.psub,p23.topcat,p23.topcat_pct
+2	2.r23.amt	amount	$2.81B	p23.obl
+2	2.r23.pct	share	0.6%	p23.pct
+2	2.r23.act	activity	Largest activity: "World Health Organization Consolidated Grant", World (69.2%) and others, FY2009-2022, $733.6M	p23.act.name,p23.act.cty,p23.act.cty_pct,p23.act.fy1,p23.act.fy2,p23.act.obl
+2	2.r24.rank	rank	24	p24.id
+2	2.r24.name	name	Mercy Corps	p24.name
+2	2.r24.pcat	pcat	NGO - United States · largest: Humanitarian Assistance 49.7%	p24.pcat,p24.psub,p24.topcat,p24.topcat_pct
+2	2.r24.amt	amount	$2.75B	p24.obl
+2	2.r24.pct	share	0.6%	p24.pct
+2	2.r24.act	activity	Largest activity: "Crisis Assistance and Recovery", Haiti (10.5%) and others, FY2007-2016, $186.0M	p24.act.name,p24.act.cty,p24.act.cty_pct,p24.act.fy1,p24.act.fy2,p24.act.obl
+2	2.r25.rank	rank	25	p25.id
+2	2.r25.name	name	Government of Pakistan	p25.name
+2	2.r25.pcat	pcat	Government - Non United States · largest: Humanitarian Assistance 42.2%	p25.pcat,p25.psub,p25.topcat,p25.topcat_pct
+2	2.r25.amt	amount	$2.60B	p25.obl
+2	2.r25.pct	share	0.5%	p25.pct
+2	2.r25.act	activity	Largest activity: "Pakistan Emergency Economic Assistance", Pakistan, FY2002, $600.0M	p25.act.name,p25.act.cty,p25.act.fy1,p25.act.fy2,p25.act.obl
+2	2.r26.rank	rank	26	p26.id
+2	2.r26.name	name	Government of Egypt	p26.name
+2	2.r26.pcat	pcat	Government - Non United States · largest: Economic Development 84.5%	p26.pcat,p26.psub,p26.topcat,p26.topcat_pct
+2	2.r26.amt	amount	$2.48B	p26.obl
+2	2.r26.pct	share	0.5%	p26.pct
+2	2.r26.act	activity	Largest activity: "ENVIRONMENT FOR TRADE AND INVESTMENT STRENGTHENED", Egypt, FY2001-2010, $892.7M	p26.act.name,p26.act.cty,p26.act.fy1,p26.act.fy2,p26.act.obl
+2	2.r27.rank	rank	27	p27.id
+2	2.r27.name	name	Consortium for Elections and Political Process Strengthening	p27.name
+2	2.r27.pcat	pcat	NGO - United States · largest: Democracy, Human Rights, and Governance 96.2%	p27.pcat,p27.psub,p27.topcat,p27.topcat_pct
+2	2.r27.amt	amount	$2.36B	p27.obl
+2	2.r27.pct	share	0.5%	p27.pct
+2	2.r27.act	activity	Largest activity: "Efficiency and Accountability of Government", Iraq, FY2004-2005, $155.2M	p27.act.name,p27.act.cty,p27.act.fy1,p27.act.fy2,p27.act.obl
+2	2.r28.rank	rank	28	p28.id
+2	2.r28.name	name	CGIAR	p28.name
+2	2.r28.pcat	pcat	Multilateral - Other · largest: Economic Development 86.3%	p28.pcat,p28.psub,p28.topcat,p28.topcat_pct
+2	2.r28.amt	amount	$2.30B	p28.obl
+2	2.r28.pct	share	0.5%	p28.pct
+2	2.r28.act	activity	Largest activity: "Consultative Group on International Agricultural Researc (CGIAR) Fund II follow-on grant to the World Bank", World (59.8%) and others, FY2017-2025, $868.5M	p28.act.name,p28.act.cty,p28.act.cty_pct,p28.act.fy1,p28.act.fy2,p28.act.obl
+2	2.r29.rank	rank	29	p29.id
+2	2.r29.name	name	Futures Group Global	p29.name
+2	2.r29.pcat	pcat	Enterprises - United States · largest: Health 65.2%	p29.pcat,p29.psub,p29.topcat,p29.topcat_pct
+2	2.r29.amt	amount	$2.25B	p29.obl
+2	2.r29.pct	share	0.5%	p29.pct
+2	2.r29.act	activity	Largest activity: "Health Policy Plus (HP+) project", World (23.4%) and others, FY2015-2022, $222.2M	p29.act.name,p29.act.cty,p29.act.cty_pct,p29.act.fy1,p29.act.fy2,p29.act.obl
+2	2.r30.rank	rank	30	p30.id
+2	2.r30.name	name	Bechtel Corporation	p30.name
+2	2.r30.pcat	pcat	Enterprises - United States · largest: Economic Development 97.9%	p30.pcat,p30.psub,p30.topcat,p30.topcat_pct
+2	2.r30.amt	amount	$2.19B	p30.obl
+2	2.r30.pct	share	0.5%	p30.pct
+2	2.r30.act	activity	Largest activity: "Restore economically critical infrastructure", Iraq, FY2003-2006, $2.14B	p30.act.name,p30.act.cty,p30.act.fy1,p30.act.fy2,p30.act.obl
+2	2.r31.rank	rank	31	p31.id
+2	2.r31.name	name	Creative Associates International	p31.name
+2	2.r31.pcat	pcat	Enterprises - United States · largest: Education and Social Services 43.3%	p31.pcat,p31.psub,p31.topcat,p31.topcat_pct
+2	2.r31.amt	amount	$2.15B	p31.obl
+2	2.r31.pct	share	0.4%	p31.pct
+2	2.r31.act	activity	Largest activity: "Feed the Future West Africa Trade and Investment Hub (WAITH)", West Africa Region (39.1%) and others, FY2019-2023, $108.5M	p31.act.name,p31.act.cty,p31.act.cty_pct,p31.act.fy1,p31.act.fy2,p31.act.obl
+2	2.r32.rank	rank	32	p32.id
+2	2.r32.name	name	Pact World	p32.name
+2	2.r32.pcat	pcat	NGO - International · largest: Health 67.1%	p32.pcat,p32.psub,p32.topcat,p32.topcat_pct
+2	2.r32.amt	amount	$2.13B	p32.obl
+2	2.r32.pct	share	0.4%	p32.pct
+2	2.r32.act	activity	Largest activity: "South Africa HIV/AIDS Grant Management Program", South Africa, FY2007-2012, $264.4M	p32.act.name,p32.act.cty,p32.act.fy1,p32.act.fy2,p32.act.obl
+2	2.r33.rank	rank	33	p33.id
+2	2.r33.name	name	Population Services International	p33.name
+2	2.r33.pcat	pcat	NGO - International · largest: Health 98.5%	p33.pcat,p33.psub,p33.topcat,p33.topcat_pct
+2	2.r33.amt	amount	$2.12B	p33.obl
+2	2.r33.pct	share	0.4%	p33.pct
+2	2.r33.act	activity	Largest activity: "Strengthening Private Sector Services", Zimbabwe, FY2010-2018, $157.2M	p33.act.name,p33.act.cty,p33.act.fy1,p33.act.fy2,p33.act.obl
+2	2.r34.rank	rank	34	p34.id
+2	2.r34.name	name	Agriculture Cooperative Development International/Volunteers in Overseas Cooperative Assistance	p34.name
+2	2.r34.pcat	pcat	NGO - United States · largest: Economic Development 47.8%	p34.pcat,p34.psub,p34.topcat,p34.topcat_pct
+2	2.r34.amt	amount	$2.04B	p34.obl
+2	2.r34.pct	share	0.4%	p34.pct
+2	2.r34.act	activity	Largest activity: "Community Action Program III", Iraq, FY2008-2012, $87.0M	p34.act.name,p34.act.cty,p34.act.fy1,p34.act.fy2,p34.act.obl
+2	2.r35.rank	rank	35	p35.id
+2	2.r35.name	name	Global Communities	p35.name
+2	2.r35.pcat	pcat	NGO - United States · largest: Democracy, Human Rights, and Governance 29.3%	p35.pcat,p35.psub,p35.topcat,p35.topcat_pct
+2	2.r35.amt	amount	$1.95B	p35.obl
+2	2.r35.pct	share	0.4%	p35.pct
+2	2.r35.act	activity	Largest activity: "Konbit Ak Tet Ansanm (KATA)", Haiti, FY2007-2011, $104.6M	p35.act.name,p35.act.cty,p35.act.fy1,p35.act.fy2,p35.act.obl
+2	2.r36.rank	rank	36	p36.id
+2	2.r36.name	name	Tetra Tech, Inc.	p36.name
+2	2.r36.pcat	pcat	Enterprises - United States · largest: Economic Development 57.5%	p36.pcat,p36.psub,p36.topcat,p36.topcat_pct
+2	2.r36.amt	amount	$1.87B	p36.obl
+2	2.r36.pct	share	0.4%	p36.pct
+2	2.r36.act	activity	Largest activity: "Procurement Assistance to the Government of Ukraine", Ukraine, FY2024-2025, $447.3M	p36.act.name,p36.act.cty,p36.act.fy1,p36.act.fy2,p36.act.obl
+2	2.r37.rank	rank	37	p37.id
+2	2.r37.name	name	Deloitte	p37.name
+2	2.r37.pcat	pcat	Enterprises - Non United States · largest: Economic Development 54.6%	p37.pcat,p37.psub,p37.topcat,p37.topcat_pct
+2	2.r37.amt	amount	$1.85B	p37.obl
+2	2.r37.pct	share	0.4%	p37.pct
+2	2.r37.act	activity	Largest activity: "Power Africa: Nigeria Power Sector Program (NPSP)", Sub-Saharan Africa Region (62.6%) and others, FY2018-2024, $101.2M	p37.act.name,p37.act.cty,p37.act.cty_pct,p37.act.fy1,p37.act.fy2,p37.act.obl
+2	2.r38.rank	rank	38	p38.id
+2	2.r38.name	name	United Nations Development Programme	p38.name
+2	2.r38.pcat	pcat	Multilateral - United Nations · largest: Democracy, Human Rights, and Governance 34.9%	p38.pcat,p38.psub,p38.topcat,p38.topcat_pct
+2	2.r38.amt	amount	$1.83B	p38.obl
+2	2.r38.pct	share	0.4%	p38.pct
+2	2.r38.act	activity	Largest activity: "UNDP Stabilization Project", Iraq, FY2015-2022, $456.3M	p38.act.name,p38.act.cty,p38.act.fy1,p38.act.fy2,p38.act.obl
+2	2.r39.rank	rank	39	p39.id
+2	2.r39.name	name	Management Systems International	p39.name
+2	2.r39.pcat	pcat	Enterprises - United States · largest: Democracy, Human Rights, and Governance 59.5%	p39.pcat,p39.psub,p39.topcat,p39.topcat_pct
+2	2.r39.amt	amount	$1.82B	p39.obl
+2	2.r39.pct	share	0.4%	p39.pct
+2	2.r39.act	activity	Largest activity: "National Capacity Development Project (Tatweer)", Iraq, FY2006-2009, $338.5M	p39.act.name,p39.act.cty,p39.act.fy1,p39.act.fy2,p39.act.obl
+2	2.r40.rank	rank	40	p40.id
+2	2.r40.name	name	Berger Group Holdings, Inc.	p40.name
+2	2.r40.pcat	pcat	Enterprises - United States · largest: Economic Development 82.6%	p40.pcat,p40.psub,p40.topcat,p40.topcat_pct
+2	2.r40.amt	amount	$1.81B	p40.obl
+2	2.r40.pct	share	0.4%	p40.pct
+2	2.r40.act	activity	Largest activity: "Infrastructure", Afghanistan, FY2003-2005, $552.3M	p40.act.name,p40.act.cty,p40.act.fy1,p40.act.fy2,p40.act.obl
+2	2.rest.name	name	The other 3,436 named partners	rest.n
+2	2.rest.amt	amount	$111.00B	rest.obl
+2	2.rest.pct	share	23.0%	rest.pct
+2	2.rest.note	note	Cut at the edge of the scale: drawn to scale this bar would run past the image. Its colours keep their proportions.	
+2	2.usg.head	heading	NOT RANKED: THE U.S. GOVERNMENT'S OWN AGENCIES AS THE FILE CLASSES THEM (59 IDS, $42.78B, 8.9%)	usg.n,usg.obl,usg.pct
+2	2.usg.sub	note	Every id whose partner sub-category the file prints as "Government - United States", in one bar on the same scale. The government itself, not a partner in the sense a reader takes.	
+2	2.usg.name	name	The U.S. government's own agencies	
+2	2.usg.amt	amount	$42.78B	usg.obl
+2	2.usg.pct	share	8.9%	usg.pct
+2	2.usg.top3	note	Largest three: "U.S. Government - U.S. Agency for International Development" $26.59B; "U.S. Government - Department of State" $6.60B; "U.S. Government - Department of Agriculture" $3.35B. Every id with its dollars: LABELS_NOT_BODIES.tsv.	usg.u1.name,usg.u1.obl,usg.u2.name,usg.u2.obl,usg.u3.name,usg.u3.obl
+2	2.wh.head	heading	NOT RANKED: LABELS THE FILE PRINTS IN PLACE OF A NAME (94 LABELS, $98.84B, 20.5%)	wh.n_labels,wh.all.obl,wh.all.pct
+2	2.wh.sub	note	15 labels end in "Redacted": the partner's name is withheld, $86.82B (18.0%), each label below as printed, on the same scale.	wh.n_redacted,wh.red.obl,wh.red.pct
+2	2.wh1.name	name	NGO - International Redacted	wh.r1.name
+2	2.wh1.amt	amount	$24.33B	wh.r1.obl
+2	2.wh1.pct	share	5.0%	wh.r1.pct
+2	2.wh2.name	name	Enterprise - United States Redacted	wh.r2.name
+2	2.wh2.amt	amount	$24.00B	wh.r2.obl
+2	2.wh2.pct	share	5.0%	wh.r2.pct
+2	2.wh3.name	name	NGO - United States Redacted	wh.r3.name
+2	2.wh3.amt	amount	$9.89B	wh.r3.obl
+2	2.wh3.pct	share	2.0%	wh.r3.pct
+2	2.wh4.name	name	NGO - Non United States Redacted	wh.r4.name
+2	2.wh4.amt	amount	$8.42B	wh.r4.obl
+2	2.wh4.pct	share	1.7%	wh.r4.pct
+2	2.wh5.name	name	Multilateral - United Nations Organization Redacted	wh.r5.name
+2	2.wh5.amt	amount	$7.60B	wh.r5.obl
+2	2.wh5.pct	share	1.6%	wh.r5.pct
+2	2.wh6.name	name	Enterprise - Non United States Redacted	wh.r6.name
+2	2.wh6.amt	amount	$4.80B	wh.r6.obl
+2	2.wh6.pct	share	1.0%	wh.r6.pct
+2	2.wh7.name	name	Church and Faith Based - United States Redacted	wh.r7.name
+2	2.wh7.amt	amount	$2.93B	wh.r7.obl
+2	2.wh7.pct	share	0.6%	wh.r7.pct
+2	2.wh8.name	name	Multilateral - World Bank Group Organization Redacted	wh.r8.name
+2	2.wh8.amt	amount	$2.70B	wh.r8.obl
+2	2.wh8.pct	share	0.6%	wh.r8.pct
+2	2.wh9.name	name	University/Research Institute - United States Redacted	wh.r9.name
+2	2.wh9.amt	amount	$907.2M	wh.r9.obl
+2	2.wh9.pct	share	0.2%	wh.r9.pct
+2	2.wh10.name	name	Multilateral Organizations - Redacted	wh.r10.name
+2	2.wh10.amt	amount	$422.3M	wh.r10.obl
+2	2.wh10.pct	share	0.1%	wh.r10.pct
+2	2.wh11.name	name	Network Redacted	wh.r11.name
+2	2.wh11.amt	amount	$304.4M	wh.r11.obl
+2	2.wh11.pct	share	0.1%	wh.r11.pct
+2	2.wh12.name	name	Church and Faith Based - Non United States Redacted	wh.r12.name
+2	2.wh12.amt	amount	$266.1M	wh.r12.obl
+2	2.wh12.pct	share	0.1%	wh.r12.pct
+2	2.wh13.name	name	University/Research Institute - Non United States Redacted	wh.r13.name
+2	2.wh13.amt	amount	$230.7M	wh.r13.obl
+2	2.wh13.pct	share	under 0.1%	wh.r13.pct
+2	2.wh14.name	name	Public and Private Partnership Redacted	wh.r14.name
+2	2.wh14.amt	amount	$8.3M	wh.r14.obl
+2	2.wh14.pct	share	under 0.1%	wh.r14.pct
+2	2.wh15.name	name	Multilateral - Regional Development Bank Redacted	wh.r15.name
+2	2.wh15.amt	amount	$6.7M	wh.r15.obl
+2	2.wh15.pct	share	under 0.1%	wh.r15.pct
+2	2.wh.unn	note	79 labels name no partner, $12.02B (2.5%): 61 labels that begin "Unspecified Vendors - ", $2.24B together (the largest "Unspecified Vendors - Country Other" $302.2M), and "Enterprise - Non United States Other" $3.56B; "Enterprise - United States Other" $3.47B; "Personal Services Contractors - USAID" $1.36B; "NGO - United States Other" $471.9M; "Government - Country Other" $279.1M; "NGO - Non United States Other" $272.4M; "Multilateral Organizations - Other" $79.0M; "University/Research Institute - United States Other" $72.7M; "Municipal Economic Growth Activity (MEGA) Modified Acquisition and Assistance Request Document (MAARD) Vendor" $45.1M; "Invitational Travelers - USAID" $36.6M; "University/Research Institute - Non United States Other" $31.3M; "Church and Faith Based - United States Other" $28.7M; "Inter-American Development Bank - Other" $23.2M; "Church and Faith Based - Non United States Other" $20.5M; "Organisation for Economic Co-operation and Development - Other" $10.8M; "United Nations - Other" $6.8M; "International Monetary Fund - Other" $5.6M; "NGO - International Other" $3.5M. Every label with its dollars: LABELS_NOT_BODIES.tsv.	wh.n_unnamed,wh.unn.obl,wh.unn.pct,wh.uv.n,wh.uv.obl,wh.o1.name,wh.o1.obl,wh.o2.name,wh.o2.obl,wh.o3.name,wh.o3.obl,wh.o4.name,wh.o4.obl,wh.o5.name,wh.o5.obl,wh.o6.name,wh.o6.obl,wh.o7.name,wh.o7.obl,wh.o8.name,wh.o8.obl,wh.o9.name,wh.o9.obl,wh.o10.name,wh.o10.obl,wh.o11.name,wh.o11.obl,wh.o12.name,wh.o12.obl,wh.o13.name,wh.o13.obl,wh.o14.name,wh.o14.obl,wh.o15.name,wh.o15.obl,wh.o16.name,wh.o16.obl,wh.o17.name,wh.o17.obl,wh.o18.name,wh.o18.obl,wh.u1.name,wh.u1.obl
+2	2.foot.req	foot	Categories are the U.S. government's own: ForeignAssistance.gov labels each activity with a US Category and a US Sector. A label says how an activity was filed, not what was done. Amounts are obligations: money committed for activities USAID managed, fiscal years 2001 to 2025, in the dollars of each year (not adjusted for inflation), from the file the site built on September 2, 2026. The government withholds the partner's name for 18.0% of these dollars.	span.first,span.last,src.build_date,wh.red.pct
+2	2.foot.not	foot	Partners are ranked by Implementing Partner ID with the name the file prints for it; in these years each id has one name and each name one id, so nothing is merged. The file also prints bodies close to a ranked one under ids of their own (for example "7 ids of the sub-category Multilateral - World Bank Group"); merged, their obligations would be $34.49B at the same rank. Labels that withhold or do not give a name are never ranked, nor are the U.S. government's own agencies (sub-category "Government - United States"); foreign governments (sub-category "Government - Non United States") are bodies a reader takes as partners and are ranked. An obligation is a commitment in USAID's books, not a payment; the file does not show what any partner did with the money.	mg.world_bank_group.n,mg.world_bank_group.obl
+2	2.foot.src	foot	Source: ForeignAssistance.gov, the complete dataset (us_foreign_aid_complete.csv) as the site built it on September 2, 2026, 3,990,705 rows; Managing Agency USAID, transaction type Obligations; every number recomputed by script from that file.	src.build_date,src.rows

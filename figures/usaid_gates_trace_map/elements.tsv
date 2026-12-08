@@ -1,0 +1,180 @@
+element_id	kind	text	source
+kicker	kicker	USAID AND THE GATES FOUNDATION · THE ORGANISATIONS ON BOTH LISTS · WHO THEY ARE AND HOW THE GOVERNMENT FILED THE MONEY	
+title	title	USAID obligated $177.30 billion in fiscal 2001 to 2025 to organisations that are also on the Gates Foundation's list of committed grants. $100.35 billion of it, 56.6%, sits in five lines: the World Food Programme, the World Bank's three awards for Ukraine, the Global Fund, Gavi and UNICEF	W.usaid_total;S.five_lines;S.five_share_pct
+subtitle	subtitle	848 organisations are on both lists, matched by name with place. The International Finance Corporation, one of them, is held out on both sides, so 847 are drawn. Left: USAID's prime assistance obligations as USAspending names the recipient, fiscal years 2001 to 2025, each pipe split by the government's own US Category where its award number reaches ForeignAssistance.gov. Right: the Gates Foundation's list of committed grants (grants dated 1994 to 2026; list updated Dec. 1, 2026), $54.17 billion committed to the same 847. Both sides on one dollar scale; the two funders' dollars are never added. Named: every organisation with $1.5 billion or more of USAID obligations, and the World Bank as its channels.	W.n_organisations;W.n_drawn;W.gates_total_drawn
+head.usaid	column head	USAID	
+head.usaid2	column head	obligated	
+head.mid	column head	Organisation, as the Gates list prints it;	
+head.mid2	column head	largest activity, as the government names it	
+head.gates	column head	Gates list,	
+head.gates2	column head	committed	
+WB.head	group head	International Bank for Reconstruction and Development (World Bank), drawn only as its channels; its trustee award for the Global Fund is drawn into the Global Fund	
+WB.gates	amount	$1.83B	WB.gates
+WB.gates.note	label	to the Bank	
+N_R0001-C1.usaid	amount	$30.21B	N_R0001-C1.usaid
+N_R0001-C1.name	node name	World Bank (IBRD): three awards for Ukraine	N_R0001-C1
+N_R0001-C1.act	activity (as printed)	"""Macroeconomic Support"""	N_R0001-C1.activity
+N_R0001-C3.usaid	amount	$1.89B	N_R0001-C3.usaid
+N_R0001-C3.name	node name	World Bank (IBRD): the CGIAR fund	N_R0001-C3
+N_R0001-C4.usaid	amount	$927.5M	N_R0001-C4.usaid
+N_R0001-C4.name	node name	World Bank (IBRD): the Global Partnership for Education fund	N_R0001-C4
+N_R0001-C4.act	activity (as printed)	"""Global Partnership for Education (GPE) - Program Contribution"""	N_R0001-C4.activity
+N_R0001-C5.usaid	amount	$890.2M	N_R0001-C5.usaid
+N_R0001-C5.name	node name	World Bank (IBRD): other awards	N_R0001-C5
+N_R0002.reached	reached share	66.8% reached	N_R0002.reached_pct
+N_R0002.usaid	amount	$34.22B	N_R0002.usaid
+N_R0002.gates	amount	$183.6M	N_R0002.gates
+N_R0002.name	node name	World Food Programme	N_R0002
+N_R0002.act	activity (as printed)	"""Humanitarian Assistance"""	N_R0002.activity
+N_R0003.reached	reached share	100.0% reached	N_R0003.reached_pct
+N_R0003.usaid	amount	$23.92B	N_R0003.usaid.R0003;N_R0003.usaid.R0001-C2
+N_R0003.gates	amount	$4.87B	N_R0003.gates
+N_R0003.name	node name	The Global Fund to Fight AIDS, Tuberculosis and Malaria	N_R0003
+N_R0003.act	activity (as printed)	"""Contribution to the Global Fund to Fight AIDS, Tuberculosis and Malaria (GFATM)"""	N_R0003.activity
+N_R0003.gf	label	USAID: $14.67B on its own award, $9.25B as the IBRD's part of the World Bank's trustee award	N_R0003.usaid.R0003;N_R0003.usaid.R0001-C2
+N_R0004.reached	reached share	100.0% reached	N_R0004.reached_pct
+N_R0004.usaid	amount	$7.21B	N_R0004.usaid
+N_R0004.gates	amount	$6.46B	N_R0004.gates
+N_R0004.name	node name	GAVI Alliance	N_R0004
+N_R0004.act	activity (as printed)	"""Contribution for COVID-19 response"""	N_R0004.activity
+N_R0005.reached	reached share	76.9% reached	N_R0005.reached_pct
+N_R0005.usaid	amount	$5.51B	N_R0005.usaid
+N_R0005.gates	amount	$455.9M	N_R0005.gates
+N_R0005.name	node name	Family Health International	N_R0005
+N_R0005.act	activity (as printed)	"""Strengthening Integrated Delivery of HIV/AIDS Services (SIDHAS)"""	N_R0005.activity
+N_R0005.tag	USAID Files tag	an award of this organisation is named in the USAID Files	ORG_CATEGORY R0005 catalogue_awards_named_in_usaid_files 72061121LA00002
+N_R0006.reached	reached share	76.0% reached	N_R0006.reached_pct
+N_R0006.usaid	amount	$5.11B	N_R0006.usaid
+N_R0006.gates	amount	$73.1M	N_R0006.gates
+N_R0006.name	node name	Catholic Relief Services, Inc.	N_R0006
+N_R0006.act	activity (as printed)	"""Title II Emergency Program"""	N_R0006.activity
+N_R0007.reached	reached share	88.8% reached	N_R0007.reached_pct
+N_R0007.usaid	amount	$4.79B	N_R0007.usaid
+N_R0007.gates	amount	$319.2M	N_R0007.gates
+N_R0007.name	node name	UNICEF Headquarters	N_R0007
+N_R0007.act	activity (as printed)	"""UNICEF MCH Umbrella Grant"""	N_R0007.activity
+N_R0007.unicef	owner's required wording	"Gates: $0.32 billion to ""UNICEF Headquarters"" (two grants of 2008) and $2.14 billion to the United States Fund for UNICEF, a separate body"	G1 (names as the list prints them)
+N_R0008.reached	reached share	82.1% reached	N_R0008.reached_pct
+N_R0008.usaid	amount	$3.85B	N_R0008.usaid
+N_R0008.gates	amount	$18.2M	N_R0008.gates
+N_R0008.name	node name	International Organization for Migration	N_R0008
+N_R0008.act	activity (as printed)	"""PERSI II - IOM (Pakistan Transition Initiative)"""	N_R0008.activity
+N_R0009.reached	reached share	80.9% reached	N_R0009.reached_pct
+N_R0009.usaid	amount	$2.74B	N_R0009.usaid
+N_R0009.gates	amount	$4.64B	N_R0009.gates
+N_R0009.name	node name	World Health Organization	N_R0009
+N_R0009.act	activity (as printed)	"""World Health Organization Consolidated Grant"""	N_R0009.activity
+N_R0010.reached	reached share	96.9% reached	N_R0010.reached_pct
+N_R0010.usaid	amount	$2.67B	N_R0010.usaid
+N_R0010.gates	amount	$254.8M	N_R0010.gates
+N_R0010.name	node name	Jhpiego Corporation	N_R0010
+N_R0010.act	activity (as printed)	"""Maternal and Child Survival Program (MCSP - formerly RMNCH)"""	N_R0010.activity
+N_R0011.reached	reached share	78.0% reached	N_R0011.reached_pct
+N_R0011.usaid	amount	$2.66B	N_R0011.usaid
+N_R0011.gates	amount	$286.0M	N_R0011.gates
+N_R0011.name	node name	Save the Children Federation, Inc.	N_R0011
+N_R0011.act	activity (as printed)	"""Resources towards Elimination of Child Vulnerability (REVE for Vulnerable Children)"""	N_R0011.activity
+N_R0012.reached	reached share	85.6% reached	N_R0012.reached_pct
+N_R0012.usaid	amount	$2.44B	N_R0012.usaid
+N_R0012.gates	amount	$83.1M	N_R0012.gates
+N_R0012.name	node name	Mercy Corps (Prosper Global since September 2026)	N_R0012
+N_R0012.act	activity (as printed)	"""Development Food Security Activity, Nawiri"""	N_R0012.activity
+N_R0013.reached	reached share	95.3% reached	N_R0013.reached_pct
+N_R0013.usaid	amount	$2.12B	N_R0013.usaid
+N_R0013.gates	amount	$351.7M	N_R0013.gates
+N_R0013.name	node name	JSI Research & Training Institute, Inc.	N_R0013
+N_R0013.act	activity (as printed)	"""Advancing Partners and Community-based Family Planning"""	N_R0013.activity
+N_R0014.reached	reached share	98.5% reached	N_R0014.reached_pct
+N_R0014.usaid	amount	$2.09B	N_R0014.usaid
+N_R0014.gates	amount	$114.2M	N_R0014.gates
+N_R0014.name	node name	RTI International	N_R0014
+N_R0014.act	activity (as printed)	"""ENVISION"""	N_R0014.activity
+N_R0015.reached	reached share	71.4% reached	N_R0015.reached_pct
+N_R0015.usaid	amount	$1.97B	N_R0015.usaid
+N_R0015.gates	amount	$80.3M	N_R0015.gates
+N_R0015.name	node name	World Vision	N_R0015
+N_R0015.act	activity (as printed)	"""CORE Group Polio Project"""	N_R0015.activity
+N_R0016.reached	reached share	63.5% reached	N_R0016.reached_pct
+N_R0016.usaid	amount	$1.77B	N_R0016.usaid
+N_R0016.gates	amount	$470.8M	N_R0016.gates
+N_R0016.name	node name	CARE	N_R0016
+N_R0016.act	activity (as printed)	"""CARE/Haiti Title II Development Program, Kore Lavi"""	N_R0016.activity
+N_R0017.reached	reached share	85.8% reached	N_R0017.reached_pct
+N_R0017.usaid	amount	$1.70B	N_R0017.usaid
+N_R0017.gates	amount	$458.7M	N_R0017.gates
+N_R0017.name	node name	Population Services International	N_R0017
+N_R0017.act	activity (as printed)	"""Strengthening Private Sector Services"""	N_R0017.activity
+N_R0018.reached	reached share	92.0% reached	N_R0018.reached_pct
+N_R0018.usaid	amount	$1.63B	N_R0018.usaid
+N_R0018.gates	amount	$866.1M	N_R0018.gates
+N_R0018.name	node name	Johns Hopkins University	N_R0018
+N_R0018.act	activity (as printed)	"""Breakthrough-ACTION"""	N_R0018.activity
+N_R0019.reached	reached share	92.5% reached	N_R0019.reached_pct
+N_R0019.usaid	amount	$1.62B	N_R0019.usaid
+N_R0019.gates	amount	$159.6M	N_R0019.gates
+N_R0019.name	node name	Food and Agriculture Organization of the United Nations	N_R0019
+N_R0019.act	activity (as printed)	"""Food and Agriculture Organization of the United Nations (FAO) Umbrella Grant"""	N_R0019.activity
+N_R0020.reached	reached share	98.3% reached	N_R0020.reached_pct
+N_R0020.usaid	amount	$1.54B	N_R0020.usaid
+N_R0020.gates	amount	$79.2M	N_R0020.gates
+N_R0020.name	node name	Management Sciences for Health	N_R0020
+N_R0020.act	activity (as printed)	"""Systems for Improved Access to Pharmaceuticals and Services (SIAPS)"""	N_R0020.activity
+N_OTHERS.reached	reached share	84.7% reached	N_OTHERS.reached_pct
+N_OTHERS.usaid	amount	$33.82B	N_OTHERS.usaid
+N_OTHERS.gates	amount	$32.13B	N_OTHERS.gates
+N_OTHERS.name	node name	the other 827 organisations on both lists	N_OTHERS
+N_OTHERS.oth	label	each below $1.5 billion of USAID obligations in these years	nodes.json threshold
+pipe.N_R0001-C1.R0001-C1.Economic Development: Macroeconomic Foundation for Growth	pipe label	Macroeconomic Foundation for Growth	
+pipe.N_R0002.R0002.Humanitarian Assistance	pipe label	Humanitarian Assistance	
+pipe.N_R0003.R0003.Health	pipe label	Health	
+pipe.N_R0003.R0001-C2.Health	pipe label	Health	
+pipe.N_OTHERS.OTHERS.Health	pipe label	Health	
+usaid.name	block	USAID	
+usaid.total	amount	$177.30B	W.usaid_total
+usaid.what	block	obligated,	
+usaid.what2	block	fiscal years	
+usaid.what3	block	2001 to 2025	
+gates.name	block	Gates	
+gates.name2	block	Foundation	
+gates.total	amount	$54.17B	W.gates_total_drawn
+gates.what	block	committed,	
+gates.what2	block	grants dated	
+gates.what3	block	1994 to 2026	
+gates.note	note	Largest commitments among those named: GAVI Alliance $6.46B, The Global Fund to Fight AIDS, Tuberculosis and Malaria $4.87B, World Health Organization $4.64B (in red). Nearest the USAID figure in size among those named: GAVI Alliance and the World Health Organization; the World Health Organization is the one named line where the list commits more than USAID obligated. 59.3% of the foundation's side is in the other 827 organisations.	S.largest_gates_1;S.largest_gates_2;S.largest_gates_3;S.nearest_1;S.nearest_2;S.others_gates_share_pct
+usaid.note	note	$100.35B, 56.6%, is in five lines: the World Food Programme, the World Bank's Ukraine line, the Global Fund (both pipes), GAVI Alliance and UNICEF Headquarters.	S.five_lines;S.five_share_pct
+strip.title	strip title	How the government filed the money, by its own US Category: the reached part of these organisations' obligations beside all of USAID's	
+strip.shared_848.label	strip label	These 847 organisations, reached part: $163.02 billion	T.shared_848.TOTAL reached by award number.usd
+strip.shared_848.Humanitarian Assistance	strip value	28.4%	T.shared_848.Humanitarian Assistance
+strip.shared_848.Health	strip value	40.2%	T.shared_848.Health
+strip.shared_848.Economic Development: Macroeconomic Foundation for Growth	strip value	19.2%	T.shared_848.Macroeconomic Foundation for Growth (budget support to governments)
+strip.all_usaid_managed.label	strip label	All obligations for activities USAID managed, same years: $483.17 billion	T.all_usaid_managed.TOTAL.usd
+strip.all_usaid_managed.Humanitarian Assistance	strip value	22.2%	T.all_usaid_managed.Humanitarian Assistance
+strip.all_usaid_managed.Health	strip value	29.1%	T.all_usaid_managed.Health
+key.title	key	Key: share of the reached money of these organisations · share of all USAID-managed obligations	
+key.Humanitarian Assistance	key	Humanitarian Assistance 28.4% · 22.2%	T.shared_848.Humanitarian Assistance;T.all_usaid_managed.Humanitarian Assistance
+key.Health	key	Health 40.2% · 29.1%	T.shared_848.Health;T.all_usaid_managed.Health
+key.Economic Development: Macroeconomic Foundation for Growth	key	of it, Macroeconomic Foundation for Growth 19.2% · 9.4%	T.shared_848.Macroeconomic Foundation for Growth (budget support to governments);T.all_usaid_managed.Macroeconomic Foundation for Growth (budget support to governments)
+key.Economic Development	key	Economic Development 23.8% · 20.3% (the whole category, both shades)	T.shared_848.Economic Development;T.all_usaid_managed.Economic Development
+key.Education and Social Services	key	Education and Social Services 3.6% · 6.4%	T.shared_848.Education and Social Services;T.all_usaid_managed.Education and Social Services
+key.Democracy, Human Rights, and Governance	key	Democracy, Human Rights, and Governance 2.1% · 7.3%	T.shared_848.Democracy, Human Rights, and Governance;T.all_usaid_managed.Democracy, Human Rights, and Governance
+key.Peace and Security	key	Peace and Security 0.8% · 2.6%	T.shared_848.Peace and Security;T.all_usaid_managed.Peace and Security
+key.Environment	key	Environment 0.6% · 1.3%	T.shared_848.Environment;T.all_usaid_managed.Environment
+key.Program Support	key	Program Support (USAID's administrative costs, monitoring and evaluation) 0.4% · 10.8%	T.shared_848.Program Support;T.all_usaid_managed.Program Support
+key.Multi-sector	key	Multi-sector 0.0% · 0.0%	T.shared_848.Multi-sector;T.all_usaid_managed.Multi-sector
+key.UNREACHED	key	not reached by award number (pipes only; never a category); under each USAID amount, the share reached	
+key.GATES	key	Gates Foundation, committed (one color)	
+key.REDAMT	key	red amount: the three largest commitments among those named	S.largest_gates_1;S.largest_gates_2;S.largest_gates_3
+foot.owner5	foot	Categories are the U.S. government's own: ForeignAssistance.gov labels each activity with a US Category and a US Sector. A label says how an activity was filed, not what was done. Amounts are obligations: money committed for activities USAID managed, fiscal years 2001 to 2025, in the dollars of each year (not adjusted for inflation), from the file the site built on September 2, 2026.	LIMITS.md (required sentence)
+foot.withheld	foot	The government withholds the partner's name for 15.6% of these dollars.	T.withheld_pct
+foot.joined	foot	Joined by award number: 86.6% of the shared organisations' USAspending obligations of fiscal years 2001 to 2025.	T.reached_pct
+foot.oblig	foot	An obligation is a commitment in USAID's books, not a payment; the foundation's amounts are commitments, not payments.	LIMITS.md
+foot.twofunders	foot	Two funders giving to the same organisation does not mean either paid the other, and none of these records shows what any organisation did with either sum.	LIMITS.md
+foot.records	foot	Pipe widths are USAspending's prime obligations (net of de-obligations; subawards never added; contracts not shown). Colors split each pipe's reached part by the shares of ForeignAssistance.gov's obligations on the same award numbers ($163.02 billion there against USAspending's $153.57 billion on the awards found): the two records differ in kind. For some organisations they differ widely: Catholic Relief Services $5.86 billion in ForeignAssistance.gov against $3.89 billion in USAspending on the awards found.	T.shared_848.TOTAL reached by award number.usd;T.usas_found;N_R0006.fa;N_R0006.found
+foot.titleii	foot	The government's two records do not agree award by award. ForeignAssistance.gov lists food-aid lines named 'Title II' under the same award numbers, which USAspending's award records do not carry. So for food-aid organisations its sums run higher.	LIMITS.md; AUDIT.md (the two records)
+foot.floor	foot	Each organisation's USAID figure is a floor: USAspending prints some of its awards under names or countries the match did not cover (Gavi $0.17 billion).	LIMITS.md; AUDIT.md (floors)
+foot.years	foot	USAID: fiscal years 2001 to 2025. Gates Foundation: grants dated 1994 to 2026 (its list as updated Dec. 1, 2026); $851,403,951 of the 848 organisations' committed total is dated before October 2000. A grant is dated by the month it was committed.	G1; record/inputs/GATES_GRANTEES_848.tsv
+foot.ifc	foot	The International Finance Corporation, on both lists, is held out on both sides: its USAspending figure carries other funds' money. With it the foundation's side is $54.22 billion.	W.gates_total_848
+foot.names	foot	"Each foundation amount is committed to the name as the list prints it; Mercy Corps is on the list as ""Prosper Global"". The list prints some bodies apart, never added to the named row: a further $1.14 billion under ""The GAVI Campaign"", a separate body; $1.41 billion to 13 of the World Health Organization's country and regional offices; $155.2 million to ""FHI Solutions LLC"". Two more are on both lists themselves and are counted among the other 827: the ""International Development Association"" ($216.7 million) and the United States Fund for UNICEF ($2.14 billion)."	G1 (names as the list prints them)
+foot.files	foot	"Tag: the USAID Files print an award number of Family Health International (72061121LA00002) on the data sheet of an activity the catalogue lists (Open Spaces, Zambia; ""Disinformation Activity Data Sheet"", p. 101); the award is $11.4 million on USAspending; the tag says nothing of its other awards, and the award is not summed."	N_R0005.tag_award_usd;D1
+foot.621	foot	The post this figure follows counts 621 organisations. Matched here by name with place: 848, a floor.	X1; W.n_organisations
+foot.src	foot	Sources: USAspending.gov assistance award files (USAID); ForeignAssistance.gov, the complete file built September 2, 2026; the Gates Foundation's Committed Grants Database, updated Dec. 1, 2026. Matched by name with place and counted by script.	

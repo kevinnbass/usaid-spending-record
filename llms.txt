@@ -1,0 +1,17 @@
+# usaid-spending-record
+
+> Figures drawn from the U.S. government's spending files (ForeignAssistance.gov, USAspending.gov), each with its record,
+> sources (address, date saved, sha256), build scripts, elements, claims, checks and limits. Amounts are obligations.
+
+## Start here
+- [README.md](README.md): the figures and what they do not say
+- [AGENTS.md](AGENTS.md): layout, commands, how to trace a number
+- [REPRODUCE.md](REPRODUCE.md): how to check the tree and rebuild each figure
+- [POSTED.md](POSTED.md): which figure has been posted
+
+## Figures
+- [figures/usaid_gates_trace_map/REPRODUCE.md](figures/usaid_gates_trace_map/REPRODUCE.md): USAID and the Gates Foundation: the 848 organisations on both lists, traced
+- [figures/usaid_gates_ranked_roster/REPRODUCE.md](figures/usaid_gates_ranked_roster/REPRODUCE.md): USAID and the Gates Foundation: the 40 largest organisations on both lists, ranked
+- [figures/usaid_media_label/REPRODUCE.md](figures/usaid_media_label/REPRODUCE.md): USAID's money under the government's media label, fiscal years 2001 to 2025
+- [figures/usaid_largest_partners/REPRODUCE.md](figures/usaid_largest_partners/REPRODUCE.md): USAID's largest implementing partners, fiscal years 2001 to 2025
+- [figures/usaid_by_category/REPRODUCE.md](figures/usaid_by_category/REPRODUCE.md): USAID's money by the government's own categories, fiscal years 2001 to 2025

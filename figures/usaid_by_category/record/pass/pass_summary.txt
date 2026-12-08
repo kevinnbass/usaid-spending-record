@@ -1,0 +1,6 @@
+rows_read	3990705
+rows_wrong_field_count	0
+amount_unparsed	0
+usaid_managed_rows_no_category	0
+latest_transaction_date_in_file	2026-06-01
+columns	56

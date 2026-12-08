@@ -1,0 +1,9 @@
+id	value	what	source_id
+q.required	Categories are the U.S. government's own: ForeignAssistance.gov labels each activity with a US Category and a US Sector. A label says how an activity was filed, not what was done. Amounts are obligations: money committed for activities USAID managed, fiscal years [first] to [last], in the dollars of each year (not adjusted for inflation), from the file the site built on September 2, 2026.	the sentence required on every figure from this record (brackets: the years drawn)	S3
+q.ruling.label	These are the government's labels. A label says how an activity was filed, not what was done; the work described in the USAID Files is not all filed under these labels, and most money under them is other work.	the sentence required beside purpose code 15153	S3
+q.ruling.largest	the government's largest category for USAID	the required words for Health	S3
+q.ruling.ps_gloss	USAID's administrative costs, monitoring and evaluation	the required gloss on Program Support	S3
+q.ruling.withheld	The government withholds the partner's name for [share] of these dollars.	the sentence required where a partner is named (bracket: the withheld share)	S3
+q.site.pre2001	Prior to 2001, the U.S. foreign assistance data reported by U.S. government agencies did not contain detailed, activity-level information, nor did it contain disbursements.	the site's own words on data before 2001	S2
+bs.gloss.both	which holds budget support to governments ([X] of it described by the activities themselves as budget support or a cash transfer)	the gloss on US Sector 25 (bracket: bs.b.s25.matched)	S3
+act4.desc	to support macroeconomic assistance for the Government of Ukraine	words of the activity's description, as the file prints them	S1

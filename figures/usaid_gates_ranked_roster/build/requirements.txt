@@ -1,0 +1,5 @@
+# interpreter: Python 3.14.4
+numpy==2.5.3
+pillow==12.3.0
+matplotlib==3.11.1
+# font: Inter 4.001 (OpenType, installed system-wide; https://github.com/rsms/inter)

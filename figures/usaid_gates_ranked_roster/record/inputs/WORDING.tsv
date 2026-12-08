@@ -1,0 +1,37 @@
+id	text	source_ids
+S:section5	Categories are the U.S. government's own: ForeignAssistance.gov labels each activity with a US Category and a US Sector. A label says how an activity was filed, not what was done. Amounts are obligations: money committed for activities USAID managed, fiscal years 2001 to 2025, in the dollars of each year (not adjusted for inflation), from the file the site built on September 2, 2026.	F1;U1
+S:withheld	The government withholds the partner's name for 15.6% of these dollars.	F1;U1
+S:joined	Joined by award number: 86.6% of the shared organisations' USAspending obligations of fiscal years 2001 to 2025.	F1;U1
+S:obligation	An obligation is a commitment in USAID's books, not a payment; the foundation's amounts are commitments, not payments.	F1;U1
+S:twofunders	Two funders giving to the same organisation does not mean either paid the other, and none of these records shows what any organisation did with either sum.	F1;U1
+S:floor	The count on proof (848) is a floor.	F1;U1
+S:program_support_gloss	USAID's administrative costs, monitoring and evaluation	F1
+S:owner_spans	Gates Foundation: grants dated 1994 to 2026 (its list as updated	G1
+S:owner_unicef	"$0.32 billion to ""UNICEF Headquarters"" (two grants of 2008) and $2.14 billion to the United States Fund for UNICEF, a separate body"	G1
+S:owner_mercy	Mercy Corps (Prosper Global since September 2026)	G1
+S:owner_gavi	"The list prints a further $1.14 billion under ""The GAVI Campaign"" (Washington), a separate body."	G1
+S:owner_who	and $1.41 billion more to 13 of its country and regional offices, which the list prints apart.	G1
+S:owner_pre2000	$851,403,951	G1
+S:owner_ida	"the ""International Development Association"" is its"	G1
+S:owner_fhi	"""FHI Solutions LLC"" is printed apart with $155,181,446"	G1
+S:owner_path	"""PATH Vaccine Solutions"" and ""PATH Drug Solutions"" are printed apart with $517,560,632"	G1
+S:owner_jhu	its Bloomberg School of Public Health and School of Medicine are printed apart with $248,298,299; the Center for	G1
+S:owner_jhu2	Communication Programs with $43,991,555.	G1
+S:owner_gc	print both names if it is drawn	G1
+S:crs	Catholic Relief Services $5.86 billion in ForeignAssistance.gov against $3.89 billion in USAspending on the awards found	F1;U1
+S:unaids	UNAIDS: the government's file prints most of its lines with an 'M' after the award number (money from the State Department, managed by USAID); with them, ForeignAssistance.gov holds $1.25 billion under UNAIDS's award numbers against USAspending's $1.04 billion.	F1;U1
+S:titleII	The government's two records do not agree award by award. ForeignAssistance.gov lists food-aid lines named 'Title II' under the same award numbers, which USAspending's award records do not carry. So for food-aid organisations its sums run higher.	F1;U1
+S:floors	The organisations' figures are floors.	F1;U1
+S:twofa	On the same award numbers ForeignAssistance.gov records $163.02 billion against USAspending's $153.57 billion for the awards found	F1;U1
+S:m3_trustee	the World Bank's	F1;U1
+S:ifc_held	the IFC's $1.42 billion is held, as the reader ruled	F1;U1
+S:post621	621 different Gates Foundation grantees or partners	X1
+S:usaid_ukraine_row	Three awards for Ukraine	U1;F1
+S:usaid_sub_reached	where its award number reaches ForeignAssistance.gov (an organisation's largest category is of that reached part);	U1;F1
+S:usaid_sub_top	The top of the list is international bodies and the World Bank's three awards for Ukraine.	U1;F1
+S:usaid_ukraine_post	It is the World Bank, and its biggest channel is three awards for Ukraine. $30.21 billion.	U1;F1
+S:gates_src	Matched by name with place and counted by script.	G1
+S:gates_unicef_807	a separate body counted among the other 807.	G1
+S:gates_ida_r0073	The International Development Association is itself one of the 848 (row R0073	G1
+BENZ:text	In total, USAID awarded $173,704,380,773.42 ($170.70 Billion) in direct or pass-through grants to 621 different Gates Foundation grantees or partners.	X1
+BENZ:created	Sun Dec 06 11:15:47 +0000 2026	X1

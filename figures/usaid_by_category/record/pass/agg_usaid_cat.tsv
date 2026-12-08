@@ -1,0 +1,1847 @@
+fiscal_year	transaction_type	us_category_id	us_category_name	us_sector_id	us_sector_name	rows	current_dollars
+1949	Obligations	5	Economic Development	25	Macroeconomic Foundation for Growth	29	6283101000
+1950	Obligations	5	Economic Development	25	Macroeconomic Foundation for Growth	33	3614301000
+1951	Obligations	5	Economic Development	25	Macroeconomic Foundation for Growth	37	2622500000
+1952	Obligations	5	Economic Development	25	Macroeconomic Foundation for Growth	126	2069219000
+1953	Obligations	5	Economic Development	25	Macroeconomic Foundation for Growth	92	1953906000
+1954	Obligations	5	Economic Development	25	Macroeconomic Foundation for Growth	136	2304611000
+1955	Obligations	5	Economic Development	25	Macroeconomic Foundation for Growth	177	2166309000
+1956	Obligations	5	Economic Development	25	Macroeconomic Foundation for Growth	202	1953414000
+1957	Obligations	5	Economic Development	25	Macroeconomic Foundation for Growth	226	2049517000
+1958	Obligations	5	Economic Development	25	Macroeconomic Foundation for Growth	222	2030820000
+1959	Obligations	5	Economic Development	25	Macroeconomic Foundation for Growth	244	2230413000
+1960	Obligations	5	Economic Development	25	Macroeconomic Foundation for Growth	234	2136516000
+1961	Obligations	5	Economic Development	25	Macroeconomic Foundation for Growth	278	2606317000
+1962	Obligations	5	Economic Development	25	Macroeconomic Foundation for Growth	327	3048116000
+1963	Obligations	5	Economic Development	25	Macroeconomic Foundation for Growth	321	2992215000
+1964	Obligations	5	Economic Development	25	Macroeconomic Foundation for Growth	307	2842016000
+1965	Obligations	5	Economic Development	25	Macroeconomic Foundation for Growth	311	2604524000
+1966	Obligations	5	Economic Development	25	Macroeconomic Foundation for Growth	305	3188824000
+1967	Obligations	5	Economic Development	25	Macroeconomic Foundation for Growth	294	2777317000
+1968	Obligations	5	Economic Development	25	Macroeconomic Foundation for Growth	268	2550624000
+1969	Obligations	5	Economic Development	25	Macroeconomic Foundation for Growth	266	2134421000
+1970	Obligations	5	Economic Development	25	Macroeconomic Foundation for Growth	258	2307927000
+1971	Obligations	5	Economic Development	25	Macroeconomic Foundation for Growth	253	2301316000
+1972	Obligations	5	Economic Development	25	Macroeconomic Foundation for Growth	250	2549263000
+1973	Obligations	5	Economic Development	25	Macroeconomic Foundation for Growth	270	2394513000
+1974	Obligations	5	Economic Development	25	Macroeconomic Foundation for Growth	261	2205223000
+1975	Obligations	5	Economic Development	25	Macroeconomic Foundation for Growth	281	2971219000
+1976	Obligations	5	Economic Development	25	Macroeconomic Foundation for Growth	248	2731013000
+1976tq	Obligations	5	Economic Development	25	Macroeconomic Foundation for Growth	199	1398634000
+1977	Obligations	5	Economic Development	25	Macroeconomic Foundation for Growth	249	3638864000
+1978	Obligations	5	Economic Development	25	Macroeconomic Foundation for Growth	267	4547484000
+1979	Obligations	5	Economic Development	25	Macroeconomic Foundation for Growth	261	4388983000
+1980	Obligations	5	Economic Development	25	Macroeconomic Foundation for Growth	272	4655046000
+1981	Obligations	5	Economic Development	25	Macroeconomic Foundation for Growth	259	4966487000
+1982	Obligations	5	Economic Development	25	Macroeconomic Foundation for Growth	285	5606635000
+1983	Obligations	5	Economic Development	25	Macroeconomic Foundation for Growth	281	5843897000
+1984	Obligations	5	Economic Development	25	Macroeconomic Foundation for Growth	294	6424451000
+1985	Obligations	5	Economic Development	25	Macroeconomic Foundation for Growth	319	9200028000
+1986	Obligations	5	Economic Development	25	Macroeconomic Foundation for Growth	330	8205336000
+1987	Obligations	5	Economic Development	25	Macroeconomic Foundation for Growth	328	6905083000
+1988	Obligations	5	Economic Development	25	Macroeconomic Foundation for Growth	282	6419779000
+1989	Obligations	5	Economic Development	25	Macroeconomic Foundation for Growth	273	6835108000
+1990	Obligations	5	Economic Development	25	Macroeconomic Foundation for Growth	272	7695323000
+1991	Obligations	5	Economic Development	25	Macroeconomic Foundation for Growth	293	8759330000
+1992	Obligations	5	Economic Development	25	Macroeconomic Foundation for Growth	222	6818710000
+1992	Obligations	7	Humanitarian Assistance	37	Protection, Assistance and Solutions	1383	886271900
+1993	Obligations	5	Economic Development	25	Macroeconomic Foundation for Growth	204	7059063000
+1993	Obligations	7	Humanitarian Assistance	37	Protection, Assistance and Solutions	1679	849048100
+1994	Obligations	5	Economic Development	25	Macroeconomic Foundation for Growth	188	7330130000
+1994	Obligations	7	Humanitarian Assistance	37	Protection, Assistance and Solutions	1661	924584600
+1995	Obligations	5	Economic Development	25	Macroeconomic Foundation for Growth	159	7281308000
+1995	Obligations	7	Humanitarian Assistance	37	Protection, Assistance and Solutions	1606	857323300
+1996	Obligations	5	Economic Development	25	Macroeconomic Foundation for Growth	141	6232834000
+1996	Obligations	7	Humanitarian Assistance	37	Protection, Assistance and Solutions	1349	843859400
+1997	Obligations	5	Economic Development	25	Macroeconomic Foundation for Growth	158	5922108000
+1997	Obligations	7	Humanitarian Assistance	37	Protection, Assistance and Solutions	1297	755907900
+1998	Obligations	5	Economic Development	25	Macroeconomic Foundation for Growth	163	6504476000
+1998	Obligations	7	Humanitarian Assistance	37	Protection, Assistance and Solutions	1520	883778100
+1999	Obligations	1	Peace and Security	3	Stabilization Operations and Security Sector Reform	20	47925425
+1999	Obligations	5	Economic Development	25	Macroeconomic Foundation for Growth	279	7362924052
+1999	Obligations	7	Humanitarian Assistance	37	Protection, Assistance and Solutions	1727	962446600
+2000	Obligations	1	Peace and Security	3	Stabilization Operations and Security Sector Reform	17	49173334
+2000	Obligations	5	Economic Development	25	Macroeconomic Foundation for Growth	267	5845016000
+2000	Obligations	7	Humanitarian Assistance	37	Protection, Assistance and Solutions	1630	913715700
+2001	Disbursements	1	Peace and Security	3	Stabilization Operations and Security Sector Reform	12	5437376
+2001	Disbursements	1	Peace and Security	4	Counter-Narcotics	1	780395
+2001	Disbursements	1	Peace and Security	6	Conflict Mitigation and Reconciliation	403	158700878
+2001	Disbursements	2	Democracy, Human Rights, and Governance	10	Civil Society	369	134968951
+2001	Disbursements	2	Democracy, Human Rights, and Governance	7	Rule of Law and Human Rights	278	55402375
+2001	Disbursements	2	Democracy, Human Rights, and Governance	8	Good Governance	1219	1200864987
+2001	Disbursements	2	Democracy, Human Rights, and Governance	9	Political Competition and Consensus-Building	9	525684
+2001	Disbursements	3	Health	11	HIV/AIDS	345	149445669
+2001	Disbursements	3	Health	15	Other Public Health Threats	887	486951996
+2001	Disbursements	3	Health	16	Maternal and Child Health	100	69336552
+2001	Disbursements	3	Health	17	Family Planning and Reproductive Health	220	364863806
+2001	Disbursements	3	Health	18	Water Supply and Sanitation	140	89318250
+2001	Disbursements	3	Health	19	Nutrition	36	30688042
+2001	Disbursements	4	Education and Social Services	20	Basic Education	447	157465398
+2001	Disbursements	4	Education and Social Services	21	Higher Education	91	27206897
+2001	Disbursements	4	Education and Social Services	22	Policies, Regulations, and Systems	314	97702552
+2001	Disbursements	4	Education and Social Services	23	Social Services	1175	476769139
+2001	Disbursements	4	Education and Social Services	24	Social Assistance	1005	487576519
+2001	Disbursements	5	Economic Development	25	Macroeconomic Foundation for Growth	12	240945802
+2001	Disbursements	5	Economic Development	26	Trade and Investment	208	317367530
+2001	Disbursements	5	Economic Development	27	Financial Sector	114	46401801
+2001	Disbursements	5	Economic Development	28	Infrastructure	281	163624790
+2001	Disbursements	5	Economic Development	29	Agriculture	570	340786211
+2001	Disbursements	5	Economic Development	30	Private Sector Competitiveness	621	316234343
+2001	Disbursements	5	Economic Development	31	Economic Opportunity	168	44783030
+2001	Disbursements	6	Environment	35	Natural Resources and Biodiversity	18	4178453
+2001	Disbursements	6	Environment	36	Clean Productive Environment	581	202628334
+2001	Disbursements	7	Humanitarian Assistance	37	Protection, Assistance and Solutions	1522	878659158
+2001	Disbursements	7	Humanitarian Assistance	38	Disaster Readiness	28	27894970
+2001	Disbursements	8	Program Support	41	Direct Administrative Costs	1181	623687209
+2001	Obligations	1	Peace and Security	3	Stabilization Operations and Security Sector Reform	16	27285527
+2001	Obligations	1	Peace and Security	4	Counter-Narcotics	4	9880580
+2001	Obligations	1	Peace and Security	6	Conflict Mitigation and Reconciliation	288	235728490
+2001	Obligations	2	Democracy, Human Rights, and Governance	10	Civil Society	302	196633665
+2001	Obligations	2	Democracy, Human Rights, and Governance	7	Rule of Law and Human Rights	183	56723953
+2001	Obligations	2	Democracy, Human Rights, and Governance	8	Good Governance	822	1231382950
+2001	Obligations	2	Democracy, Human Rights, and Governance	9	Political Competition and Consensus-Building	7	4541675
+2001	Obligations	3	Health	11	HIV/AIDS	377	312305769
+2001	Obligations	3	Health	15	Other Public Health Threats	663	442056847
+2001	Obligations	3	Health	16	Maternal and Child Health	137	89822619
+2001	Obligations	3	Health	17	Family Planning and Reproductive Health	237	339845773
+2001	Obligations	3	Health	18	Water Supply and Sanitation	42	88541166
+2001	Obligations	3	Health	19	Nutrition	53	37224400
+2001	Obligations	4	Education and Social Services	20	Basic Education	135	105580754
+2001	Obligations	4	Education and Social Services	21	Higher Education	53	21951515
+2001	Obligations	4	Education and Social Services	22	Policies, Regulations, and Systems	241	183485351
+2001	Obligations	4	Education and Social Services	23	Social Services	1162	480697896
+2001	Obligations	4	Education and Social Services	24	Social Assistance	640	313582741
+2001	Obligations	5	Economic Development	25	Macroeconomic Foundation for Growth	3	203844810
+2001	Obligations	5	Economic Development	26	Trade and Investment	46	178550380
+2001	Obligations	5	Economic Development	27	Financial Sector	90	33205787
+2001	Obligations	5	Economic Development	28	Infrastructure	142	60360195
+2001	Obligations	5	Economic Development	29	Agriculture	352	338133696
+2001	Obligations	5	Economic Development	30	Private Sector Competitiveness	379	260545054
+2001	Obligations	5	Economic Development	31	Economic Opportunity	126	77167573
+2001	Obligations	6	Environment	35	Natural Resources and Biodiversity	4	6315815
+2001	Obligations	6	Environment	36	Clean Productive Environment	418	242236179
+2001	Obligations	7	Humanitarian Assistance	37	Protection, Assistance and Solutions	1374	720798001
+2001	Obligations	7	Humanitarian Assistance	38	Disaster Readiness	16	7729660
+2001	Obligations	8	Program Support	41	Direct Administrative Costs	1316	644787786
+2002	Disbursements	1	Peace and Security	3	Stabilization Operations and Security Sector Reform	49	17422254
+2002	Disbursements	1	Peace and Security	4	Counter-Narcotics	22	9365124
+2002	Disbursements	1	Peace and Security	6	Conflict Mitigation and Reconciliation	1007	206861334
+2002	Disbursements	2	Democracy, Human Rights, and Governance	10	Civil Society	772	212754300
+2002	Disbursements	2	Democracy, Human Rights, and Governance	7	Rule of Law and Human Rights	440	69450083
+2002	Disbursements	2	Democracy, Human Rights, and Governance	8	Good Governance	1887	467782553
+2002	Disbursements	2	Democracy, Human Rights, and Governance	9	Political Competition and Consensus-Building	38	6485642
+2002	Disbursements	3	Health	11	HIV/AIDS	715	244150444
+2002	Disbursements	3	Health	15	Other Public Health Threats	1837	501183320
+2002	Disbursements	3	Health	16	Maternal and Child Health	191	55421798
+2002	Disbursements	3	Health	17	Family Planning and Reproductive Health	491	354576429
+2002	Disbursements	3	Health	18	Water Supply and Sanitation	147	114386945
+2002	Disbursements	3	Health	19	Nutrition	273	145735922
+2002	Disbursements	4	Education and Social Services	20	Basic Education	616	178466826
+2002	Disbursements	4	Education and Social Services	21	Higher Education	120	40843762
+2002	Disbursements	4	Education and Social Services	22	Policies, Regulations, and Systems	421	158778116
+2002	Disbursements	4	Education and Social Services	23	Social Services	1290	459097105
+2002	Disbursements	4	Education and Social Services	24	Social Assistance	1423	451159722
+2002	Disbursements	5	Economic Development	25	Macroeconomic Foundation for Growth	52	259510258
+2002	Disbursements	5	Economic Development	26	Trade and Investment	212	461279750
+2002	Disbursements	5	Economic Development	27	Financial Sector	504	797647463
+2002	Disbursements	5	Economic Development	28	Infrastructure	596	198082656
+2002	Disbursements	5	Economic Development	29	Agriculture	1207	335025429
+2002	Disbursements	5	Economic Development	30	Private Sector Competitiveness	1187	430149403
+2002	Disbursements	5	Economic Development	31	Economic Opportunity	217	61764943
+2002	Disbursements	6	Environment	35	Natural Resources and Biodiversity	16	2492014
+2002	Disbursements	6	Environment	36	Clean Productive Environment	1135	242129203
+2002	Disbursements	7	Humanitarian Assistance	37	Protection, Assistance and Solutions	3181	1739156834
+2002	Disbursements	7	Humanitarian Assistance	38	Disaster Readiness	18	-10673999
+2002	Disbursements	8	Program Support	41	Direct Administrative Costs	2406	623669484
+2002	Obligations	1	Peace and Security	3	Stabilization Operations and Security Sector Reform	27	20698176
+2002	Obligations	1	Peace and Security	4	Counter-Narcotics	26	18109506
+2002	Obligations	1	Peace and Security	6	Conflict Mitigation and Reconciliation	577	192028585
+2002	Obligations	2	Democracy, Human Rights, and Governance	10	Civil Society	489	284469898
+2002	Obligations	2	Democracy, Human Rights, and Governance	7	Rule of Law and Human Rights	323	87454853
+2002	Obligations	2	Democracy, Human Rights, and Governance	8	Good Governance	1332	477404006
+2002	Obligations	2	Democracy, Human Rights, and Governance	9	Political Competition and Consensus-Building	12	3317398
+2002	Obligations	3	Health	11	HIV/AIDS	820	490746140
+2002	Obligations	3	Health	15	Other Public Health Threats	1048	460168807
+2002	Obligations	3	Health	16	Maternal and Child Health	150	58985226
+2002	Obligations	3	Health	17	Family Planning and Reproductive Health	402	334097786
+2002	Obligations	3	Health	18	Water Supply and Sanitation	140	191120672
+2002	Obligations	3	Health	19	Nutrition	128	126404823
+2002	Obligations	4	Education and Social Services	20	Basic Education	490	194005631
+2002	Obligations	4	Education and Social Services	21	Higher Education	62	31781877
+2002	Obligations	4	Education and Social Services	22	Policies, Regulations, and Systems	411	240090233
+2002	Obligations	4	Education and Social Services	23	Social Services	1278	448324089
+2002	Obligations	4	Education and Social Services	24	Social Assistance	920	553452965
+2002	Obligations	5	Economic Development	25	Macroeconomic Foundation for Growth	47	307676134
+2002	Obligations	5	Economic Development	26	Trade and Investment	133	464607869
+2002	Obligations	5	Economic Development	27	Financial Sector	177	747387173
+2002	Obligations	5	Economic Development	28	Infrastructure	197	216071985
+2002	Obligations	5	Economic Development	29	Agriculture	637	301580791
+2002	Obligations	5	Economic Development	30	Private Sector Competitiveness	718	408462418
+2002	Obligations	5	Economic Development	31	Economic Opportunity	199	93325028
+2002	Obligations	6	Environment	35	Natural Resources and Biodiversity	16	2010390
+2002	Obligations	6	Environment	36	Clean Productive Environment	705	258745222
+2002	Obligations	7	Humanitarian Assistance	37	Protection, Assistance and Solutions	1971	1578591962
+2002	Obligations	7	Humanitarian Assistance	38	Disaster Readiness	8	107704
+2002	Obligations	8	Program Support	41	Direct Administrative Costs	2497	674727279
+2003	Disbursements	1	Peace and Security	3	Stabilization Operations and Security Sector Reform	45	23895715
+2003	Disbursements	1	Peace and Security	4	Counter-Narcotics	37	12163515
+2003	Disbursements	1	Peace and Security	6	Conflict Mitigation and Reconciliation	1079	247116578
+2003	Disbursements	2	Democracy, Human Rights, and Governance	10	Civil Society	722	248312639
+2003	Disbursements	2	Democracy, Human Rights, and Governance	7	Rule of Law and Human Rights	478	100050190
+2003	Disbursements	2	Democracy, Human Rights, and Governance	8	Good Governance	2022	508306576
+2003	Disbursements	2	Democracy, Human Rights, and Governance	9	Political Competition and Consensus-Building	50	3139586
+2003	Disbursements	3	Health	11	HIV/AIDS	1209	458062823
+2003	Disbursements	3	Health	15	Other Public Health Threats	1978	452258442
+2003	Disbursements	3	Health	16	Maternal and Child Health	255	64948324
+2003	Disbursements	3	Health	17	Family Planning and Reproductive Health	647	331972923
+2003	Disbursements	3	Health	18	Water Supply and Sanitation	152	115541717
+2003	Disbursements	3	Health	19	Nutrition	268	125916315
+2003	Disbursements	4	Education and Social Services	20	Basic Education	791	197001351
+2003	Disbursements	4	Education and Social Services	21	Higher Education	99	27841314
+2003	Disbursements	4	Education and Social Services	22	Policies, Regulations, and Systems	528	197947450
+2003	Disbursements	4	Education and Social Services	23	Social Services	1172	437530603
+2003	Disbursements	4	Education and Social Services	24	Social Assistance	1284	738119215
+2003	Disbursements	5	Economic Development	25	Macroeconomic Foundation for Growth	53	198971695
+2003	Disbursements	5	Economic Development	26	Trade and Investment	192	222364371
+2003	Disbursements	5	Economic Development	27	Financial Sector	322	627462389
+2003	Disbursements	5	Economic Development	28	Infrastructure	549	266680286
+2003	Disbursements	5	Economic Development	29	Agriculture	1392	351058578
+2003	Disbursements	5	Economic Development	30	Private Sector Competitiveness	1078	390403534
+2003	Disbursements	5	Economic Development	31	Economic Opportunity	256	78550423
+2003	Disbursements	6	Environment	35	Natural Resources and Biodiversity	18	2574554
+2003	Disbursements	6	Environment	36	Clean Productive Environment	1171	233383011
+2003	Disbursements	7	Humanitarian Assistance	37	Protection, Assistance and Solutions	3576	2603895399
+2003	Disbursements	7	Humanitarian Assistance	38	Disaster Readiness	10	18349268
+2003	Disbursements	8	Program Support	41	Direct Administrative Costs	2495	771754147
+2003	Obligations	1	Peace and Security	3	Stabilization Operations and Security Sector Reform	32	10568002
+2003	Obligations	1	Peace and Security	4	Counter-Narcotics	25	7953228
+2003	Obligations	1	Peace and Security	6	Conflict Mitigation and Reconciliation	627	325081885
+2003	Obligations	2	Democracy, Human Rights, and Governance	10	Civil Society	497	245036560
+2003	Obligations	2	Democracy, Human Rights, and Governance	7	Rule of Law and Human Rights	291	108206754
+2003	Obligations	2	Democracy, Human Rights, and Governance	8	Good Governance	1187	662029738
+2003	Obligations	2	Democracy, Human Rights, and Governance	9	Political Competition and Consensus-Building	15	8265402
+2003	Obligations	3	Health	11	HIV/AIDS	1006	614868371
+2003	Obligations	3	Health	15	Other Public Health Threats	1054	606836940
+2003	Obligations	3	Health	16	Maternal and Child Health	101	36216848
+2003	Obligations	3	Health	17	Family Planning and Reproductive Health	357	305436419
+2003	Obligations	3	Health	18	Water Supply and Sanitation	140	134834539
+2003	Obligations	3	Health	19	Nutrition	146	135062060
+2003	Obligations	4	Education and Social Services	20	Basic Education	586	241218422
+2003	Obligations	4	Education and Social Services	21	Higher Education	91	36059693
+2003	Obligations	4	Education and Social Services	22	Policies, Regulations, and Systems	368	202469941
+2003	Obligations	4	Education and Social Services	23	Social Services	1178	422599855
+2003	Obligations	4	Education and Social Services	24	Social Assistance	1022	484457363
+2003	Obligations	5	Economic Development	25	Macroeconomic Foundation for Growth	50	193278936
+2003	Obligations	5	Economic Development	26	Trade and Investment	154	209990802
+2003	Obligations	5	Economic Development	27	Financial Sector	101	605953283
+2003	Obligations	5	Economic Development	28	Infrastructure	265	1475723453
+2003	Obligations	5	Economic Development	29	Agriculture	699	413575567
+2003	Obligations	5	Economic Development	30	Private Sector Competitiveness	692	511037803
+2003	Obligations	5	Economic Development	31	Economic Opportunity	174	72904950
+2003	Obligations	6	Environment	35	Natural Resources and Biodiversity	29	19780107
+2003	Obligations	6	Environment	36	Clean Productive Environment	610	225596881
+2003	Obligations	7	Humanitarian Assistance	37	Protection, Assistance and Solutions	2476	2798582029
+2003	Obligations	7	Humanitarian Assistance	38	Disaster Readiness	3	-248467
+2003	Obligations	8	Program Support	41	Direct Administrative Costs	2454	739893751
+2004	Disbursements	1	Peace and Security	3	Stabilization Operations and Security Sector Reform	36	16921427
+2004	Disbursements	1	Peace and Security	4	Counter-Narcotics	59	16512034
+2004	Disbursements	1	Peace and Security	6	Conflict Mitigation and Reconciliation	1194	455959120
+2004	Disbursements	2	Democracy, Human Rights, and Governance	10	Civil Society	721	247956847
+2004	Disbursements	2	Democracy, Human Rights, and Governance	7	Rule of Law and Human Rights	551	101836759
+2004	Disbursements	2	Democracy, Human Rights, and Governance	8	Good Governance	1968	703717279
+2004	Disbursements	2	Democracy, Human Rights, and Governance	9	Political Competition and Consensus-Building	26	2993813
+2004	Disbursements	3	Health	11	HIV/AIDS	1656	587845040
+2004	Disbursements	3	Health	15	Other Public Health Threats	1921	600924568
+2004	Disbursements	3	Health	16	Maternal and Child Health	203	51177672
+2004	Disbursements	3	Health	17	Family Planning and Reproductive Health	647	287116804
+2004	Disbursements	3	Health	18	Water Supply and Sanitation	189	137858400
+2004	Disbursements	3	Health	19	Nutrition	272	130026529
+2004	Disbursements	4	Education and Social Services	20	Basic Education	962	226660677
+2004	Disbursements	4	Education and Social Services	21	Higher Education	121	26558729
+2004	Disbursements	4	Education and Social Services	22	Policies, Regulations, and Systems	699	222349042
+2004	Disbursements	4	Education and Social Services	23	Social Services	1170	413358267
+2004	Disbursements	4	Education and Social Services	24	Social Assistance	1298	508575341
+2004	Disbursements	5	Economic Development	25	Macroeconomic Foundation for Growth	57	172001557
+2004	Disbursements	5	Economic Development	26	Trade and Investment	203	368090252
+2004	Disbursements	5	Economic Development	27	Financial Sector	236	496592361
+2004	Disbursements	5	Economic Development	28	Infrastructure	727	1120403290
+2004	Disbursements	5	Economic Development	29	Agriculture	1464	452386817
+2004	Disbursements	5	Economic Development	30	Private Sector Competitiveness	1165	474307179
+2004	Disbursements	5	Economic Development	31	Economic Opportunity	237	78403947
+2004	Disbursements	6	Environment	35	Natural Resources and Biodiversity	32	9210831
+2004	Disbursements	6	Environment	36	Clean Productive Environment	1104	294708848
+2004	Disbursements	7	Humanitarian Assistance	37	Protection, Assistance and Solutions	3643	1555904859
+2004	Disbursements	7	Humanitarian Assistance	38	Disaster Readiness	4	383794
+2004	Disbursements	8	Program Support	41	Direct Administrative Costs	2771	844549647
+2004	Disbursements	9	Multi-sector	52	Multi-sector - Unspecified	1	24750
+2004	Obligations	1	Peace and Security	3	Stabilization Operations and Security Sector Reform	25	4208842
+2004	Obligations	1	Peace and Security	4	Counter-Narcotics	40	19588749
+2004	Obligations	1	Peace and Security	6	Conflict Mitigation and Reconciliation	766	582289303
+2004	Obligations	2	Democracy, Human Rights, and Governance	10	Civil Society	433	249507462
+2004	Obligations	2	Democracy, Human Rights, and Governance	7	Rule of Law and Human Rights	327	86470442
+2004	Obligations	2	Democracy, Human Rights, and Governance	8	Good Governance	1364	1003296717
+2004	Obligations	2	Democracy, Human Rights, and Governance	9	Political Competition and Consensus-Building	20	9584887
+2004	Obligations	3	Health	11	HIV/AIDS	1364	824723271
+2004	Obligations	3	Health	15	Other Public Health Threats	1093	718936803
+2004	Obligations	3	Health	16	Maternal and Child Health	162	55474920
+2004	Obligations	3	Health	17	Family Planning and Reproductive Health	360	275123485
+2004	Obligations	3	Health	18	Water Supply and Sanitation	149	164716590
+2004	Obligations	3	Health	19	Nutrition	143	134716612
+2004	Obligations	4	Education and Social Services	20	Basic Education	662	369096922
+2004	Obligations	4	Education and Social Services	21	Higher Education	61	23437243
+2004	Obligations	4	Education and Social Services	22	Policies, Regulations, and Systems	433	188779124
+2004	Obligations	4	Education and Social Services	23	Social Services	1179	415906621
+2004	Obligations	4	Education and Social Services	24	Social Assistance	1048	444963660
+2004	Obligations	5	Economic Development	25	Macroeconomic Foundation for Growth	36	103267349
+2004	Obligations	5	Economic Development	26	Trade and Investment	150	326083442
+2004	Obligations	5	Economic Development	27	Financial Sector	96	479740310
+2004	Obligations	5	Economic Development	28	Infrastructure	276	2077369672
+2004	Obligations	5	Economic Development	29	Agriculture	875	564844984
+2004	Obligations	5	Economic Development	30	Private Sector Competitiveness	660	389320290
+2004	Obligations	5	Economic Development	31	Economic Opportunity	167	81235440
+2004	Obligations	6	Environment	35	Natural Resources and Biodiversity	39	26049748
+2004	Obligations	6	Environment	36	Clean Productive Environment	651	285520546
+2004	Obligations	7	Humanitarian Assistance	37	Protection, Assistance and Solutions	2387	1330317975
+2004	Obligations	7	Humanitarian Assistance	38	Disaster Readiness	2	-6860
+2004	Obligations	8	Program Support	41	Direct Administrative Costs	2813	887386001
+2004	Obligations	9	Multi-sector	52	Multi-sector - Unspecified	4	316000
+2005	Disbursements	1	Peace and Security	3	Stabilization Operations and Security Sector Reform	39	5533465
+2005	Disbursements	1	Peace and Security	4	Counter-Narcotics	125	19515174
+2005	Disbursements	1	Peace and Security	6	Conflict Mitigation and Reconciliation	1651	497236121
+2005	Disbursements	2	Democracy, Human Rights, and Governance	10	Civil Society	1018	252525643
+2005	Disbursements	2	Democracy, Human Rights, and Governance	7	Rule of Law and Human Rights	761	90943257
+2005	Disbursements	2	Democracy, Human Rights, and Governance	8	Good Governance	3150	856934233
+2005	Disbursements	2	Democracy, Human Rights, and Governance	9	Political Competition and Consensus-Building	49	9392130
+2005	Disbursements	3	Health	11	HIV/AIDS	2541	745533915
+2005	Disbursements	3	Health	15	Other Public Health Threats	2346	597036473
+2005	Disbursements	3	Health	16	Maternal and Child Health	339	46427012
+2005	Disbursements	3	Health	17	Family Planning and Reproductive Health	753	283749372
+2005	Disbursements	3	Health	18	Water Supply and Sanitation	309	153929938
+2005	Disbursements	3	Health	19	Nutrition	296	139713644
+2005	Disbursements	4	Education and Social Services	20	Basic Education	1385	302324533
+2005	Disbursements	4	Education and Social Services	21	Higher Education	123	24487611
+2005	Disbursements	4	Education and Social Services	22	Policies, Regulations, and Systems	1271	218741137
+2005	Disbursements	4	Education and Social Services	23	Social Services	1345	382992592
+2005	Disbursements	4	Education and Social Services	24	Social Assistance	1720	400281000
+2005	Disbursements	5	Economic Development	25	Macroeconomic Foundation for Growth	99	102657138
+2005	Disbursements	5	Economic Development	26	Trade and Investment	472	245353928
+2005	Disbursements	5	Economic Development	27	Financial Sector	183	366817424
+2005	Disbursements	5	Economic Development	28	Infrastructure	860	1354599349
+2005	Disbursements	5	Economic Development	29	Agriculture	2435	500455540
+2005	Disbursements	5	Economic Development	30	Private Sector Competitiveness	1570	434197004
+2005	Disbursements	5	Economic Development	31	Economic Opportunity	362	74606532
+2005	Disbursements	6	Environment	35	Natural Resources and Biodiversity	81	22157323
+2005	Disbursements	6	Environment	36	Clean Productive Environment	1523	217282917
+2005	Disbursements	7	Humanitarian Assistance	37	Protection, Assistance and Solutions	4212	2256052807
+2005	Disbursements	8	Program Support	41	Direct Administrative Costs	4737	789164697
+2005	Disbursements	9	Multi-sector	52	Multi-sector - Unspecified	8	260993
+2005	Obligations	1	Peace and Security	3	Stabilization Operations and Security Sector Reform	22	3272620
+2005	Obligations	1	Peace and Security	4	Counter-Narcotics	34	14475943
+2005	Obligations	1	Peace and Security	6	Conflict Mitigation and Reconciliation	1078	469659252
+2005	Obligations	2	Democracy, Human Rights, and Governance	10	Civil Society	577	236950109
+2005	Obligations	2	Democracy, Human Rights, and Governance	7	Rule of Law and Human Rights	352	70875975
+2005	Obligations	2	Democracy, Human Rights, and Governance	8	Good Governance	1995	1013786271
+2005	Obligations	2	Democracy, Human Rights, and Governance	9	Political Competition and Consensus-Building	30	49227170
+2005	Obligations	3	Health	11	HIV/AIDS	1717	1049746234
+2005	Obligations	3	Health	15	Other Public Health Threats	1311	564611815
+2005	Obligations	3	Health	16	Maternal and Child Health	188	58825095
+2005	Obligations	3	Health	17	Family Planning and Reproductive Health	291	262428972
+2005	Obligations	3	Health	18	Water Supply and Sanitation	187	180187805
+2005	Obligations	3	Health	19	Nutrition	163	140299256
+2005	Obligations	4	Education and Social Services	20	Basic Education	756	338795134
+2005	Obligations	4	Education and Social Services	21	Higher Education	41	19056501
+2005	Obligations	4	Education and Social Services	22	Policies, Regulations, and Systems	631	244944968
+2005	Obligations	4	Education and Social Services	23	Social Services	1300	384349619
+2005	Obligations	4	Education and Social Services	24	Social Assistance	1214	530785716
+2005	Obligations	5	Economic Development	25	Macroeconomic Foundation for Growth	62	130195042
+2005	Obligations	5	Economic Development	26	Trade and Investment	234	275713554
+2005	Obligations	5	Economic Development	27	Financial Sector	108	424900766
+2005	Obligations	5	Economic Development	28	Infrastructure	278	215456020
+2005	Obligations	5	Economic Development	29	Agriculture	1058	479275525
+2005	Obligations	5	Economic Development	30	Private Sector Competitiveness	758	678617033
+2005	Obligations	5	Economic Development	31	Economic Opportunity	206	65933461
+2005	Obligations	6	Environment	35	Natural Resources and Biodiversity	32	14719873
+2005	Obligations	6	Environment	36	Clean Productive Environment	772	216851092
+2005	Obligations	7	Humanitarian Assistance	37	Protection, Assistance and Solutions	2929	2524952883
+2005	Obligations	8	Program Support	41	Direct Administrative Costs	4320	837003467
+2005	Obligations	9	Multi-sector	52	Multi-sector - Unspecified	16	1801323
+2006	Disbursements	1	Peace and Security	3	Stabilization Operations and Security Sector Reform	38	5018511
+2006	Disbursements	1	Peace and Security	4	Counter-Narcotics	146	19593141
+2006	Disbursements	1	Peace and Security	6	Conflict Mitigation and Reconciliation	2151	347126255
+2006	Disbursements	2	Democracy, Human Rights, and Governance	10	Civil Society	2160	257382010
+2006	Disbursements	2	Democracy, Human Rights, and Governance	7	Rule of Law and Human Rights	1030	76933371
+2006	Disbursements	2	Democracy, Human Rights, and Governance	8	Good Governance	6509	918707844
+2006	Disbursements	2	Democracy, Human Rights, and Governance	9	Political Competition and Consensus-Building	84	35766626
+2006	Disbursements	3	Health	11	HIV/AIDS	4688	1203860696
+2006	Disbursements	3	Health	15	Other Public Health Threats	4094	659110509
+2006	Disbursements	3	Health	16	Maternal and Child Health	503	56727487
+2006	Disbursements	3	Health	17	Family Planning and Reproductive Health	995	305149143
+2006	Disbursements	3	Health	18	Water Supply and Sanitation	774	160650899
+2006	Disbursements	3	Health	19	Nutrition	401	138821605
+2006	Disbursements	4	Education and Social Services	20	Basic Education	2235	400234827
+2006	Disbursements	4	Education and Social Services	21	Higher Education	157	28915991
+2006	Disbursements	4	Education and Social Services	22	Policies, Regulations, and Systems	2385	254276495
+2006	Disbursements	4	Education and Social Services	23	Social Services	1221	314309703
+2006	Disbursements	4	Education and Social Services	24	Social Assistance	3781	516464883
+2006	Disbursements	5	Economic Development	25	Macroeconomic Foundation for Growth	76	83380237
+2006	Disbursements	5	Economic Development	26	Trade and Investment	632	60877444
+2006	Disbursements	5	Economic Development	27	Financial Sector	198	258574653
+2006	Disbursements	5	Economic Development	28	Infrastructure	1152	1001958662
+2006	Disbursements	5	Economic Development	29	Agriculture	2998	456236809
+2006	Disbursements	5	Economic Development	30	Private Sector Competitiveness	2736	792255782
+2006	Disbursements	5	Economic Development	31	Economic Opportunity	715	80927880
+2006	Disbursements	6	Environment	35	Natural Resources and Biodiversity	105	20324627
+2006	Disbursements	6	Environment	36	Clean Productive Environment	2427	206076994
+2006	Disbursements	7	Humanitarian Assistance	37	Protection, Assistance and Solutions	4899	2095140317
+2006	Disbursements	7	Humanitarian Assistance	38	Disaster Readiness	2	8466
+2006	Disbursements	8	Program Support	41	Direct Administrative Costs	8430	861028284
+2006	Disbursements	9	Multi-sector	52	Multi-sector - Unspecified	49	1465492
+2006	Obligations	1	Peace and Security	3	Stabilization Operations and Security Sector Reform	25	4293994
+2006	Obligations	1	Peace and Security	4	Counter-Narcotics	81	14547485
+2006	Obligations	1	Peace and Security	6	Conflict Mitigation and Reconciliation	1007	240084484
+2006	Obligations	2	Democracy, Human Rights, and Governance	10	Civil Society	855	247717199
+2006	Obligations	2	Democracy, Human Rights, and Governance	7	Rule of Law and Human Rights	382	76954991
+2006	Obligations	2	Democracy, Human Rights, and Governance	8	Good Governance	2789	848175623
+2006	Obligations	2	Democracy, Human Rights, and Governance	9	Political Competition and Consensus-Building	36	5070145
+2006	Obligations	3	Health	11	HIV/AIDS	2195	1411014997
+2006	Obligations	3	Health	13	Malaria	1	3000000
+2006	Obligations	3	Health	15	Other Public Health Threats	2106	663717532
+2006	Obligations	3	Health	16	Maternal and Child Health	232	48374631
+2006	Obligations	3	Health	17	Family Planning and Reproductive Health	412	238825630
+2006	Obligations	3	Health	18	Water Supply and Sanitation	263	1257714
+2006	Obligations	3	Health	19	Nutrition	136	144379469
+2006	Obligations	4	Education and Social Services	20	Basic Education	904	476398968
+2006	Obligations	4	Education and Social Services	21	Higher Education	40	12152877
+2006	Obligations	4	Education and Social Services	22	Policies, Regulations, and Systems	910	255223028
+2006	Obligations	4	Education and Social Services	23	Social Services	1136	342833544
+2006	Obligations	4	Education and Social Services	24	Social Assistance	2167	663258725
+2006	Obligations	5	Economic Development	25	Macroeconomic Foundation for Growth	49	66618496
+2006	Obligations	5	Economic Development	26	Trade and Investment	220	67314409
+2006	Obligations	5	Economic Development	27	Financial Sector	114	251058333
+2006	Obligations	5	Economic Development	28	Infrastructure	298	66780250
+2006	Obligations	5	Economic Development	29	Agriculture	1064	365032319
+2006	Obligations	5	Economic Development	30	Private Sector Competitiveness	910	680276569
+2006	Obligations	5	Economic Development	31	Economic Opportunity	192	40724845
+2006	Obligations	6	Environment	35	Natural Resources and Biodiversity	43	18271923
+2006	Obligations	6	Environment	36	Clean Productive Environment	901	186897571
+2006	Obligations	7	Humanitarian Assistance	37	Protection, Assistance and Solutions	2803	2054228749
+2006	Obligations	7	Humanitarian Assistance	38	Disaster Readiness	16	3645699
+2006	Obligations	8	Program Support	41	Direct Administrative Costs	7307	857320424
+2006	Obligations	9	Multi-sector	52	Multi-sector - Unspecified	11	704309
+2007	Disbursements	1	Peace and Security	1	Counter-Terrorism	3	17028
+2007	Disbursements	1	Peace and Security	3	Stabilization Operations and Security Sector Reform	189	6841963
+2007	Disbursements	1	Peace and Security	4	Counter-Narcotics	199	17480757
+2007	Disbursements	1	Peace and Security	5	Transnational Crime	18	631903
+2007	Disbursements	1	Peace and Security	6	Conflict Mitigation and Reconciliation	2203	215066756
+2007	Disbursements	2	Democracy, Human Rights, and Governance	10	Civil Society	2735	232492641
+2007	Disbursements	2	Democracy, Human Rights, and Governance	7	Rule of Law and Human Rights	1222	79612016
+2007	Disbursements	2	Democracy, Human Rights, and Governance	8	Good Governance	8016	871728449
+2007	Disbursements	2	Democracy, Human Rights, and Governance	9	Political Competition and Consensus-Building	261	32015312
+2007	Disbursements	3	Health	11	HIV/AIDS	6387	1223777572
+2007	Disbursements	3	Health	12	Tuberculosis	54	3956108
+2007	Disbursements	3	Health	13	Malaria	65	6218478
+2007	Disbursements	3	Health	14	Pandemic Influenza and Other Emerging Threats (PIOET)	66	4482495
+2007	Disbursements	3	Health	15	Other Public Health Threats	4567	586373762
+2007	Disbursements	3	Health	16	Maternal and Child Health	684	69921415
+2007	Disbursements	3	Health	17	Family Planning and Reproductive Health	1142	306206244
+2007	Disbursements	3	Health	18	Water Supply and Sanitation	797	131117401
+2007	Disbursements	3	Health	19	Nutrition	391	80805440
+2007	Disbursements	4	Education and Social Services	20	Basic Education	2828	502583287
+2007	Disbursements	4	Education and Social Services	21	Higher Education	170	23105227
+2007	Disbursements	4	Education and Social Services	22	Policies, Regulations, and Systems	2872	262801050
+2007	Disbursements	4	Education and Social Services	23	Social Services	1436	318813445
+2007	Disbursements	4	Education and Social Services	24	Social Assistance	4437	486306082
+2007	Disbursements	5	Economic Development	25	Macroeconomic Foundation for Growth	146	142106797
+2007	Disbursements	5	Economic Development	26	Trade and Investment	921	188474008
+2007	Disbursements	5	Economic Development	27	Financial Sector	299	311791960
+2007	Disbursements	5	Economic Development	28	Infrastructure	1153	275189732
+2007	Disbursements	5	Economic Development	29	Agriculture	3338	375740281
+2007	Disbursements	5	Economic Development	30	Private Sector Competitiveness	2983	722661073
+2007	Disbursements	5	Economic Development	31	Economic Opportunity	651	40836367
+2007	Disbursements	6	Environment	35	Natural Resources and Biodiversity	256	22394868
+2007	Disbursements	6	Environment	36	Clean Productive Environment	2440	187463672
+2007	Disbursements	7	Humanitarian Assistance	37	Protection, Assistance and Solutions	5358	1942472904
+2007	Disbursements	7	Humanitarian Assistance	38	Disaster Readiness	73	4903544
+2007	Disbursements	8	Program Support	41	Direct Administrative Costs	10822	854235888
+2007	Disbursements	9	Multi-sector	52	Multi-sector - Unspecified	31	555849
+2007	Obligations	1	Peace and Security	1	Counter-Terrorism	15	5031003
+2007	Obligations	1	Peace and Security	3	Stabilization Operations and Security Sector Reform	124	389061314
+2007	Obligations	1	Peace and Security	4	Counter-Narcotics	74	33304118
+2007	Obligations	1	Peace and Security	5	Transnational Crime	41	10136424
+2007	Obligations	1	Peace and Security	6	Conflict Mitigation and Reconciliation	659	243245411
+2007	Obligations	2	Democracy, Human Rights, and Governance	10	Civil Society	1211	393538553
+2007	Obligations	2	Democracy, Human Rights, and Governance	7	Rule of Law and Human Rights	509	99944179
+2007	Obligations	2	Democracy, Human Rights, and Governance	8	Good Governance	2852	836354945
+2007	Obligations	2	Democracy, Human Rights, and Governance	9	Political Competition and Consensus-Building	306	122744162
+2007	Obligations	3	Health	11	HIV/AIDS	2980	1933017906
+2007	Obligations	3	Health	12	Tuberculosis	221	76133126
+2007	Obligations	3	Health	13	Malaria	280	191064105
+2007	Obligations	3	Health	14	Pandemic Influenza and Other Emerging Threats (PIOET)	129	196656226
+2007	Obligations	3	Health	15	Other Public Health Threats	1495	183701532
+2007	Obligations	3	Health	16	Maternal and Child Health	659	286570456
+2007	Obligations	3	Health	17	Family Planning and Reproductive Health	774	389734899
+2007	Obligations	3	Health	18	Water Supply and Sanitation	332	91055825
+2007	Obligations	3	Health	19	Nutrition	9	-17742
+2007	Obligations	4	Education and Social Services	20	Basic Education	1307	472374475
+2007	Obligations	4	Education and Social Services	21	Higher Education	83	41854008
+2007	Obligations	4	Education and Social Services	22	Policies, Regulations, and Systems	831	108979441
+2007	Obligations	4	Education and Social Services	23	Social Services	1280	330080774
+2007	Obligations	4	Education and Social Services	24	Social Assistance	1096	255998120
+2007	Obligations	5	Economic Development	25	Macroeconomic Foundation for Growth	134	272641930
+2007	Obligations	5	Economic Development	26	Trade and Investment	538	230455705
+2007	Obligations	5	Economic Development	27	Financial Sector	172	326049153
+2007	Obligations	5	Economic Development	28	Infrastructure	486	72147110
+2007	Obligations	5	Economic Development	29	Agriculture	1203	424981304
+2007	Obligations	5	Economic Development	30	Private Sector Competitiveness	1158	529081882
+2007	Obligations	5	Economic Development	31	Economic Opportunity	245	93690270
+2007	Obligations	6	Environment	35	Natural Resources and Biodiversity	296	107717798
+2007	Obligations	6	Environment	36	Clean Productive Environment	616	35259240
+2007	Obligations	7	Humanitarian Assistance	37	Protection, Assistance and Solutions	2994	1989595761
+2007	Obligations	7	Humanitarian Assistance	38	Disaster Readiness	115	39882012
+2007	Obligations	8	Program Support	41	Direct Administrative Costs	9334	962031408
+2007	Obligations	9	Multi-sector	52	Multi-sector - Unspecified	9	357599
+2008	Disbursements	1	Peace and Security	1	Counter-Terrorism	90	1845244
+2008	Disbursements	1	Peace and Security	3	Stabilization Operations and Security Sector Reform	293	218563950
+2008	Disbursements	1	Peace and Security	4	Counter-Narcotics	364	201111046
+2008	Disbursements	1	Peace and Security	5	Transnational Crime	174	8687484
+2008	Disbursements	1	Peace and Security	6	Conflict Mitigation and Reconciliation	1897	232433411
+2008	Disbursements	2	Democracy, Human Rights, and Governance	10	Civil Society	3340	323992513
+2008	Disbursements	2	Democracy, Human Rights, and Governance	7	Rule of Law and Human Rights	1781	133547589
+2008	Disbursements	2	Democracy, Human Rights, and Governance	8	Good Governance	7470	871443101
+2008	Disbursements	2	Democracy, Human Rights, and Governance	9	Political Competition and Consensus-Building	1003	81674866
+2008	Disbursements	3	Health	11	HIV/AIDS	7691	2254160875
+2008	Disbursements	3	Health	12	Tuberculosis	568	53788209
+2008	Disbursements	3	Health	13	Malaria	837	172193116
+2008	Disbursements	3	Health	14	Pandemic Influenza and Other Emerging Threats (PIOET)	420	53305449
+2008	Disbursements	3	Health	15	Other Public Health Threats	3309	368665886
+2008	Disbursements	3	Health	16	Maternal and Child Health	1759	265384728
+2008	Disbursements	3	Health	17	Family Planning and Reproductive Health	2162	329598693
+2008	Disbursements	3	Health	18	Water Supply and Sanitation	1003	87054651
+2008	Disbursements	3	Health	19	Nutrition	240	49585276
+2008	Disbursements	4	Education and Social Services	20	Basic Education	3609	454064739
+2008	Disbursements	4	Education and Social Services	21	Higher Education	261	39795496
+2008	Disbursements	4	Education and Social Services	22	Policies, Regulations, and Systems	2043	155389445
+2008	Disbursements	4	Education and Social Services	23	Social Services	1514	315349997
+2008	Disbursements	4	Education and Social Services	24	Social Assistance	2906	486240156
+2008	Disbursements	5	Economic Development	25	Macroeconomic Foundation for Growth	331	422823833
+2008	Disbursements	5	Economic Development	26	Trade and Investment	1773	168769680
+2008	Disbursements	5	Economic Development	27	Financial Sector	506	76860863
+2008	Disbursements	5	Economic Development	28	Infrastructure	1581	261584299
+2008	Disbursements	5	Economic Development	29	Agriculture	3558	376542215
+2008	Disbursements	5	Economic Development	30	Private Sector Competitiveness	3296	549220830
+2008	Disbursements	5	Economic Development	31	Economic Opportunity	733	83806663
+2008	Disbursements	6	Environment	35	Natural Resources and Biodiversity	1520	96115257
+2008	Disbursements	6	Environment	36	Clean Productive Environment	1466	89185663
+2008	Disbursements	7	Humanitarian Assistance	37	Protection, Assistance and Solutions	6460	2846650074
+2008	Disbursements	7	Humanitarian Assistance	38	Disaster Readiness	349	22435051
+2008	Disbursements	8	Program Support	41	Direct Administrative Costs	13424	1019230171
+2008	Disbursements	9	Multi-sector	52	Multi-sector - Unspecified	23	151341
+2008	Obligations	1	Peace and Security	1	Counter-Terrorism	58	14984088
+2008	Obligations	1	Peace and Security	2	Combating Weapons of Mass Destruction (WMD)	1	20000000
+2008	Obligations	1	Peace and Security	3	Stabilization Operations and Security Sector Reform	91	140917180
+2008	Obligations	1	Peace and Security	4	Counter-Narcotics	200	474093966
+2008	Obligations	1	Peace and Security	5	Transnational Crime	93	20901720
+2008	Obligations	1	Peace and Security	6	Conflict Mitigation and Reconciliation	757	248201686
+2008	Obligations	2	Democracy, Human Rights, and Governance	10	Civil Society	1307	286894731
+2008	Obligations	2	Democracy, Human Rights, and Governance	7	Rule of Law and Human Rights	748	193904298
+2008	Obligations	2	Democracy, Human Rights, and Governance	8	Good Governance	2852	837478149
+2008	Obligations	2	Democracy, Human Rights, and Governance	9	Political Competition and Consensus-Building	558	153817422
+2008	Obligations	3	Health	11	HIV/AIDS	3774	2035154046
+2008	Obligations	3	Health	12	Tuberculosis	375	150700110
+2008	Obligations	3	Health	13	Malaria	642	307355955
+2008	Obligations	3	Health	14	Pandemic Influenza and Other Emerging Threats (PIOET)	208	131495602
+2008	Obligations	3	Health	15	Other Public Health Threats	1095	95237067
+2008	Obligations	3	Health	16	Maternal and Child Health	1166	510774412
+2008	Obligations	3	Health	17	Family Planning and Reproductive Health	1324	429619779
+2008	Obligations	3	Health	18	Water Supply and Sanitation	457	113123073
+2008	Obligations	3	Health	19	Nutrition	14	-1440997
+2008	Obligations	4	Education and Social Services	20	Basic Education	1739	482643341
+2008	Obligations	4	Education and Social Services	21	Higher Education	149	88391118
+2008	Obligations	4	Education and Social Services	22	Policies, Regulations, and Systems	695	29424388
+2008	Obligations	4	Education and Social Services	23	Social Services	1120	364732369
+2008	Obligations	4	Education and Social Services	24	Social Assistance	932	261409757
+2008	Obligations	5	Economic Development	25	Macroeconomic Foundation for Growth	172	419053932
+2008	Obligations	5	Economic Development	26	Trade and Investment	770	199932969
+2008	Obligations	5	Economic Development	27	Financial Sector	267	58434316
+2008	Obligations	5	Economic Development	28	Infrastructure	639	580998448
+2008	Obligations	5	Economic Development	29	Agriculture	1490	359862485
+2008	Obligations	5	Economic Development	30	Private Sector Competitiveness	1402	362364350
+2008	Obligations	5	Economic Development	31	Economic Opportunity	310	151687695
+2008	Obligations	6	Environment	35	Natural Resources and Biodiversity	976	196932173
+2008	Obligations	6	Environment	36	Clean Productive Environment	441	34543396
+2008	Obligations	7	Humanitarian Assistance	37	Protection, Assistance and Solutions	3450	2949434572
+2008	Obligations	7	Humanitarian Assistance	38	Disaster Readiness	188	42505813
+2008	Obligations	8	Program Support	41	Direct Administrative Costs	10171	1070006110
+2008	Obligations	9	Multi-sector	52	Multi-sector - Unspecified	1	-4896
+2009	Disbursements	1	Peace and Security	1	Counter-Terrorism	205	14199477
+2009	Disbursements	1	Peace and Security	3	Stabilization Operations and Security Sector Reform	260	287742248
+2009	Disbursements	1	Peace and Security	4	Counter-Narcotics	597	390331630
+2009	Disbursements	1	Peace and Security	5	Transnational Crime	350	16524628
+2009	Disbursements	1	Peace and Security	6	Conflict Mitigation and Reconciliation	2135	280390339
+2009	Disbursements	2	Democracy, Human Rights, and Governance	10	Civil Society	4012	325891564
+2009	Disbursements	2	Democracy, Human Rights, and Governance	7	Rule of Law and Human Rights	2315	166466924
+2009	Disbursements	2	Democracy, Human Rights, and Governance	8	Good Governance	6524	1050730446
+2009	Disbursements	2	Democracy, Human Rights, and Governance	9	Political Competition and Consensus-Building	2051	226074279
+2009	Disbursements	3	Health	11	HIV/AIDS	10433	2920554818
+2009	Disbursements	3	Health	12	Tuberculosis	1067	92415116
+2009	Disbursements	3	Health	13	Malaria	1975	310385952
+2009	Disbursements	3	Health	14	Pandemic Influenza and Other Emerging Threats (PIOET)	737	139364908
+2009	Disbursements	3	Health	15	Other Public Health Threats	2039	168218576
+2009	Disbursements	3	Health	16	Maternal and Child Health	3244	529461489
+2009	Disbursements	3	Health	17	Family Planning and Reproductive Health	3567	455069982
+2009	Disbursements	3	Health	18	Water Supply and Sanitation	1388	128487570
+2009	Disbursements	3	Health	19	Nutrition	101	3990744
+2009	Disbursements	4	Education and Social Services	20	Basic Education	4605	617357055
+2009	Disbursements	4	Education and Social Services	21	Higher Education	452	77559909
+2009	Disbursements	4	Education and Social Services	22	Policies, Regulations, and Systems	1128	52266625
+2009	Disbursements	4	Education and Social Services	23	Social Services	1794	365051050
+2009	Disbursements	4	Education and Social Services	24	Social Assistance	1937	419004771
+2009	Disbursements	5	Economic Development	25	Macroeconomic Foundation for Growth	444	833393396
+2009	Disbursements	5	Economic Development	26	Trade and Investment	2210	140542836
+2009	Disbursements	5	Economic Development	27	Financial Sector	694	404706696
+2009	Disbursements	5	Economic Development	28	Infrastructure	1936	593923187
+2009	Disbursements	5	Economic Development	29	Agriculture	4059	411258014
+2009	Disbursements	5	Economic Development	30	Private Sector Competitiveness	3346	293153070
+2009	Disbursements	5	Economic Development	31	Economic Opportunity	985	125691058
+2009	Disbursements	6	Environment	35	Natural Resources and Biodiversity	3065	163408236
+2009	Disbursements	6	Environment	36	Clean Productive Environment	885	53616056
+2009	Disbursements	7	Humanitarian Assistance	37	Protection, Assistance and Solutions	6119	2842448997
+2009	Disbursements	7	Humanitarian Assistance	38	Disaster Readiness	607	46807874
+2009	Disbursements	8	Program Support	41	Direct Administrative Costs	16928	1140084087
+2009	Disbursements	9	Multi-sector	52	Multi-sector - Unspecified	20	17875
+2009	Obligations	1	Peace and Security	1	Counter-Terrorism	57	16239577
+2009	Obligations	1	Peace and Security	2	Combating Weapons of Mass Destruction (WMD)	2	19000000
+2009	Obligations	1	Peace and Security	3	Stabilization Operations and Security Sector Reform	67	61516635
+2009	Obligations	1	Peace and Security	4	Counter-Narcotics	191	261054343
+2009	Obligations	1	Peace and Security	5	Transnational Crime	77	12419351
+2009	Obligations	1	Peace and Security	6	Conflict Mitigation and Reconciliation	738	264463629
+2009	Obligations	2	Democracy, Human Rights, and Governance	10	Civil Society	1221	269557748
+2009	Obligations	2	Democracy, Human Rights, and Governance	7	Rule of Law and Human Rights	673	190384168
+2009	Obligations	2	Democracy, Human Rights, and Governance	8	Good Governance	2279	807768296
+2009	Obligations	2	Democracy, Human Rights, and Governance	9	Political Competition and Consensus-Building	610	349719775
+2009	Obligations	3	Health	11	HIV/AIDS	4068	2928866518
+2009	Obligations	3	Health	12	Tuberculosis	512	131472501
+2009	Obligations	3	Health	13	Malaria	906	367151996
+2009	Obligations	3	Health	14	Pandemic Influenza and Other Emerging Threats (PIOET)	213	190654178
+2009	Obligations	3	Health	15	Other Public Health Threats	826	73213904
+2009	Obligations	3	Health	16	Maternal and Child Health	1375	537269733
+2009	Obligations	3	Health	17	Family Planning and Reproductive Health	1474	465973624
+2009	Obligations	3	Health	18	Water Supply and Sanitation	526	260199451
+2009	Obligations	3	Health	19	Nutrition	21	-2752490
+2009	Obligations	4	Education and Social Services	20	Basic Education	1915	715972539
+2009	Obligations	4	Education and Social Services	21	Higher Education	187	92999233
+2009	Obligations	4	Education and Social Services	22	Policies, Regulations, and Systems	383	21119742
+2009	Obligations	4	Education and Social Services	23	Social Services	991	390448960
+2009	Obligations	4	Education and Social Services	24	Social Assistance	656	401631423
+2009	Obligations	5	Economic Development	25	Macroeconomic Foundation for Growth	183	674322858
+2009	Obligations	5	Economic Development	26	Trade and Investment	814	148822348
+2009	Obligations	5	Economic Development	27	Financial Sector	251	402011856
+2009	Obligations	5	Economic Development	28	Infrastructure	635	754458045
+2009	Obligations	5	Economic Development	29	Agriculture	1553	443131142
+2009	Obligations	5	Economic Development	30	Private Sector Competitiveness	1258	279967258
+2009	Obligations	5	Economic Development	31	Economic Opportunity	344	142345590
+2009	Obligations	6	Environment	35	Natural Resources and Biodiversity	1196	175497628
+2009	Obligations	6	Environment	36	Clean Productive Environment	274	34835174
+2009	Obligations	7	Humanitarian Assistance	37	Protection, Assistance and Solutions	2537	2943621085
+2009	Obligations	7	Humanitarian Assistance	38	Disaster Readiness	286	118619759
+2009	Obligations	8	Program Support	41	Direct Administrative Costs	12435	1450825138
+2009	Obligations	9	Multi-sector	52	Multi-sector - Unspecified	2	-253729
+2010	Disbursements	1	Peace and Security	1	Counter-Terrorism	178	15457300
+2010	Disbursements	1	Peace and Security	2	Combating Weapons of Mass Destruction (WMD)	3	48918000
+2010	Disbursements	1	Peace and Security	3	Stabilization Operations and Security Sector Reform	212	43654381
+2010	Disbursements	1	Peace and Security	4	Counter-Narcotics	586	381305762
+2010	Disbursements	1	Peace and Security	5	Transnational Crime	326	14830452
+2010	Disbursements	1	Peace and Security	6	Conflict Mitigation and Reconciliation	2170	356170934
+2010	Disbursements	2	Democracy, Human Rights, and Governance	10	Civil Society	3620	309617009
+2010	Disbursements	2	Democracy, Human Rights, and Governance	7	Rule of Law and Human Rights	1892	174297276
+2010	Disbursements	2	Democracy, Human Rights, and Governance	8	Good Governance	4519	875447186
+2010	Disbursements	2	Democracy, Human Rights, and Governance	9	Political Competition and Consensus-Building	2036	310447248
+2010	Disbursements	3	Health	11	HIV/AIDS	9887	2137694511
+2010	Disbursements	3	Health	12	Tuberculosis	1002	128148795
+2010	Disbursements	3	Health	13	Malaria	2197	356617966
+2010	Disbursements	3	Health	14	Pandemic Influenza and Other Emerging Threats (PIOET)	755	165761466
+2010	Disbursements	3	Health	15	Other Public Health Threats	1121	78133700
+2010	Disbursements	3	Health	16	Maternal and Child Health	3423	466686843
+2010	Disbursements	3	Health	17	Family Planning and Reproductive Health	3381	444527882
+2010	Disbursements	3	Health	18	Water Supply and Sanitation	1516	197398454
+2010	Disbursements	3	Health	19	Nutrition	44	867384
+2010	Disbursements	4	Education and Social Services	20	Basic Education	4451	555235331
+2010	Disbursements	4	Education and Social Services	21	Higher Education	526	163705945
+2010	Disbursements	4	Education and Social Services	22	Policies, Regulations, and Systems	631	18821356
+2010	Disbursements	4	Education and Social Services	23	Social Services	1781	523102908
+2010	Disbursements	4	Education and Social Services	24	Social Assistance	1374	443763459
+2010	Disbursements	5	Economic Development	25	Macroeconomic Foundation for Growth	326	248071273
+2010	Disbursements	5	Economic Development	26	Trade and Investment	1742	160604997
+2010	Disbursements	5	Economic Development	27	Financial Sector	537	142117723
+2010	Disbursements	5	Economic Development	28	Infrastructure	1803	620966824
+2010	Disbursements	5	Economic Development	29	Agriculture	3933	472620527
+2010	Disbursements	5	Economic Development	30	Private Sector Competitiveness	3000	320813649
+2010	Disbursements	5	Economic Development	31	Economic Opportunity	955	146069809
+2010	Disbursements	6	Environment	35	Natural Resources and Biodiversity	2841	179363156
+2010	Disbursements	6	Environment	36	Clean Productive Environment	672	37103261
+2010	Disbursements	7	Humanitarian Assistance	37	Protection, Assistance and Solutions	5722	2643107212
+2010	Disbursements	7	Humanitarian Assistance	38	Disaster Readiness	796	112261567
+2010	Disbursements	8	Program Support	41	Direct Administrative Costs	24381	1679798105
+2010	Disbursements	9	Multi-sector	52	Multi-sector - Unspecified	3	1572
+2010	Obligations	1	Peace and Security	1	Counter-Terrorism	51	16879794
+2010	Obligations	1	Peace and Security	2	Combating Weapons of Mass Destruction (WMD)	2	19000000
+2010	Obligations	1	Peace and Security	3	Stabilization Operations and Security Sector Reform	81	4176947
+2010	Obligations	1	Peace and Security	4	Counter-Narcotics	189	384828623
+2010	Obligations	1	Peace and Security	5	Transnational Crime	89	15778839
+2010	Obligations	1	Peace and Security	6	Conflict Mitigation and Reconciliation	753	558619448
+2010	Obligations	2	Democracy, Human Rights, and Governance	10	Civil Society	719	295342507
+2010	Obligations	2	Democracy, Human Rights, and Governance	7	Rule of Law and Human Rights	526	237846325
+2010	Obligations	2	Democracy, Human Rights, and Governance	8	Good Governance	1741	1008248383
+2010	Obligations	2	Democracy, Human Rights, and Governance	9	Political Competition and Consensus-Building	581	281316880
+2010	Obligations	3	Health	11	HIV/AIDS	3582	2497546022
+2010	Obligations	3	Health	12	Tuberculosis	454	190422601
+2010	Obligations	3	Health	13	Malaria	835	514290767
+2010	Obligations	3	Health	14	Pandemic Influenza and Other Emerging Threats (PIOET)	203	103375438
+2010	Obligations	3	Health	15	Other Public Health Threats	438	109746152
+2010	Obligations	3	Health	16	Maternal and Child Health	1195	530220287
+2010	Obligations	3	Health	17	Family Planning and Reproductive Health	1214	503359524
+2010	Obligations	3	Health	18	Water Supply and Sanitation	437	227991598
+2010	Obligations	3	Health	19	Nutrition	82	31989624
+2010	Obligations	4	Education and Social Services	20	Basic Education	1607	626732539
+2010	Obligations	4	Education and Social Services	21	Higher Education	156	205312370
+2010	Obligations	4	Education and Social Services	22	Policies, Regulations, and Systems	295	7267366
+2010	Obligations	4	Education and Social Services	23	Social Services	1035	552097717
+2010	Obligations	4	Education and Social Services	24	Social Assistance	637	561391794
+2010	Obligations	5	Economic Development	25	Macroeconomic Foundation for Growth	95	246277887
+2010	Obligations	5	Economic Development	26	Trade and Investment	531	136914225
+2010	Obligations	5	Economic Development	27	Financial Sector	199	207961287
+2010	Obligations	5	Economic Development	28	Infrastructure	617	624498700
+2010	Obligations	5	Economic Development	29	Agriculture	1460	781052361
+2010	Obligations	5	Economic Development	30	Private Sector Competitiveness	1137	286760984
+2010	Obligations	5	Economic Development	31	Economic Opportunity	270	120380118
+2010	Obligations	6	Environment	35	Natural Resources and Biodiversity	899	173132127
+2010	Obligations	6	Environment	36	Clean Productive Environment	273	86933460
+2010	Obligations	7	Humanitarian Assistance	37	Protection, Assistance and Solutions	3222	3078519082
+2010	Obligations	7	Humanitarian Assistance	38	Disaster Readiness	282	89188276
+2010	Obligations	8	Program Support	41	Direct Administrative Costs	17946	2190767316
+2010	Obligations	9	Multi-sector	52	Multi-sector - Unspecified	3	-81733
+2011	Disbursements	1	Peace and Security	1	Counter-Terrorism	253	23459872
+2011	Disbursements	1	Peace and Security	2	Combating Weapons of Mass Destruction (WMD)	1	9082000
+2011	Disbursements	1	Peace and Security	3	Stabilization Operations and Security Sector Reform	155	49996510
+2011	Disbursements	1	Peace and Security	4	Counter-Narcotics	448	249648818
+2011	Disbursements	1	Peace and Security	5	Transnational Crime	267	14532379
+2011	Disbursements	1	Peace and Security	6	Conflict Mitigation and Reconciliation	1800	524659083
+2011	Disbursements	2	Democracy, Human Rights, and Governance	10	Civil Society	2764	318075644
+2011	Disbursements	2	Democracy, Human Rights, and Governance	7	Rule of Law and Human Rights	1569	209361687
+2011	Disbursements	2	Democracy, Human Rights, and Governance	8	Good Governance	3296	961395913
+2011	Disbursements	2	Democracy, Human Rights, and Governance	9	Political Competition and Consensus-Building	1833	283015694
+2011	Disbursements	3	Health	11	HIV/AIDS	10372	2807259149
+2011	Disbursements	3	Health	12	Tuberculosis	1071	186161436
+2011	Disbursements	3	Health	13	Malaria	2163	460215281
+2011	Disbursements	3	Health	14	Pandemic Influenza and Other Emerging Threats (PIOET)	594	138140900
+2011	Disbursements	3	Health	15	Other Public Health Threats	848	95033998
+2011	Disbursements	3	Health	16	Maternal and Child Health	3455	528856481
+2011	Disbursements	3	Health	17	Family Planning and Reproductive Health	3628	537316452
+2011	Disbursements	3	Health	18	Water Supply and Sanitation	1336	237051112
+2011	Disbursements	3	Health	19	Nutrition	378	31201075
+2011	Disbursements	4	Education and Social Services	20	Basic Education	3595	593787805
+2011	Disbursements	4	Education and Social Services	21	Higher Education	640	90801674
+2011	Disbursements	4	Education and Social Services	22	Policies, Regulations, and Systems	374	12070640
+2011	Disbursements	4	Education and Social Services	23	Social Services	1604	418408655
+2011	Disbursements	4	Education and Social Services	24	Social Assistance	1174	565159207
+2011	Disbursements	5	Economic Development	25	Macroeconomic Foundation for Growth	201	237375500
+2011	Disbursements	5	Economic Development	26	Trade and Investment	1065	130779141
+2011	Disbursements	5	Economic Development	27	Financial Sector	355	89456881
+2011	Disbursements	5	Economic Development	28	Infrastructure	1613	747991412
+2011	Disbursements	5	Economic Development	29	Agriculture	3458	820386786
+2011	Disbursements	5	Economic Development	30	Private Sector Competitiveness	2295	289842407
+2011	Disbursements	5	Economic Development	31	Economic Opportunity	820	159639462
+2011	Disbursements	6	Environment	35	Natural Resources and Biodiversity	2044	200034990
+2011	Disbursements	6	Environment	36	Clean Productive Environment	653	65292244
+2011	Disbursements	7	Humanitarian Assistance	37	Protection, Assistance and Solutions	5992	2840211138
+2011	Disbursements	7	Humanitarian Assistance	38	Disaster Readiness	891	83182539
+2011	Disbursements	8	Program Support	41	Direct Administrative Costs	31315	1768492660
+2011	Obligations	1	Peace and Security	1	Counter-Terrorism	49	23609282
+2011	Obligations	1	Peace and Security	2	Combating Weapons of Mass Destruction (WMD)	4	18970000
+2011	Obligations	1	Peace and Security	3	Stabilization Operations and Security Sector Reform	54	56776271
+2011	Obligations	1	Peace and Security	4	Counter-Narcotics	147	249257481
+2011	Obligations	1	Peace and Security	5	Transnational Crime	60	7557708
+2011	Obligations	1	Peace and Security	6	Conflict Mitigation and Reconciliation	543	395609525
+2011	Obligations	2	Democracy, Human Rights, and Governance	10	Civil Society	678	294424406
+2011	Obligations	2	Democracy, Human Rights, and Governance	7	Rule of Law and Human Rights	427	183527147
+2011	Obligations	2	Democracy, Human Rights, and Governance	8	Good Governance	1210	693054558
+2011	Obligations	2	Democracy, Human Rights, and Governance	9	Political Competition and Consensus-Building	492	213259920
+2011	Obligations	3	Health	11	HIV/AIDS	3374	2948219953
+2011	Obligations	3	Health	12	Tuberculosis	350	190168784
+2011	Obligations	3	Health	13	Malaria	669	493957548
+2011	Obligations	3	Health	14	Pandemic Influenza and Other Emerging Threats (PIOET)	251	71555378
+2011	Obligations	3	Health	15	Other Public Health Threats	385	111896026
+2011	Obligations	3	Health	16	Maternal and Child Health	1020	497969026
+2011	Obligations	3	Health	17	Family Planning and Reproductive Health	1078	483096352
+2011	Obligations	3	Health	18	Water Supply and Sanitation	345	216590213
+2011	Obligations	3	Health	19	Nutrition	113	45489428
+2011	Obligations	4	Education and Social Services	20	Basic Education	1156	518127343
+2011	Obligations	4	Education and Social Services	21	Higher Education	170	137429495
+2011	Obligations	4	Education and Social Services	22	Policies, Regulations, and Systems	209	11432685
+2011	Obligations	4	Education and Social Services	23	Social Services	972	416618764
+2011	Obligations	4	Education and Social Services	24	Social Assistance	548	492763734
+2011	Obligations	5	Economic Development	25	Macroeconomic Foundation for Growth	64	218401922
+2011	Obligations	5	Economic Development	26	Trade and Investment	388	119860286
+2011	Obligations	5	Economic Development	27	Financial Sector	118	28999173
+2011	Obligations	5	Economic Development	28	Infrastructure	503	608082059
+2011	Obligations	5	Economic Development	29	Agriculture	1196	746507679
+2011	Obligations	5	Economic Development	30	Private Sector Competitiveness	804	375434357
+2011	Obligations	5	Economic Development	31	Economic Opportunity	250	205642404
+2011	Obligations	6	Environment	35	Natural Resources and Biodiversity	672	241102237
+2011	Obligations	6	Environment	36	Clean Productive Environment	303	179169885
+2011	Obligations	7	Humanitarian Assistance	37	Protection, Assistance and Solutions	2786	2392918330
+2011	Obligations	7	Humanitarian Assistance	38	Disaster Readiness	349	127015032
+2011	Obligations	8	Program Support	41	Direct Administrative Costs	20457	1901281292
+2011	Obligations	9	Multi-sector	52	Multi-sector - Unspecified	3	-34117
+2012	Disbursements	1	Peace and Security	1	Counter-Terrorism	207	22076495
+2012	Disbursements	1	Peace and Security	2	Combating Weapons of Mass Destruction (WMD)	5	19620000
+2012	Disbursements	1	Peace and Security	3	Stabilization Operations and Security Sector Reform	166	36311230
+2012	Disbursements	1	Peace and Security	4	Counter-Narcotics	432	188685894
+2012	Disbursements	1	Peace and Security	5	Transnational Crime	243	10821617
+2012	Disbursements	1	Peace and Security	6	Conflict Mitigation and Reconciliation	1686	301511467
+2012	Disbursements	2	Democracy, Human Rights, and Governance	10	Civil Society	2384	303088968
+2012	Disbursements	2	Democracy, Human Rights, and Governance	7	Rule of Law and Human Rights	1297	214121234
+2012	Disbursements	2	Democracy, Human Rights, and Governance	8	Good Governance	2865	1420174650
+2012	Disbursements	2	Democracy, Human Rights, and Governance	9	Political Competition and Consensus-Building	1636	206030806
+2012	Disbursements	3	Health	11	HIV/AIDS	9804	4113011522
+2012	Disbursements	3	Health	12	Tuberculosis	1059	189751506
+2012	Disbursements	3	Health	13	Malaria	2046	444712954
+2012	Disbursements	3	Health	14	Pandemic Influenza and Other Emerging Threats (PIOET)	521	119697478
+2012	Disbursements	3	Health	15	Other Public Health Threats	636	72473621
+2012	Disbursements	3	Health	16	Maternal and Child Health	3220	579949226
+2012	Disbursements	3	Health	17	Family Planning and Reproductive Health	3269	484593517
+2012	Disbursements	3	Health	18	Water Supply and Sanitation	1318	227356700
+2012	Disbursements	3	Health	19	Nutrition	596	50526361
+2012	Disbursements	4	Education and Social Services	20	Basic Education	2610	481535614
+2012	Disbursements	4	Education and Social Services	21	Higher Education	775	108741130
+2012	Disbursements	4	Education and Social Services	22	Policies, Regulations, and Systems	264	7904987
+2012	Disbursements	4	Education and Social Services	23	Social Services	1547	391138469
+2012	Disbursements	4	Education and Social Services	24	Social Assistance	842	91894173
+2012	Disbursements	5	Economic Development	25	Macroeconomic Foundation for Growth	181	328524805
+2012	Disbursements	5	Economic Development	26	Trade and Investment	855	131229811
+2012	Disbursements	5	Economic Development	27	Financial Sector	338	77578585
+2012	Disbursements	5	Economic Development	28	Infrastructure	1459	631678265
+2012	Disbursements	5	Economic Development	29	Agriculture	3109	723997403
+2012	Disbursements	5	Economic Development	30	Private Sector Competitiveness	2068	289958868
+2012	Disbursements	5	Economic Development	31	Economic Opportunity	913	158642303
+2012	Disbursements	6	Environment	35	Natural Resources and Biodiversity	1648	188518987
+2012	Disbursements	6	Environment	36	Clean Productive Environment	945	126737275
+2012	Disbursements	7	Humanitarian Assistance	37	Protection, Assistance and Solutions	5474	2316074480
+2012	Disbursements	7	Humanitarian Assistance	38	Disaster Readiness	1023	92211673
+2012	Disbursements	8	Program Support	41	Direct Administrative Costs	34265	2204431994
+2012	Obligations	1	Peace and Security	1	Counter-Terrorism	34	29025625
+2012	Obligations	1	Peace and Security	2	Combating Weapons of Mass Destruction (WMD)	2	19000000
+2012	Obligations	1	Peace and Security	3	Stabilization Operations and Security Sector Reform	57	23031317
+2012	Obligations	1	Peace and Security	4	Counter-Narcotics	151	193968179
+2012	Obligations	1	Peace and Security	5	Transnational Crime	53	13614077
+2012	Obligations	1	Peace and Security	6	Conflict Mitigation and Reconciliation	500	325595904
+2012	Obligations	2	Democracy, Human Rights, and Governance	10	Civil Society	636	312071631
+2012	Obligations	2	Democracy, Human Rights, and Governance	7	Rule of Law and Human Rights	413	183536992
+2012	Obligations	2	Democracy, Human Rights, and Governance	8	Good Governance	1055	1346703065
+2012	Obligations	2	Democracy, Human Rights, and Governance	9	Political Competition and Consensus-Building	419	180472740
+2012	Obligations	3	Health	11	HIV/AIDS	3024	3792740562
+2012	Obligations	3	Health	12	Tuberculosis	326	257547048
+2012	Obligations	3	Health	13	Malaria	563	576185520
+2012	Obligations	3	Health	14	Pandemic Influenza and Other Emerging Threats (PIOET)	236	83354487
+2012	Obligations	3	Health	15	Other Public Health Threats	263	132774405
+2012	Obligations	3	Health	16	Maternal and Child Health	907	725188389
+2012	Obligations	3	Health	17	Family Planning and Reproductive Health	901	638703096
+2012	Obligations	3	Health	18	Water Supply and Sanitation	315	299898669
+2012	Obligations	3	Health	19	Nutrition	197	90830010
+2012	Obligations	4	Education and Social Services	20	Basic Education	839	584486312
+2012	Obligations	4	Education and Social Services	21	Higher Education	156	117870746
+2012	Obligations	4	Education and Social Services	22	Policies, Regulations, and Systems	172	21467544
+2012	Obligations	4	Education and Social Services	23	Social Services	891	378015500
+2012	Obligations	4	Education and Social Services	24	Social Assistance	381	67675823
+2012	Obligations	5	Economic Development	25	Macroeconomic Foundation for Growth	80	327557938
+2012	Obligations	5	Economic Development	26	Trade and Investment	270	108452223
+2012	Obligations	5	Economic Development	27	Financial Sector	135	76913344
+2012	Obligations	5	Economic Development	28	Infrastructure	471	828370241
+2012	Obligations	5	Economic Development	29	Agriculture	1042	911291848
+2012	Obligations	5	Economic Development	30	Private Sector Competitiveness	622	251735914
+2012	Obligations	5	Economic Development	31	Economic Opportunity	284	136870703
+2012	Obligations	6	Environment	35	Natural Resources and Biodiversity	468	178760290
+2012	Obligations	6	Environment	36	Clean Productive Environment	346	295046274
+2012	Obligations	7	Humanitarian Assistance	37	Protection, Assistance and Solutions	2707	2391967414
+2012	Obligations	7	Humanitarian Assistance	38	Disaster Readiness	373	164568161
+2012	Obligations	8	Program Support	41	Direct Administrative Costs	21949	2226801366
+2013	Disbursements	1	Peace and Security	1	Counter-Terrorism	200	31921070
+2013	Disbursements	1	Peace and Security	2	Combating Weapons of Mass Destruction (WMD)	1	18350000
+2013	Disbursements	1	Peace and Security	3	Stabilization Operations and Security Sector Reform	131	21872565
+2013	Disbursements	1	Peace and Security	4	Counter-Narcotics	416	145371626
+2013	Disbursements	1	Peace and Security	5	Transnational Crime	226	9857312
+2013	Disbursements	1	Peace and Security	6	Conflict Mitigation and Reconciliation	1685	315123357
+2013	Disbursements	2	Democracy, Human Rights, and Governance	10	Civil Society	2407	293946129
+2013	Disbursements	2	Democracy, Human Rights, and Governance	7	Rule of Law and Human Rights	1184	183569931
+2013	Disbursements	2	Democracy, Human Rights, and Governance	8	Good Governance	2724	561384115
+2013	Disbursements	2	Democracy, Human Rights, and Governance	9	Political Competition and Consensus-Building	1557	175876812
+2013	Disbursements	3	Health	11	HIV/AIDS	10393	3911882521
+2013	Disbursements	3	Health	12	Tuberculosis	980	220014679
+2013	Disbursements	3	Health	13	Malaria	1684	471327264
+2013	Disbursements	3	Health	14	Pandemic Influenza and Other Emerging Threats (PIOET)	632	106885727
+2013	Disbursements	3	Health	15	Other Public Health Threats	482	99790907
+2013	Disbursements	3	Health	16	Maternal and Child Health	2866	654558067
+2013	Disbursements	3	Health	17	Family Planning and Reproductive Health	2762	585949809
+2013	Disbursements	3	Health	18	Water Supply and Sanitation	1121	190161917
+2013	Disbursements	3	Health	19	Nutrition	642	114697536
+2013	Disbursements	3	Health	47	Health - General	41	54501422
+2013	Disbursements	4	Education and Social Services	20	Basic Education	2139	524109185
+2013	Disbursements	4	Education and Social Services	21	Higher Education	975	105051819
+2013	Disbursements	4	Education and Social Services	22	Policies, Regulations, and Systems	160	9749908
+2013	Disbursements	4	Education and Social Services	23	Social Services	870	145023500
+2013	Disbursements	4	Education and Social Services	24	Social Assistance	633	422567087
+2013	Disbursements	5	Economic Development	25	Macroeconomic Foundation for Growth	139	610084486
+2013	Disbursements	5	Economic Development	26	Trade and Investment	732	133393119
+2013	Disbursements	5	Economic Development	27	Financial Sector	314	58247919
+2013	Disbursements	5	Economic Development	28	Infrastructure	1351	577377279
+2013	Disbursements	5	Economic Development	29	Agriculture	3027	825927901
+2013	Disbursements	5	Economic Development	30	Private Sector Competitiveness	1849	296975269
+2013	Disbursements	5	Economic Development	31	Economic Opportunity	918	129006114
+2013	Disbursements	6	Environment	35	Natural Resources and Biodiversity	1627	206783112
+2013	Disbursements	6	Environment	36	Clean Productive Environment	1323	213163055
+2013	Disbursements	6	Environment	44	Environment	4	16119479
+2013	Disbursements	7	Humanitarian Assistance	37	Protection, Assistance and Solutions	5361	2289161606
+2013	Disbursements	7	Humanitarian Assistance	38	Disaster Readiness	1339	122196159
+2013	Disbursements	8	Program Support	41	Direct Administrative Costs	54753	2317696629
+2013	Obligations	1	Peace and Security	1	Counter-Terrorism	50	32970582
+2013	Obligations	1	Peace and Security	2	Combating Weapons of Mass Destruction (WMD)	2	19000000
+2013	Obligations	1	Peace and Security	3	Stabilization Operations and Security Sector Reform	42	8963961
+2013	Obligations	1	Peace and Security	4	Counter-Narcotics	134	108115826
+2013	Obligations	1	Peace and Security	5	Transnational Crime	43	9152487
+2013	Obligations	1	Peace and Security	6	Conflict Mitigation and Reconciliation	513	354974620
+2013	Obligations	2	Democracy, Human Rights, and Governance	10	Civil Society	569	263727144
+2013	Obligations	2	Democracy, Human Rights, and Governance	7	Rule of Law and Human Rights	322	194316049
+2013	Obligations	2	Democracy, Human Rights, and Governance	8	Good Governance	909	647968987
+2013	Obligations	2	Democracy, Human Rights, and Governance	9	Political Competition and Consensus-Building	355	243175025
+2013	Obligations	3	Health	11	HIV/AIDS	3954	3575265545
+2013	Obligations	3	Health	12	Tuberculosis	223	130457008
+2013	Obligations	3	Health	13	Malaria	394	435493436
+2013	Obligations	3	Health	14	Pandemic Influenza and Other Emerging Threats (PIOET)	273	51221908
+2013	Obligations	3	Health	15	Other Public Health Threats	206	67906239
+2013	Obligations	3	Health	16	Maternal and Child Health	700	571473786
+2013	Obligations	3	Health	17	Family Planning and Reproductive Health	620	444878598
+2013	Obligations	3	Health	18	Water Supply and Sanitation	256	239076779
+2013	Obligations	3	Health	19	Nutrition	178	109291286
+2013	Obligations	3	Health	47	Health - General	41	54501422
+2013	Obligations	4	Education and Social Services	20	Basic Education	641	536097272
+2013	Obligations	4	Education and Social Services	21	Higher Education	157	111898032
+2013	Obligations	4	Education and Social Services	22	Policies, Regulations, and Systems	133	3837755
+2013	Obligations	4	Education and Social Services	23	Social Services	158	163261914
+2013	Obligations	4	Education and Social Services	24	Social Assistance	428	394932061
+2013	Obligations	5	Economic Development	25	Macroeconomic Foundation for Growth	53	634217405
+2013	Obligations	5	Economic Development	26	Trade and Investment	233	130469619
+2013	Obligations	5	Economic Development	27	Financial Sector	109	136997503
+2013	Obligations	5	Economic Development	28	Infrastructure	509	981734614
+2013	Obligations	5	Economic Development	29	Agriculture	946	813109611
+2013	Obligations	5	Economic Development	30	Private Sector Competitiveness	582	357554660
+2013	Obligations	5	Economic Development	31	Economic Opportunity	227	102673434
+2013	Obligations	6	Environment	35	Natural Resources and Biodiversity	382	147877160
+2013	Obligations	6	Environment	36	Clean Productive Environment	379	243241769
+2013	Obligations	6	Environment	44	Environment	4	16119479
+2013	Obligations	7	Humanitarian Assistance	37	Protection, Assistance and Solutions	2119	2541975489
+2013	Obligations	7	Humanitarian Assistance	38	Disaster Readiness	403	112969443
+2013	Obligations	8	Program Support	41	Direct Administrative Costs	35259	2325364139
+2013	Obligations	9	Multi-sector	52	Multi-sector - Unspecified	3	-326887
+2014	Disbursements	1	Peace and Security	1	Counter-Terrorism	232	30194514
+2014	Disbursements	1	Peace and Security	2	Combating Weapons of Mass Destruction (WMD)	2	19000000
+2014	Disbursements	1	Peace and Security	3	Stabilization Operations and Security Sector Reform	56	14837184
+2014	Disbursements	1	Peace and Security	4	Counter-Narcotics	339	137056821
+2014	Disbursements	1	Peace and Security	5	Transnational Crime	207	10156459
+2014	Disbursements	1	Peace and Security	6	Conflict Mitigation and Reconciliation	1701	375591801
+2014	Disbursements	2	Democracy, Human Rights, and Governance	10	Civil Society	2338	263318719
+2014	Disbursements	2	Democracy, Human Rights, and Governance	7	Rule of Law and Human Rights	1093	185641603
+2014	Disbursements	2	Democracy, Human Rights, and Governance	8	Good Governance	2243	621743906
+2014	Disbursements	2	Democracy, Human Rights, and Governance	9	Political Competition and Consensus-Building	1411	216362575
+2014	Disbursements	3	Health	11	HIV/AIDS	9915	4166430194
+2014	Disbursements	3	Health	12	Tuberculosis	1082	225747844
+2014	Disbursements	3	Health	13	Malaria	1810	625326339
+2014	Disbursements	3	Health	14	Pandemic Influenza and Other Emerging Threats (PIOET)	586	79574569
+2014	Disbursements	3	Health	15	Other Public Health Threats	545	138550080
+2014	Disbursements	3	Health	16	Maternal and Child Health	3040	659579573
+2014	Disbursements	3	Health	17	Family Planning and Reproductive Health	2718	479959560
+2014	Disbursements	3	Health	18	Water Supply and Sanitation	1072	207609413
+2014	Disbursements	3	Health	19	Nutrition	815	131156530
+2014	Disbursements	4	Education and Social Services	20	Basic Education	1907	585964138
+2014	Disbursements	4	Education and Social Services	21	Higher Education	1007	125150679
+2014	Disbursements	4	Education and Social Services	22	Policies, Regulations, and Systems	126	25248887
+2014	Disbursements	4	Education and Social Services	23	Social Services	858	126136779
+2014	Disbursements	4	Education and Social Services	24	Social Assistance	570	70939574
+2014	Disbursements	5	Economic Development	25	Macroeconomic Foundation for Growth	159	235352626
+2014	Disbursements	5	Economic Development	26	Trade and Investment	643	90130431
+2014	Disbursements	5	Economic Development	27	Financial Sector	251	48495401
+2014	Disbursements	5	Economic Development	28	Infrastructure	1198	555847828
+2014	Disbursements	5	Economic Development	29	Agriculture	3380	945430921
+2014	Disbursements	5	Economic Development	30	Private Sector Competitiveness	1686	277667153
+2014	Disbursements	5	Economic Development	31	Economic Opportunity	784	116206514
+2014	Disbursements	6	Environment	35	Natural Resources and Biodiversity	1336	198143441
+2014	Disbursements	6	Environment	36	Clean Productive Environment	1804	316792836
+2014	Disbursements	6	Environment	44	Environment	3	499332
+2014	Disbursements	7	Humanitarian Assistance	37	Protection, Assistance and Solutions	5191	2835468396
+2014	Disbursements	7	Humanitarian Assistance	38	Disaster Readiness	1466	129436903
+2014	Disbursements	8	Program Support	41	Direct Administrative Costs	54725	2268694787
+2014	Obligations	1	Peace and Security	1	Counter-Terrorism	62	42569545
+2014	Obligations	1	Peace and Security	2	Combating Weapons of Mass Destruction (WMD)	2	37817101
+2014	Obligations	1	Peace and Security	3	Stabilization Operations and Security Sector Reform	21	21794833
+2014	Obligations	1	Peace and Security	4	Counter-Narcotics	70	124204557
+2014	Obligations	1	Peace and Security	5	Transnational Crime	34	9697338
+2014	Obligations	1	Peace and Security	6	Conflict Mitigation and Reconciliation	395	345832304
+2014	Obligations	2	Democracy, Human Rights, and Governance	10	Civil Society	601	212467759
+2014	Obligations	2	Democracy, Human Rights, and Governance	7	Rule of Law and Human Rights	300	142023234
+2014	Obligations	2	Democracy, Human Rights, and Governance	8	Good Governance	694	336675618
+2014	Obligations	2	Democracy, Human Rights, and Governance	9	Political Competition and Consensus-Building	341	190972934
+2014	Obligations	3	Health	11	HIV/AIDS	3839	3953053497
+2014	Obligations	3	Health	12	Tuberculosis	332	220513061
+2014	Obligations	3	Health	13	Malaria	580	547156290
+2014	Obligations	3	Health	14	Pandemic Influenza and Other Emerging Threats (PIOET)	336	51715539
+2014	Obligations	3	Health	15	Other Public Health Threats	251	91908132
+2014	Obligations	3	Health	16	Maternal and Child Health	916	778370236
+2014	Obligations	3	Health	17	Family Planning and Reproductive Health	732	494599716
+2014	Obligations	3	Health	18	Water Supply and Sanitation	261	171950318
+2014	Obligations	3	Health	19	Nutrition	223	131831172
+2014	Obligations	4	Education and Social Services	20	Basic Education	511	652429108
+2014	Obligations	4	Education and Social Services	21	Higher Education	186	168744104
+2014	Obligations	4	Education and Social Services	22	Policies, Regulations, and Systems	71	21559316
+2014	Obligations	4	Education and Social Services	23	Social Services	179	97312793
+2014	Obligations	4	Education and Social Services	24	Social Assistance	210	67891459
+2014	Obligations	5	Economic Development	25	Macroeconomic Foundation for Growth	52	219146303
+2014	Obligations	5	Economic Development	26	Trade and Investment	208	106076297
+2014	Obligations	5	Economic Development	27	Financial Sector	84	130318213
+2014	Obligations	5	Economic Development	28	Infrastructure	364	694017769
+2014	Obligations	5	Economic Development	29	Agriculture	880	1119885078
+2014	Obligations	5	Economic Development	30	Private Sector Competitiveness	461	262213474
+2014	Obligations	5	Economic Development	31	Economic Opportunity	223	116765077
+2014	Obligations	6	Environment	35	Natural Resources and Biodiversity	390	204580460
+2014	Obligations	6	Environment	36	Clean Productive Environment	391	311598620
+2014	Obligations	6	Environment	44	Environment	3	499332
+2014	Obligations	7	Humanitarian Assistance	37	Protection, Assistance and Solutions	2082	3241646276
+2014	Obligations	7	Humanitarian Assistance	38	Disaster Readiness	414	136730353
+2014	Obligations	8	Program Support	41	Direct Administrative Costs	35181	2366259245
+2015	Disbursements	1	Peace and Security	1	Counter-Terrorism	250	36822188
+2015	Disbursements	1	Peace and Security	2	Combating Weapons of Mass Destruction (WMD)	2	37817100
+2015	Disbursements	1	Peace and Security	3	Stabilization Operations and Security Sector Reform	42	26343086
+2015	Disbursements	1	Peace and Security	4	Counter-Narcotics	246	141226160
+2015	Disbursements	1	Peace and Security	5	Transnational Crime	215	8566467
+2015	Disbursements	1	Peace and Security	6	Conflict Mitigation and Reconciliation	1630	388336258
+2015	Disbursements	2	Democracy, Human Rights, and Governance	10	Civil Society	2345	250697917
+2015	Disbursements	2	Democracy, Human Rights, and Governance	7	Rule of Law and Human Rights	1035	150676833
+2015	Disbursements	2	Democracy, Human Rights, and Governance	8	Good Governance	2049	606580682
+2015	Disbursements	2	Democracy, Human Rights, and Governance	9	Political Competition and Consensus-Building	1399	214585161
+2015	Disbursements	3	Health	11	HIV/AIDS	9149	2891695766
+2015	Disbursements	3	Health	12	Tuberculosis	1026	232752627
+2015	Disbursements	3	Health	13	Malaria	1980	673883703
+2015	Disbursements	3	Health	14	Pandemic Influenza and Other Emerging Threats (PIOET)	625	56930128
+2015	Disbursements	3	Health	15	Other Public Health Threats	562	129726316
+2015	Disbursements	3	Health	16	Maternal and Child Health	2960	833626086
+2015	Disbursements	3	Health	17	Family Planning and Reproductive Health	2807	639197187
+2015	Disbursements	3	Health	18	Water Supply and Sanitation	1053	249574631
+2015	Disbursements	3	Health	19	Nutrition	739	223972110
+2015	Disbursements	4	Education and Social Services	20	Basic Education	1826	627641541
+2015	Disbursements	4	Education and Social Services	21	Higher Education	1108	156398501
+2015	Disbursements	4	Education and Social Services	22	Policies, Regulations, and Systems	80	15206026
+2015	Disbursements	4	Education and Social Services	23	Social Services	837	97353661
+2015	Disbursements	4	Education and Social Services	24	Social Assistance	342	170191352
+2015	Disbursements	5	Economic Development	25	Macroeconomic Foundation for Growth	192	466913313
+2015	Disbursements	5	Economic Development	26	Trade and Investment	689	127077351
+2015	Disbursements	5	Economic Development	27	Financial Sector	226	31657687
+2015	Disbursements	5	Economic Development	28	Infrastructure	1057	545678255
+2015	Disbursements	5	Economic Development	29	Agriculture	3685	1098360571
+2015	Disbursements	5	Economic Development	30	Private Sector Competitiveness	1597	292593326
+2015	Disbursements	5	Economic Development	31	Economic Opportunity	832	105686352
+2015	Disbursements	6	Environment	35	Natural Resources and Biodiversity	1150	198198236
+2015	Disbursements	6	Environment	36	Clean Productive Environment	1932	321751551
+2015	Disbursements	6	Environment	44	Environment	1	88927
+2015	Disbursements	7	Humanitarian Assistance	37	Protection, Assistance and Solutions	6733	3684231881
+2015	Disbursements	7	Humanitarian Assistance	38	Disaster Readiness	1490	143654606
+2015	Disbursements	8	Program Support	41	Direct Administrative Costs	55390	2344264272
+2015	Obligations	1	Peace and Security	1	Counter-Terrorism	86	38159899
+2015	Obligations	1	Peace and Security	2	Combating Weapons of Mass Destruction (WMD)	1	650000
+2015	Obligations	1	Peace and Security	3	Stabilization Operations and Security Sector Reform	14	6654282
+2015	Obligations	1	Peace and Security	4	Counter-Narcotics	70	101012232
+2015	Obligations	1	Peace and Security	5	Transnational Crime	30	8258546
+2015	Obligations	1	Peace and Security	6	Conflict Mitigation and Reconciliation	364	283895652
+2015	Obligations	2	Democracy, Human Rights, and Governance	10	Civil Society	498	235347723
+2015	Obligations	2	Democracy, Human Rights, and Governance	7	Rule of Law and Human Rights	270	170260040
+2015	Obligations	2	Democracy, Human Rights, and Governance	8	Good Governance	690	754601455
+2015	Obligations	2	Democracy, Human Rights, and Governance	9	Political Competition and Consensus-Building	303	178319310
+2015	Obligations	3	Health	11	HIV/AIDS	3716	2984348375
+2015	Obligations	3	Health	12	Tuberculosis	306	201192212
+2015	Obligations	3	Health	13	Malaria	639	645581442
+2015	Obligations	3	Health	14	Pandemic Influenza and Other Emerging Threats (PIOET)	402	285441276
+2015	Obligations	3	Health	15	Other Public Health Threats	211	173083850
+2015	Obligations	3	Health	16	Maternal and Child Health	892	921920068
+2015	Obligations	3	Health	17	Family Planning and Reproductive Health	681	605720204
+2015	Obligations	3	Health	18	Water Supply and Sanitation	264	247105555
+2015	Obligations	3	Health	19	Nutrition	252	244478863
+2015	Obligations	4	Education and Social Services	20	Basic Education	512	657310567
+2015	Obligations	4	Education and Social Services	21	Higher Education	202	218859509
+2015	Obligations	4	Education and Social Services	22	Policies, Regulations, and Systems	51	16292851
+2015	Obligations	4	Education and Social Services	23	Social Services	143	92387482
+2015	Obligations	4	Education and Social Services	24	Social Assistance	320	190151127
+2015	Obligations	5	Economic Development	25	Macroeconomic Foundation for Growth	59	471114830
+2015	Obligations	5	Economic Development	26	Trade and Investment	181	127963716
+2015	Obligations	5	Economic Development	27	Financial Sector	89	110817564
+2015	Obligations	5	Economic Development	28	Infrastructure	277	544377201
+2015	Obligations	5	Economic Development	29	Agriculture	985	1211907396
+2015	Obligations	5	Economic Development	30	Private Sector Competitiveness	432	263906930
+2015	Obligations	5	Economic Development	31	Economic Opportunity	212	106702590
+2015	Obligations	6	Environment	35	Natural Resources and Biodiversity	368	230755862
+2015	Obligations	6	Environment	36	Clean Productive Environment	476	343892593
+2015	Obligations	6	Environment	44	Environment	1	88927
+2015	Obligations	7	Humanitarian Assistance	37	Protection, Assistance and Solutions	2734	4091587435
+2015	Obligations	7	Humanitarian Assistance	38	Disaster Readiness	372	131599801
+2015	Obligations	8	Program Support	41	Direct Administrative Costs	35808	2516310292
+2016	Disbursements	1	Peace and Security	1	Counter-Terrorism	219	35040801
+2016	Disbursements	1	Peace and Security	2	Combating Weapons of Mass Destruction (WMD)	2	19650000
+2016	Disbursements	1	Peace and Security	3	Stabilization Operations and Security Sector Reform	28	14700349
+2016	Disbursements	1	Peace and Security	4	Counter-Narcotics	233	103395238
+2016	Disbursements	1	Peace and Security	5	Transnational Crime	170	11179995
+2016	Disbursements	1	Peace and Security	6	Conflict Mitigation and Reconciliation	1540	297626224
+2016	Disbursements	2	Democracy, Human Rights, and Governance	10	Civil Society	2114	203759062
+2016	Disbursements	2	Democracy, Human Rights, and Governance	7	Rule of Law and Human Rights	1044	138289921
+2016	Disbursements	2	Democracy, Human Rights, and Governance	8	Good Governance	1956	734965323
+2016	Disbursements	2	Democracy, Human Rights, and Governance	9	Political Competition and Consensus-Building	1321	165109542
+2016	Disbursements	3	Health	11	HIV/AIDS	8706	4066609924
+2016	Disbursements	3	Health	12	Tuberculosis	914	149755221
+2016	Disbursements	3	Health	13	Malaria	2158	627650741
+2016	Disbursements	3	Health	14	Pandemic Influenza and Other Emerging Threats (PIOET)	762	132380379
+2016	Disbursements	3	Health	15	Other Public Health Threats	479	150952282
+2016	Disbursements	3	Health	16	Maternal and Child Health	2788	785073647
+2016	Disbursements	3	Health	17	Family Planning and Reproductive Health	2369	532546622
+2016	Disbursements	3	Health	18	Water Supply and Sanitation	1147	260117513
+2016	Disbursements	3	Health	19	Nutrition	789	259247441
+2016	Disbursements	4	Education and Social Services	20	Basic Education	1915	745154440
+2016	Disbursements	4	Education and Social Services	21	Higher Education	1165	194901030
+2016	Disbursements	4	Education and Social Services	22	Policies, Regulations, and Systems	66	22876542
+2016	Disbursements	4	Education and Social Services	23	Social Services	789	83786003
+2016	Disbursements	4	Education and Social Services	24	Social Assistance	383	156313267
+2016	Disbursements	5	Economic Development	25	Macroeconomic Foundation for Growth	239	272680397
+2016	Disbursements	5	Economic Development	26	Trade and Investment	593	114039895
+2016	Disbursements	5	Economic Development	27	Financial Sector	206	119614085
+2016	Disbursements	5	Economic Development	28	Infrastructure	911	468103692
+2016	Disbursements	5	Economic Development	29	Agriculture	3796	1103674602
+2016	Disbursements	5	Economic Development	30	Private Sector Competitiveness	1527	252302738
+2016	Disbursements	5	Economic Development	31	Economic Opportunity	945	121433177
+2016	Disbursements	6	Environment	35	Natural Resources and Biodiversity	1207	191174450
+2016	Disbursements	6	Environment	36	Clean Productive Environment	2113	330532321
+2016	Disbursements	7	Humanitarian Assistance	37	Protection, Assistance and Solutions	7258	3445532284
+2016	Disbursements	7	Humanitarian Assistance	38	Disaster Readiness	1417	137880380
+2016	Disbursements	8	Program Support	41	Direct Administrative Costs	52757	2537686388
+2016	Obligations	1	Peace and Security	1	Counter-Terrorism	75	57067919
+2016	Obligations	1	Peace and Security	2	Combating Weapons of Mass Destruction (WMD)	1	19000000
+2016	Obligations	1	Peace and Security	3	Stabilization Operations and Security Sector Reform	14	23503661
+2016	Obligations	1	Peace and Security	4	Counter-Narcotics	53	147615662
+2016	Obligations	1	Peace and Security	5	Transnational Crime	41	16629317
+2016	Obligations	1	Peace and Security	6	Conflict Mitigation and Reconciliation	272	463656297
+2016	Obligations	2	Democracy, Human Rights, and Governance	10	Civil Society	517	204906835
+2016	Obligations	2	Democracy, Human Rights, and Governance	7	Rule of Law and Human Rights	224	184317064
+2016	Obligations	2	Democracy, Human Rights, and Governance	8	Good Governance	568	597370348
+2016	Obligations	2	Democracy, Human Rights, and Governance	9	Political Competition and Consensus-Building	311	145282705
+2016	Obligations	3	Health	11	HIV/AIDS	3577	4154394999
+2016	Obligations	3	Health	12	Tuberculosis	319	219929996
+2016	Obligations	3	Health	13	Malaria	614	609208205
+2016	Obligations	3	Health	14	Pandemic Influenza and Other Emerging Threats (PIOET)	374	139390170
+2016	Obligations	3	Health	15	Other Public Health Threats	241	262766260
+2016	Obligations	3	Health	16	Maternal and Child Health	829	823529708
+2016	Obligations	3	Health	17	Family Planning and Reproductive Health	695	563694270
+2016	Obligations	3	Health	18	Water Supply and Sanitation	285	306864822
+2016	Obligations	3	Health	19	Nutrition	272	271364258
+2016	Obligations	4	Education and Social Services	20	Basic Education	426	796781747
+2016	Obligations	4	Education and Social Services	21	Higher Education	173	180241777
+2016	Obligations	4	Education and Social Services	22	Policies, Regulations, and Systems	30	17460309
+2016	Obligations	4	Education and Social Services	23	Social Services	179	105145833
+2016	Obligations	4	Education and Social Services	24	Social Assistance	187	119774469
+2016	Obligations	5	Economic Development	25	Macroeconomic Foundation for Growth	47	261839871
+2016	Obligations	5	Economic Development	26	Trade and Investment	159	149961678
+2016	Obligations	5	Economic Development	27	Financial Sector	73	61134773
+2016	Obligations	5	Economic Development	28	Infrastructure	247	413762764
+2016	Obligations	5	Economic Development	29	Agriculture	832	910223227
+2016	Obligations	5	Economic Development	30	Private Sector Competitiveness	390	279626764
+2016	Obligations	5	Economic Development	31	Economic Opportunity	267	115797683
+2016	Obligations	6	Environment	35	Natural Resources and Biodiversity	325	212942574
+2016	Obligations	6	Environment	36	Clean Productive Environment	455	326729398
+2016	Obligations	7	Humanitarian Assistance	37	Protection, Assistance and Solutions	2566	3587822319
+2016	Obligations	7	Humanitarian Assistance	38	Disaster Readiness	399	120560100
+2016	Obligations	8	Program Support	41	Direct Administrative Costs	35184	2487796294
+2017	Disbursements	1	Peace and Security	1	Counter-Terrorism	269	36547750
+2017	Disbursements	1	Peace and Security	2	Combating Weapons of Mass Destruction (WMD)	1	19000000
+2017	Disbursements	1	Peace and Security	3	Stabilization Operations and Security Sector Reform	35	20473759
+2017	Disbursements	1	Peace and Security	4	Counter-Narcotics	275	114720403
+2017	Disbursements	1	Peace and Security	5	Transnational Crime	203	12223549
+2017	Disbursements	1	Peace and Security	6	Conflict Mitigation and Reconciliation	1469	259592357
+2017	Disbursements	2	Democracy, Human Rights, and Governance	10	Civil Society	2128	230942812
+2017	Disbursements	2	Democracy, Human Rights, and Governance	7	Rule of Law and Human Rights	1239	220030498
+2017	Disbursements	2	Democracy, Human Rights, and Governance	8	Good Governance	2356	1012980940
+2017	Disbursements	2	Democracy, Human Rights, and Governance	9	Political Competition and Consensus-Building	1294	152604142
+2017	Disbursements	3	Health	11	HIV/AIDS	8250	3458150285
+2017	Disbursements	3	Health	12	Tuberculosis	949	225208888
+2017	Disbursements	3	Health	13	Malaria	2237	517099921
+2017	Disbursements	3	Health	15	Other Public Health Threats	1729	389972739
+2017	Disbursements	3	Health	16	Maternal and Child Health	2830	883622675
+2017	Disbursements	3	Health	17	Family Planning and Reproductive Health	2065	474923828
+2017	Disbursements	3	Health	18	Water Supply and Sanitation	1168	374287299
+2017	Disbursements	3	Health	19	Nutrition	720	152219716
+2017	Disbursements	4	Education and Social Services	20	Basic Education	2238	784308072
+2017	Disbursements	4	Education and Social Services	21	Higher Education	989	222181031
+2017	Disbursements	4	Education and Social Services	22	Policies, Regulations, and Systems	952	226522552
+2017	Disbursements	4	Education and Social Services	24	Social Assistance	109	51532043
+2017	Disbursements	5	Economic Development	26	Trade and Investment	705	123430174
+2017	Disbursements	5	Economic Development	27	Financial Sector	635	99709710
+2017	Disbursements	5	Economic Development	28	Infrastructure	901	353855701
+2017	Disbursements	5	Economic Development	29	Agriculture	3869	1010821915
+2017	Disbursements	5	Economic Development	30	Private Sector Competitiveness	1339	227347618
+2017	Disbursements	5	Economic Development	31	Economic Opportunity	615	74524665
+2017	Disbursements	6	Environment	35	Natural Resources and Biodiversity	10	41076727
+2017	Disbursements	6	Environment	36	Clean Productive Environment	3237	542509275
+2017	Disbursements	7	Humanitarian Assistance	37	Protection, Assistance and Solutions	7979	4053544458
+2017	Disbursements	7	Humanitarian Assistance	38	Disaster Readiness	1456	141806744
+2017	Disbursements	8	Program Support	41	Direct Administrative Costs	54078	2809636386
+2017	Obligations	1	Peace and Security	1	Counter-Terrorism	97	19982518
+2017	Obligations	1	Peace and Security	2	Combating Weapons of Mass Destruction (WMD)	3	44214700
+2017	Obligations	1	Peace and Security	3	Stabilization Operations and Security Sector Reform	19	7648542
+2017	Obligations	1	Peace and Security	4	Counter-Narcotics	61	100510200
+2017	Obligations	1	Peace and Security	5	Transnational Crime	38	17834374
+2017	Obligations	1	Peace and Security	6	Conflict Mitigation and Reconciliation	311	293576889
+2017	Obligations	2	Democracy, Human Rights, and Governance	10	Civil Society	485	245944268
+2017	Obligations	2	Democracy, Human Rights, and Governance	7	Rule of Law and Human Rights	278	234271120
+2017	Obligations	2	Democracy, Human Rights, and Governance	8	Good Governance	671	1202287547
+2017	Obligations	2	Democracy, Human Rights, and Governance	9	Political Competition and Consensus-Building	277	134173632
+2017	Obligations	3	Health	11	HIV/AIDS	3306	3543604873
+2017	Obligations	3	Health	12	Tuberculosis	354	217319679
+2017	Obligations	3	Health	13	Malaria	607	636460870
+2017	Obligations	3	Health	15	Other Public Health Threats	663	393018736
+2017	Obligations	3	Health	16	Maternal and Child Health	802	627327600
+2017	Obligations	3	Health	17	Family Planning and Reproductive Health	634	497660650
+2017	Obligations	3	Health	18	Water Supply and Sanitation	242	412941136
+2017	Obligations	3	Health	19	Nutrition	280	165686523
+2017	Obligations	4	Education and Social Services	20	Basic Education	461	717562743
+2017	Obligations	4	Education and Social Services	21	Higher Education	215	257889814
+2017	Obligations	4	Education and Social Services	22	Policies, Regulations, and Systems	190	211782213
+2017	Obligations	4	Education and Social Services	24	Social Assistance	61	50386342
+2017	Obligations	5	Economic Development	25	Macroeconomic Foundation for Growth	2	1648428
+2017	Obligations	5	Economic Development	26	Trade and Investment	126	102266780
+2017	Obligations	5	Economic Development	27	Financial Sector	152	99322061
+2017	Obligations	5	Economic Development	28	Infrastructure	203	250809734
+2017	Obligations	5	Economic Development	29	Agriculture	843	938780103
+2017	Obligations	5	Economic Development	30	Private Sector Competitiveness	325	234968011
+2017	Obligations	5	Economic Development	31	Economic Opportunity	131	48666171
+2017	Obligations	6	Environment	35	Natural Resources and Biodiversity	12	41076407
+2017	Obligations	6	Environment	36	Clean Productive Environment	735	515484501
+2017	Obligations	7	Humanitarian Assistance	37	Protection, Assistance and Solutions	2955	5221582420
+2017	Obligations	7	Humanitarian Assistance	38	Disaster Readiness	509	179709806
+2017	Obligations	8	Program Support	41	Direct Administrative Costs	35824	2886672346
+2018	Disbursements	1	Peace and Security	1	Counter-Terrorism	281	43450234
+2018	Disbursements	1	Peace and Security	2	Combating Weapons of Mass Destruction (WMD)	3	63214700
+2018	Disbursements	1	Peace and Security	3	Stabilization Operations and Security Sector Reform	16	7842702
+2018	Disbursements	1	Peace and Security	4	Counter-Narcotics	245	89463138
+2018	Disbursements	1	Peace and Security	5	Transnational Crime	218	18921513
+2018	Disbursements	1	Peace and Security	6	Conflict Mitigation and Reconciliation	1375	346350730
+2018	Disbursements	2	Democracy, Human Rights, and Governance	10	Civil Society	2102	206951399
+2018	Disbursements	2	Democracy, Human Rights, and Governance	7	Rule of Law and Human Rights	1365	232227169
+2018	Disbursements	2	Democracy, Human Rights, and Governance	8	Good Governance	2716	637938712
+2018	Disbursements	2	Democracy, Human Rights, and Governance	9	Political Competition and Consensus-Building	1100	151366848
+2018	Disbursements	3	Health	11	HIV/AIDS	7645	3664893090
+2018	Disbursements	3	Health	12	Tuberculosis	860	257836067
+2018	Disbursements	3	Health	13	Malaria	1918	533201945
+2018	Disbursements	3	Health	14	Pandemic Influenza and Other Emerging Threats (PIOET)	451	31270364
+2018	Disbursements	3	Health	15	Other Public Health Threats	1646	357143910
+2018	Disbursements	3	Health	16	Maternal and Child Health	2553	885162248
+2018	Disbursements	3	Health	17	Family Planning and Reproductive Health	2041	640740031
+2018	Disbursements	3	Health	18	Water Supply and Sanitation	1126	292692443
+2018	Disbursements	3	Health	19	Nutrition	744	159714351
+2018	Disbursements	4	Education and Social Services	20	Basic Education	2193	802610061
+2018	Disbursements	4	Education and Social Services	21	Higher Education	980	198101875
+2018	Disbursements	4	Education and Social Services	22	Policies, Regulations, and Systems	910	158925377
+2018	Disbursements	4	Education and Social Services	24	Social Assistance	83	26874744
+2018	Disbursements	5	Economic Development	25	Macroeconomic Foundation for Growth	124	503630448
+2018	Disbursements	5	Economic Development	26	Trade and Investment	639	86303216
+2018	Disbursements	5	Economic Development	27	Financial Sector	510	92776160
+2018	Disbursements	5	Economic Development	28	Infrastructure	1023	309685000
+2018	Disbursements	5	Economic Development	29	Agriculture	3618	889911520
+2018	Disbursements	5	Economic Development	30	Private Sector Competitiveness	1332	235271081
+2018	Disbursements	5	Economic Development	31	Economic Opportunity	505	64596905
+2018	Disbursements	6	Environment	35	Natural Resources and Biodiversity	5	17894066
+2018	Disbursements	6	Environment	36	Clean Productive Environment	3023	456720649
+2018	Disbursements	7	Humanitarian Assistance	37	Protection, Assistance and Solutions	8067	4881634338
+2018	Disbursements	7	Humanitarian Assistance	38	Disaster Readiness	1553	157091577
+2018	Disbursements	8	Program Support	41	Direct Administrative Costs	53805	2581729244
+2018	Disbursements	8	Program Support	42	Monitoring and Evaluation	54	3525169
+2018	Obligations	1	Peace and Security	1	Counter-Terrorism	82	62739239
+2018	Obligations	1	Peace and Security	2	Combating Weapons of Mass Destruction (WMD)	1	19000000
+2018	Obligations	1	Peace and Security	3	Stabilization Operations and Security Sector Reform	4	977602
+2018	Obligations	1	Peace and Security	4	Counter-Narcotics	47	29965518
+2018	Obligations	1	Peace and Security	5	Transnational Crime	10	2717995
+2018	Obligations	1	Peace and Security	6	Conflict Mitigation and Reconciliation	261	495884571
+2018	Obligations	2	Democracy, Human Rights, and Governance	10	Civil Society	445	300586229
+2018	Obligations	2	Democracy, Human Rights, and Governance	7	Rule of Law and Human Rights	292	252297573
+2018	Obligations	2	Democracy, Human Rights, and Governance	8	Good Governance	690	991786553
+2018	Obligations	2	Democracy, Human Rights, and Governance	9	Political Competition and Consensus-Building	280	217873412
+2018	Obligations	3	Health	11	HIV/AIDS	2966	3211239740
+2018	Obligations	3	Health	12	Tuberculosis	338	248300309
+2018	Obligations	3	Health	13	Malaria	578	741265594
+2018	Obligations	3	Health	14	Pandemic Influenza and Other Emerging Threats (PIOET)	406	185604505
+2018	Obligations	3	Health	15	Other Public Health Threats	397	125022484
+2018	Obligations	3	Health	16	Maternal and Child Health	923	812237182
+2018	Obligations	3	Health	17	Family Planning and Reproductive Health	702	549855272
+2018	Obligations	3	Health	18	Water Supply and Sanitation	268	351689586
+2018	Obligations	3	Health	19	Nutrition	251	165568047
+2018	Obligations	4	Education and Social Services	20	Basic Education	448	877905005
+2018	Obligations	4	Education and Social Services	21	Higher Education	166	153525404
+2018	Obligations	4	Education and Social Services	22	Policies, Regulations, and Systems	151	110523370
+2018	Obligations	4	Education and Social Services	24	Social Assistance	38	25514267
+2018	Obligations	5	Economic Development	25	Macroeconomic Foundation for Growth	195	722442356
+2018	Obligations	5	Economic Development	26	Trade and Investment	136	128964464
+2018	Obligations	5	Economic Development	27	Financial Sector	96	82047925
+2018	Obligations	5	Economic Development	28	Infrastructure	243	-133939339
+2018	Obligations	5	Economic Development	29	Agriculture	673	846397132
+2018	Obligations	5	Economic Development	30	Private Sector Competitiveness	381	315314840
+2018	Obligations	5	Economic Development	31	Economic Opportunity	72	7422107
+2018	Obligations	6	Environment	35	Natural Resources and Biodiversity	5	17894066
+2018	Obligations	6	Environment	36	Clean Productive Environment	327	173693996
+2018	Obligations	7	Humanitarian Assistance	37	Protection, Assistance and Solutions	2862	4973322148
+2018	Obligations	7	Humanitarian Assistance	38	Disaster Readiness	520	220858753
+2018	Obligations	8	Program Support	41	Direct Administrative Costs	34553	2756566285
+2018	Obligations	8	Program Support	42	Monitoring and Evaluation	83	21940279
+2019	Disbursements	1	Peace and Security	1	Counter-Terrorism	268	56508667
+2019	Disbursements	1	Peace and Security	3	Stabilization Operations and Security Sector Reform	21	3062873
+2019	Disbursements	1	Peace and Security	4	Counter-Narcotics	123	42600684
+2019	Disbursements	1	Peace and Security	5	Transnational Crime	110	6913954
+2019	Disbursements	1	Peace and Security	6	Conflict Mitigation and Reconciliation	1294	396481353
+2019	Disbursements	2	Democracy, Human Rights, and Governance	10	Civil Society	2284	258050967
+2019	Disbursements	2	Democracy, Human Rights, and Governance	7	Rule of Law and Human Rights	1579	238048362
+2019	Disbursements	2	Democracy, Human Rights, and Governance	8	Good Governance	2745	834851711
+2019	Disbursements	2	Democracy, Human Rights, and Governance	9	Political Competition and Consensus-Building	1242	214336055
+2019	Disbursements	3	Health	11	HIV/AIDS	6887	3468639593
+2019	Disbursements	3	Health	12	Tuberculosis	968	223503025
+2019	Disbursements	3	Health	13	Malaria	2278	831278582
+2019	Disbursements	3	Health	14	Pandemic Influenza and Other Emerging Threats (PIOET)	1116	98266677
+2019	Disbursements	3	Health	15	Other Public Health Threats	1278	273442903
+2019	Disbursements	3	Health	16	Maternal and Child Health	2766	861277776
+2019	Disbursements	3	Health	17	Family Planning and Reproductive Health	2266	428904996
+2019	Disbursements	3	Health	18	Water Supply and Sanitation	1343	309099339
+2019	Disbursements	3	Health	19	Nutrition	780	155414834
+2019	Disbursements	4	Education and Social Services	20	Basic Education	2043	829307427
+2019	Disbursements	4	Education and Social Services	21	Higher Education	811	155571430
+2019	Disbursements	4	Education and Social Services	22	Policies, Regulations, and Systems	732	98980327
+2019	Disbursements	4	Education and Social Services	23	Social Services	2	-20754
+2019	Disbursements	4	Education and Social Services	24	Social Assistance	68	16984919
+2019	Disbursements	5	Economic Development	25	Macroeconomic Foundation for Growth	836	933859254
+2019	Disbursements	5	Economic Development	26	Trade and Investment	520	84762005
+2019	Disbursements	5	Economic Development	27	Financial Sector	407	162710631
+2019	Disbursements	5	Economic Development	28	Infrastructure	1048	316550178
+2019	Disbursements	5	Economic Development	29	Agriculture	3443	811753188
+2019	Disbursements	5	Economic Development	30	Private Sector Competitiveness	1519	297245962
+2019	Disbursements	5	Economic Development	31	Economic Opportunity	273	23702980
+2019	Disbursements	6	Environment	36	Clean Productive Environment	1737	244996769
+2019	Disbursements	6	Environment	44	Environment	5	8700325
+2019	Disbursements	7	Humanitarian Assistance	37	Protection, Assistance and Solutions	8507	5036528011
+2019	Disbursements	7	Humanitarian Assistance	38	Disaster Readiness	1603	168826837
+2019	Disbursements	8	Program Support	41	Direct Administrative Costs	53486	2825051485
+2019	Disbursements	8	Program Support	42	Monitoring and Evaluation	226	20134213
+2019	Obligations	1	Peace and Security	1	Counter-Terrorism	46	46215390
+2019	Obligations	1	Peace and Security	3	Stabilization Operations and Security Sector Reform	4	-22147
+2019	Obligations	1	Peace and Security	4	Counter-Narcotics	18	2989026
+2019	Obligations	1	Peace and Security	5	Transnational Crime	14	3284372
+2019	Obligations	1	Peace and Security	6	Conflict Mitigation and Reconciliation	257	477808822
+2019	Obligations	2	Democracy, Human Rights, and Governance	10	Civil Society	387	276330229
+2019	Obligations	2	Democracy, Human Rights, and Governance	7	Rule of Law and Human Rights	352	285390297
+2019	Obligations	2	Democracy, Human Rights, and Governance	8	Good Governance	613	665964572
+2019	Obligations	2	Democracy, Human Rights, and Governance	9	Political Competition and Consensus-Building	248	202392115
+2019	Obligations	3	Health	11	HIV/AIDS	2774	3197013021
+2019	Obligations	3	Health	12	Tuberculosis	316	223316870
+2019	Obligations	3	Health	13	Malaria	489	711733204
+2019	Obligations	3	Health	14	Pandemic Influenza and Other Emerging Threats (PIOET)	376	73939879
+2019	Obligations	3	Health	15	Other Public Health Threats	318	129108780
+2019	Obligations	3	Health	16	Maternal and Child Health	858	892190066
+2019	Obligations	3	Health	17	Family Planning and Reproductive Health	622	513066451
+2019	Obligations	3	Health	18	Water Supply and Sanitation	278	373714010
+2019	Obligations	3	Health	19	Nutrition	248	165352603
+2019	Obligations	4	Education and Social Services	20	Basic Education	452	632350242
+2019	Obligations	4	Education and Social Services	21	Higher Education	159	153203532
+2019	Obligations	4	Education and Social Services	22	Policies, Regulations, and Systems	109	62963884
+2019	Obligations	4	Education and Social Services	24	Social Assistance	44	17082368
+2019	Obligations	5	Economic Development	25	Macroeconomic Foundation for Growth	272	1073654987
+2019	Obligations	5	Economic Development	26	Trade and Investment	109	116603994
+2019	Obligations	5	Economic Development	27	Financial Sector	103	49581610
+2019	Obligations	5	Economic Development	28	Infrastructure	319	493953525
+2019	Obligations	5	Economic Development	29	Agriculture	716	907432204
+2019	Obligations	5	Economic Development	30	Private Sector Competitiveness	318	381280804
+2019	Obligations	5	Economic Development	31	Economic Opportunity	36	2127100
+2019	Obligations	6	Environment	36	Clean Productive Environment	164	48623618
+2019	Obligations	6	Environment	44	Environment	5	8700325
+2019	Obligations	7	Humanitarian Assistance	37	Protection, Assistance and Solutions	3042	5986423714
+2019	Obligations	7	Humanitarian Assistance	38	Disaster Readiness	462	212830381
+2019	Obligations	8	Program Support	41	Direct Administrative Costs	33267	2779077024
+2019	Obligations	8	Program Support	42	Monitoring and Evaluation	123	47157150
+2020	Disbursements	1	Peace and Security	1	Counter-Terrorism	229	38220873
+2020	Disbursements	1	Peace and Security	3	Stabilization Operations and Security Sector Reform	8	1124948
+2020	Disbursements	1	Peace and Security	4	Counter-Narcotics	53	8555745
+2020	Disbursements	1	Peace and Security	5	Transnational Crime	49	3105441
+2020	Disbursements	1	Peace and Security	6	Conflict Mitigation and Reconciliation	1185	368520699
+2020	Disbursements	2	Democracy, Human Rights, and Governance	10	Civil Society	2152	268283942
+2020	Disbursements	2	Democracy, Human Rights, and Governance	7	Rule of Law and Human Rights	1823	239240603
+2020	Disbursements	2	Democracy, Human Rights, and Governance	8	Good Governance	2712	803391254
+2020	Disbursements	2	Democracy, Human Rights, and Governance	9	Political Competition and Consensus-Building	1106	173087090
+2020	Disbursements	3	Health	11	HIV/AIDS	6409	4243242736
+2020	Disbursements	3	Health	12	Tuberculosis	1112	224564903
+2020	Disbursements	3	Health	13	Malaria	2143	646089623
+2020	Disbursements	3	Health	14	Pandemic Influenza and Other Emerging Threats (PIOET)	1842	297141682
+2020	Disbursements	3	Health	15	Other Public Health Threats	655	163700981
+2020	Disbursements	3	Health	16	Maternal and Child Health	2356	786157778
+2020	Disbursements	3	Health	17	Family Planning and Reproductive Health	2248	487159400
+2020	Disbursements	3	Health	18	Water Supply and Sanitation	1256	318742251
+2020	Disbursements	3	Health	19	Nutrition	834	147574471
+2020	Disbursements	4	Education and Social Services	20	Basic Education	1814	695159987
+2020	Disbursements	4	Education and Social Services	21	Higher Education	755	129678009
+2020	Disbursements	4	Education and Social Services	22	Policies, Regulations, and Systems	571	90893707
+2020	Disbursements	4	Education and Social Services	24	Social Assistance	72	17813434
+2020	Disbursements	5	Economic Development	25	Macroeconomic Foundation for Growth	1342	1817309800
+2020	Disbursements	5	Economic Development	26	Trade and Investment	589	86269940
+2020	Disbursements	5	Economic Development	27	Financial Sector	269	54854055
+2020	Disbursements	5	Economic Development	28	Infrastructure	1139	409785360
+2020	Disbursements	5	Economic Development	29	Agriculture	3485	823797022
+2020	Disbursements	5	Economic Development	30	Private Sector Competitiveness	1548	284767452
+2020	Disbursements	5	Economic Development	31	Economic Opportunity	137	7663454
+2020	Disbursements	6	Environment	36	Clean Productive Environment	915	101791901
+2020	Disbursements	6	Environment	44	Environment	7	9924424
+2020	Disbursements	7	Humanitarian Assistance	37	Protection, Assistance and Solutions	8759	5943312906
+2020	Disbursements	7	Humanitarian Assistance	38	Disaster Readiness	1512	171026532
+2020	Disbursements	8	Program Support	41	Direct Administrative Costs	48229	2772792061
+2020	Disbursements	8	Program Support	42	Monitoring and Evaluation	422	29625297
+2020	Obligations	1	Peace and Security	1	Counter-Terrorism	38	20709619
+2020	Obligations	1	Peace and Security	3	Stabilization Operations and Security Sector Reform	3	500000
+2020	Obligations	1	Peace and Security	4	Counter-Narcotics	15	304287
+2020	Obligations	1	Peace and Security	5	Transnational Crime	4	-176382
+2020	Obligations	1	Peace and Security	6	Conflict Mitigation and Reconciliation	259	277296442
+2020	Obligations	2	Democracy, Human Rights, and Governance	10	Civil Society	383	288603127
+2020	Obligations	2	Democracy, Human Rights, and Governance	7	Rule of Law and Human Rights	334	280890500
+2020	Obligations	2	Democracy, Human Rights, and Governance	8	Good Governance	590	910647160
+2020	Obligations	2	Democracy, Human Rights, and Governance	9	Political Competition and Consensus-Building	242	181882153
+2020	Obligations	3	Health	11	HIV/AIDS	2717	5957053891
+2020	Obligations	3	Health	12	Tuberculosis	319	263838934
+2020	Obligations	3	Health	13	Malaria	535	728142393
+2020	Obligations	3	Health	14	Pandemic Influenza and Other Emerging Threats (PIOET)	1166	653859790
+2020	Obligations	3	Health	15	Other Public Health Threats	274	163084937
+2020	Obligations	3	Health	16	Maternal and Child Health	715	1110113176
+2020	Obligations	3	Health	17	Family Planning and Reproductive Health	616	497749218
+2020	Obligations	3	Health	18	Water Supply and Sanitation	270	307863945
+2020	Obligations	3	Health	19	Nutrition	275	151355813
+2020	Obligations	4	Education and Social Services	20	Basic Education	396	697371184
+2020	Obligations	4	Education and Social Services	21	Higher Education	133	107034767
+2020	Obligations	4	Education and Social Services	22	Policies, Regulations, and Systems	115	108872235
+2020	Obligations	4	Education and Social Services	24	Social Assistance	23	14508475
+2020	Obligations	5	Economic Development	25	Macroeconomic Foundation for Growth	301	1933757178
+2020	Obligations	5	Economic Development	26	Trade and Investment	121	111799116
+2020	Obligations	5	Economic Development	27	Financial Sector	50	14085348
+2020	Obligations	5	Economic Development	28	Infrastructure	262	251920405
+2020	Obligations	5	Economic Development	29	Agriculture	717	936528617
+2020	Obligations	5	Economic Development	30	Private Sector Competitiveness	398	504073330
+2020	Obligations	5	Economic Development	31	Economic Opportunity	33	771833
+2020	Obligations	6	Environment	36	Clean Productive Environment	118	170137
+2020	Obligations	6	Environment	44	Environment	7	9924424
+2020	Obligations	7	Humanitarian Assistance	37	Protection, Assistance and Solutions	2841	6548378476
+2020	Obligations	7	Humanitarian Assistance	38	Disaster Readiness	362	265481917
+2020	Obligations	8	Program Support	41	Direct Administrative Costs	31289	2832798003
+2020	Obligations	8	Program Support	42	Monitoring and Evaluation	117	31870902
+2021	Disbursements	1	Peace and Security	1	Counter-Terrorism	199	36805537
+2021	Disbursements	1	Peace and Security	2	Combating Weapons of Mass Destruction (WMD)	2	25929
+2021	Disbursements	1	Peace and Security	3	Stabilization Operations and Security Sector Reform	1	76839
+2021	Disbursements	1	Peace and Security	4	Counter-Narcotics	31	2993947
+2021	Disbursements	1	Peace and Security	5	Transnational Crime	13	579096
+2021	Disbursements	1	Peace and Security	6	Conflict Mitigation and Reconciliation	1343	367223400
+2021	Disbursements	2	Democracy, Human Rights, and Governance	10	Civil Society	2005	245479058
+2021	Disbursements	2	Democracy, Human Rights, and Governance	7	Rule of Law and Human Rights	1866	245171373
+2021	Disbursements	2	Democracy, Human Rights, and Governance	8	Good Governance	2703	726248712
+2021	Disbursements	2	Democracy, Human Rights, and Governance	9	Political Competition and Consensus-Building	1112	169635146
+2021	Disbursements	3	Health	11	HIV/AIDS	6689	4999078106
+2021	Disbursements	3	Health	12	Tuberculosis	1489	226407452
+2021	Disbursements	3	Health	13	Malaria	2545	777791048
+2021	Disbursements	3	Health	14	Pandemic Influenza and Other Emerging Threats (PIOET)	2771	496054168
+2021	Disbursements	3	Health	15	Other Public Health Threats	570	123371115
+2021	Disbursements	3	Health	16	Maternal and Child Health	2670	4768133192
+2021	Disbursements	3	Health	17	Family Planning and Reproductive Health	2510	458728474
+2021	Disbursements	3	Health	18	Water Supply and Sanitation	1369	330520204
+2021	Disbursements	3	Health	19	Nutrition	1008	268149720
+2021	Disbursements	4	Education and Social Services	20	Basic Education	1883	640498917
+2021	Disbursements	4	Education and Social Services	21	Higher Education	642	106482097
+2021	Disbursements	4	Education and Social Services	22	Policies, Regulations, and Systems	518	100170891
+2021	Disbursements	4	Education and Social Services	24	Social Assistance	10	4044291
+2021	Disbursements	5	Economic Development	25	Macroeconomic Foundation for Growth	1680	930148009
+2021	Disbursements	5	Economic Development	26	Trade and Investment	604	126962451
+2021	Disbursements	5	Economic Development	27	Financial Sector	217	106712291
+2021	Disbursements	5	Economic Development	28	Infrastructure	1209	361676283
+2021	Disbursements	5	Economic Development	29	Agriculture	3549	854111295
+2021	Disbursements	5	Economic Development	30	Private Sector Competitiveness	1938	394856012
+2021	Disbursements	5	Economic Development	31	Economic Opportunity	68	3737179
+2021	Disbursements	6	Environment	36	Clean Productive Environment	483	43839306
+2021	Disbursements	6	Environment	44	Environment	4	1980759
+2021	Disbursements	7	Humanitarian Assistance	37	Protection, Assistance and Solutions	9350	7165560136
+2021	Disbursements	7	Humanitarian Assistance	38	Disaster Readiness	1668	278969392
+2021	Disbursements	8	Program Support	41	Direct Administrative Costs	44861	2950277236
+2021	Disbursements	8	Program Support	42	Monitoring and Evaluation	484	35100686
+2021	Obligations	1	Peace and Security	1	Counter-Terrorism	39	19320997
+2021	Obligations	1	Peace and Security	2	Combating Weapons of Mass Destruction (WMD)	7	178467
+2021	Obligations	1	Peace and Security	3	Stabilization Operations and Security Sector Reform	2	0
+2021	Obligations	1	Peace and Security	4	Counter-Narcotics	7	581579
+2021	Obligations	1	Peace and Security	5	Transnational Crime	4	53007
+2021	Obligations	1	Peace and Security	6	Conflict Mitigation and Reconciliation	263	323666412
+2021	Obligations	2	Democracy, Human Rights, and Governance	10	Civil Society	377	297473625
+2021	Obligations	2	Democracy, Human Rights, and Governance	7	Rule of Law and Human Rights	312	267364311
+2021	Obligations	2	Democracy, Human Rights, and Governance	8	Good Governance	562	508998072
+2021	Obligations	2	Democracy, Human Rights, and Governance	9	Political Competition and Consensus-Building	171	133071965
+2021	Obligations	3	Health	11	HIV/AIDS	2521	3858803475
+2021	Obligations	3	Health	12	Tuberculosis	302	300897933
+2021	Obligations	3	Health	13	Malaria	469	677882414
+2021	Obligations	3	Health	14	Pandemic Influenza and Other Emerging Threats (PIOET)	1102	2402696009
+2021	Obligations	3	Health	15	Other Public Health Threats	141	134505341
+2021	Obligations	3	Health	16	Maternal and Child Health	686	4496822924
+2021	Obligations	3	Health	17	Family Planning and Reproductive Health	563	511278512
+2021	Obligations	3	Health	18	Water Supply and Sanitation	247	325983242
+2021	Obligations	3	Health	19	Nutrition	261	282279457
+2021	Obligations	4	Education and Social Services	20	Basic Education	358	594316659
+2021	Obligations	4	Education and Social Services	21	Higher Education	130	126112808
+2021	Obligations	4	Education and Social Services	22	Policies, Regulations, and Systems	109	142851152
+2021	Obligations	4	Education and Social Services	23	Social Services	1	-20755
+2021	Obligations	4	Education and Social Services	24	Social Assistance	11	3272589
+2021	Obligations	5	Economic Development	25	Macroeconomic Foundation for Growth	320	1035203774
+2021	Obligations	5	Economic Development	26	Trade and Investment	95	120486740
+2021	Obligations	5	Economic Development	27	Financial Sector	42	15009643
+2021	Obligations	5	Economic Development	28	Infrastructure	231	231426373
+2021	Obligations	5	Economic Development	29	Agriculture	638	910936829
+2021	Obligations	5	Economic Development	30	Private Sector Competitiveness	435	444762553
+2021	Obligations	5	Economic Development	31	Economic Opportunity	22	-25383
+2021	Obligations	6	Environment	36	Clean Productive Environment	108	29380850
+2021	Obligations	6	Environment	44	Environment	4	1980759
+2021	Obligations	7	Humanitarian Assistance	37	Protection, Assistance and Solutions	2772	7798835782
+2021	Obligations	7	Humanitarian Assistance	38	Disaster Readiness	506	580172306
+2021	Obligations	8	Program Support	41	Direct Administrative Costs	28822	3126595219
+2021	Obligations	8	Program Support	42	Monitoring and Evaluation	121	35924997
+2022	Disbursements	1	Peace and Security	1	Counter-Terrorism	162	15829710
+2022	Disbursements	1	Peace and Security	2	Combating Weapons of Mass Destruction (WMD)	10	115483
+2022	Disbursements	1	Peace and Security	3	Stabilization Operations and Security Sector Reform	1	3730
+2022	Disbursements	1	Peace and Security	4	Counter-Narcotics	1	-1473
+2022	Disbursements	1	Peace and Security	5	Transnational Crime	1	4791247
+2022	Disbursements	1	Peace and Security	6	Conflict Mitigation and Reconciliation	1367	327990214
+2022	Disbursements	2	Democracy, Human Rights, and Governance	10	Civil Society	2209	344694489
+2022	Disbursements	2	Democracy, Human Rights, and Governance	7	Rule of Law and Human Rights	1936	255345693
+2022	Disbursements	2	Democracy, Human Rights, and Governance	8	Good Governance	2775	540427176
+2022	Disbursements	2	Democracy, Human Rights, and Governance	9	Political Competition and Consensus-Building	1058	164042701
+2022	Disbursements	3	Health	11	HIV/AIDS	7405	6886195888
+2022	Disbursements	3	Health	12	Tuberculosis	1649	292730820
+2022	Disbursements	3	Health	13	Malaria	2582	786962755
+2022	Disbursements	3	Health	14	Pandemic Influenza and Other Emerging Threats (PIOET)	4526	2260941894
+2022	Disbursements	3	Health	15	Other Public Health Threats	527	142281586
+2022	Disbursements	3	Health	16	Maternal and Child Health	2757	826314087
+2022	Disbursements	3	Health	17	Family Planning and Reproductive Health	2675	565352144
+2022	Disbursements	3	Health	18	Water Supply and Sanitation	1332	350089531
+2022	Disbursements	3	Health	19	Nutrition	1084	315601089
+2022	Disbursements	4	Education and Social Services	20	Basic Education	1903	754512419
+2022	Disbursements	4	Education and Social Services	21	Higher Education	729	135444107
+2022	Disbursements	4	Education and Social Services	22	Policies, Regulations, and Systems	581	102287004
+2022	Disbursements	4	Education and Social Services	24	Social Assistance	3	700001
+2022	Disbursements	5	Economic Development	25	Macroeconomic Foundation for Growth	1985	9100747704
+2022	Disbursements	5	Economic Development	26	Trade and Investment	513	108688943
+2022	Disbursements	5	Economic Development	27	Financial Sector	149	34267944
+2022	Disbursements	5	Economic Development	28	Infrastructure	1123	255965477
+2022	Disbursements	5	Economic Development	29	Agriculture	3731	982256660
+2022	Disbursements	5	Economic Development	30	Private Sector Competitiveness	2395	483586678
+2022	Disbursements	5	Economic Development	31	Economic Opportunity	43	1812917
+2022	Disbursements	6	Environment	36	Clean Productive Environment	314	22548863
+2022	Disbursements	6	Environment	44	Environment	3	2183137
+2022	Disbursements	7	Humanitarian Assistance	37	Protection, Assistance and Solutions	8924	8969557062
+2022	Disbursements	7	Humanitarian Assistance	38	Disaster Readiness	2275	515513363
+2022	Disbursements	8	Program Support	41	Direct Administrative Costs	50306	3130383385
+2022	Disbursements	8	Program Support	42	Monitoring and Evaluation	511	38961478
+2022	Obligations	1	Peace and Security	1	Counter-Terrorism	22	12293913
+2022	Obligations	1	Peace and Security	2	Combating Weapons of Mass Destruction (WMD)	2	101430
+2022	Obligations	1	Peace and Security	3	Stabilization Operations and Security Sector Reform	1	3730
+2022	Obligations	1	Peace and Security	4	Counter-Narcotics	2	-20000
+2022	Obligations	1	Peace and Security	5	Transnational Crime	4	4604753
+2022	Obligations	1	Peace and Security	6	Conflict Mitigation and Reconciliation	238	355657396
+2022	Obligations	2	Democracy, Human Rights, and Governance	10	Civil Society	375	342179679
+2022	Obligations	2	Democracy, Human Rights, and Governance	7	Rule of Law and Human Rights	357	333132855
+2022	Obligations	2	Democracy, Human Rights, and Governance	8	Good Governance	528	580356976
+2022	Obligations	2	Democracy, Human Rights, and Governance	9	Political Competition and Consensus-Building	196	129608975
+2022	Obligations	3	Health	11	HIV/AIDS	3023	6921847189
+2022	Obligations	3	Health	12	Tuberculosis	326	294491884
+2022	Obligations	3	Health	13	Malaria	498	700417259
+2022	Obligations	3	Health	14	Pandemic Influenza and Other Emerging Threats (PIOET)	1277	1089471202
+2022	Obligations	3	Health	15	Other Public Health Threats	159	132825183
+2022	Obligations	3	Health	16	Maternal and Child Health	670	1092765787
+2022	Obligations	3	Health	17	Family Planning and Reproductive Health	569	487931208
+2022	Obligations	3	Health	18	Water Supply and Sanitation	238	396093708
+2022	Obligations	3	Health	19	Nutrition	303	319549345
+2022	Obligations	4	Education and Social Services	20	Basic Education	332	669113697
+2022	Obligations	4	Education and Social Services	21	Higher Education	119	181869488
+2022	Obligations	4	Education and Social Services	22	Policies, Regulations, and Systems	101	92111423
+2022	Obligations	4	Education and Social Services	24	Social Assistance	3	496378
+2022	Obligations	5	Economic Development	25	Macroeconomic Foundation for Growth	401	9292299743
+2022	Obligations	5	Economic Development	26	Trade and Investment	85	111803161
+2022	Obligations	5	Economic Development	27	Financial Sector	39	21719460
+2022	Obligations	5	Economic Development	28	Infrastructure	234	60059320
+2022	Obligations	5	Economic Development	29	Agriculture	693	1499706103
+2022	Obligations	5	Economic Development	30	Private Sector Competitiveness	430	448886703
+2022	Obligations	5	Economic Development	31	Economic Opportunity	14	-686012
+2022	Obligations	6	Environment	36	Clean Productive Environment	81	2619742
+2022	Obligations	6	Environment	44	Environment	3	2183137
+2022	Obligations	7	Humanitarian Assistance	37	Protection, Assistance and Solutions	2639	11962028397
+2022	Obligations	7	Humanitarian Assistance	38	Disaster Readiness	550	491996773
+2022	Obligations	8	Program Support	41	Direct Administrative Costs	32057	3430095978
+2022	Obligations	8	Program Support	42	Monitoring and Evaluation	147	52945671
+2023	Disbursements	1	Peace and Security	1	Counter-Terrorism	131	12037258
+2023	Disbursements	1	Peace and Security	2	Combating Weapons of Mass Destruction (WMD)	10	2435749
+2023	Disbursements	1	Peace and Security	3	Stabilization Operations and Security Sector Reform	1	-346234
+2023	Disbursements	1	Peace and Security	4	Counter-Narcotics	5	-196365
+2023	Disbursements	1	Peace and Security	6	Conflict Mitigation and Reconciliation	1446	402722226
+2023	Disbursements	2	Democracy, Human Rights, and Governance	10	Civil Society	2307	387323643
+2023	Disbursements	2	Democracy, Human Rights, and Governance	7	Rule of Law and Human Rights	2393	366850116
+2023	Disbursements	2	Democracy, Human Rights, and Governance	8	Good Governance	2821	654004085
+2023	Disbursements	2	Democracy, Human Rights, and Governance	9	Political Competition and Consensus-Building	1020	171656747
+2023	Disbursements	3	Health	11	HIV/AIDS	7608	3284798032
+2023	Disbursements	3	Health	12	Tuberculosis	1675	339171710
+2023	Disbursements	3	Health	13	Malaria	2676	757076509
+2023	Disbursements	3	Health	14	Pandemic Influenza and Other Emerging Threats (PIOET)	5830	1206047854
+2023	Disbursements	3	Health	15	Other Public Health Threats	518	141238623
+2023	Disbursements	3	Health	16	Maternal and Child Health	3022	848531835
+2023	Disbursements	3	Health	17	Family Planning and Reproductive Health	2644	565880050
+2023	Disbursements	3	Health	18	Water Supply and Sanitation	1321	337958518
+2023	Disbursements	3	Health	19	Nutrition	1247	296980927
+2023	Disbursements	4	Education and Social Services	20	Basic Education	1802	763292227
+2023	Disbursements	4	Education and Social Services	21	Higher Education	698	156369277
+2023	Disbursements	4	Education and Social Services	22	Policies, Regulations, and Systems	677	154794429
+2023	Disbursements	5	Economic Development	25	Macroeconomic Foundation for Growth	2478	15891269595
+2023	Disbursements	5	Economic Development	26	Trade and Investment	587	165319054
+2023	Disbursements	5	Economic Development	27	Financial Sector	92	17084126
+2023	Disbursements	5	Economic Development	28	Infrastructure	988	342631179
+2023	Disbursements	5	Economic Development	29	Agriculture	4063	1425415361
+2023	Disbursements	5	Economic Development	30	Private Sector Competitiveness	2666	511084297
+2023	Disbursements	5	Economic Development	31	Economic Opportunity	11	196039
+2023	Disbursements	6	Environment	36	Clean Productive Environment	235	21619324
+2023	Disbursements	6	Environment	44	Environment	3	1193747
+2023	Disbursements	7	Humanitarian Assistance	37	Protection, Assistance and Solutions	8417	10460695412
+2023	Disbursements	7	Humanitarian Assistance	38	Disaster Readiness	2406	543451879
+2023	Disbursements	8	Program Support	41	Direct Administrative Costs	53800	3511601611
+2023	Disbursements	8	Program Support	42	Monitoring and Evaluation	569	47255308
+2023	Obligations	1	Peace and Security	1	Counter-Terrorism	27	16592003
+2023	Obligations	1	Peace and Security	2	Combating Weapons of Mass Destruction (WMD)	3	2575176
+2023	Obligations	1	Peace and Security	4	Counter-Narcotics	4	-338381
+2023	Obligations	1	Peace and Security	5	Transnational Crime	2	-148771
+2023	Obligations	1	Peace and Security	6	Conflict Mitigation and Reconciliation	276	341027302
+2023	Obligations	2	Democracy, Human Rights, and Governance	10	Civil Society	422	461401442
+2023	Obligations	2	Democracy, Human Rights, and Governance	7	Rule of Law and Human Rights	427	447479091
+2023	Obligations	2	Democracy, Human Rights, and Governance	8	Good Governance	565	679143332
+2023	Obligations	2	Democracy, Human Rights, and Governance	9	Political Competition and Consensus-Building	193	171102446
+2023	Obligations	3	Health	11	HIV/AIDS	2931	3072695436
+2023	Obligations	3	Health	12	Tuberculosis	333	333115566
+2023	Obligations	3	Health	13	Malaria	553	729503371
+2023	Obligations	3	Health	14	Pandemic Influenza and Other Emerging Threats (PIOET)	867	682363671
+2023	Obligations	3	Health	15	Other Public Health Threats	153	197722641
+2023	Obligations	3	Health	16	Maternal and Child Health	828	891177499
+2023	Obligations	3	Health	17	Family Planning and Reproductive Health	629	559462774
+2023	Obligations	3	Health	18	Water Supply and Sanitation	260	420049702
+2023	Obligations	3	Health	19	Nutrition	314	319526687
+2023	Obligations	4	Education and Social Services	20	Basic Education	387	825142397
+2023	Obligations	4	Education and Social Services	21	Higher Education	125	226538187
+2023	Obligations	4	Education and Social Services	22	Policies, Regulations, and Systems	119	154921646
+2023	Obligations	4	Education and Social Services	24	Social Assistance	1	-118
+2023	Obligations	5	Economic Development	25	Macroeconomic Foundation for Growth	568	16078705372
+2023	Obligations	5	Economic Development	26	Trade and Investment	107	121544814
+2023	Obligations	5	Economic Development	27	Financial Sector	25	13539235
+2023	Obligations	5	Economic Development	28	Infrastructure	199	555737468
+2023	Obligations	5	Economic Development	29	Agriculture	772	1351712878
+2023	Obligations	5	Economic Development	30	Private Sector Competitiveness	443	647585132
+2023	Obligations	5	Economic Development	31	Economic Opportunity	10	-211223
+2023	Obligations	6	Environment	36	Clean Productive Environment	90	10128981
+2023	Obligations	6	Environment	44	Environment	3	1193747
+2023	Obligations	7	Humanitarian Assistance	37	Protection, Assistance and Solutions	2422	8660176617
+2023	Obligations	7	Humanitarian Assistance	38	Disaster Readiness	697	736809848
+2023	Obligations	8	Program Support	41	Direct Administrative Costs	35503	3671513397
+2023	Obligations	8	Program Support	42	Monitoring and Evaluation	188	66968168
+2024	Disbursements	1	Peace and Security	1	Counter-Terrorism	118	12482299
+2024	Disbursements	1	Peace and Security	2	Combating Weapons of Mass Destruction (WMD)	3	36490
+2024	Disbursements	1	Peace and Security	4	Counter-Narcotics	6	1341202
+2024	Disbursements	1	Peace and Security	5	Transnational Crime	3	81599
+2024	Disbursements	1	Peace and Security	6	Conflict Mitigation and Reconciliation	1464	414837149
+2024	Disbursements	2	Democracy, Human Rights, and Governance	10	Civil Society	2323	413891415
+2024	Disbursements	2	Democracy, Human Rights, and Governance	7	Rule of Law and Human Rights	2585	418380208
+2024	Disbursements	2	Democracy, Human Rights, and Governance	8	Good Governance	3086	751734703
+2024	Disbursements	2	Democracy, Human Rights, and Governance	9	Political Competition and Consensus-Building	1165	179296355
+2024	Disbursements	3	Health	11	HIV/AIDS	7373	4656363496
+2024	Disbursements	3	Health	12	Tuberculosis	1714	349051862
+2024	Disbursements	3	Health	13	Malaria	2805	903869766
+2024	Disbursements	3	Health	14	Pandemic Influenza and Other Emerging Threats (PIOET)	4935	490957569
+2024	Disbursements	3	Health	15	Other Public Health Threats	533	209860711
+2024	Disbursements	3	Health	16	Maternal and Child Health	3391	893453457
+2024	Disbursements	3	Health	17	Family Planning and Reproductive Health	2885	525434862
+2024	Disbursements	3	Health	18	Water Supply and Sanitation	1334	399320757
+2024	Disbursements	3	Health	19	Nutrition	1243	447659480
+2024	Disbursements	4	Education and Social Services	20	Basic Education	1805	785423897
+2024	Disbursements	4	Education and Social Services	21	Higher Education	760	190095672
+2024	Disbursements	4	Education and Social Services	22	Policies, Regulations, and Systems	679	152557451
+2024	Disbursements	4	Education and Social Services	23	Social Services	1	20755
+2024	Disbursements	5	Economic Development	25	Macroeconomic Foundation for Growth	3055	5368284114
+2024	Disbursements	5	Economic Development	26	Trade and Investment	596	130263457
+2024	Disbursements	5	Economic Development	27	Financial Sector	70	17804497
+2024	Disbursements	5	Economic Development	28	Infrastructure	905	485053770
+2024	Disbursements	5	Economic Development	29	Agriculture	4154	1152275296
+2024	Disbursements	5	Economic Development	30	Private Sector Competitiveness	2741	600135043
+2024	Disbursements	5	Economic Development	31	Economic Opportunity	2	501219
+2024	Disbursements	6	Environment	36	Clean Productive Environment	149	11880620
+2024	Disbursements	7	Humanitarian Assistance	37	Protection, Assistance and Solutions	7305	7993375351
+2024	Disbursements	7	Humanitarian Assistance	38	Disaster Readiness	2448	621591041
+2024	Disbursements	8	Program Support	41	Direct Administrative Costs	56526	3841928158
+2024	Disbursements	8	Program Support	42	Monitoring and Evaluation	827	63166737
+2024	Obligations	1	Peace and Security	1	Counter-Terrorism	23	8181977
+2024	Obligations	1	Peace and Security	2	Combating Weapons of Mass Destruction (WMD)	3	424824
+2024	Obligations	1	Peace and Security	4	Counter-Narcotics	10	984959
+2024	Obligations	1	Peace and Security	5	Transnational Crime	2	3539477
+2024	Obligations	1	Peace and Security	6	Conflict Mitigation and Reconciliation	253	303382658
+2024	Obligations	2	Democracy, Human Rights, and Governance	10	Civil Society	432	386171977
+2024	Obligations	2	Democracy, Human Rights, and Governance	7	Rule of Law and Human Rights	389	409187804
+2024	Obligations	2	Democracy, Human Rights, and Governance	8	Good Governance	602	838995159
+2024	Obligations	2	Democracy, Human Rights, and Governance	9	Political Competition and Consensus-Building	203	181892639
+2024	Obligations	3	Health	11	HIV/AIDS	3216	5250319507
+2024	Obligations	3	Health	12	Tuberculosis	341	365018861
+2024	Obligations	3	Health	13	Malaria	653	862527951
+2024	Obligations	3	Health	14	Pandemic Influenza and Other Emerging Threats (PIOET)	780	746750990
+2024	Obligations	3	Health	15	Other Public Health Threats	175	261996943
+2024	Obligations	3	Health	16	Maternal and Child Health	837	892982159
+2024	Obligations	3	Health	17	Family Planning and Reproductive Health	658	514687247
+2024	Obligations	3	Health	18	Water Supply and Sanitation	233	446539445
+2024	Obligations	3	Health	19	Nutrition	301	449998407
+2024	Obligations	4	Education and Social Services	20	Basic Education	352	833290034
+2024	Obligations	4	Education and Social Services	21	Higher Education	141	230048489
+2024	Obligations	4	Education and Social Services	22	Policies, Regulations, and Systems	109	108765894
+2024	Obligations	4	Education and Social Services	23	Social Services	1	20755
+2024	Obligations	4	Education and Social Services	24	Social Assistance	1	-153373
+2024	Obligations	5	Economic Development	25	Macroeconomic Foundation for Growth	583	5574103738
+2024	Obligations	5	Economic Development	26	Trade and Investment	95	216811588
+2024	Obligations	5	Economic Development	27	Financial Sector	18	31883578
+2024	Obligations	5	Economic Development	28	Infrastructure	170	871758551
+2024	Obligations	5	Economic Development	29	Agriculture	666	1161063421
+2024	Obligations	5	Economic Development	30	Private Sector Competitiveness	443	715287254
+2024	Obligations	5	Economic Development	31	Economic Opportunity	6	33071
+2024	Obligations	6	Environment	36	Clean Productive Environment	47	4502866
+2024	Obligations	7	Humanitarian Assistance	37	Protection, Assistance and Solutions	2500	9151586376
+2024	Obligations	7	Humanitarian Assistance	38	Disaster Readiness	900	680650257
+2024	Obligations	8	Program Support	41	Direct Administrative Costs	37409	3864211098
+2024	Obligations	8	Program Support	42	Monitoring and Evaluation	235	71079027
+2025	Disbursements	1	Peace and Security	1	Counter-Terrorism	82	10100589
+2025	Disbursements	1	Peace and Security	2	Combating Weapons of Mass Destruction (WMD)	4	666247
+2025	Disbursements	1	Peace and Security	4	Counter-Narcotics	6	851393
+2025	Disbursements	1	Peace and Security	5	Transnational Crime	5	665263
+2025	Disbursements	1	Peace and Security	6	Conflict Mitigation and Reconciliation	802	227272912
+2025	Disbursements	2	Democracy, Human Rights, and Governance	10	Civil Society	1327	259901842
+2025	Disbursements	2	Democracy, Human Rights, and Governance	7	Rule of Law and Human Rights	1494	276965135
+2025	Disbursements	2	Democracy, Human Rights, and Governance	8	Good Governance	1900	482932218
+2025	Disbursements	2	Democracy, Human Rights, and Governance	9	Political Competition and Consensus-Building	553	102940192
+2025	Disbursements	3	Health	11	HIV/AIDS	4189	2818251282
+2025	Disbursements	3	Health	12	Tuberculosis	947	232118869
+2025	Disbursements	3	Health	13	Malaria	1654	680331871
+2025	Disbursements	3	Health	14	Pandemic Influenza and Other Emerging Threats (PIOET)	2748	589347194
+2025	Disbursements	3	Health	15	Other Public Health Threats	337	146146311
+2025	Disbursements	3	Health	16	Maternal and Child Health	1973	655737637
+2025	Disbursements	3	Health	17	Family Planning and Reproductive Health	1634	336954499
+2025	Disbursements	3	Health	18	Water Supply and Sanitation	828	326823850
+2025	Disbursements	3	Health	19	Nutrition	730	284089832
+2025	Disbursements	4	Education and Social Services	20	Basic Education	1149	527998574
+2025	Disbursements	4	Education and Social Services	21	Higher Education	438	137794053
+2025	Disbursements	4	Education and Social Services	22	Policies, Regulations, and Systems	373	74316422
+2025	Disbursements	4	Education and Social Services	24	Social Assistance	2	8271
+2025	Disbursements	5	Economic Development	25	Macroeconomic Foundation for Growth	2193	5219101629
+2025	Disbursements	5	Economic Development	26	Trade and Investment	321	102301508
+2025	Disbursements	5	Economic Development	27	Financial Sector	43	14351015
+2025	Disbursements	5	Economic Development	28	Infrastructure	426	441983079
+2025	Disbursements	5	Economic Development	29	Agriculture	2433	829835815
+2025	Disbursements	5	Economic Development	30	Private Sector Competitiveness	1666	439333058
+2025	Disbursements	5	Economic Development	31	Economic Opportunity	7	338878
+2025	Disbursements	6	Environment	36	Clean Productive Environment	71	5596284
+2025	Disbursements	7	Humanitarian Assistance	37	Protection, Assistance and Solutions	4374	5135003554
+2025	Disbursements	7	Humanitarian Assistance	38	Disaster Readiness	1413	415585481
+2025	Disbursements	8	Program Support	41	Direct Administrative Costs	39464	2866134488
+2025	Disbursements	8	Program Support	42	Monitoring and Evaluation	492	44098486
+2025	Obligations	1	Peace and Security	1	Counter-Terrorism	13	2108427
+2025	Obligations	1	Peace and Security	4	Counter-Narcotics	7	-382008
+2025	Obligations	1	Peace and Security	5	Transnational Crime	1	-2795075
+2025	Obligations	1	Peace and Security	6	Conflict Mitigation and Reconciliation	129	134180141
+2025	Obligations	2	Democracy, Human Rights, and Governance	10	Civil Society	203	104120808
+2025	Obligations	2	Democracy, Human Rights, and Governance	7	Rule of Law and Human Rights	202	201671934
+2025	Obligations	2	Democracy, Human Rights, and Governance	8	Good Governance	296	272673138
+2025	Obligations	2	Democracy, Human Rights, and Governance	9	Political Competition and Consensus-Building	88	50831141
+2025	Obligations	3	Health	11	HIV/AIDS	1250	2428675165
+2025	Obligations	3	Health	12	Tuberculosis	154	200289779
+2025	Obligations	3	Health	13	Malaria	285	563333546
+2025	Obligations	3	Health	14	Pandemic Influenza and Other Emerging Threats (PIOET)	339	148313486
+2025	Obligations	3	Health	15	Other Public Health Threats	56	71207715
+2025	Obligations	3	Health	16	Maternal and Child Health	284	297238216
+2025	Obligations	3	Health	17	Family Planning and Reproductive Health	273	278945196
+2025	Obligations	3	Health	18	Water Supply and Sanitation	106	141709952
+2025	Obligations	3	Health	19	Nutrition	148	250519687
+2025	Obligations	4	Education and Social Services	20	Basic Education	179	363433095
+2025	Obligations	4	Education and Social Services	21	Higher Education	64	123297183
+2025	Obligations	4	Education and Social Services	22	Policies, Regulations, and Systems	44	36429670
+2025	Obligations	4	Education and Social Services	24	Social Assistance	2	8271
+2025	Obligations	5	Economic Development	25	Macroeconomic Foundation for Growth	403	5078412470
+2025	Obligations	5	Economic Development	26	Trade and Investment	29	32253998
+2025	Obligations	5	Economic Development	27	Financial Sector	5	2599663
+2025	Obligations	5	Economic Development	28	Infrastructure	78	526327747
+2025	Obligations	5	Economic Development	29	Agriculture	281	363369171
+2025	Obligations	5	Economic Development	30	Private Sector Competitiveness	264	148355532
+2025	Obligations	5	Economic Development	31	Economic Opportunity	4	-26602
+2025	Obligations	6	Environment	36	Clean Productive Environment	29	-2983869
+2025	Obligations	7	Humanitarian Assistance	37	Protection, Assistance and Solutions	576	2292200625
+2025	Obligations	7	Humanitarian Assistance	38	Disaster Readiness	348	100634323
+2025	Obligations	8	Program Support	41	Direct Administrative Costs	24429	2167051225
+2025	Obligations	8	Program Support	42	Monitoring and Evaluation	46	16533382
+2026	Disbursements	1	Peace and Security	6	Conflict Mitigation and Reconciliation	23	-112172
+2026	Disbursements	2	Democracy, Human Rights, and Governance	10	Civil Society	32	-8726060
+2026	Disbursements	2	Democracy, Human Rights, and Governance	7	Rule of Law and Human Rights	33	-5097365
+2026	Disbursements	2	Democracy, Human Rights, and Governance	8	Good Governance	51	-22205548
+2026	Disbursements	2	Democracy, Human Rights, and Governance	9	Political Competition and Consensus-Building	9	-429051
+2026	Disbursements	3	Health	11	HIV/AIDS	230	19136276
+2026	Disbursements	3	Health	12	Tuberculosis	22	2071533
+2026	Disbursements	3	Health	13	Malaria	24	867678
+2026	Disbursements	3	Health	14	Pandemic Influenza and Other Emerging Threats (PIOET)	85	7971451
+2026	Disbursements	3	Health	15	Other Public Health Threats	12	-1037826
+2026	Disbursements	3	Health	16	Maternal and Child Health	53	4078555
+2026	Disbursements	3	Health	17	Family Planning and Reproductive Health	35	553089
+2026	Disbursements	3	Health	18	Water Supply and Sanitation	20	150154757
+2026	Disbursements	3	Health	19	Nutrition	11	1849826
+2026	Disbursements	4	Education and Social Services	20	Basic Education	53	-39576659
+2026	Disbursements	4	Education and Social Services	21	Higher Education	22	-140030
+2026	Disbursements	4	Education and Social Services	22	Policies, Regulations, and Systems	16	-1059506
+2026	Disbursements	4	Education and Social Services	24	Social Assistance	2	268440484
+2026	Disbursements	5	Economic Development	25	Macroeconomic Foundation for Growth	73	22341653
+2026	Disbursements	5	Economic Development	26	Trade and Investment	12	492346
+2026	Disbursements	5	Economic Development	28	Infrastructure	20	-480665
+2026	Disbursements	5	Economic Development	29	Agriculture	63	2909174
+2026	Disbursements	5	Economic Development	30	Private Sector Competitiveness	48	754572
+2026	Disbursements	7	Humanitarian Assistance	37	Protection, Assistance and Solutions	106	15687638
+2026	Disbursements	7	Humanitarian Assistance	38	Disaster Readiness	59	-1211659
+2026	Disbursements	8	Program Support	41	Direct Administrative Costs	4474	681819096
+2026	Disbursements	8	Program Support	42	Monitoring and Evaluation	11	992152
+2026	Obligations	1	Peace and Security	6	Conflict Mitigation and Reconciliation	6	-931152
+2026	Obligations	2	Democracy, Human Rights, and Governance	10	Civil Society	3	-21179
+2026	Obligations	2	Democracy, Human Rights, and Governance	7	Rule of Law and Human Rights	4	-12451
+2026	Obligations	2	Democracy, Human Rights, and Governance	8	Good Governance	1	-2036
+2026	Obligations	2	Democracy, Human Rights, and Governance	9	Political Competition and Consensus-Building	2	-5500
+2026	Obligations	3	Health	11	HIV/AIDS	65	-4577199
+2026	Obligations	3	Health	12	Tuberculosis	8	60063
+2026	Obligations	3	Health	13	Malaria	1	-12391
+2026	Obligations	3	Health	14	Pandemic Influenza and Other Emerging Threats (PIOET)	17	-153867
+2026	Obligations	3	Health	15	Other Public Health Threats	1	-11572
+2026	Obligations	3	Health	16	Maternal and Child Health	1	-13752
+2026	Obligations	3	Health	17	Family Planning and Reproductive Health	1	-12054
+2026	Obligations	3	Health	18	Water Supply and Sanitation	3	180099696
+2026	Obligations	3	Health	19	Nutrition	1	-13019
+2026	Obligations	4	Education and Social Services	20	Basic Education	3	-20245
+2026	Obligations	4	Education and Social Services	22	Policies, Regulations, and Systems	3	-125426
+2026	Obligations	4	Education and Social Services	24	Social Assistance	2	268440484
+2026	Obligations	5	Economic Development	25	Macroeconomic Foundation for Growth	6	22317403
+2026	Obligations	5	Economic Development	28	Infrastructure	5	-35638
+2026	Obligations	5	Economic Development	29	Agriculture	4	-47156
+2026	Obligations	5	Economic Development	30	Private Sector Competitiveness	11	-2387639
+2026	Obligations	6	Environment	36	Clean Productive Environment	1	-4683
+2026	Obligations	7	Humanitarian Assistance	37	Protection, Assistance and Solutions	65	599155220
+2026	Obligations	7	Humanitarian Assistance	38	Disaster Readiness	22	-363842
+2026	Obligations	8	Program Support	41	Direct Administrative Costs	2742	336682091
+2026	Obligations	8	Program Support	42	Monitoring and Evaluation	4	-238

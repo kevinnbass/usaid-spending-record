@@ -1,0 +1,6 @@
+# interpreter: Python 3.14.4
+numpy==2.5.3
+pillow==12.3.0
+playwright==1.62.0
+# browser: Google Chrome 158.0.8127.88 at /usr/bin/google-chrome (environment variable CHROME= another path)
+# font: Inter 4.001 (OpenType, installed system-wide; https://github.com/rsms/inter)

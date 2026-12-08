@@ -1,0 +1,1713 @@
+{
+ "order": [
+  "N_R0001-C1",
+  "N_R0001-C3",
+  "N_R0001-C4",
+  "N_R0001-C5",
+  "N_R0002",
+  "N_R0003",
+  "N_R0004",
+  "N_R0005",
+  "N_R0006",
+  "N_R0007",
+  "N_R0008",
+  "N_R0009",
+  "N_R0010",
+  "N_R0011",
+  "N_R0012",
+  "N_R0013",
+  "N_R0014",
+  "N_R0015",
+  "N_R0016",
+  "N_R0017",
+  "N_R0018",
+  "N_R0019",
+  "N_R0020",
+  "N_OTHERS"
+ ],
+ "nodes": [
+  {
+   "id": "N_R0001-C1",
+   "label": "World Bank (IBRD): three awards for Ukraine",
+   "list_name": "International Bank for Reconstruction and Development",
+   "kind": "wb_channel",
+   "gates": null,
+   "activity": "Macroeconomic Support",
+   "extra": [],
+   "tag": false,
+   "pipes": [
+    {
+     "row": "R0001-C1",
+     "label": "",
+     "span": "30213754863.00",
+     "found": "30213754863.00",
+     "fa": "30213754863.00",
+     "parts": [
+      [
+       "Health",
+       "0.00"
+      ],
+      [
+       "Humanitarian Assistance",
+       "0.00"
+      ],
+      [
+       "Economic Development: Macroeconomic Foundation for Growth",
+       "30213754863.00"
+      ],
+      [
+       "Economic Development",
+       "0.00"
+      ],
+      [
+       "Peace and Security",
+       "0.00"
+      ],
+      [
+       "Democracy, Human Rights, and Governance",
+       "0.00"
+      ],
+      [
+       "Education and Social Services",
+       "0.00"
+      ],
+      [
+       "Environment",
+       "0.00"
+      ],
+      [
+       "Program Support",
+       "0.00"
+      ],
+      [
+       "Multi-sector",
+       "0.00"
+      ]
+     ]
+    }
+   ],
+   "usaid": "30213754863.00",
+   "reached_pct": "100.0"
+  },
+  {
+   "id": "N_R0001-C3",
+   "label": "World Bank (IBRD): the CGIAR fund",
+   "list_name": "International Bank for Reconstruction and Development",
+   "kind": "wb_channel",
+   "gates": null,
+   "activity": null,
+   "extra": [],
+   "tag": false,
+   "pipes": [
+    {
+     "row": "R0001-C3",
+     "label": "",
+     "span": "1887479305.00",
+     "found": "1882499305.00",
+     "fa": "1992541706.43",
+     "parts": [
+      [
+       "Health",
+       "10834565.91"
+      ],
+      [
+       "Humanitarian Assistance",
+       "19604095.12"
+      ],
+      [
+       "Economic Development: Macroeconomic Foundation for Growth",
+       "56285279.00"
+      ],
+      [
+       "Economic Development",
+       "1732098766.44"
+      ],
+      [
+       "Peace and Security",
+       "1849934.84"
+      ],
+      [
+       "Democracy, Human Rights, and Governance",
+       "3252607.47"
+      ],
+      [
+       "Education and Social Services",
+       "10666916.61"
+      ],
+      [
+       "Environment",
+       "140222329.66"
+      ],
+      [
+       "Program Support",
+       "17727211.38"
+      ],
+      [
+       "Multi-sector",
+       "0.00"
+      ]
+     ]
+    }
+   ],
+   "usaid": "1887479305.00",
+   "reached_pct": "99.7"
+  },
+  {
+   "id": "N_R0001-C4",
+   "label": "World Bank (IBRD): the Global Partnership for Education fund",
+   "list_name": "International Bank for Reconstruction and Development",
+   "kind": "wb_channel",
+   "gates": null,
+   "activity": "Global Partnership for Education (GPE) - Program Contribution",
+   "extra": [],
+   "tag": false,
+   "pipes": [
+    {
+     "row": "R0001-C4",
+     "label": "",
+     "span": "927500000.00",
+     "found": "927500000.00",
+     "fa": "927500000.00",
+     "parts": [
+      [
+       "Health",
+       "0.00"
+      ],
+      [
+       "Humanitarian Assistance",
+       "0.00"
+      ],
+      [
+       "Economic Development: Macroeconomic Foundation for Growth",
+       "0.00"
+      ],
+      [
+       "Economic Development",
+       "0.00"
+      ],
+      [
+       "Peace and Security",
+       "0.00"
+      ],
+      [
+       "Democracy, Human Rights, and Governance",
+       "0.00"
+      ],
+      [
+       "Education and Social Services",
+       "927500000.00"
+      ],
+      [
+       "Environment",
+       "0.00"
+      ],
+      [
+       "Program Support",
+       "0.00"
+      ],
+      [
+       "Multi-sector",
+       "0.00"
+      ]
+     ]
+    }
+   ],
+   "usaid": "927500000.00",
+   "reached_pct": "100.0"
+  },
+  {
+   "id": "N_R0001-C5",
+   "label": "World Bank (IBRD): other awards",
+   "list_name": "International Bank for Reconstruction and Development",
+   "kind": "wb_channel",
+   "gates": null,
+   "activity": null,
+   "extra": [],
+   "tag": false,
+   "pipes": [
+    {
+     "row": "R0001-C5",
+     "label": "",
+     "span": "890211511.15",
+     "found": "844592658.15",
+     "fa": "932308349.82",
+     "parts": [
+      [
+       "Health",
+       "123351316.81"
+      ],
+      [
+       "Humanitarian Assistance",
+       "50997974.30"
+      ],
+      [
+       "Economic Development: Macroeconomic Foundation for Growth",
+       "111746297.72"
+      ],
+      [
+       "Economic Development",
+       "300311880.70"
+      ],
+      [
+       "Peace and Security",
+       "21699379.66"
+      ],
+      [
+       "Democracy, Human Rights, and Governance",
+       "201329772.70"
+      ],
+      [
+       "Education and Social Services",
+       "100521522.48"
+      ],
+      [
+       "Environment",
+       "13712749.75"
+      ],
+      [
+       "Program Support",
+       "8637455.71"
+      ],
+      [
+       "Multi-sector",
+       "0.00"
+      ]
+     ]
+    }
+   ],
+   "usaid": "890211511.15",
+   "reached_pct": "94.9"
+  },
+  {
+   "id": "N_R0002",
+   "label": "World Food Programme",
+   "list_name": "World Food Programme",
+   "kind": "org",
+   "gates": "183554962",
+   "activity": "Humanitarian Assistance",
+   "extra": [],
+   "tag": false,
+   "pipes": [
+    {
+     "row": "R0002",
+     "label": "",
+     "span": "34216335664.78",
+     "found": "22844672132.00",
+     "fa": "28996954049.00",
+     "parts": [
+      [
+       "Health",
+       "790471899.00"
+      ],
+      [
+       "Humanitarian Assistance",
+       "27953493918.00"
+      ],
+      [
+       "Economic Development: Macroeconomic Foundation for Growth",
+       "10825000.00"
+      ],
+      [
+       "Economic Development",
+       "125635729.00"
+      ],
+      [
+       "Peace and Security",
+       "15402250.00"
+      ],
+      [
+       "Democracy, Human Rights, and Governance",
+       "10000000.00"
+      ],
+      [
+       "Education and Social Services",
+       "69981099.00"
+      ],
+      [
+       "Environment",
+       "13845231.00"
+      ],
+      [
+       "Program Support",
+       "7298923.00"
+      ],
+      [
+       "Multi-sector",
+       "0.00"
+      ]
+     ]
+    }
+   ],
+   "usaid": "34216335664.78",
+   "reached_pct": "66.8"
+  },
+  {
+   "id": "N_R0003",
+   "label": "The Global Fund to Fight AIDS, Tuberculosis and Malaria",
+   "list_name": "The Global Fund to Fight AIDS, Tuberculosis and Malaria",
+   "kind": "org",
+   "gates": "4871233624",
+   "activity": "Contribution to the Global Fund to Fight AIDS, Tuberculosis and Malaria (GFATM)",
+   "extra": [
+    "its own award and the World Bank's trustee award"
+   ],
+   "tag": false,
+   "pipes": [
+    {
+     "row": "R0003",
+     "label": "its own award",
+     "span": "14666543530.00",
+     "found": "14666543530.00",
+     "fa": "14666543530.00",
+     "parts": [
+      [
+       "Health",
+       "14666543530.00"
+      ],
+      [
+       "Humanitarian Assistance",
+       "0.00"
+      ],
+      [
+       "Economic Development: Macroeconomic Foundation for Growth",
+       "0.00"
+      ],
+      [
+       "Economic Development",
+       "0.00"
+      ],
+      [
+       "Peace and Security",
+       "0.00"
+      ],
+      [
+       "Democracy, Human Rights, and Governance",
+       "0.00"
+      ],
+      [
+       "Education and Social Services",
+       "0.00"
+      ],
+      [
+       "Environment",
+       "0.00"
+      ],
+      [
+       "Program Support",
+       "0.00"
+      ],
+      [
+       "Multi-sector",
+       "0.00"
+      ]
+     ]
+    },
+    {
+     "row": "R0001-C2",
+     "label": "through the World Bank as trustee (the IBRD's part)",
+     "span": "9248939178.00",
+     "found": "9248939178.00",
+     "fa": "8688846988.54",
+     "parts": [
+      [
+       "Health",
+       "8688846988.54"
+      ],
+      [
+       "Humanitarian Assistance",
+       "0.00"
+      ],
+      [
+       "Economic Development: Macroeconomic Foundation for Growth",
+       "0.00"
+      ],
+      [
+       "Economic Development",
+       "0.00"
+      ],
+      [
+       "Peace and Security",
+       "0.00"
+      ],
+      [
+       "Democracy, Human Rights, and Governance",
+       "0.00"
+      ],
+      [
+       "Education and Social Services",
+       "0.00"
+      ],
+      [
+       "Environment",
+       "0.00"
+      ],
+      [
+       "Program Support",
+       "0.00"
+      ],
+      [
+       "Multi-sector",
+       "0.00"
+      ]
+     ]
+    }
+   ],
+   "usaid": "23915482708.00",
+   "reached_pct": "100.0"
+  },
+  {
+   "id": "N_R0004",
+   "label": "GAVI Alliance",
+   "list_name": "GAVI Alliance",
+   "kind": "org",
+   "gates": "6455053084",
+   "activity": "Contribution for COVID-19 response",
+   "extra": [],
+   "tag": false,
+   "pipes": [
+    {
+     "row": "R0004",
+     "label": "",
+     "span": "7212978655.00",
+     "found": "7212978655.00",
+     "fa": "7212978655.00",
+     "parts": [
+      [
+       "Health",
+       "7212978655.00"
+      ],
+      [
+       "Humanitarian Assistance",
+       "0.00"
+      ],
+      [
+       "Economic Development: Macroeconomic Foundation for Growth",
+       "0.00"
+      ],
+      [
+       "Economic Development",
+       "0.00"
+      ],
+      [
+       "Peace and Security",
+       "0.00"
+      ],
+      [
+       "Democracy, Human Rights, and Governance",
+       "0.00"
+      ],
+      [
+       "Education and Social Services",
+       "0.00"
+      ],
+      [
+       "Environment",
+       "0.00"
+      ],
+      [
+       "Program Support",
+       "0.00"
+      ],
+      [
+       "Multi-sector",
+       "0.00"
+      ]
+     ]
+    }
+   ],
+   "usaid": "7212978655.00",
+   "reached_pct": "100.0"
+  },
+  {
+   "id": "N_R0005",
+   "label": "Family Health International",
+   "list_name": "Family Health International",
+   "kind": "org",
+   "gates": "455936598",
+   "activity": "Strengthening Integrated Delivery of HIV/AIDS Services (SIDHAS)",
+   "extra": [],
+   "tag": true,
+   "pipes": [
+    {
+     "row": "R0005",
+     "label": "",
+     "span": "5507576133.33",
+     "found": "4236511830.33",
+     "fa": "4432960599.34",
+     "parts": [
+      [
+       "Health",
+       "3500008221.59"
+      ],
+      [
+       "Humanitarian Assistance",
+       "140242526.49"
+      ],
+      [
+       "Economic Development: Macroeconomic Foundation for Growth",
+       "753000.00"
+      ],
+      [
+       "Economic Development",
+       "136827428.11"
+      ],
+      [
+       "Peace and Security",
+       "16359012.27"
+      ],
+      [
+       "Democracy, Human Rights, and Governance",
+       "292698883.81"
+      ],
+      [
+       "Education and Social Services",
+       "328088078.74"
+      ],
+      [
+       "Environment",
+       "4299138.95"
+      ],
+      [
+       "Program Support",
+       "13684309.38"
+      ],
+      [
+       "Multi-sector",
+       "0.00"
+      ]
+     ]
+    }
+   ],
+   "usaid": "5507576133.33",
+   "reached_pct": "76.9"
+  },
+  {
+   "id": "N_R0006",
+   "label": "Catholic Relief Services, Inc.",
+   "list_name": "Catholic Relief Services, Inc.",
+   "kind": "org",
+   "gates": "73074409",
+   "activity": "Title II Emergency Program",
+   "extra": [],
+   "tag": false,
+   "pipes": [
+    {
+     "row": "R0006",
+     "label": "",
+     "span": "5114248026.00",
+     "found": "3888999192.00",
+     "fa": "5862741894.73",
+     "parts": [
+      [
+       "Health",
+       "568898988.00"
+      ],
+      [
+       "Humanitarian Assistance",
+       "4467635685.31"
+      ],
+      [
+       "Economic Development: Macroeconomic Foundation for Growth",
+       "14334522.00"
+      ],
+      [
+       "Economic Development",
+       "481076150.42"
+      ],
+      [
+       "Peace and Security",
+       "99404513.00"
+      ],
+      [
+       "Democracy, Human Rights, and Governance",
+       "83983226.00"
+      ],
+      [
+       "Education and Social Services",
+       "88335146.00"
+      ],
+      [
+       "Environment",
+       "53872145.00"
+      ],
+      [
+       "Program Support",
+       "5201519.00"
+      ],
+      [
+       "Multi-sector",
+       "0.00"
+      ]
+     ]
+    }
+   ],
+   "usaid": "5114248026.00",
+   "reached_pct": "76.0"
+  },
+  {
+   "id": "N_R0007",
+   "label": "UNICEF Headquarters",
+   "list_name": "UNICEF Headquarters",
+   "kind": "org",
+   "gates": "319176587",
+   "activity": "UNICEF MCH Umbrella Grant",
+   "extra": [
+    "Gates: $0.32 billion to \"UNICEF Headquarters\" (two grants of 2008) and $2.14 billion to the United States Fund for UNICEF, a separate body"
+   ],
+   "tag": false,
+   "pipes": [
+    {
+     "row": "R0007",
+     "label": "",
+     "span": "4790012654.00",
+     "found": "4254677130.00",
+     "fa": "4659794221.70",
+     "parts": [
+      [
+       "Health",
+       "1190217468.96"
+      ],
+      [
+       "Humanitarian Assistance",
+       "2802802568.51"
+      ],
+      [
+       "Economic Development: Macroeconomic Foundation for Growth",
+       "12362515.00"
+      ],
+      [
+       "Economic Development",
+       "15961639.18"
+      ],
+      [
+       "Peace and Security",
+       "23215051.70"
+      ],
+      [
+       "Democracy, Human Rights, and Governance",
+       "38744640.20"
+      ],
+      [
+       "Education and Social Services",
+       "548444971.18"
+      ],
+      [
+       "Environment",
+       "96517.41"
+      ],
+      [
+       "Program Support",
+       "27948849.55"
+      ],
+      [
+       "Multi-sector",
+       "0.00"
+      ]
+     ]
+    }
+   ],
+   "usaid": "4790012654.00",
+   "reached_pct": "88.8"
+  },
+  {
+   "id": "N_R0008",
+   "label": "International Organization for Migration",
+   "list_name": "International Organization for Migration",
+   "kind": "org",
+   "gates": "18150901",
+   "activity": "PERSI II - IOM (Pakistan Transition Initiative)",
+   "extra": [],
+   "tag": false,
+   "pipes": [
+    {
+     "row": "R0008",
+     "label": "",
+     "span": "3849468722.00",
+     "found": "3160016927.00",
+     "fa": "3194352152.01",
+     "parts": [
+      [
+       "Health",
+       "28939280.67"
+      ],
+      [
+       "Humanitarian Assistance",
+       "1959249808.14"
+      ],
+      [
+       "Economic Development: Macroeconomic Foundation for Growth",
+       "0.00"
+      ],
+      [
+       "Economic Development",
+       "41178637.73"
+      ],
+      [
+       "Peace and Security",
+       "560104830.61"
+      ],
+      [
+       "Democracy, Human Rights, and Governance",
+       "380240706.40"
+      ],
+      [
+       "Education and Social Services",
+       "210632130.46"
+      ],
+      [
+       "Environment",
+       "0.00"
+      ],
+      [
+       "Program Support",
+       "14006758.00"
+      ],
+      [
+       "Multi-sector",
+       "0.00"
+      ]
+     ]
+    }
+   ],
+   "usaid": "3849468722.00",
+   "reached_pct": "82.1"
+  },
+  {
+   "id": "N_R0009",
+   "label": "World Health Organization",
+   "list_name": "World Health Organization",
+   "kind": "org",
+   "gates": "4637576406",
+   "activity": "World Health Organization Consolidated Grant",
+   "extra": [],
+   "tag": false,
+   "pipes": [
+    {
+     "row": "R0009",
+     "label": "",
+     "span": "2735329390.00",
+     "found": "2211827246.00",
+     "fa": "2358118988.18",
+     "parts": [
+      [
+       "Health",
+       "1733627983.89"
+      ],
+      [
+       "Humanitarian Assistance",
+       "531603383.59"
+      ],
+      [
+       "Economic Development: Macroeconomic Foundation for Growth",
+       "0.00"
+      ],
+      [
+       "Economic Development",
+       "2176702.10"
+      ],
+      [
+       "Peace and Security",
+       "3032294.16"
+      ],
+      [
+       "Democracy, Human Rights, and Governance",
+       "7697797.67"
+      ],
+      [
+       "Education and Social Services",
+       "22813887.34"
+      ],
+      [
+       "Environment",
+       "165828.59"
+      ],
+      [
+       "Program Support",
+       "57001110.85"
+      ],
+      [
+       "Multi-sector",
+       "0.00"
+      ]
+     ]
+    }
+   ],
+   "usaid": "2735329390.00",
+   "reached_pct": "80.9"
+  },
+  {
+   "id": "N_R0010",
+   "label": "Jhpiego Corporation",
+   "list_name": "Jhpiego Corporation",
+   "kind": "org",
+   "gates": "254843284",
+   "activity": "Maternal and Child Survival Program (MCSP - formerly RMNCH)",
+   "extra": [],
+   "tag": false,
+   "pipes": [
+    {
+     "row": "R0010",
+     "label": "",
+     "span": "2669868765.30",
+     "found": "2586460390.30",
+     "fa": "2688051669.25",
+     "parts": [
+      [
+       "Health",
+       "2634839943.31"
+      ],
+      [
+       "Humanitarian Assistance",
+       "2400000.00"
+      ],
+      [
+       "Economic Development: Macroeconomic Foundation for Growth",
+       "500000.00"
+      ],
+      [
+       "Economic Development",
+       "2005891.96"
+      ],
+      [
+       "Peace and Security",
+       "3000000.00"
+      ],
+      [
+       "Democracy, Human Rights, and Governance",
+       "5596490.00"
+      ],
+      [
+       "Education and Social Services",
+       "30627483.59"
+      ],
+      [
+       "Environment",
+       "0.00"
+      ],
+      [
+       "Program Support",
+       "9081860.39"
+      ],
+      [
+       "Multi-sector",
+       "0.00"
+      ]
+     ]
+    }
+   ],
+   "usaid": "2669868765.30",
+   "reached_pct": "96.9"
+  },
+  {
+   "id": "N_R0011",
+   "label": "Save the Children Federation, Inc.",
+   "list_name": "Save the Children Federation, Inc.",
+   "kind": "org",
+   "gates": "286005258",
+   "activity": "Resources towards Elimination of Child Vulnerability (REVE for Vulnerable Children)",
+   "extra": [],
+   "tag": false,
+   "pipes": [
+    {
+     "row": "R0011",
+     "label": "",
+     "span": "2657619269.00",
+     "found": "2073887326.00",
+     "fa": "2122814547.92",
+     "parts": [
+      [
+       "Health",
+       "672300692.43"
+      ],
+      [
+       "Humanitarian Assistance",
+       "882687308.81"
+      ],
+      [
+       "Economic Development: Macroeconomic Foundation for Growth",
+       "0.00"
+      ],
+      [
+       "Economic Development",
+       "208823815.64"
+      ],
+      [
+       "Peace and Security",
+       "2645184.00"
+      ],
+      [
+       "Democracy, Human Rights, and Governance",
+       "28079883.77"
+      ],
+      [
+       "Education and Social Services",
+       "265911807.26"
+      ],
+      [
+       "Environment",
+       "2203869.00"
+      ],
+      [
+       "Program Support",
+       "60161987.00"
+      ],
+      [
+       "Multi-sector",
+       "0.00"
+      ]
+     ]
+    }
+   ],
+   "usaid": "2657619269.00",
+   "reached_pct": "78.0"
+  },
+  {
+   "id": "N_R0012",
+   "label": "Mercy Corps (Prosper Global since September 2026)",
+   "list_name": "Prosper Global",
+   "kind": "org",
+   "gates": "83053355",
+   "activity": "Development Food Security Activity, Nawiri",
+   "extra": [],
+   "tag": false,
+   "pipes": [
+    {
+     "row": "R0012",
+     "label": "",
+     "span": "2439140231.00",
+     "found": "2087505039.00",
+     "fa": "2122472913.10",
+     "parts": [
+      [
+       "Health",
+       "122545400.00"
+      ],
+      [
+       "Humanitarian Assistance",
+       "1069892096.75"
+      ],
+      [
+       "Economic Development: Macroeconomic Foundation for Growth",
+       "9758567.00"
+      ],
+      [
+       "Economic Development",
+       "454897859.00"
+      ],
+      [
+       "Peace and Security",
+       "74341649.00"
+      ],
+      [
+       "Democracy, Human Rights, and Governance",
+       "228171133.00"
+      ],
+      [
+       "Education and Social Services",
+       "126790517.00"
+      ],
+      [
+       "Environment",
+       "15897296.00"
+      ],
+      [
+       "Program Support",
+       "20178395.35"
+      ],
+      [
+       "Multi-sector",
+       "0.00"
+      ]
+     ]
+    }
+   ],
+   "usaid": "2439140231.00",
+   "reached_pct": "85.6"
+  },
+  {
+   "id": "N_R0013",
+   "label": "JSI Research & Training Institute, Inc.",
+   "list_name": "JSI Research & Training Institute, Inc.",
+   "kind": "org",
+   "gates": "351650341",
+   "activity": "Advancing Partners and Community-based Family Planning",
+   "extra": [],
+   "tag": false,
+   "pipes": [
+    {
+     "row": "R0013",
+     "label": "",
+     "span": "2121120622.00",
+     "found": "2020455268.00",
+     "fa": "1995364698.40",
+     "parts": [
+      [
+       "Health",
+       "1822784014.84"
+      ],
+      [
+       "Humanitarian Assistance",
+       "12394058.00"
+      ],
+      [
+       "Economic Development: Macroeconomic Foundation for Growth",
+       "2470000.00"
+      ],
+      [
+       "Economic Development",
+       "51547073.99"
+      ],
+      [
+       "Peace and Security",
+       "0.00"
+      ],
+      [
+       "Democracy, Human Rights, and Governance",
+       "13752258.00"
+      ],
+      [
+       "Education and Social Services",
+       "84753565.57"
+      ],
+      [
+       "Environment",
+       "26653.00"
+      ],
+      [
+       "Program Support",
+       "7637075.00"
+      ],
+      [
+       "Multi-sector",
+       "0.00"
+      ]
+     ]
+    }
+   ],
+   "usaid": "2121120622.00",
+   "reached_pct": "95.3"
+  },
+  {
+   "id": "N_R0014",
+   "label": "RTI International",
+   "list_name": "RTI International",
+   "kind": "org",
+   "gates": "114175369",
+   "activity": "ENVISION",
+   "extra": [],
+   "tag": false,
+   "pipes": [
+    {
+     "row": "R0014",
+     "label": "",
+     "span": "2087806567.00",
+     "found": "2057420589.00",
+     "fa": "2052420461.43",
+     "parts": [
+      [
+       "Health",
+       "1169575614.05"
+      ],
+      [
+       "Humanitarian Assistance",
+       "4382180.63"
+      ],
+      [
+       "Economic Development: Macroeconomic Foundation for Growth",
+       "42976991.00"
+      ],
+      [
+       "Economic Development",
+       "122478678.32"
+      ],
+      [
+       "Peace and Security",
+       "1503214.00"
+      ],
+      [
+       "Democracy, Human Rights, and Governance",
+       "133269608.94"
+      ],
+      [
+       "Education and Social Services",
+       "572852092.20"
+      ],
+      [
+       "Environment",
+       "3869216.29"
+      ],
+      [
+       "Program Support",
+       "1512866.00"
+      ],
+      [
+       "Multi-sector",
+       "0.00"
+      ]
+     ]
+    }
+   ],
+   "usaid": "2087806567.00",
+   "reached_pct": "98.5"
+  },
+  {
+   "id": "N_R0015",
+   "label": "World Vision",
+   "list_name": "World Vision",
+   "kind": "org",
+   "gates": "80253615",
+   "activity": "CORE Group Polio Project",
+   "extra": [],
+   "tag": false,
+   "pipes": [
+    {
+     "row": "R0015",
+     "label": "",
+     "span": "1969524089.00",
+     "found": "1407042014.00",
+     "fa": "1669848864.38",
+     "parts": [
+      [
+       "Health",
+       "487879292.74"
+      ],
+      [
+       "Humanitarian Assistance",
+       "935707745.16"
+      ],
+      [
+       "Economic Development: Macroeconomic Foundation for Growth",
+       "788000.00"
+      ],
+      [
+       "Economic Development",
+       "73085941.48"
+      ],
+      [
+       "Peace and Security",
+       "3075960.00"
+      ],
+      [
+       "Democracy, Human Rights, and Governance",
+       "37161993.00"
+      ],
+      [
+       "Education and Social Services",
+       "120170232.00"
+      ],
+      [
+       "Environment",
+       "2294920.00"
+      ],
+      [
+       "Program Support",
+       "9684780.00"
+      ],
+      [
+       "Multi-sector",
+       "0.00"
+      ]
+     ]
+    }
+   ],
+   "usaid": "1969524089.00",
+   "reached_pct": "71.4"
+  },
+  {
+   "id": "N_R0016",
+   "label": "CARE",
+   "list_name": "CARE",
+   "kind": "org",
+   "gates": "470836753",
+   "activity": "CARE/Haiti Title II Development Program, Kore Lavi",
+   "extra": [],
+   "tag": false,
+   "pipes": [
+    {
+     "row": "R0016",
+     "label": "",
+     "span": "1773083956.38",
+     "found": "1125425904.38",
+     "fa": "1166170365.90",
+     "parts": [
+      [
+       "Health",
+       "197979141.00"
+      ],
+      [
+       "Humanitarian Assistance",
+       "493990445.00"
+      ],
+      [
+       "Economic Development: Macroeconomic Foundation for Growth",
+       "421992.00"
+      ],
+      [
+       "Economic Development",
+       "302783060.00"
+      ],
+      [
+       "Peace and Security",
+       "18918896.00"
+      ],
+      [
+       "Democracy, Human Rights, and Governance",
+       "55668923.00"
+      ],
+      [
+       "Education and Social Services",
+       "79183100.90"
+      ],
+      [
+       "Environment",
+       "10512981.00"
+      ],
+      [
+       "Program Support",
+       "6711827.00"
+      ],
+      [
+       "Multi-sector",
+       "0.00"
+      ]
+     ]
+    }
+   ],
+   "usaid": "1773083956.38",
+   "reached_pct": "63.5"
+  },
+  {
+   "id": "N_R0017",
+   "label": "Population Services International",
+   "list_name": "Population Services International",
+   "kind": "org",
+   "gates": "458733399",
+   "activity": "Strengthening Private Sector Services",
+   "extra": [],
+   "tag": false,
+   "pipes": [
+    {
+     "row": "R0017",
+     "label": "",
+     "span": "1704762140.00",
+     "found": "1462911626.00",
+     "fa": "1472606907.88",
+     "parts": [
+      [
+       "Health",
+       "1458723707.76"
+      ],
+      [
+       "Humanitarian Assistance",
+       "1001174.09"
+      ],
+      [
+       "Economic Development: Macroeconomic Foundation for Growth",
+       "0.00"
+      ],
+      [
+       "Economic Development",
+       "7137693.03"
+      ],
+      [
+       "Peace and Security",
+       "0.00"
+      ],
+      [
+       "Democracy, Human Rights, and Governance",
+       "358466.71"
+      ],
+      [
+       "Education and Social Services",
+       "208612.28"
+      ],
+      [
+       "Environment",
+       "611893.00"
+      ],
+      [
+       "Program Support",
+       "4565361.00"
+      ],
+      [
+       "Multi-sector",
+       "0.00"
+      ]
+     ]
+    }
+   ],
+   "usaid": "1704762140.00",
+   "reached_pct": "85.8"
+  },
+  {
+   "id": "N_R0018",
+   "label": "Johns Hopkins University",
+   "list_name": "Johns Hopkins University",
+   "kind": "org",
+   "gates": "866071696",
+   "activity": "Breakthrough-ACTION",
+   "extra": [],
+   "tag": false,
+   "pipes": [
+    {
+     "row": "R0018",
+     "label": "",
+     "span": "1632174703.00",
+     "found": "1501883085.00",
+     "fa": "1538742862.53",
+     "parts": [
+      [
+       "Health",
+       "1466856843.79"
+      ],
+      [
+       "Humanitarian Assistance",
+       "2711536.00"
+      ],
+      [
+       "Economic Development: Macroeconomic Foundation for Growth",
+       "0.00"
+      ],
+      [
+       "Economic Development",
+       "4722679.37"
+      ],
+      [
+       "Peace and Security",
+       "0.00"
+      ],
+      [
+       "Democracy, Human Rights, and Governance",
+       "11908603.98"
+      ],
+      [
+       "Education and Social Services",
+       "41348831.11"
+      ],
+      [
+       "Environment",
+       "177008.00"
+      ],
+      [
+       "Program Support",
+       "11017360.29"
+      ],
+      [
+       "Multi-sector",
+       "0.00"
+      ]
+     ]
+    }
+   ],
+   "usaid": "1632174703.00",
+   "reached_pct": "92.0"
+  },
+  {
+   "id": "N_R0019",
+   "label": "Food and Agriculture Organization of the United Nations",
+   "list_name": "Food and Agriculture Organization of the United Nations",
+   "kind": "org",
+   "gates": "159625379",
+   "activity": "Food and Agriculture Organization of the United Nations (FAO) Umbrella Grant",
+   "extra": [],
+   "tag": false,
+   "pipes": [
+    {
+     "row": "R0019",
+     "label": "",
+     "span": "1622017058.00",
+     "found": "1500970020.00",
+     "fa": "1508025952.20",
+     "parts": [
+      [
+       "Health",
+       "513108965.22"
+      ],
+      [
+       "Humanitarian Assistance",
+       "707214471.46"
+      ],
+      [
+       "Economic Development: Macroeconomic Foundation for Growth",
+       "1444505.00"
+      ],
+      [
+       "Economic Development",
+       "212338984.35"
+      ],
+      [
+       "Peace and Security",
+       "14402097.17"
+      ],
+      [
+       "Democracy, Human Rights, and Governance",
+       "1506177.00"
+      ],
+      [
+       "Education and Social Services",
+       "16413966.00"
+      ],
+      [
+       "Environment",
+       "8594475.00"
+      ],
+      [
+       "Program Support",
+       "33002311.00"
+      ],
+      [
+       "Multi-sector",
+       "0.00"
+      ]
+     ]
+    }
+   ],
+   "usaid": "1622017058.00",
+   "reached_pct": "92.5"
+  },
+  {
+   "id": "N_R0020",
+   "label": "Management Sciences for Health",
+   "list_name": "Management Sciences for Health",
+   "kind": "org",
+   "gates": "79235413",
+   "activity": "Systems for Improved Access to Pharmaceuticals and Services (SIAPS)",
+   "extra": [],
+   "tag": false,
+   "pipes": [
+    {
+     "row": "R0020",
+     "label": "",
+     "span": "1537459512.87",
+     "found": "1510960644.87",
+     "fa": "1460447268.76",
+     "parts": [
+      [
+       "Health",
+       "1416492958.40"
+      ],
+      [
+       "Humanitarian Assistance",
+       "2585579.21"
+      ],
+      [
+       "Economic Development: Macroeconomic Foundation for Growth",
+       "0.00"
+      ],
+      [
+       "Economic Development",
+       "1500000.00"
+      ],
+      [
+       "Peace and Security",
+       "6555101.45"
+      ],
+      [
+       "Democracy, Human Rights, and Governance",
+       "4516423.27"
+      ],
+      [
+       "Education and Social Services",
+       "27128056.81"
+      ],
+      [
+       "Environment",
+       "0.00"
+      ],
+      [
+       "Program Support",
+       "1669149.61"
+      ],
+      [
+       "Multi-sector",
+       "0.00"
+      ]
+     ]
+    }
+   ],
+   "usaid": "1537459512.87",
+   "reached_pct": "98.3"
+  },
+  {
+   "id": "N_OTHERS",
+   "label": "the other 827 organisations on both lists",
+   "list_name": "",
+   "kind": "others",
+   "gates": "32125003133",
+   "activity": null,
+   "extra": [],
+   "tag": false,
+   "pipes": [
+    {
+     "row": "OTHERS",
+     "label": "",
+     "span": "33821235442.61",
+     "found": "28642246582.01",
+     "fa": "29085310888.75",
+     "parts": [
+      [
+       "Health",
+       "15087503162.30"
+      ],
+      [
+       "Humanitarian Assistance",
+       "4258974519.75"
+      ],
+      [
+       "Economic Development: Macroeconomic Foundation for Growth",
+       "744374697.85"
+      ],
+      [
+       "Economic Development",
+       "3320551937.74"
+      ],
+      [
+       "Peace and Security",
+       "476204424.96"
+      ],
+      [
+       "Democracy, Human Rights, and Governance",
+       "1882288984.30"
+      ],
+      [
+       "Education and Social Services",
+       "2152251948.59"
+      ],
+      [
+       "Environment",
+       "759537312.28"
+      ],
+      [
+       "Program Support",
+       "403623901.01"
+      ],
+      [
+       "Multi-sector",
+       "0.00"
+      ]
+     ]
+    }
+   ],
+   "usaid": "33821235442.61",
+   "reached_pct": "84.7"
+  }
+ ],
+ "strip": {
+  "shared_848": [
+   [
+    "Health",
+    "65565308634.23",
+    "40.2"
+   ],
+   [
+    "Humanitarian Assistance",
+    "46299571074.35",
+    "28.4"
+   ],
+   [
+    "Economic Development",
+    "38819936778.10",
+    "23.8"
+   ],
+   [
+    "Peace and Security",
+    "1341713792.81",
+    "0.8"
+   ],
+   [
+    "Democracy, Human Rights, and Governance",
+    "3420226579.24",
+    "2.1"
+   ],
+   [
+    "Education and Social Services",
+    "5824623965.14",
+    "3.6"
+   ],
+   [
+    "Environment",
+    "1029939563.91",
+    "0.6"
+   ],
+   [
+    "Program Support",
+    "720353010.49",
+    "0.4"
+   ],
+   [
+    "Multi-sector",
+    "0.00",
+    "0.0"
+   ],
+   [
+    "Macroeconomic Foundation for Growth (budget support to governments)",
+    "31222796229.57",
+    "19.2"
+   ],
+   [
+    "TOTAL reached by award number",
+    "163021673398.27",
+    "100.0"
+   ]
+  ],
+  "all_usaid_managed": [
+   [
+    "Health",
+    "140763219677.00",
+    "29.1"
+   ],
+   [
+    "Humanitarian Assistance",
+    "107375104767.00",
+    "22.2"
+   ],
+   [
+    "Economic Development",
+    "98216980826.00",
+    "20.3"
+   ],
+   [
+    "Peace and Security",
+    "12520556707.00",
+    "2.6"
+   ],
+   [
+    "Democracy, Human Rights, and Governance",
+    "35204904909.00",
+    "7.3"
+   ],
+   [
+    "Education and Social Services",
+    "30949201295.00",
+    "6.4"
+   ],
+   [
+    "Environment",
+    "6144824890.00",
+    "1.3"
+   ],
+   [
+    "Program Support",
+    "51997561459.00",
+    "10.8"
+   ],
+   [
+    "Multi-sector",
+    "2477869.00",
+    "0.0"
+   ],
+   [
+    "Macroeconomic Foundation for Growth (budget support to governments)",
+    "45539683689.00",
+    "9.4"
+   ],
+   [
+    "TOTAL",
+    "483174832399.00",
+    "100.0"
+   ]
+  ]
+ },
+ "threshold": "1500000000",
+ "n_others": 827
+}

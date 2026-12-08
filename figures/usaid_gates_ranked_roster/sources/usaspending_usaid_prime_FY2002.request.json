@@ -1,0 +1,29 @@
+{
+ "filters": {
+  "date_type": "action_date",
+  "date_range": {
+   "start_date": "2001-10-01",
+   "end_date": "2002-09-30"
+  },
+  "agencies": [
+   {
+    "type": "awarding",
+    "tier": "toptier",
+    "name": "Agency for International Development"
+   }
+  ],
+  "prime_award_types": [
+   "02",
+   "03",
+   "04",
+   "05",
+   "06",
+   "07",
+   "08",
+   "09",
+   "10",
+   "11"
+  ]
+ },
+ "file_format": "csv"
+}

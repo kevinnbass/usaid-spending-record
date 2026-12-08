@@ -1,0 +1,1599 @@
+{
+ "total": "483174832399",
+ "cats": [
+  "Humanitarian Assistance",
+  "Health",
+  "Economic Development",
+  "Education and Social Services",
+  "Democracy, Human Rights, and Governance",
+  "Peace and Security",
+  "Environment",
+  "Program Support",
+  "Multi-sector"
+ ],
+ "partners": [
+  {
+   "rank": 1,
+   "id": "4000501",
+   "name": "World Food Program",
+   "obl": "45914170824",
+   "pcat": "Multilateral",
+   "psub": "Multilateral - United Nations",
+   "cats": {
+    "Humanitarian Assistance": "44313468312",
+    "Health": "845571145",
+    "Economic Development": "187492958",
+    "Education and Social Services": "405703303",
+    "Democracy, Human Rights, and Governance": "86692177",
+    "Peace and Security": "15513936",
+    "Environment": "14788203",
+    "Program Support": "44940790",
+    "Multi-sector": "0"
+   },
+   "topcat": "Humanitarian Assistance",
+   "act": {
+    "id": "235588",
+    "name": "ITSH Freight Cost of USAID Title II Food Aid for Direct Support Cost",
+    "obl": "791870500",
+    "cty": "Sudan (former)",
+    "cty_pct": "41.09",
+    "ncty": 62,
+    "fy1": 2001,
+    "fy2": 2010
+   }
+  },
+  {
+   "rank": 2,
+   "id": "4003810",
+   "name": "World Bank Group",
+   "obl": "32081144685",
+   "pcat": "Multilateral",
+   "psub": "Multilateral - World Bank Group",
+   "cats": {
+    "Humanitarian Assistance": "63983605",
+    "Health": "121886205",
+    "Economic Development": "30791139914",
+    "Education and Social Services": "1011265868",
+    "Democracy, Human Rights, and Governance": "69421924",
+    "Peace and Security": "0",
+    "Environment": "13540636",
+    "Program Support": "9906533",
+    "Multi-sector": "0"
+   },
+   "topcat": "Economic Development",
+   "act": {
+    "id": "221969",
+    "name": "Macroeconomic Support",
+    "obl": "27513754863",
+    "cty": "Ukraine",
+    "cty_pct": "100.00",
+    "ncty": 1,
+    "fy1": 2022,
+    "fy2": 2025
+   }
+  },
+  {
+   "rank": 3,
+   "id": "2000072",
+   "name": "Government of Jordan",
+   "obl": "11163473490",
+   "pcat": "Government",
+   "psub": "Government - Non United States",
+   "cats": {
+    "Humanitarian Assistance": "700500000",
+    "Health": "585411968",
+    "Economic Development": "8082154339",
+    "Education and Social Services": "1347989653",
+    "Democracy, Human Rights, and Governance": "447108214",
+    "Peace and Security": "0",
+    "Environment": "252941",
+    "Program Support": "56375",
+    "Multi-sector": "0"
+   },
+   "topcat": "Economic Development",
+   "act": {
+    "id": "179988",
+    "name": "Cash Transfer",
+    "obl": "1453500000",
+    "cty": "Jordan",
+    "cty_pct": "100.00",
+    "ncty": 1,
+    "fy1": 2008,
+    "fy2": 2013
+   }
+  },
+  {
+   "rank": 4,
+   "id": "4000669",
+   "name": "Chemonics International, Inc.",
+   "obl": "10389533197",
+   "pcat": "Enterprises",
+   "psub": "Enterprises - United States",
+   "cats": {
+    "Humanitarian Assistance": "623371993",
+    "Health": "2781121569",
+    "Economic Development": "3214562348",
+    "Education and Social Services": "773604305",
+    "Democracy, Human Rights, and Governance": "1447111045",
+    "Peace and Security": "1105082265",
+    "Environment": "425299295",
+    "Program Support": "19380377",
+    "Multi-sector": "0"
+   },
+   "topcat": "Economic Development",
+   "act": {
+    "id": "206577",
+    "name": "Global Health Supply Chain - Procurement and Supply Management (GSHC-PSM) IDIQ - Family Planning/Reproductive Health (PRH) Task Order",
+    "obl": "816088161",
+    "cty": "World",
+    "cty_pct": "53.04",
+    "ncty": 34,
+    "fy1": 2015,
+    "fy2": 2025
+   }
+  },
+  {
+   "rank": 5,
+   "id": "4000158",
+   "name": "Global Fund to Fight AIDS, Tuberculosis and Malaria",
+   "obl": "9587440149",
+   "pcat": "Multilateral",
+   "psub": "Multilateral - Other",
+   "cats": {
+    "Humanitarian Assistance": "0",
+    "Health": "9587440149",
+    "Economic Development": "0",
+    "Education and Social Services": "0",
+    "Democracy, Human Rights, and Governance": "0",
+    "Peace and Security": "0",
+    "Environment": "0",
+    "Program Support": "0",
+    "Multi-sector": "0"
+   },
+   "topcat": "Health",
+   "act": {
+    "id": "175759",
+    "name": "Contribution to the Global Fund to Fight AIDS, Tuberculosis and Malaria (GFATM)",
+    "obl": "9587440149",
+    "cty": "World",
+    "cty_pct": "100.00",
+    "ncty": 1,
+    "fy1": 2006,
+    "fy2": 2017
+   }
+  },
+  {
+   "rank": 6,
+   "id": "4000055",
+   "name": "Catholic Relief Services",
+   "obl": "8184430853",
+   "pcat": "Church and Faith Based",
+   "psub": "Church and Faith Based - United States",
+   "cats": {
+    "Humanitarian Assistance": "5585110964",
+    "Health": "715058310",
+    "Economic Development": "464934075",
+    "Education and Social Services": "1127553669",
+    "Democracy, Human Rights, and Governance": "109421640",
+    "Peace and Security": "113074907",
+    "Environment": "64061195",
+    "Program Support": "5216093",
+    "Multi-sector": "0"
+   },
+   "topcat": "Humanitarian Assistance",
+   "act": {
+    "id": "250845",
+    "name": "Title II Emergency Program",
+    "obl": "422031954",
+    "cty": "Ethiopia",
+    "cty_pct": "100.00",
+    "ncty": 1,
+    "fy1": 2019,
+    "fy2": 2023
+   }
+  },
+  {
+   "rank": 7,
+   "id": "4000131",
+   "name": "FHI 360",
+   "obl": "7991620010",
+   "pcat": "NGO",
+   "psub": "NGO - International",
+   "cats": {
+    "Humanitarian Assistance": "139952820",
+    "Health": "6154132752",
+    "Economic Development": "305985138",
+    "Education and Social Services": "834844911",
+    "Democracy, Human Rights, and Governance": "420609181",
+    "Peace and Security": "78637104",
+    "Environment": "30587937",
+    "Program Support": "26870167",
+    "Multi-sector": "0"
+   },
+   "topcat": "Health",
+   "act": {
+    "id": "196164",
+    "name": "Strengthening Integrated Delivery of HIV/AIDS Services (SIDHAS)",
+    "obl": "439352465",
+    "cty": "Nigeria",
+    "cty_pct": "100.00",
+    "ncty": 1,
+    "fy1": 2011,
+    "fy2": 2020
+   }
+  },
+  {
+   "rank": 8,
+   "id": "4000152",
+   "name": "Global Alliance for Vaccines and Immunization",
+   "obl": "7929523655",
+   "pcat": "Multilateral",
+   "psub": "Multilateral - Other",
+   "cats": {
+    "Humanitarian Assistance": "0",
+    "Health": "7929523655",
+    "Economic Development": "0",
+    "Education and Social Services": "0",
+    "Democracy, Human Rights, and Governance": "0",
+    "Peace and Security": "0",
+    "Environment": "0",
+    "Program Support": "0",
+    "Multi-sector": "0"
+   },
+   "topcat": "Health",
+   "act": {
+    "id": "218792",
+    "name": "Contribution for COVID-19 response",
+    "obl": "4000000000",
+    "cty": "World",
+    "cty_pct": "100.00",
+    "ncty": 1,
+    "fy1": 2021,
+    "fy2": 2021
+   }
+  },
+  {
+   "rank": 9,
+   "id": "4000670",
+   "name": "Development Alternatives, Inc.",
+   "obl": "7296787270",
+   "pcat": "Enterprises",
+   "psub": "Enterprises - United States",
+   "cats": {
+    "Humanitarian Assistance": "115137239",
+    "Health": "898917938",
+    "Economic Development": "3059823751",
+    "Education and Social Services": "237691635",
+    "Democracy, Human Rights, and Governance": "1531633511",
+    "Peace and Security": "1155558133",
+    "Environment": "237644887",
+    "Program Support": "60380176",
+    "Multi-sector": "0"
+   },
+   "topcat": "Economic Development",
+   "act": {
+    "id": "220049",
+    "name": "Prosper Africa Trade and Investment (PATI) Activity",
+    "obl": "360730352",
+    "cty": "Sub-Saharan Africa Region",
+    "cty_pct": "28.11",
+    "ncty": 25,
+    "fy1": 2021,
+    "fy2": 2025
+   }
+  },
+  {
+   "rank": 10,
+   "id": "4000555",
+   "name": "JSI Research & Training Institute, Inc.",
+   "obl": "6196520253",
+   "pcat": "NGO",
+   "psub": "NGO - United States",
+   "cats": {
+    "Humanitarian Assistance": "31569836",
+    "Health": "5892442455",
+    "Economic Development": "84626449",
+    "Education and Social Services": "141587909",
+    "Democracy, Human Rights, and Governance": "22289172",
+    "Peace and Security": "5670000",
+    "Environment": "26653",
+    "Program Support": "18307779",
+    "Multi-sector": "0"
+   },
+   "topcat": "Health",
+   "act": {
+    "id": "194744",
+    "name": "Deliver Project for Malaria",
+    "obl": "1100364423",
+    "cty": "Nigeria",
+    "cty_pct": "14.56",
+    "ncty": 27,
+    "fy1": 2011,
+    "fy2": 2016
+   }
+  },
+  {
+   "rank": 11,
+   "id": "4000421",
+   "name": "United Nations Children's Fund",
+   "obl": "5245827454",
+   "pcat": "Multilateral",
+   "psub": "Multilateral - United Nations",
+   "cats": {
+    "Humanitarian Assistance": "2928375370",
+    "Health": "1444348304",
+    "Economic Development": "45399870",
+    "Education and Social Services": "718887283",
+    "Democracy, Human Rights, and Governance": "39573440",
+    "Peace and Security": "31179692",
+    "Environment": "100000",
+    "Program Support": "37963495",
+    "Multi-sector": "0"
+   },
+   "topcat": "Humanitarian Assistance",
+   "act": {
+    "id": "184160",
+    "name": "UNICEF MCH Umbrella Grant",
+    "obl": "472895395",
+    "cty": "World",
+    "cty_pct": "27.62",
+    "ncty": 82,
+    "fy1": 2007,
+    "fy2": 2021
+   }
+  },
+  {
+   "rank": 12,
+   "id": "4000692",
+   "name": "Abt Associates, Inc.",
+   "obl": "5176681405",
+   "pcat": "Enterprises",
+   "psub": "Enterprises - United States",
+   "cats": {
+    "Humanitarian Assistance": "18264182",
+    "Health": "4423125859",
+    "Economic Development": "590001006",
+    "Education and Social Services": "50693195",
+    "Democracy, Human Rights, and Governance": "41440066",
+    "Peace and Security": "4010439",
+    "Environment": "36527759",
+    "Program Support": "12618899",
+    "Multi-sector": "0"
+   },
+   "topcat": "Health",
+   "act": {
+    "id": "211047",
+    "name": "PMI VectorLink Project",
+    "obl": "632109916",
+    "cty": "Uganda",
+    "cty_pct": "15.09",
+    "ncty": 28,
+    "fy1": 2017,
+    "fy2": 2023
+   }
+  },
+  {
+   "rank": 13,
+   "id": "4000522",
+   "name": "RTI International",
+   "obl": "4825292036",
+   "pcat": "Universities and Research Institutes",
+   "psub": "Universities and Research Institutes - United States",
+   "cats": {
+    "Humanitarian Assistance": "58278396",
+    "Health": "1406428155",
+    "Economic Development": "572720303",
+    "Education and Social Services": "1468812090",
+    "Democracy, Human Rights, and Governance": "1242862922",
+    "Peace and Security": "6872756",
+    "Environment": "34738886",
+    "Program Support": "34578528",
+    "Multi-sector": "0"
+   },
+   "topcat": "Education and Social Services",
+   "act": {
+    "id": "164171",
+    "name": "Efficiency and Accountability of Government",
+    "obl": "322012691",
+    "cty": "Iraq",
+    "cty_pct": "100.00",
+    "ncty": 1,
+    "fy1": 2003,
+    "fy2": 2006
+   }
+  },
+  {
+   "rank": 14,
+   "id": "4001519",
+   "name": "Partnership for Supply Chain Management",
+   "obl": "3966039748",
+   "pcat": "NGO",
+   "psub": "NGO - United States",
+   "cats": {
+    "Humanitarian Assistance": "0",
+    "Health": "3965687401",
+    "Economic Development": "0",
+    "Education and Social Services": "0",
+    "Democracy, Human Rights, and Governance": "0",
+    "Peace and Security": "0",
+    "Environment": "0",
+    "Program Support": "352347",
+    "Multi-sector": "0"
+   },
+   "topcat": "Health",
+   "act": {
+    "id": "190668",
+    "name": "Supply Chain Management System (SCMS) - Task Order 3",
+    "obl": "3273375092",
+    "cty": "World",
+    "cty_pct": "95.76",
+    "ncty": 30,
+    "fy1": 2009,
+    "fy2": 2016
+   }
+  },
+  {
+   "rank": 15,
+   "id": "4000256",
+   "name": "International Organisation for Migration",
+   "obl": "3587898152",
+   "pcat": "Multilateral",
+   "psub": "Multilateral - Other",
+   "cats": {
+    "Humanitarian Assistance": "1841265366",
+    "Health": "91570190",
+    "Economic Development": "85468144",
+    "Education and Social Services": "367524563",
+    "Democracy, Human Rights, and Governance": "430604516",
+    "Peace and Security": "753828003",
+    "Environment": "634214",
+    "Program Support": "17003156",
+    "Multi-sector": "0"
+   },
+   "topcat": "Humanitarian Assistance",
+   "act": {
+    "id": "182711",
+    "name": "PERSI II - IOM (Pakistan Transition Initiative)",
+    "obl": "167937674",
+    "cty": "Pakistan",
+    "cty_pct": "100.00",
+    "ncty": 1,
+    "fy1": 2008,
+    "fy2": 2017
+   }
+  },
+  {
+   "rank": 16,
+   "id": "2000070",
+   "name": "Government of Israel",
+   "obl": "3366823567",
+   "pcat": "Government",
+   "psub": "Government - Non United States",
+   "cats": {
+    "Humanitarian Assistance": "0",
+    "Health": "1635435",
+    "Economic Development": "2525382242",
+    "Education and Social Services": "-14350",
+    "Democracy, Human Rights, and Governance": "838452000",
+    "Peace and Security": "0",
+    "Environment": "1335907",
+    "Program Support": "32333",
+    "Multi-sector": "0"
+   },
+   "topcat": "Economic Development",
+   "act": {
+    "id": "155580",
+    "name": "SUPPORT POLICY REFORM FOR FINANCIAL STABILITY",
+    "obl": "1670388000",
+    "cty": "Israel",
+    "cty_pct": "100.00",
+    "ncty": 1,
+    "fy1": 2003,
+    "fy2": 2006
+   }
+  },
+  {
+   "rank": 17,
+   "id": "4001523",
+   "name": "Management Sciences for Health",
+   "obl": "3195364144",
+   "pcat": "NGO",
+   "psub": "NGO - United States",
+   "cats": {
+    "Humanitarian Assistance": "8378889",
+    "Health": "3075125865",
+    "Economic Development": "2578214",
+    "Education and Social Services": "58573411",
+    "Democracy, Human Rights, and Governance": "35695580",
+    "Peace and Security": "8004950",
+    "Environment": "1500000",
+    "Program Support": "5507235",
+    "Multi-sector": "0"
+   },
+   "topcat": "Health",
+   "act": {
+    "id": "196190",
+    "name": "Systems for Improved Access to Pharmaceuticals and Services (SIAPS)",
+    "obl": "242099509",
+    "cty": "World",
+    "cty_pct": "14.16",
+    "ncty": 39,
+    "fy1": 2011,
+    "fy2": 2018
+   }
+  },
+  {
+   "rank": 18,
+   "id": "4000097",
+   "name": "CARE International",
+   "obl": "3143517682",
+   "pcat": "NGO",
+   "psub": "NGO - United States",
+   "cats": {
+    "Humanitarian Assistance": "1064784362",
+    "Health": "457679790",
+    "Economic Development": "443842395",
+    "Education and Social Services": "963930229",
+    "Democracy, Human Rights, and Governance": "94119054",
+    "Peace and Security": "88307489",
+    "Environment": "24126415",
+    "Program Support": "6727948",
+    "Multi-sector": "0"
+   },
+   "topcat": "Humanitarian Assistance",
+   "act": {
+    "id": "180297",
+    "name": "Crisis Assistance and Recovery",
+    "obl": "106765657",
+    "cty": "Somalia",
+    "cty_pct": "42.73",
+    "ncty": 33,
+    "fy1": 2007,
+    "fy2": 2015
+   }
+  },
+  {
+   "rank": 19,
+   "id": "4000515",
+   "name": "World Vision",
+   "obl": "3105917039",
+   "pcat": "NGO",
+   "psub": "NGO - International",
+   "cats": {
+    "Humanitarian Assistance": "1697308950",
+    "Health": "706376830",
+    "Economic Development": "121489464",
+    "Education and Social Services": "525946251",
+    "Democracy, Human Rights, and Governance": "24070435",
+    "Peace and Security": "16572276",
+    "Environment": "4094920",
+    "Program Support": "10057913",
+    "Multi-sector": "0"
+   },
+   "topcat": "Humanitarian Assistance",
+   "act": {
+    "id": "210253",
+    "name": "CORE Group Polio Project",
+    "obl": "161626592",
+    "cty": "World",
+    "cty_pct": "39.35",
+    "ncty": 11,
+    "fy1": 2017,
+    "fy2": 2025
+   }
+  },
+  {
+   "rank": 20,
+   "id": "4000521",
+   "name": "Jhpiego Corporation",
+   "obl": "3000526341",
+   "pcat": "NGO",
+   "psub": "NGO - United States",
+   "cats": {
+    "Humanitarian Assistance": "5724785",
+    "Health": "2932163306",
+    "Economic Development": "2537000",
+    "Education and Social Services": "41354466",
+    "Democracy, Human Rights, and Governance": "5596490",
+    "Peace and Security": "3300000",
+    "Environment": "0",
+    "Program Support": "9850294",
+    "Multi-sector": "0"
+   },
+   "topcat": "Health",
+   "act": {
+    "id": "204467",
+    "name": "Maternal and Child Survival Program (MCSP - formerly RMNCH)",
+    "obl": "556732528",
+    "cty": "World",
+    "cty_pct": "14.98",
+    "ncty": 31,
+    "fy1": 2014,
+    "fy2": 2019
+   }
+  },
+  {
+   "rank": 21,
+   "id": "4000383",
+   "name": "Save the Children Federation, Inc.",
+   "obl": "2996027138",
+   "pcat": "NGO",
+   "psub": "NGO - International",
+   "cats": {
+    "Humanitarian Assistance": "1031637332",
+    "Health": "842186400",
+    "Economic Development": "258873783",
+    "Education and Social Services": "683855738",
+    "Democracy, Human Rights, and Governance": "108947551",
+    "Peace and Security": "11263255",
+    "Environment": "4873317",
+    "Program Support": "54389762",
+    "Multi-sector": "0"
+   },
+   "topcat": "Humanitarian Assistance",
+   "act": {
+    "id": "207225",
+    "name": "Resources towards Elimination of Child Vulnerability (REVE for Vulnerable Children)",
+    "obl": "85460531",
+    "cty": "Cote d'Ivoire",
+    "cty_pct": "100.00",
+    "ncty": 1,
+    "fy1": 2015,
+    "fy2": 2024
+   }
+  },
+  {
+   "rank": 22,
+   "id": "4001522",
+   "name": "ARD, Inc.",
+   "obl": "2903682629",
+   "pcat": "Enterprises",
+   "psub": "Enterprises - United States",
+   "cats": {
+    "Humanitarian Assistance": "9863522",
+    "Health": "388551604",
+    "Economic Development": "905626807",
+    "Education and Social Services": "105409042",
+    "Democracy, Human Rights, and Governance": "624008103",
+    "Peace and Security": "494980596",
+    "Environment": "351140769",
+    "Program Support": "24102186",
+    "Multi-sector": "0"
+   },
+   "topcat": "Economic Development",
+   "act": {
+    "id": "170936",
+    "name": "Areas for Municipal Alternative Development (ADAM)",
+    "obl": "189226320",
+    "cty": "Colombia",
+    "cty_pct": "61.12",
+    "ncty": 2,
+    "fy1": 2006,
+    "fy2": 2011
+   }
+  },
+  {
+   "rank": 23,
+   "id": "4000502",
+   "name": "World Health Organisation",
+   "obl": "2810752640",
+   "pcat": "Multilateral",
+   "psub": "Multilateral - United Nations",
+   "cats": {
+    "Humanitarian Assistance": "676868359",
+    "Health": "1988660098",
+    "Economic Development": "2431986",
+    "Education and Social Services": "53986476",
+    "Democracy, Human Rights, and Governance": "15716040",
+    "Peace and Security": "3291300",
+    "Environment": "11647146",
+    "Program Support": "58151235",
+    "Multi-sector": "0"
+   },
+   "topcat": "Health",
+   "act": {
+    "id": "190872",
+    "name": "World Health Organization Consolidated Grant",
+    "obl": "733603611",
+    "cty": "World",
+    "cty_pct": "69.22",
+    "ncty": 75,
+    "fy1": 2009,
+    "fy2": 2022
+   }
+  },
+  {
+   "rank": 24,
+   "id": "4000317",
+   "name": "Mercy Corps",
+   "obl": "2754995793",
+   "pcat": "NGO",
+   "psub": "NGO - United States",
+   "cats": {
+    "Humanitarian Assistance": "1369422042",
+    "Health": "169783759",
+    "Economic Development": "468796126",
+    "Education and Social Services": "226940982",
+    "Democracy, Human Rights, and Governance": "338600178",
+    "Peace and Security": "142266680",
+    "Environment": "18839850",
+    "Program Support": "20346176",
+    "Multi-sector": "0"
+   },
+   "topcat": "Humanitarian Assistance",
+   "act": {
+    "id": "180315",
+    "name": "Crisis Assistance and Recovery",
+    "obl": "185992233",
+    "cty": "Haiti",
+    "cty_pct": "10.51",
+    "ncty": 30,
+    "fy1": 2007,
+    "fy2": 2016
+   }
+  },
+  {
+   "rank": 25,
+   "id": "2000107",
+   "name": "Government of Pakistan",
+   "obl": "2596385738",
+   "pcat": "Government",
+   "psub": "Government - Non United States",
+   "cats": {
+    "Humanitarian Assistance": "1095313830",
+    "Health": "14345984",
+    "Economic Development": "904702612",
+    "Education and Social Services": "539212955",
+    "Democracy, Human Rights, and Governance": "20287521",
+    "Peace and Security": "22333298",
+    "Environment": "0",
+    "Program Support": "189538",
+    "Multi-sector": "0"
+   },
+   "topcat": "Humanitarian Assistance",
+   "act": {
+    "id": "161593",
+    "name": "Pakistan Emergency Economic Assistance",
+    "obl": "600000000",
+    "cty": "Pakistan",
+    "cty_pct": "100.00",
+    "ncty": 1,
+    "fy1": 2002,
+    "fy2": 2002
+   }
+  },
+  {
+   "rank": 26,
+   "id": "2000046",
+   "name": "Government of Egypt",
+   "obl": "2484382777",
+   "pcat": "Government",
+   "psub": "Government - Non United States",
+   "cats": {
+    "Humanitarian Assistance": "0",
+    "Health": "154428765",
+    "Economic Development": "2098828742",
+    "Education and Social Services": "155435398",
+    "Democracy, Human Rights, and Governance": "-1181447",
+    "Peace and Security": "0",
+    "Environment": "76871319",
+    "Program Support": "0",
+    "Multi-sector": "0"
+   },
+   "topcat": "Economic Development",
+   "act": {
+    "id": "148451",
+    "name": "ENVIRONMENT FOR TRADE AND INVESTMENT STRENGTHENED",
+    "obl": "892687131",
+    "cty": "Egypt",
+    "cty_pct": "100.00",
+    "ncty": 1,
+    "fy1": 2001,
+    "fy2": 2010
+   }
+  },
+  {
+   "rank": 27,
+   "id": "4001280",
+   "name": "Consortium for Elections and Political Process Strengthening",
+   "obl": "2363629550",
+   "pcat": "NGO",
+   "psub": "NGO - United States",
+   "cats": {
+    "Humanitarian Assistance": "3878717",
+    "Health": "1172772",
+    "Economic Development": "2637185",
+    "Education and Social Services": "8106161",
+    "Democracy, Human Rights, and Governance": "2272859182",
+    "Peace and Security": "44432588",
+    "Environment": "2185421",
+    "Program Support": "28357524",
+    "Multi-sector": "0"
+   },
+   "topcat": "Democracy, Human Rights, and Governance",
+   "act": {
+    "id": "167979",
+    "name": "Efficiency and Accountability of Government",
+    "obl": "155217698",
+    "cty": "Iraq",
+    "cty_pct": "100.00",
+    "ncty": 1,
+    "fy1": 2004,
+    "fy2": 2005
+   }
+  },
+  {
+   "rank": 28,
+   "id": "4000093",
+   "name": "CGIAR",
+   "obl": "2298648588",
+   "pcat": "Multilateral",
+   "psub": "Multilateral - Other",
+   "cats": {
+    "Humanitarian Assistance": "25419232",
+    "Health": "22023273",
+    "Economic Development": "1982612296",
+    "Education and Social Services": "16853224",
+    "Democracy, Human Rights, and Governance": "8796118",
+    "Peace and Security": "2098375",
+    "Environment": "222762300",
+    "Program Support": "18083770",
+    "Multi-sector": "0"
+   },
+   "topcat": "Economic Development",
+   "act": {
+    "id": "210339",
+    "name": "Consultative Group on International Agricultural Researc (CGIAR) Fund II follow-on grant to the World Bank",
+    "obl": "868466394",
+    "cty": "World",
+    "cty_pct": "59.84",
+    "ncty": 34,
+    "fy1": 2017,
+    "fy2": 2025
+   }
+  },
+  {
+   "rank": 29,
+   "id": "4001530",
+   "name": "Futures Group Global",
+   "obl": "2246280014",
+   "pcat": "Enterprises",
+   "psub": "Enterprises - United States",
+   "cats": {
+    "Humanitarian Assistance": "5500000",
+    "Health": "1464713537",
+    "Economic Development": "593256430",
+    "Education and Social Services": "89141473",
+    "Democracy, Human Rights, and Governance": "48826826",
+    "Peace and Security": "30367117",
+    "Environment": "-3115",
+    "Program Support": "14477746",
+    "Multi-sector": "0"
+   },
+   "topcat": "Health",
+   "act": {
+    "id": "206665",
+    "name": "Health Policy Plus (HP+) project",
+    "obl": "222235546",
+    "cty": "World",
+    "cty_pct": "23.37",
+    "ncty": 32,
+    "fy1": 2015,
+    "fy2": 2022
+   }
+  },
+  {
+   "rank": 30,
+   "id": "4001520",
+   "name": "Bechtel Corporation",
+   "obl": "2190185502",
+   "pcat": "Enterprises",
+   "psub": "Enterprises - United States",
+   "cats": {
+    "Humanitarian Assistance": "0",
+    "Health": "45392000",
+    "Economic Development": "2143704823",
+    "Education and Social Services": "-35378",
+    "Democracy, Human Rights, and Governance": "-20834",
+    "Peace and Security": "840459",
+    "Environment": "304432",
+    "Program Support": "0",
+    "Multi-sector": "0"
+   },
+   "topcat": "Economic Development",
+   "act": {
+    "id": "165799",
+    "name": "Restore economically critical infrastructure",
+    "obl": "2137828943",
+    "cty": "Iraq",
+    "cty_pct": "100.00",
+    "ncty": 1,
+    "fy1": 2003,
+    "fy2": 2006
+   }
+  },
+  {
+   "rank": 31,
+   "id": "4000536",
+   "name": "Creative Associates International",
+   "obl": "2145051849",
+   "pcat": "Enterprises",
+   "psub": "Enterprises - United States",
+   "cats": {
+    "Humanitarian Assistance": "8359747",
+    "Health": "167367298",
+    "Economic Development": "184649011",
+    "Education and Social Services": "928228251",
+    "Democracy, Human Rights, and Governance": "524249980",
+    "Peace and Security": "329602355",
+    "Environment": "35813",
+    "Program Support": "2559394",
+    "Multi-sector": "0"
+   },
+   "topcat": "Education and Social Services",
+   "act": {
+    "id": "215221",
+    "name": "Feed the Future West Africa Trade and Investment Hub (WAITH)",
+    "obl": "108508447",
+    "cty": "West Africa Region",
+    "cty_pct": "39.06",
+    "ncty": 9,
+    "fy1": 2019,
+    "fy2": 2023
+   }
+  },
+  {
+   "rank": 32,
+   "id": "4000627",
+   "name": "Pact World",
+   "obl": "2131348235",
+   "pcat": "NGO",
+   "psub": "NGO - International",
+   "cats": {
+    "Humanitarian Assistance": "46174644",
+    "Health": "1430209530",
+    "Economic Development": "100414719",
+    "Education and Social Services": "60769417",
+    "Democracy, Human Rights, and Governance": "329661989",
+    "Peace and Security": "106345039",
+    "Environment": "56997564",
+    "Program Support": "775333",
+    "Multi-sector": "0"
+   },
+   "topcat": "Health",
+   "act": {
+    "id": "183866",
+    "name": "South Africa HIV/AIDS Grant Management Program",
+    "obl": "264422025",
+    "cty": "South Africa",
+    "cty_pct": "100.00",
+    "ncty": 1,
+    "fy1": 2007,
+    "fy2": 2012
+   }
+  },
+  {
+   "rank": 33,
+   "id": "4000363",
+   "name": "Population Services International",
+   "obl": "2123141688",
+   "pcat": "NGO",
+   "psub": "NGO - International",
+   "cats": {
+    "Humanitarian Assistance": "6462223",
+    "Health": "2091581796",
+    "Economic Development": "7671566",
+    "Education and Social Services": "6439511",
+    "Democracy, Human Rights, and Governance": "4935047",
+    "Peace and Security": "900000",
+    "Environment": "611893",
+    "Program Support": "4539652",
+    "Multi-sector": "0"
+   },
+   "topcat": "Health",
+   "act": {
+    "id": "193267",
+    "name": "Strengthening Private Sector Services",
+    "obl": "157206999",
+    "cty": "Zimbabwe",
+    "cty_pct": "100.00",
+    "ncty": 1,
+    "fy1": 2010,
+    "fy2": 2018
+   }
+  },
+  {
+   "rank": 34,
+   "id": "4000021",
+   "name": "Agriculture Cooperative Development International/Volunteers in Overseas Cooperative Assistance",
+   "obl": "2043516551",
+   "pcat": "NGO",
+   "psub": "NGO - United States",
+   "cats": {
+    "Humanitarian Assistance": "277660964",
+    "Health": "41758462",
+    "Economic Development": "976064237",
+    "Education and Social Services": "321242795",
+    "Democracy, Human Rights, and Governance": "196306871",
+    "Peace and Security": "179969051",
+    "Environment": "48046913",
+    "Program Support": "2467258",
+    "Multi-sector": "0"
+   },
+   "topcat": "Economic Development",
+   "act": {
+    "id": "185528",
+    "name": "Community Action Program III",
+    "obl": "86991953",
+    "cty": "Iraq",
+    "cty_pct": "100.00",
+    "ncty": 1,
+    "fy1": 2008,
+    "fy2": 2012
+   }
+  },
+  {
+   "rank": 35,
+   "id": "4000063",
+   "name": "Global Communities",
+   "obl": "1946652207",
+   "pcat": "NGO",
+   "psub": "NGO - United States",
+   "cats": {
+    "Humanitarian Assistance": "459928161",
+    "Health": "345524748",
+    "Economic Development": "218039146",
+    "Education and Social Services": "248544199",
+    "Democracy, Human Rights, and Governance": "570285337",
+    "Peace and Security": "92983075",
+    "Environment": "10647541",
+    "Program Support": "700000",
+    "Multi-sector": "0"
+   },
+   "topcat": "Democracy, Human Rights, and Governance",
+   "act": {
+    "id": "177430",
+    "name": "Konbit Ak Tet Ansanm (KATA)",
+    "obl": "104630744",
+    "cty": "Haiti",
+    "cty_pct": "100.00",
+    "ncty": 1,
+    "fy1": 2007,
+    "fy2": 2011
+   }
+  },
+  {
+   "rank": 36,
+   "id": "4002116",
+   "name": "Tetra Tech, Inc.",
+   "obl": "1866056727",
+   "pcat": "Enterprises",
+   "psub": "Enterprises - United States",
+   "cats": {
+    "Humanitarian Assistance": "14890278",
+    "Health": "132814384",
+    "Economic Development": "1073427949",
+    "Education and Social Services": "21518183",
+    "Democracy, Human Rights, and Governance": "328300347",
+    "Peace and Security": "24298828",
+    "Environment": "243767359",
+    "Program Support": "27039399",
+    "Multi-sector": "0"
+   },
+   "topcat": "Economic Development",
+   "act": {
+    "id": "225825",
+    "name": "Procurement Assistance to the Government of Ukraine",
+    "obl": "447326058",
+    "cty": "Ukraine",
+    "cty_pct": "100.00",
+    "ncty": 1,
+    "fy1": 2024,
+    "fy2": 2025
+   }
+  },
+  {
+   "rank": 37,
+   "id": "4002141",
+   "name": "Deloitte",
+   "obl": "1847835315",
+   "pcat": "Enterprises",
+   "psub": "Enterprises - Non United States",
+   "cats": {
+    "Humanitarian Assistance": "915581",
+    "Health": "422621192",
+    "Economic Development": "1008593121",
+    "Education and Social Services": "33321391",
+    "Democracy, Human Rights, and Governance": "284696974",
+    "Peace and Security": "19985698",
+    "Environment": "65913790",
+    "Program Support": "11787568",
+    "Multi-sector": "0"
+   },
+   "topcat": "Economic Development",
+   "act": {
+    "id": "213607",
+    "name": "Power Africa: Nigeria Power Sector Program (NPSP)",
+    "obl": "101150512",
+    "cty": "Sub-Saharan Africa Region",
+    "cty_pct": "62.59",
+    "ncty": 2,
+    "fy1": 2018,
+    "fy2": 2024
+   }
+  },
+  {
+   "rank": 38,
+   "id": "4000428",
+   "name": "United Nations Development Programme",
+   "obl": "1832903372",
+   "pcat": "Multilateral",
+   "psub": "Multilateral - United Nations",
+   "cats": {
+    "Humanitarian Assistance": "236861850",
+    "Health": "74849622",
+    "Economic Development": "170978231",
+    "Education and Social Services": "94073835",
+    "Democracy, Human Rights, and Governance": "639483541",
+    "Peace and Security": "574737019",
+    "Environment": "23558657",
+    "Program Support": "18360617",
+    "Multi-sector": "0"
+   },
+   "topcat": "Democracy, Human Rights, and Governance",
+   "act": {
+    "id": "207431",
+    "name": "UNDP Stabilization Project",
+    "obl": "456250000",
+    "cty": "Iraq",
+    "cty_pct": "100.00",
+    "ncty": 1,
+    "fy1": 2015,
+    "fy2": 2022
+   }
+  },
+  {
+   "rank": 39,
+   "id": "4000547",
+   "name": "Management Systems International",
+   "obl": "1816495658",
+   "pcat": "Enterprises",
+   "psub": "Enterprises - United States",
+   "cats": {
+    "Humanitarian Assistance": "16318085",
+    "Health": "61643233",
+    "Economic Development": "69169074",
+    "Education and Social Services": "33965656",
+    "Democracy, Human Rights, and Governance": "1081280845",
+    "Peace and Security": "184362708",
+    "Environment": "3123088",
+    "Program Support": "366632969",
+    "Multi-sector": "0"
+   },
+   "topcat": "Democracy, Human Rights, and Governance",
+   "act": {
+    "id": "177644",
+    "name": "National Capacity Development Project (Tatweer)",
+    "obl": "338527464",
+    "cty": "Iraq",
+    "cty_pct": "100.00",
+    "ncty": 1,
+    "fy1": 2006,
+    "fy2": 2009
+   }
+  },
+  {
+   "rank": 40,
+   "id": "4001426",
+   "name": "Berger Group Holdings, Inc.",
+   "obl": "1810592131",
+   "pcat": "Enterprises",
+   "psub": "Enterprises - United States",
+   "cats": {
+    "Humanitarian Assistance": "341245",
+    "Health": "38069352",
+    "Economic Development": "1495520737",
+    "Education and Social Services": "30433715",
+    "Democracy, Human Rights, and Governance": "45215364",
+    "Peace and Security": "135626255",
+    "Environment": "27071836",
+    "Program Support": "38313627",
+    "Multi-sector": "0"
+   },
+   "topcat": "Economic Development",
+   "act": {
+    "id": "165139",
+    "name": "Infrastructure",
+    "obl": "552344050",
+    "cty": "Afghanistan",
+    "cty_pct": "100.00",
+    "ncty": 1,
+    "fy1": 2003,
+    "fy2": 2005
+   }
+  }
+ ],
+ "rest": {
+  "n": 3436,
+  "obl": "110995715042",
+  "cats": {
+   "Humanitarian Assistance": "15100373571",
+   "Health": "36469202773",
+   "Economic Development": "19100574774",
+   "Education and Social Services": "12770468479",
+   "Democracy, Human Rights, and Governance": "12014776351",
+   "Peace and Security": "3678626487",
+   "Environment": "2941623827",
+   "Program Support": "8919074185",
+   "Multi-sector": "994595"
+  }
+ },
+ "labels": {
+  "n": 94,
+  "obl": "98837080909",
+  "cats": {
+   "Humanitarian Assistance": "26062236975",
+   "Health": "35071297514",
+   "Economic Development": "11138061961",
+   "Education and Social Services": "3806576016",
+   "Democracy, Human Rights, and Governance": "8241235227",
+   "Peace and Security": "2829199405",
+   "Environment": "496167295",
+   "Program Support": "11190884005",
+   "Multi-sector": "1422511"
+  },
+  "red": [
+   {
+    "id": "3990211",
+    "name": "NGO - International Redacted",
+    "obl": "24333256767",
+    "cats": {
+     "Humanitarian Assistance": "5115910512",
+     "Health": "16616059059",
+     "Economic Development": "995742206",
+     "Education and Social Services": "401491007",
+     "Democracy, Human Rights, and Governance": "439198941",
+     "Peace and Security": "477550578",
+     "Environment": "13838197",
+     "Program Support": "273466267",
+     "Multi-sector": "0"
+    }
+   },
+   {
+    "id": "3990208",
+    "name": "Enterprise - United States Redacted",
+    "obl": "23997359840",
+    "cats": {
+     "Humanitarian Assistance": "1566967473",
+     "Health": "10952487965",
+     "Economic Development": "5243672685",
+     "Education and Social Services": "514937647",
+     "Democracy, Human Rights, and Governance": "1514096559",
+     "Peace and Security": "1234412136",
+     "Environment": "32227789",
+     "Program Support": "2938557586",
+     "Multi-sector": "0"
+    }
+   },
+   {
+    "id": "3990201",
+    "name": "NGO - United States Redacted",
+    "obl": "9886033799",
+    "cats": {
+     "Humanitarian Assistance": "4528825290",
+     "Health": "1592100898",
+     "Economic Development": "985303827",
+     "Education and Social Services": "451931370",
+     "Democracy, Human Rights, and Governance": "1702449458",
+     "Peace and Security": "199984244",
+     "Environment": "78165454",
+     "Program Support": "347273258",
+     "Multi-sector": "0"
+    }
+   },
+   {
+    "id": "3990206",
+    "name": "NGO - Non United States Redacted",
+    "obl": "8424605125",
+    "cats": {
+     "Humanitarian Assistance": "5136650928",
+     "Health": "1035382486",
+     "Economic Development": "643814995",
+     "Education and Social Services": "412633822",
+     "Democracy, Human Rights, and Governance": "583823324",
+     "Peace and Security": "221044803",
+     "Environment": "59727635",
+     "Program Support": "331527132",
+     "Multi-sector": "0"
+    }
+   },
+   {
+    "id": "3990216",
+    "name": "Multilateral - United Nations Organization Redacted",
+    "obl": "7600080769",
+    "cats": {
+     "Humanitarian Assistance": "5692004634",
+     "Health": "1098774197",
+     "Economic Development": "200328789",
+     "Education and Social Services": "143446852",
+     "Democracy, Human Rights, and Governance": "234153492",
+     "Peace and Security": "96959994",
+     "Environment": "6773720",
+     "Program Support": "127639091",
+     "Multi-sector": "0"
+    }
+   },
+   {
+    "id": "3990207",
+    "name": "Enterprise - Non United States Redacted",
+    "obl": "4798852457",
+    "cats": {
+     "Humanitarian Assistance": "529846073",
+     "Health": "371783045",
+     "Economic Development": "392460615",
+     "Education and Social Services": "215030575",
+     "Democracy, Human Rights, and Governance": "391606375",
+     "Peace and Security": "144283950",
+     "Environment": "8892378",
+     "Program Support": "2744949446",
+     "Multi-sector": "0"
+    }
+   },
+   {
+    "id": "3990212",
+    "name": "Church and Faith Based - United States Redacted",
+    "obl": "2931956931",
+    "cats": {
+     "Humanitarian Assistance": "2078880170",
+     "Health": "176154975",
+     "Economic Development": "535309415",
+     "Education and Social Services": "40281484",
+     "Democracy, Human Rights, and Governance": "10831294",
+     "Peace and Security": "47480792",
+     "Environment": "8008632",
+     "Program Support": "35010169",
+     "Multi-sector": "0"
+    }
+   },
+   {
+    "id": "3990217",
+    "name": "Multilateral - World Bank Group Organization Redacted",
+    "obl": "2700299994",
+    "cats": {
+     "Humanitarian Assistance": "0",
+     "Health": "286527809",
+     "Economic Development": "47250000",
+     "Education and Social Services": "224878249",
+     "Democracy, Human Rights, and Governance": "2071195616",
+     "Peace and Security": "70328320",
+     "Environment": "0",
+     "Program Support": "120000",
+     "Multi-sector": "0"
+    }
+   },
+   {
+    "id": "3990209",
+    "name": "University/Research Institute - United States Redacted",
+    "obl": "907238075",
+    "cats": {
+     "Humanitarian Assistance": "33628241",
+     "Health": "590012187",
+     "Economic Development": "108784260",
+     "Education and Social Services": "66184415",
+     "Democracy, Human Rights, and Governance": "76260625",
+     "Peace and Security": "463886",
+     "Environment": "4944",
+     "Program Support": "31899517",
+     "Multi-sector": "0"
+    }
+   },
+   {
+    "id": "3990203",
+    "name": "Multilateral Organizations - Redacted",
+    "obl": "422316123",
+    "cats": {
+     "Humanitarian Assistance": "298381826",
+     "Health": "8114820",
+     "Economic Development": "22745614",
+     "Education and Social Services": "29227544",
+     "Democracy, Human Rights, and Governance": "31380874",
+     "Peace and Security": "16543110",
+     "Environment": "1517375",
+     "Program Support": "14404960",
+     "Multi-sector": "0"
+    }
+   },
+   {
+    "id": "3990215",
+    "name": "Network Redacted",
+    "obl": "304367498",
+    "cats": {
+     "Humanitarian Assistance": "96530265",
+     "Health": "53471744",
+     "Economic Development": "141391736",
+     "Education and Social Services": "2523000",
+     "Democracy, Human Rights, and Governance": "6299142",
+     "Peace and Security": "719718",
+     "Environment": "2905918",
+     "Program Support": "525975",
+     "Multi-sector": "0"
+    }
+   },
+   {
+    "id": "3990213",
+    "name": "Church and Faith Based - Non United States Redacted",
+    "obl": "266142719",
+    "cats": {
+     "Humanitarian Assistance": "180652785",
+     "Health": "4647",
+     "Economic Development": "46239344",
+     "Education and Social Services": "0",
+     "Democracy, Human Rights, and Governance": "10372810",
+     "Peace and Security": "0",
+     "Environment": "24525855",
+     "Program Support": "4347278",
+     "Multi-sector": "0"
+    }
+   },
+   {
+    "id": "3990210",
+    "name": "University/Research Institute - Non United States Redacted",
+    "obl": "230715806",
+    "cats": {
+     "Humanitarian Assistance": "-2114",
+     "Health": "6141222",
+     "Economic Development": "24891084",
+     "Education and Social Services": "190272191",
+     "Democracy, Human Rights, and Governance": "8384790",
+     "Peace and Security": "700000",
+     "Environment": "0",
+     "Program Support": "328633",
+     "Multi-sector": "0"
+    }
+   },
+   {
+    "id": "3990214",
+    "name": "Public and Private Partnership Redacted",
+    "obl": "8258449",
+    "cats": {
+     "Humanitarian Assistance": "8258449",
+     "Health": "0",
+     "Economic Development": "0",
+     "Education and Social Services": "0",
+     "Democracy, Human Rights, and Governance": "0",
+     "Peace and Security": "0",
+     "Environment": "0",
+     "Program Support": "0",
+     "Multi-sector": "0"
+    }
+   },
+   {
+    "id": "3990221",
+    "name": "Multilateral - Regional Development Bank Redacted",
+    "obl": "6670572",
+    "cats": {
+     "Humanitarian Assistance": "6400000",
+     "Health": "0",
+     "Economic Development": "0",
+     "Education and Social Services": "0",
+     "Democracy, Human Rights, and Governance": "0",
+     "Peace and Security": "0",
+     "Environment": "0",
+     "Program Support": "270572",
+     "Multi-sector": "0"
+    }
+   }
+  ],
+  "red_obl": "86818154924",
+  "unn_obl": "12018925985",
+  "uv_n": 61,
+  "uv_obl": "2242927589",
+  "other": [
+   {
+    "id": "3990007",
+    "name": "Enterprise - Non United States Other",
+    "obl": "3556906821"
+   },
+   {
+    "id": "3990008",
+    "name": "Enterprise - United States Other",
+    "obl": "3470920533"
+   },
+   {
+    "id": "4000575",
+    "name": "Personal Services Contractors - USAID",
+    "obl": "1361008215"
+   },
+   {
+    "id": "3990001",
+    "name": "NGO - United States Other",
+    "obl": "471935668"
+   },
+   {
+    "id": "2999999",
+    "name": "Government - Country Other",
+    "obl": "279075833"
+   },
+   {
+    "id": "3990006",
+    "name": "NGO - Non United States Other",
+    "obl": "272375222"
+   },
+   {
+    "id": "3990003",
+    "name": "Multilateral Organizations - Other",
+    "obl": "78966635"
+   },
+   {
+    "id": "3990009",
+    "name": "University/Research Institute - United States Other",
+    "obl": "72736042"
+   },
+   {
+    "id": "3998001",
+    "name": "Municipal Economic Growth Activity (MEGA) Modified Acquisition and Assistance Request Document (MAARD) Vendor",
+    "obl": "45101383"
+   },
+   {
+    "id": "4000685",
+    "name": "Invitational Travelers - USAID",
+    "obl": "36588803"
+   },
+   {
+    "id": "3990010",
+    "name": "University/Research Institute - Non United States Other",
+    "obl": "31307729"
+   },
+   {
+    "id": "3990012",
+    "name": "Church and Faith Based - United States Other",
+    "obl": "28741623"
+   },
+   {
+    "id": "4000671",
+    "name": "Inter-American Development Bank - Other",
+    "obl": "23215914"
+   },
+   {
+    "id": "3990013",
+    "name": "Church and Faith Based - Non United States Other",
+    "obl": "20547251"
+   },
+   {
+    "id": "4000806",
+    "name": "Organisation for Economic Co-operation and Development - Other",
+    "obl": "10779961"
+   },
+   {
+    "id": "3990002",
+    "name": "United Nations - Other",
+    "obl": "6753917"
+   },
+   {
+    "id": "3990005",
+    "name": "International Monetary Fund - Other",
+    "obl": "5575874"
+   },
+   {
+    "id": "3990011",
+    "name": "NGO - International Other",
+    "obl": "3460972"
+   }
+  ]
+ },
+ "usg": {
+  "n": 59,
+  "obl": "42784940392",
+  "cats": {
+   "Humanitarian Assistance": "1731203340",
+   "Health": "5309374300",
+   "Economic Development": "2732207900",
+   "Education and Social Services": "638765385",
+   "Democracy, Human Rights, and Governance": "620936431",
+   "Peace and Security": "226435169",
+   "Environment": "649378027",
+   "Program Support": "30876579077",
+   "Multi-sector": "60763"
+  }
+ }
+}

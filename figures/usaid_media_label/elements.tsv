@@ -1,0 +1,392 @@
+element	image	kind	text	record_ids
+f1.kick.l	f1	kicker	USAID's money under the government's media label, fiscal 2001 to 2025	span.first,span.last
+f1.kick.r	f1	kicker	From ForeignAssistance.gov's complete file	
+f1.title	f1	title	"USAID obligated $1.23 billion under the government's label ""Media and free flow of information"". 32.7% of it was obligated to two partners; for 27.3%, the government withholds the partner's name."	m.total,m.name,p.top2.pct,p.withheld.pct
+f1.sub	f1	subtitle	"Every partner as the file names it, ranked by obligations filed under the government's label: the file's column International Purpose, code 15153, ""Media and free flow of information""; activities USAID managed, fiscal years 2001 to 2025. No US Sector carries the word media in its name; this is the label that does."	m.code,m.name,span.first,span.last
+f1.t1.big	f1	number	$1.23 billion	m.total
+f1.t1.lbl	f1	label	obligated under the label, 2001 to 2025	span.first,span.last
+f1.t2.big	f1	number	0.25%	m.share_usaid
+f1.t2.lbl	f1	label	of the $483.2 billion USAID managed in those years	tot.usaid
+f1.t3.big	f1	number	3.5%	m.share_drg
+f1.t3.lbl	f1	label	of the $35.2 billion filed under the US Category Democracy, Human Rights, and Governance, where 99.7% of the label is filed	drg.total,drg.name,m.in_drg_pct
+f1.t4.big	f1	number	27.3%	p.withheld.pct
+f1.t4.lbl	f1	label	with the partner's name withheld by the government	
+f1.ph.named	f1	panelhead	The 127 named partners, ranked, each name as the file prints it (obligations; share of the $1.23 billion)	p.named_n,m.total
+f1.p01.rk	f1	rank	1	
+f1.p01.name	f1	label	InterNews	p.01.name
+f1.p01.amt	f1	number	$232.8M	p.01.amt
+f1.p01.pct	f1	number	18.9%	p.01.pct
+f1.p02.rk	f1	rank	2	
+f1.p02.name	f1	label	International Research and Exchanges Board	p.02.name
+f1.p02.amt	f1	number	$169.6M	p.02.amt
+f1.p02.pct	f1	number	13.8%	p.02.pct
+f1.p03.rk	f1	rank	3	
+f1.p03.name	f1	label	Pact World	p.03.name
+f1.p03.amt	f1	number	$45.9M	p.03.amt
+f1.p03.pct	f1	number	3.7%	p.03.pct
+f1.p04.rk	f1	rank	4	
+f1.p04.name	f1	label	Freedom House	p.04.name
+f1.p04.amt	f1	number	$43.3M	p.04.amt
+f1.p04.pct	f1	number	3.5%	p.04.pct
+f1.p05.rk	f1	rank	5	
+f1.p05.name	f1	label	FHI 360	p.05.name
+f1.p05.amt	f1	number	$40.7M	p.05.amt
+f1.p05.pct	f1	number	3.3%	p.05.pct
+f1.p06.rk	f1	rank	6	
+f1.p06.name	f1	label	Consortium for Elections and Political Process Strengthening	p.06.name
+f1.p06.amt	f1	number	$25.1M	p.06.amt
+f1.p06.pct	f1	number	2.0%	p.06.pct
+f1.p07.rk	f1	rank	7	
+f1.p07.name	f1	label	International Center for Journalists	p.07.name
+f1.p07.amt	f1	number	$21.6M	p.07.amt
+f1.p07.pct	f1	number	1.8%	p.07.pct
+f1.p08.rk	f1	rank	8	
+f1.p08.name	f1	label	International Republican Institute	p.08.name
+f1.p08.amt	f1	number	$21.4M	p.08.amt
+f1.p08.pct	f1	number	1.7%	p.08.pct
+f1.p09.rk	f1	rank	9	
+f1.p09.name	f1	label	Rockefeller Philanthropy Advisors	p.09.name
+f1.p09.amt	f1	number	$19.8M	p.09.amt
+f1.p09.pct	f1	number	1.6%	p.09.pct
+f1.p10.rk	f1	rank	10	
+f1.p10.name	f1	label	Development Alternatives, Inc.	p.10.name
+f1.p10.amt	f1	number	$18.3M	p.10.amt
+f1.p10.pct	f1	number	1.5%	p.10.pct
+f1.p11.rk	f1	rank	11	
+f1.p11.name	f1	label	Chemonics International, Inc.	p.11.name
+f1.p11.amt	f1	number	$16.3M	p.11.amt
+f1.p11.pct	f1	number	1.3%	p.11.pct
+f1.p12.rk	f1	rank	12	
+f1.p12.name	f1	label	Education Development Center	p.12.name
+f1.p12.amt	f1	number	$13.7M	p.12.amt
+f1.p12.pct	f1	number	1.1%	p.12.pct
+f1.p13.rk	f1	rank	13	
+f1.p13.name	f1	label	Interflow Communications (Pvt) Ltd	p.13.name
+f1.p13.amt	f1	number	$13.3M	p.13.amt
+f1.p13.pct	f1	number	1.1%	p.13.pct
+f1.p14.rk	f1	rank	14	
+f1.p14.name	f1	label	Management Systems International	p.14.name
+f1.p14.amt	f1	number	$12.9M	p.14.amt
+f1.p14.pct	f1	number	1.0%	p.14.pct
+f1.p15.rk	f1	rank	15	
+f1.p15.name	f1	label	Zinc Network	p.15.name
+f1.p15.amt	f1	number	$7.2M	p.15.amt
+f1.p15.pct	f1	number	0.6%	p.15.pct
+f1.p16.rk	f1	rank	16	
+f1.p16.name	f1	label	DT Global	p.16.name
+f1.p16.amt	f1	number	$6.9M	p.16.amt
+f1.p16.pct	f1	number	0.6%	p.16.pct
+f1.p17.rk	f1	rank	17	
+f1.p17.name	f1	label	Trust for Democratic Education and Accountability	p.17.name
+f1.p17.amt	f1	number	$5.6M	p.17.amt
+f1.p17.pct	f1	number	0.5%	p.17.pct
+f1.p18.rk	f1	rank	18	
+f1.p18.name	f1	label	Associacao H2N	p.18.name
+f1.p18.amt	f1	number	$5.4M	p.18.amt
+f1.p18.pct	f1	number	0.4%	p.18.pct
+f1.p19.rk	f1	rank	19	
+f1.p19.name	f1	label	Media Initiatives Center	p.19.name
+f1.p19.amt	f1	number	$5.1M	p.19.amt
+f1.p19.pct	f1	number	0.4%	p.19.pct
+f1.p20.rk	f1	rank	20	
+f1.p20.name	f1	label	Media Development Loan Fund	p.20.name
+f1.p20.amt	f1	number	$5.0M	p.20.amt
+f1.p20.pct	f1	number	0.4%	p.20.pct
+f1.p21.rk	f1	rank	21	
+f1.p21.name	f1	label	Solidarity Center	p.21.name
+f1.p21.amt	f1	number	$5.0M	p.21.amt
+f1.p21.pct	f1	number	0.4%	p.21.pct
+f1.p22.rk	f1	rank	22	
+f1.p22.name	f1	label	Eurasia Foundation	p.22.name
+f1.p22.amt	f1	number	$4.9M	p.22.amt
+f1.p22.pct	f1	number	0.4%	p.22.pct
+f1.p23.rk	f1	rank	23	
+f1.p23.name	f1	label	University of Notre Dame	p.23.name
+f1.p23.amt	f1	number	$4.8M	p.23.amt
+f1.p23.pct	f1	number	0.4%	p.23.pct
+f1.p24.rk	f1	rank	24	
+f1.p24.name	f1	label	Udruga Centar ZA Razvoj Medija I Analize	p.24.name
+f1.p24.amt	f1	number	$4.3M	p.24.amt
+f1.p24.pct	f1	number	0.4%	p.24.pct
+f1.p25.rk	f1	rank	25	
+f1.p25.name	f1	label	Centar za promociju civilnog drutva	p.25.name
+f1.p25.amt	f1	number	$4.2M	p.25.amt
+f1.p25.pct	f1	number	0.3%	p.25.pct
+f1.p26.rk	f1	rank	26	
+f1.p26.name	f1	label	Democracy Council	p.26.name
+f1.p26.amt	f1	number	$4.1M	p.26.amt
+f1.p26.pct	f1	number	0.3%	p.26.pct
+f1.p27.rk	f1	rank	27	
+f1.p27.name	f1	label	Deloitte	p.27.name
+f1.p27.amt	f1	number	$4.0M	p.27.amt
+f1.p27.pct	f1	number	0.3%	p.27.pct
+f1.p28.rk	f1	rank	28	
+f1.p28.name	f1	label	Digital News Association, Inc	p.28.name
+f1.p28.amt	f1	number	$3.6M	p.28.amt
+f1.p28.pct	f1	number	0.3%	p.28.pct
+f1.p29.rk	f1	rank	29	
+f1.p29.name	f1	label	Counterpart International	p.29.name
+f1.p29.amt	f1	number	$3.2M	p.29.amt
+f1.p29.pct	f1	number	0.3%	p.29.pct
+f1.p30.rk	f1	rank	30	
+f1.p30.name	f1	label	Academy for Educational Development	p.30.name
+f1.p30.amt	f1	number	$3.0M	p.30.amt
+f1.p30.pct	f1	number	0.2%	p.30.pct
+f1.prest.name	f1	label	97 more named partners, together	p.rest.n
+f1.prest.amt	f1	number	$77.4M	p.rest.amt
+f1.prest.pct	f1	number	6.3%	p.rest.pct
+f1.ph.apart	f1	panelhead	Not ranked: no partner's name in the file, or the U.S. government itself (same scale)	
+f1.wh.name	f1	label	Name withheld by the government	
+f1.wh.amt	f1	number	$335.3M	p.withheld.amt
+f1.wh.pct	f1	number	27.3%	p.withheld.pct
+f1.wh.list	f1	label	The file prints 9 such labels: NGO - United States Redacted $196.7M; NGO - Non United States Redacted $43.9M; Enterprise - United States Redacted $42.7M; Multilateral - United Nations Organization Redacted $24.7M; NGO - International Redacted $20.0M; and four more.	p.withheld.n,p.withheld.1.name,p.withheld.1.amt,p.withheld.2.name,p.withheld.2.amt,p.withheld.3.name,p.withheld.3.amt,p.withheld.4.name,p.withheld.4.amt,p.withheld.5.name,p.withheld.5.amt
+f1.un.name	f1	label	"Left unnamed (a class ending ""Other"")"	
+f1.un.amt	f1	number	$28.0M	p.unnamed.amt
+f1.un.pct	f1	number	2.3%	p.unnamed.pct
+f1.ug.name	f1	label	U.S. government entities as partner	
+f1.ug.amt	f1	number	$17.6M	p.usgov.amt
+f1.ug.pct	f1	number	1.4%	p.usgov.pct
+f1.ug.list	f1	label	U.S. Government - General Services Administration $5.4M; United States Agency for Global Media $5.1M; U.S. Government - U.S. Institute for Peace $3.3M; and three more.	p.usgov.1.name,p.usgov.1.amt,p.usgov.2.name,p.usgov.2.amt,p.usgov.3.name,p.usgov.3.amt
+f1.foot.label	f1	required	These are the government's labels. A label says how an activity was filed, not what was done; the work described in the USAID Files is not all filed under these labels, and most money under them is other work.	q.label
+f1.foot.withheld	f1	required	The government withholds the partner's name for 27.3% of these dollars.	q.withheld
+f1.foot.req	f1	required	Categories are the U.S. government's own: ForeignAssistance.gov labels each activity with a US Category and a US Sector. A label says how an activity was filed, not what was done. Amounts are obligations: money committed for activities USAID managed, fiscal years 2001 to 2025, in the dollars of each year (not adjusted for inflation), from the file the site built on September 2, 2026.	q.foot
+f1.foot.note	f1	foot	"Another label of the file with media in its name, ""Radio/television/print media"" (International Purpose 22030, filed under the US Sector Infrastructure), holds $3.2M and is not drawn. Sums are net of 211 rows of deobligations."	lab.22030.name,lab.22030,m.neg_rows
+f1.foot.src	f1	source	Source: ForeignAssistance.gov, the complete dataset (us_foreign_aid_complete.csv) as the site built it on September 2, 2026, 3,990,705 rows; every number recomputed by script from that file.	src.date,src.rows
+f2.kick.l	f2	kicker	"""Media and free flow of information"": where and when, fiscal 2001 to 2025"	m.name,span.first,span.last
+f2.kick.r	f2	kicker	From ForeignAssistance.gov's complete file	
+f2.title	f2	title	Ukraine leads every place: $192.0M obligated. 30.8% of the $1.23 billion was obligated in fiscal 2022 to 2024, and the two largest activities carry award numbers printed in the USAID Files.	c.01.name,c.01.amt,y.2224_pct,m.total
+f2.sub	f2	subtitle	"USAID-managed obligations filed under International Purpose 15153 ""Media and free flow of information"", by Country Name as the file prints it (countries, regions and ""World""), by fiscal year, and by activity. One dollar scale for every bar."	m.code,m.name
+f2.ph.c	f2	panelhead	The 84 places, ranked (hatched: no single country)	c.n
+f2.c01.rk	f2	rank	1	
+f2.c01.name	f2	label	Ukraine	c.01.name
+f2.c01.amt	f2	number	$192.0M	c.01.amt
+f2.c01.pct	f2	number	15.6%	c.01.pct
+f2.c02.rk	f2	rank	2	
+f2.c02.name	f2	label	Eastern Europe Region	c.02.name
+f2.c02.amt	f2	number	$98.0M	c.02.amt
+f2.c02.pct	f2	number	8.0%	c.02.pct
+f2.c03.rk	f2	rank	3	
+f2.c03.name	f2	label	World	c.03.name
+f2.c03.amt	f2	number	$83.5M	c.03.amt
+f2.c03.pct	f2	number	6.8%	c.03.pct
+f2.c04.rk	f2	rank	4	
+f2.c04.name	f2	label	Afghanistan	c.04.name
+f2.c04.amt	f2	number	$51.4M	c.04.amt
+f2.c04.pct	f2	number	4.2%	c.04.pct
+f2.c05.rk	f2	rank	5	
+f2.c05.name	f2	label	South Sudan	c.05.name
+f2.c05.amt	f2	number	$50.2M	c.05.amt
+f2.c05.pct	f2	number	4.1%	c.05.pct
+f2.c06.rk	f2	rank	6	
+f2.c06.name	f2	label	Venezuela	c.06.name
+f2.c06.amt	f2	number	$41.6M	c.06.amt
+f2.c06.pct	f2	number	3.4%	c.06.pct
+f2.c07.rk	f2	rank	7	
+f2.c07.name	f2	label	Serbia	c.07.name
+f2.c07.amt	f2	number	$34.9M	c.07.amt
+f2.c07.pct	f2	number	2.8%	c.07.pct
+f2.c08.rk	f2	rank	8	
+f2.c08.name	f2	label	Moldova	c.08.name
+f2.c08.amt	f2	number	$34.7M	c.08.amt
+f2.c08.pct	f2	number	2.8%	c.08.pct
+f2.c09.rk	f2	rank	9	
+f2.c09.name	f2	label	Georgia	c.09.name
+f2.c09.amt	f2	number	$34.7M	c.09.amt
+f2.c09.pct	f2	number	2.8%	c.09.pct
+f2.c10.rk	f2	rank	10	
+f2.c10.name	f2	label	Democratic Republic of the Congo	c.10.name
+f2.c10.amt	f2	number	$34.1M	c.10.amt
+f2.c10.pct	f2	number	2.8%	c.10.pct
+f2.c11.rk	f2	rank	11	
+f2.c11.name	f2	label	Sudan (former)	c.11.name
+f2.c11.amt	f2	number	$30.3M	c.11.amt
+f2.c11.pct	f2	number	2.5%	c.11.pct
+f2.c12.rk	f2	rank	12	
+f2.c12.name	f2	label	Belarus	c.12.name
+f2.c12.amt	f2	number	$29.3M	c.12.amt
+f2.c12.pct	f2	number	2.4%	c.12.pct
+f2.c13.rk	f2	rank	13	
+f2.c13.name	f2	label	Pakistan	c.13.name
+f2.c13.amt	f2	number	$28.9M	c.13.amt
+f2.c13.pct	f2	number	2.3%	c.13.pct
+f2.c14.rk	f2	rank	14	
+f2.c14.name	f2	label	Eurasia Region	c.14.name
+f2.c14.amt	f2	number	$28.4M	c.14.amt
+f2.c14.pct	f2	number	2.3%	c.14.pct
+f2.c15.rk	f2	rank	15	
+f2.c15.name	f2	label	Bosnia and Herzegovina	c.15.name
+f2.c15.amt	f2	number	$26.6M	c.15.amt
+f2.c15.pct	f2	number	2.2%	c.15.pct
+f2.c16.rk	f2	rank	16	
+f2.c16.name	f2	label	Nicaragua	c.16.name
+f2.c16.amt	f2	number	$26.1M	c.16.amt
+f2.c16.pct	f2	number	2.1%	c.16.pct
+f2.c17.rk	f2	rank	17	
+f2.c17.name	f2	label	Burma (Myanmar)	c.17.name
+f2.c17.amt	f2	number	$23.8M	c.17.amt
+f2.c17.pct	f2	number	1.9%	c.17.pct
+f2.c18.rk	f2	rank	18	
+f2.c18.name	f2	label	Cuba	c.18.name
+f2.c18.amt	f2	number	$22.9M	c.18.amt
+f2.c18.pct	f2	number	1.9%	c.18.pct
+f2.c19.rk	f2	rank	19	
+f2.c19.name	f2	label	Middle East and North Africa Region	c.19.name
+f2.c19.amt	f2	number	$22.5M	c.19.amt
+f2.c19.pct	f2	number	1.8%	c.19.pct
+f2.c20.rk	f2	rank	20	
+f2.c20.name	f2	label	Liberia	c.20.name
+f2.c20.amt	f2	number	$20.2M	c.20.amt
+f2.c20.pct	f2	number	1.6%	c.20.pct
+f2.c21.rk	f2	rank	21	
+f2.c21.name	f2	label	Armenia	c.21.name
+f2.c21.amt	f2	number	$19.4M	c.21.amt
+f2.c21.pct	f2	number	1.6%	c.21.pct
+f2.c22.rk	f2	rank	22	
+f2.c22.name	f2	label	Kyrgyzstan	c.22.name
+f2.c22.amt	f2	number	$19.3M	c.22.amt
+f2.c22.pct	f2	number	1.6%	c.22.pct
+f2.c23.rk	f2	rank	23	
+f2.c23.name	f2	label	Russia	c.23.name
+f2.c23.amt	f2	number	$17.5M	c.23.amt
+f2.c23.pct	f2	number	1.4%	c.23.pct
+f2.c24.rk	f2	rank	24	
+f2.c24.name	f2	label	Cambodia	c.24.name
+f2.c24.amt	f2	number	$16.4M	c.24.amt
+f2.c24.pct	f2	number	1.3%	c.24.pct
+f2.c25.rk	f2	rank	25	
+f2.c25.name	f2	label	Mozambique	c.25.name
+f2.c25.amt	f2	number	$16.2M	c.25.amt
+f2.c25.pct	f2	number	1.3%	c.25.pct
+f2.c26.rk	f2	rank	26	
+f2.c26.name	f2	label	Sri Lanka	c.26.name
+f2.c26.amt	f2	number	$16.1M	c.26.amt
+f2.c26.pct	f2	number	1.3%	c.26.pct
+f2.c27.rk	f2	rank	27	
+f2.c27.name	f2	label	Zimbabwe	c.27.name
+f2.c27.amt	f2	number	$16.0M	c.27.amt
+f2.c27.pct	f2	number	1.3%	c.27.pct
+f2.c28.rk	f2	rank	28	
+f2.c28.name	f2	label	North Macedonia	c.28.name
+f2.c28.amt	f2	number	$15.0M	c.28.amt
+f2.c28.pct	f2	number	1.2%	c.28.pct
+f2.c29.rk	f2	rank	29	
+f2.c29.name	f2	label	Jordan	c.29.name
+f2.c29.amt	f2	number	$13.7M	c.29.amt
+f2.c29.pct	f2	number	1.1%	c.29.pct
+f2.c30.rk	f2	rank	30	
+f2.c30.name	f2	label	Azerbaijan	c.30.name
+f2.c30.amt	f2	number	$12.7M	c.30.amt
+f2.c30.pct	f2	number	1.0%	c.30.pct
+f2.crest.name	f2	label	54 more places	c.rest.n
+f2.crest.amt	f2	number	$153.0M	c.rest.amt
+f2.crest.pct	f2	number	12.4%	c.rest.pct
+f2.c.nos	f2	label	"Filed to ""World"" or a ""... Region"" row, no single country: $251.6M, 20.5%."	c.nosingle.amt,c.nosingle.pct
+f2.ph.y	f2	panelhead	By fiscal year, as filed under this label	
+f2.y2001.lbl	f2	label	2001	
+f2.y2001.amt	f2	number	$2.5M	y.2001
+f2.y2002.lbl	f2	label	2002	
+f2.y2002.amt	f2	number	$10.0M	y.2002
+f2.y2003.lbl	f2	label	2003	
+f2.y2003.amt	f2	number	$4.1M	y.2003
+f2.y2004.lbl	f2	label	2004	
+f2.y2004.amt	f2	number	$4.4M	y.2004
+f2.y2005.lbl	f2	label	2005	
+f2.y2005.amt	f2	number	$0.1M	y.2005
+f2.y2006.lbl	f2	label	2006	
+f2.y2006.amt	f2	number	$8.1M	y.2006
+f2.y2007.lbl	f2	label	2007	
+f2.y2007.amt	f2	number	$41.7M	y.2007
+f2.y2008.lbl	f2	label	2008	
+f2.y2008.amt	f2	number	$44.9M	y.2008
+f2.y2009.lbl	f2	label	2009	
+f2.y2009.amt	f2	number	$41.7M	y.2009
+f2.y2010.lbl	f2	label	2010	
+f2.y2010.amt	f2	number	$67.1M	y.2010
+f2.y2011.lbl	f2	label	2011	
+f2.y2011.amt	f2	number	$81.0M	y.2011
+f2.y2012.lbl	f2	label	2012	
+f2.y2012.amt	f2	number	$69.4M	y.2012
+f2.y2013.lbl	f2	label	2013	
+f2.y2013.amt	f2	number	$54.8M	y.2013
+f2.y2014.lbl	f2	label	2014	
+f2.y2014.amt	f2	number	$37.2M	y.2014
+f2.y2015.lbl	f2	label	2015	
+f2.y2015.amt	f2	number	$30.4M	y.2015
+f2.y2016.lbl	f2	label	2016	
+f2.y2016.amt	f2	number	$32.4M	y.2016
+f2.y2017.lbl	f2	label	2017	
+f2.y2017.amt	f2	number	$38.6M	y.2017
+f2.y2018.lbl	f2	label	2018	
+f2.y2018.amt	f2	number	$45.8M	y.2018
+f2.y2019.lbl	f2	label	2019	
+f2.y2019.amt	f2	number	$50.0M	y.2019
+f2.y2020.lbl	f2	label	2020	
+f2.y2020.amt	f2	number	$68.4M	y.2020
+f2.y2021.lbl	f2	label	2021	
+f2.y2021.amt	f2	number	$71.8M	y.2021
+f2.y2022.lbl	f2	label	2022	
+f2.y2022.amt	f2	number	$124.2M	y.2022
+f2.y2023.lbl	f2	label	2023	
+f2.y2023.amt	f2	number	$111.9M	y.2023
+f2.y2024.lbl	f2	label	2024	
+f2.y2024.amt	f2	number	$141.9M	y.2024
+f2.y2025.lbl	f2	label	2025	
+f2.y2025.amt	f2	number	$46.5M	y.2025
+f2.y.n1	f2	label	"Peak: fiscal 2024, $141.9M. Rows named for the framework element ""Media Freedom and Freedom of Information"" begin in fiscal 2007. From fiscal 2018 the government files the label under the US Sector Good Governance instead of Civil Society; the label's own series runs on."	y.peak,y.peak_amt,y.elem_first,y.switch
+f2.ph.a	f2	panelhead	The 12 largest of its 466 activities, names as the file prints them	a.n
+f2.a01.tag	f2	tag	"Award 72012118CA00001: named in the USAID Files: ""Disinformation Activity Data Sheet"", p. 97"	a.01.number,a.01.files
+f2.a01.rk	f2	rank	1	
+f2.a01.name	f2	label	"""USAID Media Activity"""	a.01.name
+f2.a01.meta	f2	label	Ukraine · fiscal 2018-2025 · partner: NGO - United States Redacted	a.01.place,a.01.years,a.01.partner
+f2.a01.amt	f2	number	$92.6M	a.01.amt
+f2.a02.tag	f2	tag	"Award 72012120C00003: named in the USAID Files: ""Disinformation Activity Data Sheet"", p. 95"	a.02.number,a.02.files
+f2.a02.rk	f2	rank	2	
+f2.a02.name	f2	label	"""Transformation Communications Activity"""	a.02.name
+f2.a02.meta	f2	label	Ukraine · fiscal 2020-2024 · partner: Enterprise - United States Redacted	a.02.place,a.02.years,a.02.partner
+f2.a02.amt	f2	number	$35.5M	a.02.amt
+f2.a03.rk	f2	rank	3	
+f2.a03.name	f2	label	"""USAID redacted this field in accordance with the exceptions outlined in the Foreign Aid Transparency and Accountability Act of 2016."""	a.03.name
+f2.a03.meta	f2	label	Afghanistan · fiscal 2011-2021 · partner: NGO - United States Redacted	a.03.place,a.03.years,a.03.partner
+f2.a03.amt	f2	number	$30.6M	a.03.amt
+f2.a04.rk	f2	rank	4	
+f2.a04.name	f2	label	"""Strengthening Free and Independent Media in South Sudan Program (i-STREAM)"""	a.04.name
+f2.a04.meta	f2	label	South Sudan · fiscal 2013-2017 · partner: InterNews	a.04.place,a.04.years,a.04.partner
+f2.a04.amt	f2	number	$24.8M	a.04.amt
+f2.a05.rk	f2	rank	5	
+f2.a05.name	f2	label	"""Media Freedom and Freedom of Information"""	a.05.name
+f2.a05.meta	f2	label	Ukraine and 9 more places · fiscal 2007-2018 · partner: InterNews	a.05.place,a.05.years,a.05.partner
+f2.a05.amt	f2	number	$22.8M	a.05.amt
+f2.a06.rk	f2	rank	6	
+f2.a06.name	f2	label	"""Greater Internet Freedom (GIF) program"""	a.06.name
+f2.a06.meta	f2	label	World · fiscal 2020-2023 · partner: InterNews	a.06.place,a.06.years,a.06.partner
+f2.a06.amt	f2	number	$21.1M	a.06.amt
+f2.a07.rk	f2	rank	7	
+f2.a07.name	f2	label	"""Bibliomist - Ukraine Global Libraries Program"""	a.07.name
+f2.a07.meta	f2	label	Ukraine · fiscal 2010-2019 · partner: International Research and Exchanges Board	a.07.place,a.07.years,a.07.partner
+f2.a07.amt	f2	number	$19.9M	a.07.amt
+f2.a08.rk	f2	rank	8	
+f2.a08.name	f2	label	"""Public Interest Media Fund"""	a.08.name
+f2.a08.meta	f2	label	World · fiscal 2022 · partner: Rockefeller Philanthropy Advisors	a.08.place,a.08.years,a.08.partner
+f2.a08.amt	f2	number	$19.8M	a.08.amt
+f2.a09.rk	f2	rank	9	
+f2.a09.name	f2	label	"""Ukraine Media Project"""	a.09.name
+f2.a09.meta	f2	label	Ukraine · fiscal 2011-2022 · partner: InterNews	a.09.place,a.09.years,a.09.partner
+f2.a09.amt	f2	number	$19.5M	a.09.amt
+f2.a10.rk	f2	rank	10	
+f2.a10.name	f2	label	"""Media Sector Development Program (MSDP) in the Democratic Republic of Congo"""	a.10.name
+f2.a10.meta	f2	label	Democratic Republic of the Congo · fiscal 2011-2021 · partner: InterNews	a.10.place,a.10.years,a.10.partner
+f2.a10.amt	f2	number	$18.8M	a.10.amt
+f2.a11.rk	f2	rank	11	
+f2.a11.name	f2	label	"""Media Freedom and Freedom of Information"""	a.11.name
+f2.a11.meta	f2	label	Afghanistan and 8 more places · fiscal 2007-2014 · partner: Pact World	a.11.place,a.11.years,a.11.partner
+f2.a11.amt	f2	number	$18.4M	a.11.amt
+f2.a12.rk	f2	rank	12	
+f2.a12.name	f2	label	"""Assisting Independent News Supply"""	a.12.name
+f2.a12.meta	f2	label	Venezuela · fiscal 2014-2023 · partner: International Republican Institute	a.12.place,a.12.years,a.12.partner
+f2.a12.amt	f2	number	$18.1M	a.12.amt
+f2.foot.label	f2	required	These are the government's labels. A label says how an activity was filed, not what was done; the work described in the USAID Files is not all filed under these labels, and most money under them is other work.	q.label
+f2.foot.withheld	f2	required	The government withholds the partner's name for 27.3% of these dollars.	q.withheld
+f2.foot.req	f2	required	Categories are the U.S. government's own: ForeignAssistance.gov labels each activity with a US Category and a US Sector. A label says how an activity was filed, not what was done. Amounts are obligations: money committed for activities USAID managed, fiscal years 2001 to 2025, in the dollars of each year (not adjusted for inflation), from the file the site built on September 2, 2026.	q.foot
+f2.foot.tag	f2	foot	Tag: the award number the file prints for the activity is printed in a document of the USAID Files that the catalogue carries; the amount is that award's obligation under this label, by number only, not the cost of what the document describes.	
+f2.foot.note	f2	foot	Sums are net of 211 rows of deobligations.	m.neg_rows
+f2.foot.src	f2	source	Source: ForeignAssistance.gov, the complete dataset (us_foreign_aid_complete.csv) as the site built it on September 2, 2026, 3,990,705 rows; every number recomputed by script from that file.	src.date,src.rows

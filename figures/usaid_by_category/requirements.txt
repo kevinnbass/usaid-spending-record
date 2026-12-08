@@ -1,0 +1,2 @@
+python3 3.11 or later (built with 3.14.4). Standard library only for build/pass_complete.py, build/bs_pass.py, build/cut_s25.py, build/make_record.py and build/draw.py --elements-only.
+playwright 1.62.0 with its Chromium, and Pillow 12.3.0: only to render the PNGs with build/draw.py.

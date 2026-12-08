@@ -1,0 +1,416 @@
+id	value	display	what	source	quote
+src.sha256	db909dd045e0cd4100a89bd0810d5b9aa4222c9d6a049c2261248ec56fd2ba11	db909dd0	sha256 of the complete file, read by build/extract.py	F1 via record/inputs/source_check.tsv	
+src.rows	3990705	3,990,705	rows read by build/extract.py	F1 via record/inputs/source_check.tsv	
+src.date	2026-09-02	September 2, 2026	the date the site built the file (HTTP Last-Modified)	F1 (the HTTP header of the download)	Last-Modified: Wed, 02 Sep 2026 17:40:59 GMT
+span.first	2001	2001	first fiscal year drawn	the period chosen for the figure	
+span.last	2025	2025	last fiscal year drawn	the period chosen for the figure	
+tot.usaid	483174832399	$483.2 billion	USAID-managed obligations FY2001-FY2025, all labels	F1 via record/inputs/usaid_obl_fy.tsv	
+drg.name	Democracy, Human Rights, and Governance	Democracy, Human Rights, and Governance	the US Category, as the file prints it	F1 via record/inputs/usaid_obl_cat_sector.tsv	
+drg.total	35204904909	$35.2 billion	USAID-managed obligations FY2001-FY2025 in the category	F1 via record/inputs/usaid_obl_cat_sector.tsv	
+drg.share_usaid	7.2862	7.3%	the category's share of all USAID-managed obligations	drg.total / tot.usaid	
+drg.s1.name	8	Good Governance	US Sector 8 of the category	F1 via record/inputs/usaid_obl_cat_sector.tsv and us_category_2_sector_names.tsv (names, all agencies)	
+drg.s1.obl	19753151618	$19.8 billion	its USAID-managed obligations FY2001-FY2025	F1 via record/inputs/usaid_obl_cat_sector.tsv	
+drg.s2.name	10	Civil Society	US Sector 10 of the category	F1 via record/inputs/usaid_obl_cat_sector.tsv and us_category_2_sector_names.tsv (names, all agencies)	
+drg.s2.obl	6931405314	$6.9 billion	its USAID-managed obligations FY2001-FY2025	F1 via record/inputs/usaid_obl_cat_sector.tsv	
+drg.s3.name	7	Rule of Law and Human Rights	US Sector 7 of the category	F1 via record/inputs/usaid_obl_cat_sector.tsv and us_category_2_sector_names.tsv (names, all agencies)	
+drg.s3.obl	4978431949	$5.0 billion	its USAID-managed obligations FY2001-FY2025	F1 via record/inputs/usaid_obl_cat_sector.tsv	
+drg.s4.name	9	Political Competition and Consensus-Building	US Sector 9 of the category	F1 via record/inputs/usaid_obl_cat_sector.tsv and us_category_2_sector_names.tsv (names, all agencies)	
+drg.s4.obl	3541916028	$3.5 billion	its USAID-managed obligations FY2001-FY2025	F1 via record/inputs/usaid_obl_cat_sector.tsv	
+drg.s5.name	46	Democracy, Human Rights, and Governance - General	US Sector 46 of the category	F1 via record/inputs/usaid_obl_cat_sector.tsv and us_category_2_sector_names.tsv (names, all agencies)	
+drg.s5.obl	0	$0	its USAID-managed obligations FY2001-FY2025	F1 via record/inputs/usaid_obl_cat_sector.tsv	
+drg.media_named_sectors	0	0	US Sectors of the category whose name holds the word media or information	F1 via record/inputs/usaid_obl_cat_sector.tsv	
+lab.1	1229008727	"International Purpose 15153 ""Media and free flow of information"": $1229.0M"	a label of the file whose name holds media or information, USAID-managed obligations FY2001-FY2025	F1 via record/inputs/usaid_obl_purpose_media.tsv	
+lab.2	251190330	"International Purpose 22040 ""Information and communication technology (ICT)"": $251.2M"	a label of the file whose name holds media or information, USAID-managed obligations FY2001-FY2025	F1 via record/inputs/usaid_obl_purpose_media.tsv	
+lab.3	3195764	"International Purpose 22030 ""Radio/television/print media"": $3.2M"	a label of the file whose name holds media or information, USAID-managed obligations FY2001-FY2025	F1 via record/inputs/usaid_obl_purpose_media.tsv	
+lab.22030	3195764	$3.2M	"International Purpose 22030 ""Radio/television/print media"" (filed under the US Sector Infrastructure), USAID-managed obligations FY2001-FY2025"	F1 via record/inputs/usaid_obl_purpose_media.tsv	
+lab.22030.name	Radio/television/print media	Radio/television/print media	its name as the file prints it	F1 via record/inputs/usaid_obl_purpose_media.tsv	
+m.code	15153	15153	International Purpose Code	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025)	
+m.name	Media and free flow of information	Media and free flow of information	International Purpose Name, as the file prints it	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025)	
+m.isector	Government and Civil Society	Government and Civil Society	International Sector Name of every such row (1 distinct)	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025)	
+m.rows	1569	1,569	obligation rows	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025)	
+m.total	1229008727	$1.23 billion	USAID-managed obligations FY2001-FY2025 under the label	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025)	
+m.total_exact	1229008727	$1,229,008,727	the same, to the dollar	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025)	
+m.share_usaid	0.2544	0.25%	share of all USAID-managed obligations	m.total / tot.usaid	
+m.neg_rows	211	211	rows with a negative amount (deobligations), netted in every sum	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025)	
+m.neg_sum	-27174374	-$27.2M	their sum	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025)	
+m.in_drg	1224846295	$1.22 billion	of it, filed under a US Sector of the category Democracy, Human Rights, and Governance	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025)	
+m.in_drg_pct	99.6613	99.7%	share of the label filed in that category	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025)	
+m.share_drg	3.4792	3.5%	the in-category part as a share of the category's obligations	m.in_drg / drg.total	
+m.us1	653779439	Good Governance (Democracy, Human Rights, and Governance): $653.8M	the label's dollars by US Sector	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025)	
+m.us2	566923943	Civil Society (Democracy, Human Rights, and Governance): $566.9M	the label's dollars by US Sector	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025)	
+m.us3	4162432	Direct Administrative Costs (Program Support): $4.2M	the label's dollars by US Sector	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025)	
+m.us4	4142913	Political Competition and Consensus-Building (Democracy, Human Rights, and Governance): $4.1M	the label's dollars by US Sector	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025)	
+m.cs_gg_pct	99.3242	99.3%	share filed under Civil Society or Good Governance	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025)	
+y.2001	2471117	$2.5M	the label's obligations in fiscal year 2001	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025)	
+y.2002	10033700	$10.0M	the label's obligations in fiscal year 2002	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025)	
+y.2003	4149873	$4.1M	the label's obligations in fiscal year 2003	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025)	
+y.2004	4444050	$4.4M	the label's obligations in fiscal year 2004	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025)	
+y.2005	135567	$0.1M	the label's obligations in fiscal year 2005	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025)	
+y.2006	8118870	$8.1M	the label's obligations in fiscal year 2006	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025)	
+y.2007	41732773	$41.7M	the label's obligations in fiscal year 2007	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025)	
+y.2008	44880342	$44.9M	the label's obligations in fiscal year 2008	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025)	
+y.2009	41741917	$41.7M	the label's obligations in fiscal year 2009	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025)	
+y.2010	67074627	$67.1M	the label's obligations in fiscal year 2010	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025)	
+y.2011	81045901	$81.0M	the label's obligations in fiscal year 2011	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025)	
+y.2012	69353239	$69.4M	the label's obligations in fiscal year 2012	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025)	
+y.2013	54797273	$54.8M	the label's obligations in fiscal year 2013	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025)	
+y.2014	37154534	$37.2M	the label's obligations in fiscal year 2014	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025)	
+y.2015	30382119	$30.4M	the label's obligations in fiscal year 2015	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025)	
+y.2016	32381316	$32.4M	the label's obligations in fiscal year 2016	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025)	
+y.2017	38603773	$38.6M	the label's obligations in fiscal year 2017	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025)	
+y.2018	45841115	$45.8M	the label's obligations in fiscal year 2018	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025)	
+y.2019	49993991	$50.0M	the label's obligations in fiscal year 2019	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025)	
+y.2020	68373677	$68.4M	the label's obligations in fiscal year 2020	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025)	
+y.2021	71815032	$71.8M	the label's obligations in fiscal year 2021	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025)	
+y.2022	124201160	$124.2M	the label's obligations in fiscal year 2022	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025)	
+y.2023	111933591	$111.9M	the label's obligations in fiscal year 2023	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025)	
+y.2024	141885915	$141.9M	the label's obligations in fiscal year 2024	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025)	
+y.2025	46463255	$46.5M	the label's obligations in fiscal year 2025	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025)	
+y.peak	2024	2024	the fiscal year with the most obligations under the label	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025)	
+y.peak_amt	141885915	$141.9M	its obligations	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025)	
+y.peak_pct	11.5447	11.5%	its share of the 25 years	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025)	
+y.2224	378020666	$378.0M	fiscal years 2022, 2023 and 2024 together	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025)	
+y.2224_pct	30.7582	30.8%	their share of the 25 years	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025)	
+y.0106	29353177	$29.4M	fiscal years 2001 to 2006 together	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025)	
+y.elem_first	2007	2007	"first fiscal year with rows named ""Media Freedom and Freedom of Information"" (framework-element rows, project number 2.4.2)"	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025)	
+y.switch	2018	2018	first fiscal year in which more of the label is filed under the US Sector Good Governance than under Civil Society (before: Civil Society)	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025)	
+y.switch_cs_before	36146933	$36.1M	the label under Civil Society the year before	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025)	
+y.switch_gg_after	42295094	$42.3M	the label under Good Governance that year	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025)	
+p.named_n	127	127	"distinct partner names that name a body (not withheld, not ""Other"", not a U.S. government entity)"	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Implementing Partner Name	
+p.01.name	InterNews	InterNews	partner rank 1, name as the file prints it	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Implementing Partner Name	
+p.01.amt	232788090	$232.8M	its obligations under the label	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Implementing Partner Name	
+p.01.pct	18.9411	18.9%	its share of the label	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Implementing Partner Name	
+p.02.name	International Research and Exchanges Board	International Research and Exchanges Board	partner rank 2, name as the file prints it	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Implementing Partner Name	
+p.02.amt	169573494	$169.6M	its obligations under the label	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Implementing Partner Name	
+p.02.pct	13.7976	13.8%	its share of the label	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Implementing Partner Name	
+p.03.name	Pact World	Pact World	partner rank 3, name as the file prints it	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Implementing Partner Name	
+p.03.amt	45854332	$45.9M	its obligations under the label	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Implementing Partner Name	
+p.03.pct	3.7310	3.7%	its share of the label	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Implementing Partner Name	
+p.04.name	Freedom House	Freedom House	partner rank 4, name as the file prints it	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Implementing Partner Name	
+p.04.amt	43320645	$43.3M	its obligations under the label	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Implementing Partner Name	
+p.04.pct	3.5248	3.5%	its share of the label	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Implementing Partner Name	
+p.05.name	FHI 360	FHI 360	partner rank 5, name as the file prints it	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Implementing Partner Name	
+p.05.amt	40699031	$40.7M	its obligations under the label	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Implementing Partner Name	
+p.05.pct	3.3115	3.3%	its share of the label	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Implementing Partner Name	
+p.06.name	Consortium for Elections and Political Process Strengthening	Consortium for Elections and Political Process Strengthening	partner rank 6, name as the file prints it	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Implementing Partner Name	
+p.06.amt	25054559	$25.1M	its obligations under the label	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Implementing Partner Name	
+p.06.pct	2.0386	2.0%	its share of the label	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Implementing Partner Name	
+p.07.name	International Center for Journalists	International Center for Journalists	partner rank 7, name as the file prints it	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Implementing Partner Name	
+p.07.amt	21628877	$21.6M	its obligations under the label	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Implementing Partner Name	
+p.07.pct	1.7599	1.8%	its share of the label	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Implementing Partner Name	
+p.08.name	International Republican Institute	International Republican Institute	partner rank 8, name as the file prints it	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Implementing Partner Name	
+p.08.amt	21425012	$21.4M	its obligations under the label	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Implementing Partner Name	
+p.08.pct	1.7433	1.7%	its share of the label	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Implementing Partner Name	
+p.09.name	Rockefeller Philanthropy Advisors	Rockefeller Philanthropy Advisors	partner rank 9, name as the file prints it	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Implementing Partner Name	
+p.09.amt	19820000	$19.8M	its obligations under the label	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Implementing Partner Name	
+p.09.pct	1.6127	1.6%	its share of the label	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Implementing Partner Name	
+p.10.name	Development Alternatives, Inc.	Development Alternatives, Inc.	partner rank 10, name as the file prints it	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Implementing Partner Name	
+p.10.amt	18349543	$18.3M	its obligations under the label	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Implementing Partner Name	
+p.10.pct	1.4930	1.5%	its share of the label	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Implementing Partner Name	
+p.11.name	Chemonics International, Inc.	Chemonics International, Inc.	partner rank 11, name as the file prints it	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Implementing Partner Name	
+p.11.amt	16274913	$16.3M	its obligations under the label	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Implementing Partner Name	
+p.11.pct	1.3242	1.3%	its share of the label	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Implementing Partner Name	
+p.12.name	Education Development Center	Education Development Center	partner rank 12, name as the file prints it	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Implementing Partner Name	
+p.12.amt	13693821	$13.7M	its obligations under the label	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Implementing Partner Name	
+p.12.pct	1.1142	1.1%	its share of the label	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Implementing Partner Name	
+p.13.name	Interflow Communications (Pvt) Ltd	Interflow Communications (Pvt) Ltd	partner rank 13, name as the file prints it	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Implementing Partner Name	
+p.13.amt	13250436	$13.3M	its obligations under the label	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Implementing Partner Name	
+p.13.pct	1.0781	1.1%	its share of the label	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Implementing Partner Name	
+p.14.name	Management Systems International	Management Systems International	partner rank 14, name as the file prints it	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Implementing Partner Name	
+p.14.amt	12872166	$12.9M	its obligations under the label	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Implementing Partner Name	
+p.14.pct	1.0474	1.0%	its share of the label	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Implementing Partner Name	
+p.15.name	Zinc Network	Zinc Network	partner rank 15, name as the file prints it	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Implementing Partner Name	
+p.15.amt	7161763	$7.2M	its obligations under the label	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Implementing Partner Name	
+p.15.pct	0.5827	0.6%	its share of the label	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Implementing Partner Name	
+p.16.name	DT Global	DT Global	partner rank 16, name as the file prints it	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Implementing Partner Name	
+p.16.amt	6893436	$6.9M	its obligations under the label	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Implementing Partner Name	
+p.16.pct	0.5609	0.6%	its share of the label	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Implementing Partner Name	
+p.17.name	Trust for Democratic Education and Accountability	Trust for Democratic Education and Accountability	partner rank 17, name as the file prints it	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Implementing Partner Name	
+p.17.amt	5575000	$5.6M	its obligations under the label	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Implementing Partner Name	
+p.17.pct	0.4536	0.5%	its share of the label	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Implementing Partner Name	
+p.18.name	Associacao H2N	Associacao H2N	partner rank 18, name as the file prints it	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Implementing Partner Name	
+p.18.amt	5413376	$5.4M	its obligations under the label	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Implementing Partner Name	
+p.18.pct	0.4405	0.4%	its share of the label	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Implementing Partner Name	
+p.19.name	Media Initiatives Center	Media Initiatives Center	partner rank 19, name as the file prints it	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Implementing Partner Name	
+p.19.amt	5059855	$5.1M	its obligations under the label	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Implementing Partner Name	
+p.19.pct	0.4117	0.4%	its share of the label	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Implementing Partner Name	
+p.20.name	Media Development Loan Fund	Media Development Loan Fund	partner rank 20, name as the file prints it	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Implementing Partner Name	
+p.20.amt	5000000	$5.0M	its obligations under the label	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Implementing Partner Name	
+p.20.pct	0.4068	0.4%	its share of the label	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Implementing Partner Name	
+p.21.name	Solidarity Center	Solidarity Center	partner rank 21, name as the file prints it	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Implementing Partner Name	
+p.21.amt	4969841	$5.0M	its obligations under the label	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Implementing Partner Name	
+p.21.pct	0.4044	0.4%	its share of the label	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Implementing Partner Name	
+p.22.name	Eurasia Foundation	Eurasia Foundation	partner rank 22, name as the file prints it	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Implementing Partner Name	
+p.22.amt	4893778	$4.9M	its obligations under the label	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Implementing Partner Name	
+p.22.pct	0.3982	0.4%	its share of the label	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Implementing Partner Name	
+p.23.name	University of Notre Dame	University of Notre Dame	partner rank 23, name as the file prints it	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Implementing Partner Name	
+p.23.amt	4792898	$4.8M	its obligations under the label	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Implementing Partner Name	
+p.23.pct	0.3900	0.4%	its share of the label	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Implementing Partner Name	
+p.24.name	Udruga Centar ZA Razvoj Medija I Analize	Udruga Centar ZA Razvoj Medija I Analize	partner rank 24, name as the file prints it	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Implementing Partner Name	
+p.24.amt	4350000	$4.3M	its obligations under the label	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Implementing Partner Name	
+p.24.pct	0.3539	0.4%	its share of the label	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Implementing Partner Name	
+p.25.name	Centar za promociju civilnog drutva	Centar za promociju civilnog drutva	partner rank 25, name as the file prints it	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Implementing Partner Name	
+p.25.amt	4236012	$4.2M	its obligations under the label	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Implementing Partner Name	
+p.25.pct	0.3447	0.3%	its share of the label	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Implementing Partner Name	
+p.26.name	Democracy Council	Democracy Council	partner rank 26, name as the file prints it	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Implementing Partner Name	
+p.26.amt	4066248	$4.1M	its obligations under the label	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Implementing Partner Name	
+p.26.pct	0.3309	0.3%	its share of the label	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Implementing Partner Name	
+p.27.name	Deloitte	Deloitte	partner rank 27, name as the file prints it	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Implementing Partner Name	
+p.27.amt	4000000	$4.0M	its obligations under the label	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Implementing Partner Name	
+p.27.pct	0.3255	0.3%	its share of the label	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Implementing Partner Name	
+p.28.name	Digital News Association, Inc	Digital News Association, Inc	partner rank 28, name as the file prints it	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Implementing Partner Name	
+p.28.amt	3608728	$3.6M	its obligations under the label	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Implementing Partner Name	
+p.28.pct	0.2936	0.3%	its share of the label	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Implementing Partner Name	
+p.29.name	Counterpart International	Counterpart International	partner rank 29, name as the file prints it	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Implementing Partner Name	
+p.29.amt	3225157	$3.2M	its obligations under the label	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Implementing Partner Name	
+p.29.pct	0.2624	0.3%	its share of the label	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Implementing Partner Name	
+p.30.name	Academy for Educational Development	Academy for Educational Development	partner rank 30, name as the file prints it	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Implementing Partner Name	
+p.30.amt	2968175	$3.0M	its obligations under the label	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Implementing Partner Name	
+p.30.pct	0.2415	0.2%	its share of the label	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Implementing Partner Name	
+p.rest.n	97	97	named partners below the 30 largest	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Implementing Partner Name	
+p.rest.amt	77380715	$77.4M	their obligations together	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Implementing Partner Name	
+p.rest.pct	6.2962	6.3%	their share	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Implementing Partner Name	
+p.top5.amt	532235592	$532.2M	the 5 largest named partners together	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Implementing Partner Name	
+p.top5.pct	43.3061	43.3%	their share of the label	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Implementing Partner Name	
+p.top2.amt	402361584	$402.4M	the 2 largest named partners together	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Implementing Partner Name	
+p.top2.pct	32.7387	32.7%	their share of the label	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Implementing Partner Name	
+p.withheld.amt	335265563	$335.3M	"obligations whose partner is names withheld by the government (the file prints ""... Redacted"")"	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Implementing Partner Name	NGO - United States Redacted; NGO - Non United States Redacted; Enterprise - United States Redacted; Multilateral - United Nations Organization Redacted; NGO - International Redacted; Network Redacted; Church and Faith Based - United States Redacted; Enterprise - Non United States Redacted; University/Research Institute - United States Redacted
+p.withheld.pct	27.2793	27.3%	their share of the label	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Implementing Partner Name	
+p.withheld.n	9	9	distinct labels of that kind	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Implementing Partner Name	
+p.withheld.1.name	NGO - United States Redacted	NGO - United States Redacted	a partner label of that kind, as the file prints it	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Implementing Partner Name	
+p.withheld.1.amt	196727865	$196.7M	its obligations under the label	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Implementing Partner Name	
+p.withheld.2.name	NGO - Non United States Redacted	NGO - Non United States Redacted	a partner label of that kind, as the file prints it	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Implementing Partner Name	
+p.withheld.2.amt	43887528	$43.9M	its obligations under the label	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Implementing Partner Name	
+p.withheld.3.name	Enterprise - United States Redacted	Enterprise - United States Redacted	a partner label of that kind, as the file prints it	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Implementing Partner Name	
+p.withheld.3.amt	42724711	$42.7M	its obligations under the label	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Implementing Partner Name	
+p.withheld.4.name	Multilateral - United Nations Organization Redacted	Multilateral - United Nations Organization Redacted	a partner label of that kind, as the file prints it	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Implementing Partner Name	
+p.withheld.4.amt	24708067	$24.7M	its obligations under the label	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Implementing Partner Name	
+p.withheld.5.name	NGO - International Redacted	NGO - International Redacted	a partner label of that kind, as the file prints it	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Implementing Partner Name	
+p.withheld.5.amt	19971230	$20.0M	its obligations under the label	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Implementing Partner Name	
+p.withheld.6.name	Network Redacted	Network Redacted	a partner label of that kind, as the file prints it	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Implementing Partner Name	
+p.withheld.6.amt	3600000	$3.6M	its obligations under the label	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Implementing Partner Name	
+p.withheld.7.name	Church and Faith Based - United States Redacted	Church and Faith Based - United States Redacted	a partner label of that kind, as the file prints it	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Implementing Partner Name	
+p.withheld.7.amt	2302466	$2.3M	its obligations under the label	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Implementing Partner Name	
+p.withheld.8.name	Enterprise - Non United States Redacted	Enterprise - Non United States Redacted	a partner label of that kind, as the file prints it	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Implementing Partner Name	
+p.withheld.8.amt	1043696	$1.0M	its obligations under the label	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Implementing Partner Name	
+p.withheld.9.name	University/Research Institute - United States Redacted	University/Research Institute - United States Redacted	a partner label of that kind, as the file prints it	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Implementing Partner Name	
+p.withheld.9.amt	300000	$0.3M	its obligations under the label	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Implementing Partner Name	
+p.unnamed.amt	27987935	$28.0M	"obligations whose partner is left unnamed (the file prints a class ending ""Other"")"	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Implementing Partner Name	Enterprise - Non United States Other; NGO - Non United States Other; NGO - United States Other; Enterprise - United States Other; University/Research Institute - Non United States Other; Government - Country Other
+p.unnamed.pct	2.2773	2.3%	their share of the label	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Implementing Partner Name	
+p.unnamed.n	6	6	distinct labels of that kind	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Implementing Partner Name	
+p.unnamed.1.name	Enterprise - Non United States Other	Enterprise - Non United States Other	a partner label of that kind, as the file prints it	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Implementing Partner Name	
+p.unnamed.1.amt	17434652	$17.4M	its obligations under the label	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Implementing Partner Name	
+p.unnamed.2.name	NGO - Non United States Other	NGO - Non United States Other	a partner label of that kind, as the file prints it	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Implementing Partner Name	
+p.unnamed.2.amt	6387641	$6.4M	its obligations under the label	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Implementing Partner Name	
+p.unnamed.3.name	NGO - United States Other	NGO - United States Other	a partner label of that kind, as the file prints it	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Implementing Partner Name	
+p.unnamed.3.amt	2153145	$2.2M	its obligations under the label	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Implementing Partner Name	
+p.unnamed.4.name	Enterprise - United States Other	Enterprise - United States Other	a partner label of that kind, as the file prints it	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Implementing Partner Name	
+p.unnamed.4.amt	2007111	$2.0M	its obligations under the label	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Implementing Partner Name	
+p.unnamed.5.name	University/Research Institute - Non United States Other	University/Research Institute - Non United States Other	a partner label of that kind, as the file prints it	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Implementing Partner Name	
+p.unnamed.5.amt	5386	$0.0M	its obligations under the label	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Implementing Partner Name	
+p.unnamed.6.name	Government - Country Other	Government - Country Other	a partner label of that kind, as the file prints it	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Implementing Partner Name	
+p.unnamed.6.amt	0	$0.0M	its obligations under the label	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Implementing Partner Name	
+p.usgov.amt	17555328	$17.6M	obligations whose partner is U.S. government entities in the partner column	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Implementing Partner Name	U.S. Government - General Services Administration; United States Agency for Global Media; U.S. Government - U.S. Institute for Peace; U.S. Government - U.S. Agency for International Development; U.S. Government - Department of Agriculture; U.S. Government - Department of State
+p.usgov.pct	1.4284	1.4%	their share of the label	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Implementing Partner Name	
+p.usgov.n	6	6	distinct labels of that kind	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Implementing Partner Name	
+p.usgov.1.name	U.S. Government - General Services Administration	U.S. Government - General Services Administration	a partner label of that kind, as the file prints it	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Implementing Partner Name	
+p.usgov.1.amt	5375115	$5.4M	its obligations under the label	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Implementing Partner Name	
+p.usgov.2.name	United States Agency for Global Media	United States Agency for Global Media	a partner label of that kind, as the file prints it	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Implementing Partner Name	
+p.usgov.2.amt	5082070	$5.1M	its obligations under the label	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Implementing Partner Name	
+p.usgov.3.name	U.S. Government - U.S. Institute for Peace	U.S. Government - U.S. Institute for Peace	a partner label of that kind, as the file prints it	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Implementing Partner Name	
+p.usgov.3.amt	3329518	$3.3M	its obligations under the label	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Implementing Partner Name	
+p.usgov.4.name	U.S. Government - U.S. Agency for International Development	U.S. Government - U.S. Agency for International Development	a partner label of that kind, as the file prints it	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Implementing Partner Name	
+p.usgov.4.amt	2327525	$2.3M	its obligations under the label	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Implementing Partner Name	
+p.usgov.5.name	U.S. Government - Department of Agriculture	U.S. Government - Department of Agriculture	a partner label of that kind, as the file prints it	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Implementing Partner Name	
+p.usgov.5.amt	1541100	$1.5M	its obligations under the label	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Implementing Partner Name	
+p.usgov.6.name	U.S. Government - Department of State	U.S. Government - Department of State	a partner label of that kind, as the file prints it	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Implementing Partner Name	
+p.usgov.6.amt	-100000	-$0.1M	its obligations under the label	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Implementing Partner Name	
+c.n	84	84	"distinct Country Name values (countries, regions and ""World"")"	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Country Name	
+c.01.name	Ukraine	Ukraine	place rank 1, as the file prints it	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Country Name	
+c.01.amt	192016234	$192.0M	its obligations under the label	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Country Name	
+c.01.pct	15.6237	15.6%	its share	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Country Name	
+c.02.name	Eastern Europe Region	Eastern Europe Region	place rank 2, as the file prints it	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Country Name	
+c.02.amt	97972140	$98.0M	its obligations under the label	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Country Name	
+c.02.pct	7.9716	8.0%	its share	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Country Name	
+c.03.name	World	World	place rank 3, as the file prints it	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Country Name	
+c.03.amt	83504921	$83.5M	its obligations under the label	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Country Name	
+c.03.pct	6.7945	6.8%	its share	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Country Name	
+c.04.name	Afghanistan	Afghanistan	place rank 4, as the file prints it	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Country Name	
+c.04.amt	51409124	$51.4M	its obligations under the label	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Country Name	
+c.04.pct	4.1830	4.2%	its share	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Country Name	
+c.05.name	South Sudan	South Sudan	place rank 5, as the file prints it	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Country Name	
+c.05.amt	50206166	$50.2M	its obligations under the label	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Country Name	
+c.05.pct	4.0851	4.1%	its share	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Country Name	
+c.06.name	Venezuela	Venezuela	place rank 6, as the file prints it	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Country Name	
+c.06.amt	41583000	$41.6M	its obligations under the label	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Country Name	
+c.06.pct	3.3835	3.4%	its share	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Country Name	
+c.07.name	Serbia	Serbia	place rank 7, as the file prints it	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Country Name	
+c.07.amt	34943102	$34.9M	its obligations under the label	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Country Name	
+c.07.pct	2.8432	2.8%	its share	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Country Name	
+c.08.name	Moldova	Moldova	place rank 8, as the file prints it	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Country Name	
+c.08.amt	34735571	$34.7M	its obligations under the label	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Country Name	
+c.08.pct	2.8263	2.8%	its share	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Country Name	
+c.09.name	Georgia	Georgia	place rank 9, as the file prints it	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Country Name	
+c.09.amt	34734127	$34.7M	its obligations under the label	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Country Name	
+c.09.pct	2.8262	2.8%	its share	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Country Name	
+c.10.name	Democratic Republic of the Congo	Democratic Republic of the Congo	place rank 10, as the file prints it	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Country Name	
+c.10.amt	34069585	$34.1M	its obligations under the label	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Country Name	
+c.10.pct	2.7721	2.8%	its share	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Country Name	
+c.11.name	Sudan (former)	Sudan (former)	place rank 11, as the file prints it	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Country Name	
+c.11.amt	30258000	$30.3M	its obligations under the label	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Country Name	
+c.11.pct	2.4620	2.5%	its share	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Country Name	
+c.12.name	Belarus	Belarus	place rank 12, as the file prints it	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Country Name	
+c.12.amt	29251426	$29.3M	its obligations under the label	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Country Name	
+c.12.pct	2.3801	2.4%	its share	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Country Name	
+c.13.name	Pakistan	Pakistan	place rank 13, as the file prints it	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Country Name	
+c.13.amt	28859396	$28.9M	its obligations under the label	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Country Name	
+c.13.pct	2.3482	2.3%	its share	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Country Name	
+c.14.name	Eurasia Region	Eurasia Region	place rank 14, as the file prints it	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Country Name	
+c.14.amt	28375268	$28.4M	its obligations under the label	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Country Name	
+c.14.pct	2.3088	2.3%	its share	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Country Name	
+c.15.name	Bosnia and Herzegovina	Bosnia and Herzegovina	place rank 15, as the file prints it	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Country Name	
+c.15.amt	26562885	$26.6M	its obligations under the label	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Country Name	
+c.15.pct	2.1613	2.2%	its share	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Country Name	
+c.16.name	Nicaragua	Nicaragua	place rank 16, as the file prints it	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Country Name	
+c.16.amt	26072509	$26.1M	its obligations under the label	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Country Name	
+c.16.pct	2.1214	2.1%	its share	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Country Name	
+c.17.name	Burma (Myanmar)	Burma (Myanmar)	place rank 17, as the file prints it	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Country Name	
+c.17.amt	23775311	$23.8M	its obligations under the label	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Country Name	
+c.17.pct	1.9345	1.9%	its share	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Country Name	
+c.18.name	Cuba	Cuba	place rank 18, as the file prints it	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Country Name	
+c.18.amt	22886615	$22.9M	its obligations under the label	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Country Name	
+c.18.pct	1.8622	1.9%	its share	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Country Name	
+c.19.name	Middle East and North Africa Region	Middle East and North Africa Region	place rank 19, as the file prints it	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Country Name	
+c.19.amt	22468989	$22.5M	its obligations under the label	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Country Name	
+c.19.pct	1.8282	1.8%	its share	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Country Name	
+c.20.name	Liberia	Liberia	place rank 20, as the file prints it	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Country Name	
+c.20.amt	20154320	$20.2M	its obligations under the label	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Country Name	
+c.20.pct	1.6399	1.6%	its share	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Country Name	
+c.21.name	Armenia	Armenia	place rank 21, as the file prints it	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Country Name	
+c.21.amt	19411527	$19.4M	its obligations under the label	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Country Name	
+c.21.pct	1.5794	1.6%	its share	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Country Name	
+c.22.name	Kyrgyzstan	Kyrgyzstan	place rank 22, as the file prints it	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Country Name	
+c.22.amt	19273975	$19.3M	its obligations under the label	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Country Name	
+c.22.pct	1.5683	1.6%	its share	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Country Name	
+c.23.name	Russia	Russia	place rank 23, as the file prints it	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Country Name	
+c.23.amt	17460720	$17.5M	its obligations under the label	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Country Name	
+c.23.pct	1.4207	1.4%	its share	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Country Name	
+c.24.name	Cambodia	Cambodia	place rank 24, as the file prints it	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Country Name	
+c.24.amt	16380778	$16.4M	its obligations under the label	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Country Name	
+c.24.pct	1.3328	1.3%	its share	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Country Name	
+c.25.name	Mozambique	Mozambique	place rank 25, as the file prints it	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Country Name	
+c.25.amt	16174016	$16.2M	its obligations under the label	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Country Name	
+c.25.pct	1.3160	1.3%	its share	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Country Name	
+c.26.name	Sri Lanka	Sri Lanka	place rank 26, as the file prints it	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Country Name	
+c.26.amt	16093593	$16.1M	its obligations under the label	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Country Name	
+c.26.pct	1.3095	1.3%	its share	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Country Name	
+c.27.name	Zimbabwe	Zimbabwe	place rank 27, as the file prints it	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Country Name	
+c.27.amt	15994755	$16.0M	its obligations under the label	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Country Name	
+c.27.pct	1.3014	1.3%	its share	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Country Name	
+c.28.name	North Macedonia	North Macedonia	place rank 28, as the file prints it	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Country Name	
+c.28.amt	15017595	$15.0M	its obligations under the label	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Country Name	
+c.28.pct	1.2219	1.2%	its share	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Country Name	
+c.29.name	Jordan	Jordan	place rank 29, as the file prints it	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Country Name	
+c.29.amt	13711044	$13.7M	its obligations under the label	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Country Name	
+c.29.pct	1.1156	1.1%	its share	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Country Name	
+c.30.name	Azerbaijan	Azerbaijan	place rank 30, as the file prints it	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Country Name	
+c.30.amt	12669165	$12.7M	its obligations under the label	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Country Name	
+c.30.pct	1.0308	1.0%	its share	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Country Name	
+c.rest.n	54	54	places below the 30 largest	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Country Name	
+c.rest.amt	152982870	$153.0M	their obligations together	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Country Name	
+c.rest.pct	12.4477	12.4%	their share	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Country Name	
+c.nosingle.amt	251616133	$251.6M	"obligations filed to ""World"" or to a row whose name ends ""Region"" (no single country)"	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Country Name	Eastern Europe Region; World; Eurasia Region; Middle East and North Africa Region; Sub-Saharan Africa Region; Latin America and Caribbean Region; Asia Region; Caribbean Region; Asia, Middle East and North Africa Region; Central and Eastern Europe Region; Middle East Region
+c.nosingle.pct	20.4731	20.5%	their share	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Country Name	
+c.nosingle.n	11	11	such rows	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Country Name	
+a.n	466	466	distinct Activity ID values under the label	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025)	
+a.01.id	214336	214336	activity rank 1, its Activity ID	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), grouped by Activity ID	
+a.01.name	USAID Media Activity	USAID Media Activity	its Activity Name, as the file prints it	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), grouped by Activity ID	
+a.01.place	Ukraine	Ukraine	its Country Name (the largest when several)	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), grouped by Activity ID	Ukraine 92625000
+a.01.years	2018-2025	2018-2025	fiscal years with obligations under the label	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), grouped by Activity ID	
+a.01.partner	NGO - United States Redacted	NGO - United States Redacted	its Implementing Partner Name, as the file prints it	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), grouped by Activity ID	
+a.01.amt	92625000	$92.6M	its obligations under the label	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), grouped by Activity ID	
+a.01.number	72012118CA00001	72012118CA00001	its Activity Project Number, as the file prints it	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), grouped by Activity ID	
+a.01.files	72012118CA00001	"named in the USAID Files: ""Disinformation Activity Data Sheet"", p. 97"	"the award number is printed in a document of the USAID Files whose row the catalogue carries (catalogue activity c1_02-a005, row r1_33-005, grade ""paid for"", tests T2)"	D1 page 97 (record/inputs/files_award_pages.tsv); A1 (record/inputs/files_awards.tsv)	72012118CA00001
+a.02.id	218234	218234	activity rank 2, its Activity ID	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), grouped by Activity ID	
+a.02.name	Transformation Communications Activity	Transformation Communications Activity	its Activity Name, as the file prints it	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), grouped by Activity ID	
+a.02.place	Ukraine	Ukraine	its Country Name (the largest when several)	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), grouped by Activity ID	Ukraine 35500000
+a.02.years	2020-2024	2020-2024	fiscal years with obligations under the label	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), grouped by Activity ID	
+a.02.partner	Enterprise - United States Redacted	Enterprise - United States Redacted	its Implementing Partner Name, as the file prints it	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), grouped by Activity ID	
+a.02.amt	35500000	$35.5M	its obligations under the label	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), grouped by Activity ID	
+a.02.number	72012120C00003	72012120C00003	its Activity Project Number, as the file prints it	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), grouped by Activity ID	
+a.02.files	72012120C00003	"named in the USAID Files: ""Disinformation Activity Data Sheet"", p. 95"	"the award number is printed in a document of the USAID Files whose row the catalogue carries (catalogue activity c1_02-a009, row x1_33-059, grade ""paid for"", tests T3)"	D1 page 95 (record/inputs/files_award_pages.tsv); A1 (record/inputs/files_awards.tsv)	Award Number: 72012120C00003
+a.03.id	191694	191694	activity rank 3, its Activity ID	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), grouped by Activity ID	
+a.03.name	USAID redacted this field in accordance with the exceptions outlined in the Foreign Aid Transparency and Accountability Act of 2016.	USAID redacted this field in accordance with the exceptions outlined in the Foreign Aid Transparency and Accountability Act of 2016.	its Activity Name, as the file prints it	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), grouped by Activity ID	
+a.03.place	Afghanistan	Afghanistan	its Country Name (the largest when several)	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), grouped by Activity ID	Afghanistan 30600412
+a.03.years	2011-2021	2011-2021	fiscal years with obligations under the label	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), grouped by Activity ID	
+a.03.partner	NGO - United States Redacted	NGO - United States Redacted	its Implementing Partner Name, as the file prints it	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), grouped by Activity ID	
+a.03.amt	30600412	$30.6M	its obligations under the label	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), grouped by Activity ID	
+a.03.number	AID-306-A-00-10-00533	AID-306-A-00-10-00533	its Activity Project Number, as the file prints it	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), grouped by Activity ID	
+a.04.id	201138	201138	activity rank 4, its Activity ID	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), grouped by Activity ID	
+a.04.name	Strengthening Free and Independent Media in South Sudan Program (i-STREAM)	Strengthening Free and Independent Media in South Sudan Program (i-STREAM)	its Activity Name, as the file prints it	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), grouped by Activity ID	
+a.04.place	South Sudan	South Sudan	its Country Name (the largest when several)	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), grouped by Activity ID	South Sudan 24819777
+a.04.years	2013-2017	2013-2017	fiscal years with obligations under the label	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), grouped by Activity ID	
+a.04.partner	InterNews	InterNews	its Implementing Partner Name, as the file prints it	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), grouped by Activity ID	
+a.04.amt	24819777	$24.8M	its obligations under the label	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), grouped by Activity ID	
+a.04.number	AID-668-A-13-00005	AID-668-A-13-00005	its Activity Project Number, as the file prints it	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), grouped by Activity ID	
+a.05.id	182454	182454	activity rank 5, its Activity ID	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), grouped by Activity ID	
+a.05.name	Media Freedom and Freedom of Information	Media Freedom and Freedom of Information	its Activity Name, as the file prints it	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), grouped by Activity ID	
+a.05.place	Ukraine and 9 more places	Ukraine and 9 more places	its Country Name (the largest when several)	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), grouped by Activity ID	Ukraine 9156676; Eurasia Region 4722084; Burma (Myanmar) 2334472; Kazakhstan 1640586; Tajikistan 1186014; Middle East and North Africa Region 1136159; Rwanda 838835; Kyrgyzstan 638215; Turkmenistan 563533; Uzbekistan 537058
+a.05.years	2007-2018	2007-2018	fiscal years with obligations under the label	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), grouped by Activity ID	
+a.05.partner	InterNews	InterNews	its Implementing Partner Name, as the file prints it	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), grouped by Activity ID	
+a.05.amt	22753632	$22.8M	its obligations under the label	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), grouped by Activity ID	
+a.05.number	2.4.2	2.4.2	its Activity Project Number, as the file prints it	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), grouped by Activity ID	
+a.06.id	217312	217312	activity rank 6, its Activity ID	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), grouped by Activity ID	
+a.06.name	Greater Internet Freedom (GIF) program	Greater Internet Freedom (GIF) program	its Activity Name, as the file prints it	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), grouped by Activity ID	
+a.06.place	World	World	its Country Name (the largest when several)	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), grouped by Activity ID	World 21150000
+a.06.years	2020-2023	2020-2023	fiscal years with obligations under the label	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), grouped by Activity ID	
+a.06.partner	InterNews	InterNews	its Implementing Partner Name, as the file prints it	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), grouped by Activity ID	
+a.06.amt	21150000	$21.1M	its obligations under the label	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), grouped by Activity ID	
+a.06.number	7200AA20CA00021	7200AA20CA00021	its Activity Project Number, as the file prints it	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), grouped by Activity ID	
+a.07.id	189037	189037	activity rank 7, its Activity ID	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), grouped by Activity ID	
+a.07.name	Bibliomist - Ukraine Global Libraries Program	Bibliomist - Ukraine Global Libraries Program	its Activity Name, as the file prints it	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), grouped by Activity ID	
+a.07.place	Ukraine	Ukraine	its Country Name (the largest when several)	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), grouped by Activity ID	Ukraine 19865229
+a.07.years	2010-2019	2010-2019	fiscal years with obligations under the label	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), grouped by Activity ID	
+a.07.partner	International Research and Exchanges Board	International Research and Exchanges Board	its Implementing Partner Name, as the file prints it	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), grouped by Activity ID	
+a.07.amt	19865229	$19.9M	its obligations under the label	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), grouped by Activity ID	
+a.07.number	AID-121-G-00-09-00704	AID-121-G-00-09-00704	its Activity Project Number, as the file prints it	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), grouped by Activity ID	
+a.08.id	220074	220074	activity rank 8, its Activity ID	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), grouped by Activity ID	
+a.08.name	Public Interest Media Fund	Public Interest Media Fund	its Activity Name, as the file prints it	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), grouped by Activity ID	
+a.08.place	World	World	its Country Name (the largest when several)	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), grouped by Activity ID	World 19820000
+a.08.years	2022	2022	fiscal years with obligations under the label	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), grouped by Activity ID	
+a.08.partner	Rockefeller Philanthropy Advisors	Rockefeller Philanthropy Advisors	its Implementing Partner Name, as the file prints it	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), grouped by Activity ID	
+a.08.amt	19820000	$19.8M	its obligations under the label	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), grouped by Activity ID	
+a.08.number	7200AA22GR00001	7200AA22GR00001	its Activity Project Number, as the file prints it	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), grouped by Activity ID	
+a.09.id	196344	196344	activity rank 9, its Activity ID	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), grouped by Activity ID	
+a.09.name	Ukraine Media Project	Ukraine Media Project	its Activity Name, as the file prints it	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), grouped by Activity ID	
+a.09.place	Ukraine	Ukraine	its Country Name (the largest when several)	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), grouped by Activity ID	Ukraine 19481118
+a.09.years	2011-2022	2011-2022	fiscal years with obligations under the label	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), grouped by Activity ID	
+a.09.partner	InterNews	InterNews	its Implementing Partner Name, as the file prints it	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), grouped by Activity ID	
+a.09.amt	19481118	$19.5M	its obligations under the label	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), grouped by Activity ID	
+a.09.number	AID-121-A-11-00002	AID-121-A-11-00002	its Activity Project Number, as the file prints it	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), grouped by Activity ID	
+a.10.id	192743	192743	activity rank 10, its Activity ID	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), grouped by Activity ID	
+a.10.name	Media Sector Development Program (MSDP) in the Democratic Republic of Congo	Media Sector Development Program (MSDP) in the Democratic Republic of Congo	its Activity Name, as the file prints it	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), grouped by Activity ID	
+a.10.place	Democratic Republic of the Congo	Democratic Republic of the Congo	its Country Name (the largest when several)	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), grouped by Activity ID	Democratic Republic of the Congo 18828294
+a.10.years	2011-2021	2011-2021	fiscal years with obligations under the label	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), grouped by Activity ID	
+a.10.partner	InterNews	InterNews	its Implementing Partner Name, as the file prints it	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), grouped by Activity ID	
+a.10.amt	18828294	$18.8M	its obligations under the label	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), grouped by Activity ID	
+a.10.number	AID-623-A-11-00004	AID-623-A-11-00004	its Activity Project Number, as the file prints it	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), grouped by Activity ID	
+a.11.id	182466	182466	activity rank 11, its Activity ID	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), grouped by Activity ID	
+a.11.name	Media Freedom and Freedom of Information	Media Freedom and Freedom of Information	its Activity Name, as the file prints it	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), grouped by Activity ID	
+a.11.place	Afghanistan and 8 more places	Afghanistan and 8 more places	its Country Name (the largest when several)	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), grouped by Activity ID	Afghanistan 8683275; West Bank and Gaza 4000000; Belarus 3595000; World 1305000; Haiti 500000; Eurasia Region 160973; Kazakhstan 160000; Uzbekistan 32481; Tajikistan 9727
+a.11.years	2007-2014	2007-2014	fiscal years with obligations under the label	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), grouped by Activity ID	
+a.11.partner	Pact World	Pact World	its Implementing Partner Name, as the file prints it	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), grouped by Activity ID	
+a.11.amt	18446456	$18.4M	its obligations under the label	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), grouped by Activity ID	
+a.11.number	2.4.2	2.4.2	its Activity Project Number, as the file prints it	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), grouped by Activity ID	
+a.12.id	203658	203658	activity rank 12, its Activity ID	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), grouped by Activity ID	
+a.12.name	Assisting Independent News Supply	Assisting Independent News Supply	its Activity Name, as the file prints it	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), grouped by Activity ID	
+a.12.place	Venezuela	Venezuela	its Country Name (the largest when several)	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), grouped by Activity ID	Venezuela 18121533
+a.12.years	2014-2023	2014-2023	fiscal years with obligations under the label	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), grouped by Activity ID	
+a.12.partner	International Republican Institute	International Republican Institute	its Implementing Partner Name, as the file prints it	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), grouped by Activity ID	
+a.12.amt	18121533	$18.1M	its obligations under the label	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), grouped by Activity ID	
+a.12.number	AID-OAA-A-14-00034	AID-OAA-A-14-00034	its Activity Project Number, as the file prints it	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), grouped by Activity ID	
+a.top12_tagged	2	2	of the 12 largest activities, those whose award number a catalogue row of the USAID Files carries	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), grouped by Activity ID	
+a.ukr	192016234	$192.0M	Ukraine, all activities (equals c.01.amt)	F1 via record/inputs/rows_15153.csv (purpose 15153, Obligations, FY2001-FY2025), column Country Name	
+q.foot		Categories are the U.S. government's own: ForeignAssistance.gov labels each activity with a US Category and a US Sector. A label says how an activity was filed, not what was done. Amounts are obligations: money committed for activities USAID managed, fiscal years 2001 to 2025, in the dollars of each year (not adjusted for inflation), from the file the site built on September 2, 2026.	a sentence of the figure's foot (the wording the data's owner requires)	the figure's foot	
+q.withheld		The government withholds the partner's name for 27.3% of these dollars.	a sentence of the figure's foot where partner names appear, the share = p.withheld.pct	the figure's foot	
+q.label		These are the government's labels. A label says how an activity was filed, not what was done; the work described in the USAID Files is not all filed under these labels, and most money under them is other work.	a sentence of the figure's foot for purpose code 15153	the figure's foot	

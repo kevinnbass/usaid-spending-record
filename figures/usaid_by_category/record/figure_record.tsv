@@ -1,0 +1,517 @@
+id	value	display	what	source_id
+act4.2023.obl	14400000000	$14.4 billion	FY2023 obligations of US Sector 25's largest activity that year (Activity ID 221969)	S1
+act4.desc	to support macroeconomic assistance for the Government of Ukraine	to support macroeconomic assistance for the Government of Ukraine	words of its Activity Description	S1
+act4.gt_ha	yes	yes	it exceeds all of Humanitarian Assistance in FY2023	S1
+act4.name	Macroeconomic Support	Macroeconomic Support	its Activity Name	S1
+bs.b.s25.budget_support	7112912434	$7.1 billion; 30 rows; 15.62%	US Sector 25 dollars whose words say budget support	S1
+bs.b.s25.cash_transfer	8270286798	$8.3 billion; 31 rows; 18.16%	US Sector 25 dollars whose words say cash transfer	S1
+bs.b.s25.matched	9279218434	$9.3 billion	US Sector 25 dollars whose activity name, description or purpose name says budget support, direct budget support, budgetary support, cash transfer or budget assistance	S1
+bs.b.top.2	766356000	$0.8 billion	"second largest matched line: FY2024, Jordan, partner Government of Jordan, ""Cash Transfer to Government of Jordan"""	S1
+bs.branch	part	part	the matched share is 20.38%: the activities say it of part of the sector	S1
+bs.c.name	World Bank Group	World Bank Group	the partner of the Ukraine FY2022-FY2025 dollars of US Sector 25, as the file prints it	S1
+bs.c.wbg	30213754863	$30.2 billion	of them, with that partner	S1
+bs.c.wbg_pct	98.20	98.20%	share of the Ukraine FY2022-FY2025 dollars of US Sector 25 with that partner	S1
+bs.c.withheld	20000000	$20.0 million	"of them, with the partner's name withheld (""... Redacted"")"	S1
+bs.c.withheld_pct	0.07	0.07%	share withheld	S1
+bs.gloss.both	which holds budget support to governments ($9.3 billion of it described by the activities themselves as budget support or a cash transfer)	which holds budget support to governments ($9.3 billion of it described by the activities themselves as budget support or a cash transfer)	the gloss on US Sector 25, X from bs.b.s25.matched	S3
+cat.1.name	Peace and Security	Peace and Security	US Category 1 as printed	S1
+cat.1.obl	12520556707	$12.5 billion	obligations, Peace and Security	S1
+cat.1.rank	7	7	rank by obligations	S1
+cat.1.share	2.59	3%	share of all obligations, Peace and Security	S1
+cat.2.name	Democracy, Human Rights, and Governance	Democracy, Human Rights, and Governance	US Category 2 as printed	S1
+cat.2.obl	35204904909	$35.2 billion	obligations, Democracy, Human Rights, and Governance	S1
+cat.2.rank	5	5	rank by obligations	S1
+cat.2.share	7.29	7%	share of all obligations, Democracy, Human Rights, and Governance	S1
+cat.3.name	Health	Health	US Category 3 as printed	S1
+cat.3.obl	140763219677	$140.8 billion	obligations, Health	S1
+cat.3.rank	1	1	rank by obligations	S1
+cat.3.share	29.13	29%	share of all obligations, Health	S1
+cat.4.name	Education and Social Services	Education and Social Services	US Category 4 as printed	S1
+cat.4.obl	30949201295	$30.9 billion	obligations, Education and Social Services	S1
+cat.4.rank	6	6	rank by obligations	S1
+cat.4.share	6.41	6%	share of all obligations, Education and Social Services	S1
+cat.5.name	Economic Development	Economic Development	US Category 5 as printed	S1
+cat.5.obl	98216980826	$98.2 billion	obligations, Economic Development	S1
+cat.5.rank	3	3	rank by obligations	S1
+cat.5.share	20.33	20%	share of all obligations, Economic Development	S1
+cat.6.name	Environment	Environment	US Category 6 as printed	S1
+cat.6.obl	6144824890	$6.1 billion	obligations, Environment	S1
+cat.6.rank	8	8	rank by obligations	S1
+cat.6.share	1.27	1%	share of all obligations, Environment	S1
+cat.7.name	Humanitarian Assistance	Humanitarian Assistance	US Category 7 as printed	S1
+cat.7.obl	107375104767	$107.4 billion	obligations, Humanitarian Assistance	S1
+cat.7.rank	2	2	rank by obligations	S1
+cat.7.share	22.22	22%	share of all obligations, Humanitarian Assistance	S1
+cat.8.name	Program Support	Program Support	US Category 8 as printed	S1
+cat.8.obl	51997561459	$52.0 billion	obligations, Program Support	S1
+cat.8.rank	4	4	rank by obligations	S1
+cat.8.share	10.76	11%	share of all obligations, Program Support	S1
+cat.9.name	Multi-sector	Multi-sector	US Category 9 as printed	S1
+cat.9.obl	2477869	$2.5 million	obligations, Multi-sector	S1
+cat.9.rank	9	9	rank by obligations	S1
+cat.9.share	0.00	less than 0.01%	share of all obligations, Multi-sector	S1
+drg.nsec	5	5	US Sectors filed under Democracy, Human Rights, and Governance (all agencies, all years)	S1
+ed.rest	52677297137	$52.7 billion	Economic Development without US Sector 25	S1
+ha.high.fy	2022	FY2022	year of the highest Humanitarian Assistance share	S1
+ha.id	7	7	US Category id of Humanitarian Assistance	S1
+ha.low.fy	2001	FY2001	year of the lowest Humanitarian Assistance share	S1
+largest.cents	29	29 cents	cents of every dollar under the largest category (Health)	S1
+largest.id	3	Health	the largest US Category	S1
+p15153.in_cs_gg	99.32	99.3%	share of code 15153 under Civil Society and Good Governance	S1
+p15153.name	Media and free flow of information	Media and free flow of information	International Purpose Name of code 15153	S1
+p15153.obl	1229008727	$1.2 billion	obligations, purpose code 15153	S1
+p15153.share	0.25	0.25%	share of all obligations, purpose code 15153	S1
+q.required	Categories are the U.S. government's own: ForeignAssistance.gov labels each activity with a US Category and a US Sector. A label says how an activity was filed, not what was done. Amounts are obligations: money committed for activities USAID managed, fiscal years 2001 to 2025, in the dollars of each year (not adjusted for inflation), from the file the site built on September 2, 2026.	Categories are the U.S. government's own: ForeignAssistance.gov labels each activity with a US Category and a US Sector. A label says how an activity was filed, not what was done. Amounts are obligations: money committed for activities USAID managed, fiscal years 2001 to 2025, in the dollars of each year (not adjusted for inflation), from the file the site built on September 2, 2026.	the sentence required on every figure from this record (brackets: the years drawn)	S3
+q.ruling.label	These are the government's labels. A label says how an activity was filed, not what was done; the work described in the USAID Files is not all filed under these labels, and most money under them is other work.	These are the government's labels. A label says how an activity was filed, not what was done; the work described in the USAID Files is not all filed under these labels, and most money under them is other work.	the sentence required beside purpose code 15153	S3
+q.ruling.largest	the government's largest category for USAID	the government's largest category for USAID	the required words for Health	S3
+q.ruling.ps_gloss	USAID's administrative costs, monitoring and evaluation	USAID's administrative costs, monitoring and evaluation	the required gloss on Program Support	S3
+q.ruling.withheld	The government withholds the partner's name for 0.07% of these dollars.	The government withholds the partner's name for 0.07% of these dollars.	the sentence required where a partner is named (bracket: the withheld share)	S3
+q.site.pre2001	Prior to 2001, the U.S. foreign assistance data reported by U.S. government agencies did not contain detailed, activity-level information, nor did it contain disbursements.	Prior to 2001, the U.S. foreign assistance data reported by U.S. government agencies did not contain detailed, activity-level information, nor did it contain disbursements.	the site's own words on data before 2001	S2
+r4.gt_ha.n	2	2	years in which US Sector 25 exceeds all of Humanitarian Assistance	S1
+r4.gt_ha.years	2023,2025	2023 and 2025	those years	S1
+r4.gt_health.years	2023,2025	2023 and 2025	years in which US Sector 25 exceeds all of Health	S1
+r4.ps.cents	11	11 cents	cents of every dollar under Program Support	S1
+r4.ps3.lt_ps	yes	yes	the three are less than Program Support	S1
+r4.ps3.obl	49614582892	$49.6 billion	Education and Social Services, Peace and Security and Environment together	S1
+r4.span.nyears	25	25	fiscal years drawn	S1
+r4.ukr_gt_ha.years	2023,2025	2023 and 2025	years in which its Ukraine dollars alone exceed all of Humanitarian Assistance	S1
+s25.2022_2025	36023521323	$36.0 billion	obligations FY2022-FY2025, US Sector 25	S1
+sec.1.cat	1	Peace and Security	category of US Sector 1	S1
+sec.1.name	Counter-Terrorism	Counter-Terrorism	US Sector 1 as printed	S1
+sec.1.obl	484681397	$0.5 billion	obligations, US Sector Counter-Terrorism	S1
+sec.10.cat	2	Democracy, Human Rights, and Governance	category of US Sector 10	S1
+sec.10.name	Civil Society	Civil Society	US Sector 10 as printed	S1
+sec.10.obl	6931405314	$6.9 billion	obligations, US Sector Civil Society	S1
+sec.11.cat	3	Health	category of US Sector 11	S1
+sec.11.name	HIV/AIDS	HIV/AIDS	US Sector 11 as printed	S1
+sec.11.obl	72947264502	$72.9 billion	obligations, US Sector HIV/AIDS	S1
+sec.12.cat	3	Health	category of US Sector 12	S1
+sec.12.name	Tuberculosis	Tuberculosis	US Sector 12 as printed	S1
+sec.12.obl	4215126262	$4.2 billion	obligations, US Sector Tuberculosis	S1
+sec.13.cat	3	Health	category of US Sector 13	S1
+sec.13.name	Malaria	Malaria	US Sector 13 as printed	S1
+sec.13.obl	11041711866	$11.0 billion	obligations, US Sector Malaria	S1
+sec.14.cat	3	Health	category of US Sector 14	S1
+sec.14.name	Pandemic Influenza and Other Emerging Threats (PIOET)	Pandemic Influenza and Other Emerging Threats (PIOET)	US Sector 14 as printed	S1
+sec.14.obl	7287859734	$7.3 billion	obligations, US Sector Pandemic Influenza and Other Emerging Threats (PIOET)	S1
+sec.15.cat	3	Health	category of US Sector 15	S1
+sec.15.name	Other Public Health Threats	Other Public Health Threats	US Sector 15 as printed	S1
+sec.15.obl	6367055071	$6.4 billion	obligations, US Sector Other Public Health Threats	S1
+sec.16.cat	3	Health	category of US Sector 16	S1
+sec.16.name	Maternal and Child Health	Maternal and Child Health	US Sector 16 as printed	S1
+sec.16.obl	17643840049	$17.6 billion	obligations, US Sector Maternal and Child Health	S1
+sec.17.cat	3	Health	category of US Sector 17	S1
+sec.17.name	Family Planning and Reproductive Health	Family Planning and Reproductive Health	US Sector 17 as printed	S1
+sec.17.obl	11185774655	$11.2 billion	obligations, US Sector Family Planning and Reproductive Health	S1
+sec.18.cat	3	Health	category of US Sector 18	S1
+sec.18.name	Water Supply and Sanitation	Water Supply and Sanitation	US Sector 18 as printed	S1
+sec.18.obl	6111099515	$6.1 billion	obligations, US Sector Water Supply and Sanitation	S1
+sec.19.cat	3	Health	category of US Sector 19	S1
+sec.19.name	Nutrition	Nutrition	US Sector 19 as printed	S1
+sec.19.obl	3908986601	$3.9 billion	obligations, US Sector Nutrition	S1
+sec.2.cat	1	Peace and Security	category of US Sector 2	S1
+sec.2.name	Combating Weapons of Mass Destruction (WMD)	Combating Weapons of Mass Destruction (WMD)	US Sector 2 as printed	S1
+sec.2.obl	238931698	$0.2 billion	obligations, US Sector Combating Weapons of Mass Destruction (WMD)	S1
+sec.20.cat	4	Education and Social Services	category of US Sector 20	S1
+sec.20.name	Basic Education	Basic Education	US Sector 20 as printed	S1
+sec.20.obl	13978536130	$14.0 billion	obligations, US Sector Basic Education	S1
+sec.21.cat	4	Education and Social Services	category of US Sector 21	S1
+sec.21.name	Higher Education	Higher Education	US Sector 21 as printed	S1
+sec.21.obl	3067559770	$3.1 billion	obligations, US Sector Higher Education	S1
+sec.22.cat	4	Education and Social Services	category of US Sector 22	S1
+sec.22.name	Policies, Regulations, and Systems	Policies, Regulations, and Systems	US Sector 22 as printed	S1
+sec.22.obl	2603055529	$2.6 billion	obligations, US Sector Policies, Regulations, and Systems	S1
+sec.23.cat	4	Education and Social Services	category of US Sector 23	S1
+sec.23.name	Social Services	Social Services	US Sector 23 as printed	S1
+sec.23.obl	5384813730	$5.4 billion	obligations, US Sector Social Services	S1
+sec.24.cat	4	Education and Social Services	category of US Sector 24	S1
+sec.24.name	Social Assistance	Social Assistance	US Sector 24 as printed	S1
+sec.24.obl	5915236136	$5.9 billion	obligations, US Sector Social Assistance	S1
+sec.25.cat	5	Economic Development	category of US Sector 25	S1
+sec.25.name	Macroeconomic Foundation for Growth	Macroeconomic Foundation for Growth	US Sector 25 as printed	S1
+sec.25.obl	45539683689	$45.5 billion	obligations, US Sector Macroeconomic Foundation for Growth	S1
+sec.26.cat	5	Economic Development	category of US Sector 26	S1
+sec.26.name	Trade and Investment	Trade and Investment	US Sector 26 as printed	S1
+sec.26.obl	4043704177	$4.0 billion	obligations, US Sector Trade and Investment	S1
+sec.27.cat	5	Economic Development	category of US Sector 27	S1
+sec.27.name	Financial Sector	Financial Sector	US Sector 27 as printed	S1
+sec.27.obl	4411671357	$4.4 billion	obligations, US Sector Financial Sector	S1
+sec.28.cat	5	Economic Development	category of US Sector 28	S1
+sec.28.name	Infrastructure	Infrastructure	US Sector 28 as printed	S1
+sec.28.obl	13322262310	$13.3 billion	obligations, US Sector Infrastructure	S1
+sec.29.cat	5	Economic Development	category of US Sector 29	S1
+sec.29.name	Agriculture	Agriculture	US Sector 29 as printed	S1
+sec.29.obl	19100321471	$19.1 billion	obligations, US Sector Agriculture	S1
+sec.3.cat	1	Peace and Security	category of US Sector 3	S1
+sec.3.name	Stabilization Operations and Security Sector Reform	Stabilization Operations and Security Sector Reform	US Sector 3 as printed	S1
+sec.3.obl	815831289	$0.8 billion	obligations, US Sector Stabilization Operations and Security Sector Reform	S1
+sec.30.cat	5	Economic Development	category of US Sector 30	S1
+sec.30.name	Private Sector Competitiveness	Private Sector Competitiveness	US Sector 30 as printed	S1
+sec.30.obl	10017419899	$10.0 billion	obligations, US Sector Private Sector Competitiveness	S1
+sec.31.cat	5	Economic Development	category of US Sector 31	S1
+sec.31.name	Economic Opportunity	Economic Opportunity	US Sector 31 as printed	S1
+sec.31.obl	1781917923	$1.8 billion	obligations, US Sector Economic Opportunity	S1
+sec.35.cat	6	Environment	category of US Sector 35	S1
+sec.35.name	Natural Resources and Biodiversity	Natural Resources and Biodiversity	US Sector 35 as printed	S1
+sec.35.obl	2015416638	$2.0 billion	obligations, US Sector Natural Resources and Biodiversity	S1
+sec.36.cat	6	Environment	category of US Sector 36	S1
+sec.36.name	Clean Productive Environment	Clean Productive Environment	US Sector 36 as printed	S1
+sec.36.obl	4088718122	$4.1 billion	obligations, US Sector Clean Productive Environment	S1
+sec.37.cat	7	Humanitarian Assistance	category of US Sector 37	S1
+sec.37.name	Protection, Assistance and Solutions	Protection, Assistance and Solutions	US Sector 37 as printed	S1
+sec.37.obl	102811093917	$102.8 billion	obligations, US Sector Protection, Assistance and Solutions	S1
+sec.38.cat	7	Humanitarian Assistance	category of US Sector 38	S1
+sec.38.name	Disaster Readiness	Disaster Readiness	US Sector 38 as printed	S1
+sec.38.obl	4564010850	$4.6 billion	obligations, US Sector Disaster Readiness	S1
+sec.4.cat	1	Peace and Security	category of US Sector 4	S1
+sec.4.name	Counter-Narcotics	Counter-Narcotics	US Sector 4 as printed	S1
+sec.4.obl	2296605658	$2.3 billion	obligations, US Sector Counter-Narcotics	S1
+sec.41.cat	8	Program Support	category of US Sector 41	S1
+sec.41.name	Direct Administrative Costs	Direct Administrative Costs	US Sector 41 as printed	S1
+sec.41.obl	51653141883	$51.7 billion	obligations, US Sector Direct Administrative Costs	S1
+sec.42.cat	8	Program Support	category of US Sector 42	S1
+sec.42.name	Monitoring and Evaluation	Monitoring and Evaluation	US Sector 42 as printed	S1
+sec.42.obl	344419576	$0.3 billion	obligations, US Sector Monitoring and Evaluation	S1
+sec.44.cat	6	Environment	category of US Sector 44	S1
+sec.44.name	Environment	Environment	US Sector 44 as printed	S1
+sec.44.obl	40690130	$40.7 million	obligations, US Sector Environment	S1
+sec.46.name	Democracy, Human Rights, and Governance - General	Democracy, Human Rights, and Governance - General	US Sector 46 as printed (no USAID-managed row)	S1
+sec.46.obl	0	$0	obligations, US Sector Democracy, Human Rights, and Governance - General: no USAID-managed row	S1
+sec.47.cat	3	Health	category of US Sector 47	S1
+sec.47.name	Health - General	Health - General	US Sector 47 as printed	S1
+sec.47.obl	54501422	$54.5 million	obligations, US Sector Health - General	S1
+sec.5.cat	1	Peace and Security	category of US Sector 5	S1
+sec.5.name	Transnational Crime	Transnational Crime	US Sector 5 as printed	S1
+sec.5.obl	153059557	$0.2 billion	obligations, US Sector Transnational Crime	S1
+sec.52.cat	9	Multi-sector	category of US Sector 52	S1
+sec.52.name	Multi-sector - Unspecified	Multi-sector - Unspecified	US Sector 52 as printed	S1
+sec.52.obl	2477869	$2.5 million	obligations, US Sector Multi-sector - Unspecified	S1
+sec.6.cat	1	Peace and Security	category of US Sector 6	S1
+sec.6.name	Conflict Mitigation and Reconciliation	Conflict Mitigation and Reconciliation	US Sector 6 as printed	S1
+sec.6.obl	8531447108	$8.5 billion	obligations, US Sector Conflict Mitigation and Reconciliation	S1
+sec.7.cat	2	Democracy, Human Rights, and Governance	category of US Sector 7	S1
+sec.7.name	Rule of Law and Human Rights	Rule of Law and Human Rights	US Sector 7 as printed	S1
+sec.7.obl	4978431949	$5.0 billion	obligations, US Sector Rule of Law and Human Rights	S1
+sec.8.cat	2	Democracy, Human Rights, and Governance	category of US Sector 8	S1
+sec.8.name	Good Governance	Good Governance	US Sector 8 as printed	S1
+sec.8.obl	19753151618	$19.8 billion	obligations, US Sector Good Governance	S1
+sec.9.cat	2	Democracy, Human Rights, and Governance	category of US Sector 9	S1
+sec.9.name	Political Competition and Consensus-Building	Political Competition and Consensus-Building	US Sector 9 as printed	S1
+sec.9.obl	3541916028	$3.5 billion	obligations, US Sector Political Competition and Consensus-Building	S1
+span.first	2001	2001	first fiscal year drawn	S1
+span.last	2025	2025	last fiscal year drawn	S1
+span.ncat	9	9	US Categories with obligations FY2001-FY2025	S1
+span.ncat_other	8	8	categories other than Humanitarian Assistance	S1
+src.build_date	2026-09-02	September 2, 2026	the build of the complete file (Last-Modified: Wed, 02 Sep 2026 17:40:59 GMT)	S1
+src.latest_date	2026-06-01	June 1, 2026	latest Transaction Date in the file	S1
+src.rows	3990705	3,990,705	rows read from the complete file	S1
+src.sha256	db909dd045e0cd4100a89bd0810d5b9aa4222c9d6a049c2261248ec56fd2ba11	db909dd045e0cd4100a89bd0810d5b9aa4222c9d6a049c2261248ec56fd2ba11	sha256 of the complete file	S1
+tot.obl	483174832399	$483.2 billion	obligations FY2001-FY2025, all categories	S1
+ukr.s25	30769000000	$30.8 billion	"obligations FY2022-FY2025, US Sector 25, Country Name ""Ukraine"""	S1
+ukr.s25.2022	8509000000	$8.5 billion	FY2022, US Sector 25, Ukraine	S1
+ukr.s25.2023	14406000000	$14.4 billion	FY2023, US Sector 25, Ukraine	S1
+ukr.s25.2024	3904000000	$3.9 billion	FY2024, US Sector 25, Ukraine	S1
+ukr.s25.2025	3950000000	$4.0 billion	FY2025, US Sector 25, Ukraine	S1
+yr.2000.obl	6807905034	$6.8 billion	FY2000 obligations (not drawn: before the complete span)	S1
+yr.2000.s25_pct	85.86	86%	FY2000 share filed under US Sector 25	S1
+yr.2001.cat.1	272894597	$0.3 billion	FY2001 obligations, Peace and Security	S1
+yr.2001.cat.2	1489282243	$1.5 billion	FY2001 obligations, Democracy, Human Rights, and Governance	S1
+yr.2001.cat.3	1309796574	$1.3 billion	FY2001 obligations, Health	S1
+yr.2001.cat.4	1105298257	$1.1 billion	FY2001 obligations, Education and Social Services	S1
+yr.2001.cat.5	1151807495	$1.2 billion	FY2001 obligations, Economic Development	S1
+yr.2001.cat.6	248551994	$0.2 billion	FY2001 obligations, Environment	S1
+yr.2001.cat.7	728527661	$0.7 billion	FY2001 obligations, Humanitarian Assistance	S1
+yr.2001.cat.8	644787786	$0.6 billion	FY2001 obligations, Program Support	S1
+yr.2001.cat.9	0	$0.0 billion	FY2001 obligations, Multi-sector	S1
+yr.2001.ha_share	10.48	10%	FY2001 Humanitarian Assistance share	S1
+yr.2001.s25	203844810	$0.2 billion	FY2001 obligations, US Sector 25	S1
+yr.2001.tot	6950946607	$7.0 billion	FY2001 obligations	S1
+yr.2002.cat.1	230836267	$0.2 billion	FY2002 obligations, Peace and Security	S1
+yr.2002.cat.2	852646155	$0.9 billion	FY2002 obligations, Democracy, Human Rights, and Governance	S1
+yr.2002.cat.3	1661523454	$1.7 billion	FY2002 obligations, Health	S1
+yr.2002.cat.4	1467654795	$1.5 billion	FY2002 obligations, Education and Social Services	S1
+yr.2002.cat.5	2539111398	$2.5 billion	FY2002 obligations, Economic Development	S1
+yr.2002.cat.6	260755612	$0.3 billion	FY2002 obligations, Environment	S1
+yr.2002.cat.7	1578699666	$1.6 billion	FY2002 obligations, Humanitarian Assistance	S1
+yr.2002.cat.8	674727279	$0.7 billion	FY2002 obligations, Program Support	S1
+yr.2002.cat.9	0	$0.0 billion	FY2002 obligations, Multi-sector	S1
+yr.2002.ha_share	17.04	17%	FY2002 Humanitarian Assistance share	S1
+yr.2002.s25	307676134	$0.3 billion	FY2002 obligations, US Sector 25	S1
+yr.2002.tot	9265954626	$9.3 billion	FY2002 obligations	S1
+yr.2003.cat.1	343603115	$0.3 billion	FY2003 obligations, Peace and Security	S1
+yr.2003.cat.2	1023538454	$1.0 billion	FY2003 obligations, Democracy, Human Rights, and Governance	S1
+yr.2003.cat.3	1833255177	$1.8 billion	FY2003 obligations, Health	S1
+yr.2003.cat.4	1386805274	$1.4 billion	FY2003 obligations, Education and Social Services	S1
+yr.2003.cat.5	3482464794	$3.5 billion	FY2003 obligations, Economic Development	S1
+yr.2003.cat.6	245376988	$0.2 billion	FY2003 obligations, Environment	S1
+yr.2003.cat.7	2798333562	$2.8 billion	FY2003 obligations, Humanitarian Assistance	S1
+yr.2003.cat.8	739893751	$0.7 billion	FY2003 obligations, Program Support	S1
+yr.2003.cat.9	0	$0.0 billion	FY2003 obligations, Multi-sector	S1
+yr.2003.ha_share	23.61	24%	FY2003 Humanitarian Assistance share	S1
+yr.2003.s25	193278936	$0.2 billion	FY2003 obligations, US Sector 25	S1
+yr.2003.tot	11853271115	$11.9 billion	FY2003 obligations	S1
+yr.2004.cat.1	606086894	$0.6 billion	FY2004 obligations, Peace and Security	S1
+yr.2004.cat.2	1348859508	$1.3 billion	FY2004 obligations, Democracy, Human Rights, and Governance	S1
+yr.2004.cat.3	2173691681	$2.2 billion	FY2004 obligations, Health	S1
+yr.2004.cat.4	1442183570	$1.4 billion	FY2004 obligations, Education and Social Services	S1
+yr.2004.cat.5	4021861487	$4.0 billion	FY2004 obligations, Economic Development	S1
+yr.2004.cat.6	311570294	$0.3 billion	FY2004 obligations, Environment	S1
+yr.2004.cat.7	1330311115	$1.3 billion	FY2004 obligations, Humanitarian Assistance	S1
+yr.2004.cat.8	887386001	$0.9 billion	FY2004 obligations, Program Support	S1
+yr.2004.cat.9	316000	$0.0 billion	FY2004 obligations, Multi-sector	S1
+yr.2004.ha_share	10.97	11%	FY2004 Humanitarian Assistance share	S1
+yr.2004.s25	103267349	$0.1 billion	FY2004 obligations, US Sector 25	S1
+yr.2004.tot	12122266550	$12.1 billion	FY2004 obligations	S1
+yr.2005.cat.1	487407815	$0.5 billion	FY2005 obligations, Peace and Security	S1
+yr.2005.cat.2	1370839525	$1.4 billion	FY2005 obligations, Democracy, Human Rights, and Governance	S1
+yr.2005.cat.3	2256099177	$2.3 billion	FY2005 obligations, Health	S1
+yr.2005.cat.4	1517931938	$1.5 billion	FY2005 obligations, Education and Social Services	S1
+yr.2005.cat.5	2270091401	$2.3 billion	FY2005 obligations, Economic Development	S1
+yr.2005.cat.6	231570965	$0.2 billion	FY2005 obligations, Environment	S1
+yr.2005.cat.7	2524952883	$2.5 billion	FY2005 obligations, Humanitarian Assistance	S1
+yr.2005.cat.8	837003467	$0.8 billion	FY2005 obligations, Program Support	S1
+yr.2005.cat.9	1801323	$0.0 billion	FY2005 obligations, Multi-sector	S1
+yr.2005.ha_share	21.96	22%	FY2005 Humanitarian Assistance share	S1
+yr.2005.s25	130195042	$0.1 billion	FY2005 obligations, US Sector 25	S1
+yr.2005.tot	11497698494	$11.5 billion	FY2005 obligations	S1
+yr.2006.cat.1	258925963	$0.3 billion	FY2006 obligations, Peace and Security	S1
+yr.2006.cat.2	1177917958	$1.2 billion	FY2006 obligations, Democracy, Human Rights, and Governance	S1
+yr.2006.cat.3	2510569973	$2.5 billion	FY2006 obligations, Health	S1
+yr.2006.cat.4	1749867142	$1.7 billion	FY2006 obligations, Education and Social Services	S1
+yr.2006.cat.5	1537805221	$1.5 billion	FY2006 obligations, Economic Development	S1
+yr.2006.cat.6	205169494	$0.2 billion	FY2006 obligations, Environment	S1
+yr.2006.cat.7	2057874448	$2.1 billion	FY2006 obligations, Humanitarian Assistance	S1
+yr.2006.cat.8	857320424	$0.9 billion	FY2006 obligations, Program Support	S1
+yr.2006.cat.9	704309	$0.0 billion	FY2006 obligations, Multi-sector	S1
+yr.2006.ha_share	19.87	20%	FY2006 Humanitarian Assistance share	S1
+yr.2006.s25	66618496	$0.1 billion	FY2006 obligations, US Sector 25	S1
+yr.2006.tot	10356154932	$10.4 billion	FY2006 obligations	S1
+yr.2007.cat.1	680778270	$0.7 billion	FY2007 obligations, Peace and Security	S1
+yr.2007.cat.2	1452581839	$1.5 billion	FY2007 obligations, Democracy, Human Rights, and Governance	S1
+yr.2007.cat.3	3347916333	$3.3 billion	FY2007 obligations, Health	S1
+yr.2007.cat.4	1209286818	$1.2 billion	FY2007 obligations, Education and Social Services	S1
+yr.2007.cat.5	1949047354	$1.9 billion	FY2007 obligations, Economic Development	S1
+yr.2007.cat.6	142977038	$0.1 billion	FY2007 obligations, Environment	S1
+yr.2007.cat.7	2029477773	$2.0 billion	FY2007 obligations, Humanitarian Assistance	S1
+yr.2007.cat.8	962031408	$1.0 billion	FY2007 obligations, Program Support	S1
+yr.2007.cat.9	357599	$0.0 billion	FY2007 obligations, Multi-sector	S1
+yr.2007.ha_share	17.24	17%	FY2007 Humanitarian Assistance share	S1
+yr.2007.s25	272641930	$0.3 billion	FY2007 obligations, US Sector 25	S1
+yr.2007.tot	11774454432	$11.8 billion	FY2007 obligations	S1
+yr.2008.cat.1	919098640	$0.9 billion	FY2008 obligations, Peace and Security	S1
+yr.2008.cat.2	1472094600	$1.5 billion	FY2008 obligations, Democracy, Human Rights, and Governance	S1
+yr.2008.cat.3	3772019047	$3.8 billion	FY2008 obligations, Health	S1
+yr.2008.cat.4	1226600973	$1.2 billion	FY2008 obligations, Education and Social Services	S1
+yr.2008.cat.5	2132334195	$2.1 billion	FY2008 obligations, Economic Development	S1
+yr.2008.cat.6	231475569	$0.2 billion	FY2008 obligations, Environment	S1
+yr.2008.cat.7	2991940385	$3.0 billion	FY2008 obligations, Humanitarian Assistance	S1
+yr.2008.cat.8	1070006110	$1.1 billion	FY2008 obligations, Program Support	S1
+yr.2008.cat.9	-4896	$-0.0 billion	FY2008 obligations, Multi-sector	S1
+yr.2008.ha_share	21.66	22%	FY2008 Humanitarian Assistance share	S1
+yr.2008.s25	419053932	$0.4 billion	FY2008 obligations, US Sector 25	S1
+yr.2008.tot	13815564623	$13.8 billion	FY2008 obligations	S1
+yr.2009.cat.1	634693535	$0.6 billion	FY2009 obligations, Peace and Security	S1
+yr.2009.cat.2	1617429987	$1.6 billion	FY2009 obligations, Democracy, Human Rights, and Governance	S1
+yr.2009.cat.3	4952049415	$5.0 billion	FY2009 obligations, Health	S1
+yr.2009.cat.4	1622171897	$1.6 billion	FY2009 obligations, Education and Social Services	S1
+yr.2009.cat.5	2845059097	$2.8 billion	FY2009 obligations, Economic Development	S1
+yr.2009.cat.6	210332802	$0.2 billion	FY2009 obligations, Environment	S1
+yr.2009.cat.7	3062240844	$3.1 billion	FY2009 obligations, Humanitarian Assistance	S1
+yr.2009.cat.8	1450825138	$1.5 billion	FY2009 obligations, Program Support	S1
+yr.2009.cat.9	-253729	$-0.0 billion	FY2009 obligations, Multi-sector	S1
+yr.2009.ha_share	18.68	19%	FY2009 Humanitarian Assistance share	S1
+yr.2009.s25	674322858	$0.7 billion	FY2009 obligations, US Sector 25	S1
+yr.2009.tot	16394548986	$16.4 billion	FY2009 obligations	S1
+yr.2010.cat.1	999283651	$1.0 billion	FY2010 obligations, Peace and Security	S1
+yr.2010.cat.2	1822754095	$1.8 billion	FY2010 obligations, Democracy, Human Rights, and Governance	S1
+yr.2010.cat.3	4708942013	$4.7 billion	FY2010 obligations, Health	S1
+yr.2010.cat.4	1952801786	$2.0 billion	FY2010 obligations, Education and Social Services	S1
+yr.2010.cat.5	2403845562	$2.4 billion	FY2010 obligations, Economic Development	S1
+yr.2010.cat.6	260065587	$0.3 billion	FY2010 obligations, Environment	S1
+yr.2010.cat.7	3167707358	$3.2 billion	FY2010 obligations, Humanitarian Assistance	S1
+yr.2010.cat.8	2190767316	$2.2 billion	FY2010 obligations, Program Support	S1
+yr.2010.cat.9	-81733	$-0.0 billion	FY2010 obligations, Multi-sector	S1
+yr.2010.ha_share	18.09	18%	FY2010 Humanitarian Assistance share	S1
+yr.2010.s25	246277887	$0.2 billion	FY2010 obligations, US Sector 25	S1
+yr.2010.tot	17506085635	$17.5 billion	FY2010 obligations	S1
+yr.2011.cat.1	751780267	$0.8 billion	FY2011 obligations, Peace and Security	S1
+yr.2011.cat.2	1384266031	$1.4 billion	FY2011 obligations, Democracy, Human Rights, and Governance	S1
+yr.2011.cat.3	5058942708	$5.1 billion	FY2011 obligations, Health	S1
+yr.2011.cat.4	1576372021	$1.6 billion	FY2011 obligations, Education and Social Services	S1
+yr.2011.cat.5	2302927880	$2.3 billion	FY2011 obligations, Economic Development	S1
+yr.2011.cat.6	420272122	$0.4 billion	FY2011 obligations, Environment	S1
+yr.2011.cat.7	2519933362	$2.5 billion	FY2011 obligations, Humanitarian Assistance	S1
+yr.2011.cat.8	1901281292	$1.9 billion	FY2011 obligations, Program Support	S1
+yr.2011.cat.9	-34117	$-0.0 billion	FY2011 obligations, Multi-sector	S1
+yr.2011.ha_share	15.83	16%	FY2011 Humanitarian Assistance share	S1
+yr.2011.s25	218401922	$0.2 billion	FY2011 obligations, US Sector 25	S1
+yr.2011.tot	15915741566	$15.9 billion	FY2011 obligations	S1
+yr.2012.cat.1	604235102	$0.6 billion	FY2012 obligations, Peace and Security	S1
+yr.2012.cat.2	2022784428	$2.0 billion	FY2012 obligations, Democracy, Human Rights, and Governance	S1
+yr.2012.cat.3	6597222186	$6.6 billion	FY2012 obligations, Health	S1
+yr.2012.cat.4	1169515925	$1.2 billion	FY2012 obligations, Education and Social Services	S1
+yr.2012.cat.5	2641192211	$2.6 billion	FY2012 obligations, Economic Development	S1
+yr.2012.cat.6	473806564	$0.5 billion	FY2012 obligations, Environment	S1
+yr.2012.cat.7	2556535575	$2.6 billion	FY2012 obligations, Humanitarian Assistance	S1
+yr.2012.cat.8	2226801366	$2.2 billion	FY2012 obligations, Program Support	S1
+yr.2012.cat.9	0	$0.0 billion	FY2012 obligations, Multi-sector	S1
+yr.2012.ha_share	13.98	14%	FY2012 Humanitarian Assistance share	S1
+yr.2012.s25	327557938	$0.3 billion	FY2012 obligations, US Sector 25	S1
+yr.2012.tot	18292093357	$18.3 billion	FY2012 obligations	S1
+yr.2013.cat.1	533177476	$0.5 billion	FY2013 obligations, Peace and Security	S1
+yr.2013.cat.2	1349187205	$1.3 billion	FY2013 obligations, Democracy, Human Rights, and Governance	S1
+yr.2013.cat.3	5679566007	$5.7 billion	FY2013 obligations, Health	S1
+yr.2013.cat.4	1210027034	$1.2 billion	FY2013 obligations, Education and Social Services	S1
+yr.2013.cat.5	3156756846	$3.2 billion	FY2013 obligations, Economic Development	S1
+yr.2013.cat.6	407238408	$0.4 billion	FY2013 obligations, Environment	S1
+yr.2013.cat.7	2654944932	$2.7 billion	FY2013 obligations, Humanitarian Assistance	S1
+yr.2013.cat.8	2325364139	$2.3 billion	FY2013 obligations, Program Support	S1
+yr.2013.cat.9	-326887	$-0.0 billion	FY2013 obligations, Multi-sector	S1
+yr.2013.ha_share	15.33	15%	FY2013 Humanitarian Assistance share	S1
+yr.2013.s25	634217405	$0.6 billion	FY2013 obligations, US Sector 25	S1
+yr.2013.tot	17315935160	$17.3 billion	FY2013 obligations	S1
+yr.2014.cat.1	581915678	$0.6 billion	FY2014 obligations, Peace and Security	S1
+yr.2014.cat.2	882139545	$0.9 billion	FY2014 obligations, Democracy, Human Rights, and Governance	S1
+yr.2014.cat.3	6441097961	$6.4 billion	FY2014 obligations, Health	S1
+yr.2014.cat.4	1007936780	$1.0 billion	FY2014 obligations, Education and Social Services	S1
+yr.2014.cat.5	2648422211	$2.6 billion	FY2014 obligations, Economic Development	S1
+yr.2014.cat.6	516678412	$0.5 billion	FY2014 obligations, Environment	S1
+yr.2014.cat.7	3378376629	$3.4 billion	FY2014 obligations, Humanitarian Assistance	S1
+yr.2014.cat.8	2366259245	$2.4 billion	FY2014 obligations, Program Support	S1
+yr.2014.cat.9	0	$0.0 billion	FY2014 obligations, Multi-sector	S1
+yr.2014.ha_share	18.96	19%	FY2014 Humanitarian Assistance share	S1
+yr.2014.s25	219146303	$0.2 billion	FY2014 obligations, US Sector 25	S1
+yr.2014.tot	17822826461	$17.8 billion	FY2014 obligations	S1
+yr.2015.cat.1	438630611	$0.4 billion	FY2015 obligations, Peace and Security	S1
+yr.2015.cat.2	1338528528	$1.3 billion	FY2015 obligations, Democracy, Human Rights, and Governance	S1
+yr.2015.cat.3	6308871845	$6.3 billion	FY2015 obligations, Health	S1
+yr.2015.cat.4	1175001536	$1.2 billion	FY2015 obligations, Education and Social Services	S1
+yr.2015.cat.5	2836790227	$2.8 billion	FY2015 obligations, Economic Development	S1
+yr.2015.cat.6	574737382	$0.6 billion	FY2015 obligations, Environment	S1
+yr.2015.cat.7	4223187236	$4.2 billion	FY2015 obligations, Humanitarian Assistance	S1
+yr.2015.cat.8	2516310292	$2.5 billion	FY2015 obligations, Program Support	S1
+yr.2015.cat.9	0	$0.0 billion	FY2015 obligations, Multi-sector	S1
+yr.2015.ha_share	21.76	22%	FY2015 Humanitarian Assistance share	S1
+yr.2015.s25	471114830	$0.5 billion	FY2015 obligations, US Sector 25	S1
+yr.2015.tot	19412057657	$19.4 billion	FY2015 obligations	S1
+yr.2016.cat.1	727472856	$0.7 billion	FY2016 obligations, Peace and Security	S1
+yr.2016.cat.2	1131876952	$1.1 billion	FY2016 obligations, Democracy, Human Rights, and Governance	S1
+yr.2016.cat.3	7351142688	$7.4 billion	FY2016 obligations, Health	S1
+yr.2016.cat.4	1219404135	$1.2 billion	FY2016 obligations, Education and Social Services	S1
+yr.2016.cat.5	2192346760	$2.2 billion	FY2016 obligations, Economic Development	S1
+yr.2016.cat.6	539671972	$0.5 billion	FY2016 obligations, Environment	S1
+yr.2016.cat.7	3708382419	$3.7 billion	FY2016 obligations, Humanitarian Assistance	S1
+yr.2016.cat.8	2487796294	$2.5 billion	FY2016 obligations, Program Support	S1
+yr.2016.cat.9	0	$0.0 billion	FY2016 obligations, Multi-sector	S1
+yr.2016.ha_share	19.16	19%	FY2016 Humanitarian Assistance share	S1
+yr.2016.s25	261839871	$0.3 billion	FY2016 obligations, US Sector 25	S1
+yr.2016.tot	19358094076	$19.4 billion	FY2016 obligations	S1
+yr.2017.cat.1	483767223	$0.5 billion	FY2017 obligations, Peace and Security	S1
+yr.2017.cat.2	1816676567	$1.8 billion	FY2017 obligations, Democracy, Human Rights, and Governance	S1
+yr.2017.cat.3	6494020067	$6.5 billion	FY2017 obligations, Health	S1
+yr.2017.cat.4	1237621112	$1.2 billion	FY2017 obligations, Education and Social Services	S1
+yr.2017.cat.5	1676461288	$1.7 billion	FY2017 obligations, Economic Development	S1
+yr.2017.cat.6	556560908	$0.6 billion	FY2017 obligations, Environment	S1
+yr.2017.cat.7	5401292226	$5.4 billion	FY2017 obligations, Humanitarian Assistance	S1
+yr.2017.cat.8	2886672346	$2.9 billion	FY2017 obligations, Program Support	S1
+yr.2017.cat.9	0	$0.0 billion	FY2017 obligations, Multi-sector	S1
+yr.2017.ha_share	26.28	26%	FY2017 Humanitarian Assistance share	S1
+yr.2017.s25	1648428	$0.0 billion	FY2017 obligations, US Sector 25	S1
+yr.2017.tot	20553071737	$20.6 billion	FY2017 obligations	S1
+yr.2018.cat.1	611284925	$0.6 billion	FY2018 obligations, Peace and Security	S1
+yr.2018.cat.2	1762543767	$1.8 billion	FY2018 obligations, Democracy, Human Rights, and Governance	S1
+yr.2018.cat.3	6390782719	$6.4 billion	FY2018 obligations, Health	S1
+yr.2018.cat.4	1167468046	$1.2 billion	FY2018 obligations, Education and Social Services	S1
+yr.2018.cat.5	1968649485	$2.0 billion	FY2018 obligations, Economic Development	S1
+yr.2018.cat.6	191588062	$0.2 billion	FY2018 obligations, Environment	S1
+yr.2018.cat.7	5194180901	$5.2 billion	FY2018 obligations, Humanitarian Assistance	S1
+yr.2018.cat.8	2778506564	$2.8 billion	FY2018 obligations, Program Support	S1
+yr.2018.cat.9	0	$0.0 billion	FY2018 obligations, Multi-sector	S1
+yr.2018.ha_share	25.89	26%	FY2018 Humanitarian Assistance share	S1
+yr.2018.s25	722442356	$0.7 billion	FY2018 obligations, US Sector 25	S1
+yr.2018.tot	20065004469	$20.1 billion	FY2018 obligations	S1
+yr.2019.cat.1	530275463	$0.5 billion	FY2019 obligations, Peace and Security	S1
+yr.2019.cat.2	1430077213	$1.4 billion	FY2019 obligations, Democracy, Human Rights, and Governance	S1
+yr.2019.cat.3	6279434884	$6.3 billion	FY2019 obligations, Health	S1
+yr.2019.cat.4	865600026	$0.9 billion	FY2019 obligations, Education and Social Services	S1
+yr.2019.cat.5	3024634224	$3.0 billion	FY2019 obligations, Economic Development	S1
+yr.2019.cat.6	57323943	$0.1 billion	FY2019 obligations, Environment	S1
+yr.2019.cat.7	6199254095	$6.2 billion	FY2019 obligations, Humanitarian Assistance	S1
+yr.2019.cat.8	2826234174	$2.8 billion	FY2019 obligations, Program Support	S1
+yr.2019.cat.9	0	$0.0 billion	FY2019 obligations, Multi-sector	S1
+yr.2019.ha_share	29.22	29%	FY2019 Humanitarian Assistance share	S1
+yr.2019.s25	1073654987	$1.1 billion	FY2019 obligations, US Sector 25	S1
+yr.2019.tot	21212834022	$21.2 billion	FY2019 obligations	S1
+yr.2020.cat.1	298633966	$0.3 billion	FY2020 obligations, Peace and Security	S1
+yr.2020.cat.2	1662022940	$1.7 billion	FY2020 obligations, Democracy, Human Rights, and Governance	S1
+yr.2020.cat.3	9833062097	$9.8 billion	FY2020 obligations, Health	S1
+yr.2020.cat.4	927786661	$0.9 billion	FY2020 obligations, Education and Social Services	S1
+yr.2020.cat.5	3752935827	$3.8 billion	FY2020 obligations, Economic Development	S1
+yr.2020.cat.6	10094561	$0.0 billion	FY2020 obligations, Environment	S1
+yr.2020.cat.7	6813860393	$6.8 billion	FY2020 obligations, Humanitarian Assistance	S1
+yr.2020.cat.8	2864668905	$2.9 billion	FY2020 obligations, Program Support	S1
+yr.2020.cat.9	0	$0.0 billion	FY2020 obligations, Multi-sector	S1
+yr.2020.ha_share	26.04	26%	FY2020 Humanitarian Assistance share	S1
+yr.2020.s25	1933757178	$1.9 billion	FY2020 obligations, US Sector 25	S1
+yr.2020.tot	26163065350	$26.2 billion	FY2020 obligations	S1
+yr.2021.cat.1	343800462	$0.3 billion	FY2021 obligations, Peace and Security	S1
+yr.2021.cat.2	1206907973	$1.2 billion	FY2021 obligations, Democracy, Human Rights, and Governance	S1
+yr.2021.cat.3	12991149307	$13.0 billion	FY2021 obligations, Health	S1
+yr.2021.cat.4	866532453	$0.9 billion	FY2021 obligations, Education and Social Services	S1
+yr.2021.cat.5	2757800529	$2.8 billion	FY2021 obligations, Economic Development	S1
+yr.2021.cat.6	31361609	$0.0 billion	FY2021 obligations, Environment	S1
+yr.2021.cat.7	8379008088	$8.4 billion	FY2021 obligations, Humanitarian Assistance	S1
+yr.2021.cat.8	3162520216	$3.2 billion	FY2021 obligations, Program Support	S1
+yr.2021.cat.9	0	$0.0 billion	FY2021 obligations, Multi-sector	S1
+yr.2021.ha_share	28.18	28%	FY2021 Humanitarian Assistance share	S1
+yr.2021.s25	1035203774	$1.0 billion	FY2021 obligations, US Sector 25	S1
+yr.2021.tot	29739080637	$29.7 billion	FY2021 obligations	S1
+yr.2022.cat.1	372641222	$0.4 billion	FY2022 obligations, Peace and Security	S1
+yr.2022.cat.2	1385278485	$1.4 billion	FY2022 obligations, Democracy, Human Rights, and Governance	S1
+yr.2022.cat.3	11435392765	$11.4 billion	FY2022 obligations, Health	S1
+yr.2022.cat.4	943590986	$0.9 billion	FY2022 obligations, Education and Social Services	S1
+yr.2022.cat.5	11433788478	$11.4 billion	FY2022 obligations, Economic Development	S1
+yr.2022.cat.6	4802879	$0.0 billion	FY2022 obligations, Environment	S1
+yr.2022.cat.7	12454025170	$12.5 billion	FY2022 obligations, Humanitarian Assistance	S1
+yr.2022.cat.8	3483041649	$3.5 billion	FY2022 obligations, Program Support	S1
+yr.2022.cat.9	0	$0.0 billion	FY2022 obligations, Multi-sector	S1
+yr.2022.ha_share	30.00	30%	FY2022 Humanitarian Assistance share	S1
+yr.2022.s25	9292299743	$9.3 billion	FY2022 obligations, US Sector 25	S1
+yr.2022.tot	41512561634	$41.5 billion	FY2022 obligations	S1
+yr.2023.cat.1	359707329	$0.4 billion	FY2023 obligations, Peace and Security	S1
+yr.2023.cat.2	1759126311	$1.8 billion	FY2023 obligations, Democracy, Human Rights, and Governance	S1
+yr.2023.cat.3	7205617347	$7.2 billion	FY2023 obligations, Health	S1
+yr.2023.cat.4	1206602112	$1.2 billion	FY2023 obligations, Education and Social Services	S1
+yr.2023.cat.5	18768613676	$18.8 billion	FY2023 obligations, Economic Development	S1
+yr.2023.cat.6	11322728	$0.0 billion	FY2023 obligations, Environment	S1
+yr.2023.cat.7	9396986465	$9.4 billion	FY2023 obligations, Humanitarian Assistance	S1
+yr.2023.cat.8	3738481565	$3.7 billion	FY2023 obligations, Program Support	S1
+yr.2023.cat.9	0	$0.0 billion	FY2023 obligations, Multi-sector	S1
+yr.2023.ha_share	22.14	22%	FY2023 Humanitarian Assistance share	S1
+yr.2023.s25	16078705372	$16.1 billion	FY2023 obligations, US Sector 25	S1
+yr.2023.tot	42446457533	$42.4 billion	FY2023 obligations	S1
+yr.2024.cat.1	316513895	$0.3 billion	FY2024 obligations, Peace and Security	S1
+yr.2024.cat.2	1816247579	$1.8 billion	FY2024 obligations, Democracy, Human Rights, and Governance	S1
+yr.2024.cat.3	9790821510	$9.8 billion	FY2024 obligations, Health	S1
+yr.2024.cat.4	1171971799	$1.2 billion	FY2024 obligations, Education and Social Services	S1
+yr.2024.cat.5	8570941201	$8.6 billion	FY2024 obligations, Economic Development	S1
+yr.2024.cat.6	4502866	$0.0 billion	FY2024 obligations, Environment	S1
+yr.2024.cat.7	9832236633	$9.8 billion	FY2024 obligations, Humanitarian Assistance	S1
+yr.2024.cat.8	3935290125	$3.9 billion	FY2024 obligations, Program Support	S1
+yr.2024.cat.9	0	$0.0 billion	FY2024 obligations, Multi-sector	S1
+yr.2024.ha_share	27.74	28%	FY2024 Humanitarian Assistance share	S1
+yr.2024.s25	5574103738	$5.6 billion	FY2024 obligations, US Sector 25	S1
+yr.2024.tot	35438525608	$35.4 billion	FY2024 obligations	S1
+yr.2025.cat.1	133111485	$0.1 billion	FY2025 obligations, Peace and Security	S1
+yr.2025.cat.2	629297021	$0.6 billion	FY2025 obligations, Democracy, Human Rights, and Governance	S1
+yr.2025.cat.3	4380232742	$4.4 billion	FY2025 obligations, Health	S1
+yr.2025.cat.4	523168219	$0.5 billion	FY2025 obligations, Education and Social Services	S1
+yr.2025.cat.5	6151291979	$6.2 billion	FY2025 obligations, Economic Development	S1
+yr.2025.cat.6	-2983869	$-0.0 billion	FY2025 obligations, Environment	S1
+yr.2025.cat.7	2392834948	$2.4 billion	FY2025 obligations, Humanitarian Assistance	S1
+yr.2025.cat.8	2183584607	$2.2 billion	FY2025 obligations, Program Support	S1
+yr.2025.cat.9	0	$0.0 billion	FY2025 obligations, Multi-sector	S1
+yr.2025.ha_share	14.60	15%	FY2025 Humanitarian Assistance share	S1
+yr.2025.s25	5078412470	$5.1 billion	FY2025 obligations, US Sector 25	S1
+yr.2025.tot	16390537132	$16.4 billion	FY2025 obligations	S1
+yr.2027.rows	0	0	FY2027 rows	S1

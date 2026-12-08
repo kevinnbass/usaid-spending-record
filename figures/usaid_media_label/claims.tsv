@@ -1,0 +1,21 @@
+claim_id	claim	numbers_and_names	rests_on
+M01	"From 2001 to 2025, USAID obligated $1.23 billion under the government's label ""Media and free flow of information"", 0.25% of all it managed."	2001 ; 2025 ; $1.23 billion ; Media and free flow of information ; 0.25%	span.first ; span.last ; m.total ; m.name ; m.share_usaid ; f1.t2.big
+M02	32.7% was obligated to InterNews and International Research and Exchanges Board.	32.7% ; InterNews ; International Research and Exchanges Board	p.top2.pct ; p.01.name ; p.02.name ; f1.title
+M03	For 27.3%, the government withholds the partner's name.	27.3%	p.withheld.pct ; f1.title
+M04	So I had the government's own file tallied: ForeignAssistance.gov's complete record of every activity USAID managed from 2001 to 2025.	2001 ; 2025 ; ForeignAssistance.gov's complete	span.first ; span.last ; f1.kick.r
+M05	"The government files this money under one purpose label. ""Media and free flow of information."""	Media and free flow of information	m.name ; m.code
+M06	$1.23 billion obligated under that label.	$1.23 billion	m.total
+M07	Two organizations sit at the top, far ahead of every other named partner: InterNews and the International Research and Exchanges Board.	InterNews ; International Research and Exchanges Board	p.01.name ; p.02.name ; p.01.amt ; p.02.amt
+M08	Together, 32.7% of the money was obligated to them.	32.7%	p.top2.pct ; f1.title
+M09	For 27.3% of these dollars, the government withholds the partner's name.	27.3%	p.withheld.pct ; f1.title
+M10	That block is larger than InterNews's whole share.	InterNews	p.withheld.amt ; p.01.amt ; p.01.name
+M11	The file marks every one of those rows as redacted.		p.withheld.amt ; p.withheld.pct
+M12	Afghanistan, 2011 to 2021, $30.6M.	Afghanistan ; 2011 ; 2021 ; $30.6M	a.03.place ; a.03.years ; a.03.amt ; f2.a03.meta ; f2.a03.amt
+M13	"Its name in the file: ""USAID redacted this field in accordance with the exceptions outlined in the Foreign Aid Transparency and Accountability Act of 2016."""	USAID redacted this field in accordance with the exceptions outlined in the Foreign Aid Transparency and Accountability Act of 2016.	a.03.name
+M14	Ukraine leads every place on the list, ahead of every other country and every regional line.	Ukraine	c.01.name ; c.01.amt
+M15	The two largest activities under the label are both in Ukraine.	Ukraine	a.01.place ; a.02.place
+M16	"""USAID Media Activity."" ""Transformation Communications Activity."""	USAID Media Activity ; Transformation Communications Activity	a.01.name ; a.02.name
+M17	Partner's name withheld on both.		a.01.partner ; a.02.partner
+M18	"Both are printed in the USAID Files, on the ""Disinformation Activity Data Sheet."""	Disinformation Activity Data Sheet	a.01.files ; a.02.files ; f2.a01.tag ; f2.a02.tag
+M19	Every year since 2011, a few big names and a big blank.	2011	p.01.name ; p.02.name ; by_year.2011 ; by_year.2012 ; by_year.2013 ; by_year.2014 ; by_year.2015 ; by_year.2016 ; by_year.2017 ; by_year.2018 ; by_year.2019 ; by_year.2020 ; by_year.2021 ; by_year.2022 ; by_year.2023 ; by_year.2024 ; by_year.2025
+M20	30.8% of the whole was obligated under it in fiscal 2022 to 2024 alone.	30.8% ; 2022 ; 2024	y.2224_pct ; f2.title ; f2.y.n1

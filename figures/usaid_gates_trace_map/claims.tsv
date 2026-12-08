@@ -1,0 +1,29 @@
+claim_id	claim	numbers_and_names	rests_on
+T01	USAID obligated $177.30 billion in fiscal 2001 to 2025 to organisations also on the Gates Foundation's list of committed grants, which commits $54.17 billion to them.	$177.30 billion ; 2001 ; 2025 ; $54.17 billion	W.usaid_total ; W.gates_total_drawn ; foot.years
+T02	Five lines hold $100.35 billion of USAID's: WFP, the World Bank's awards for Ukraine, Global Fund, Gavi, UNICEF.	$100.35 billion ; Ukraine ; Global Fund ; UNICEF	S.five_lines ; usaid.note ; title
+T03	848 organisations are on both lists.	848	W.n_organisations
+T04	Leave out one World Bank arm whose figure carries other funds' money, and USAID obligated $177.30 billion to the rest, fiscal 2001 to 2025.	$177.30 billion ; 2001 ; 2025	W.usaid_total ; foot.ifc ; foot.years
+T05	It is the World Bank, with three awards for Ukraine.	Ukraine	N_R0001-C1.name
+T06	$30.21 billion.	$30.21 billion	N_R0001-C1.usaid
+T07	"The government's own name for its largest activity there: ""Macroeconomic Support""."	Macroeconomic Support	N_R0001-C1.activity ; N_R0001-C1.act
+T08	Then the World Food Programme, just below it.	World Food Programme	N_R0002.name
+T09	$34.22 billion, filed by the government as Humanitarian Assistance.	$34.22 billion ; Humanitarian Assistance	N_R0002.usaid ; N_R0002.cat.Humanitarian Assistance
+T10	The foundation's list commits $183.6 million to it.	$183.6 million	N_R0002.gates
+T11	Five lines hold more than half of USAID's side: the World Food Programme, the World Bank's awards for Ukraine, the Global Fund, Gavi and UNICEF.	World Food Programme ; Ukraine ; Global Fund ; UNICEF	S.five_lines ; S.five_share_pct ; usaid.note ; title
+T12	GAVI Alliance.	GAVI Alliance	N_R0004.name
+T13	"Its largest activity, as the government names it: ""Contribution for COVID-19 response""."	Contribution for COVID-19 response	N_R0004.activity
+T14	USAID obligated $7.21 billion.	$7.21 billion	N_R0004.usaid
+T15	The foundation's list commits $6.46 billion.	$6.46 billion	N_R0004.gates
+T16	And the World Health Organization is the one named line where the list commits more than USAID obligated: $4.64 billion against $2.74 billion.	World Health Organization ; $4.64 billion ; $2.74 billion	N_R0009.gates ; N_R0009.usaid ; S.largest_gates_3
+T17	59.3% of it is committed to the other 827 organisations, in the one wide grey pipe at the bottom.	59.3% ; 827	S.others_gates_share_pct ; OTHERS.n
+T18	Health first. Then Humanitarian Assistance. Then Macroeconomic Foundation for Growth. Together, close to nine dollars in ten.	Health ; Humanitarian Assistance ; Macroeconomic Foundation for Growth	T.shared_848.Health ; T.shared_848.Humanitarian Assistance ; T.shared_848.Macroeconomic Foundation for Growth (budget support to governments) ; S.health_hum_mfg_pct
+T19	Democracy, Human Rights, and Governance is 2.1% here.	Democracy, Human Rights, and Governance ; 2.1%	T.shared_848.Democracy, Human Rights, and Governance
+T20	Across all of USAID, 7.3%.	7.3%	T.all_usaid_managed.Democracy, Human Rights, and Governance
+T21	"One line of red text sits at Family Health International: ""an award of this organisation is named in the USAID Files""."	Family Health International ; an award of this organisation is named in the USAID Files	N_R0005.tag ; N_R0005.name
+T22	That is the one award on this map whose number the files print on the sheet of a catalogued activity.		N_R0005.tag ; foot.files
+T23	848 of them.	848	W.n_organisations
+T24	Gavi: USAID obligated $7.21 billion.	$7.21 billion	N_R0004.usaid
+T25	The Gates Foundation committed $6.46 billion.	$6.46 billion	N_R0004.gates
+T26	The World Health Organization: USAID obligated $2.74 billion.	World Health Organization ; $2.74 billion	N_R0009.usaid ; N_R0009.name
+T27	The Gates Foundation committed $4.64 billion.	$4.64 billion	N_R0009.gates
+T28	A private foundation has committed more to the WHO than USAID obligated to it.		N_R0009.gates ; N_R0009.usaid

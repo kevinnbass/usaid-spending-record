@@ -1,0 +1,4 @@
+python>=3.11 (build/pass.py and build/compute.py: standard library only)
+matplotlib==3.11.1
+pillow==12.3.0
+# font: Inter (https://rsms.me/inter/), installed system-wide
