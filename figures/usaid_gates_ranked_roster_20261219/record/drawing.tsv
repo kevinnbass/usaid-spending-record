@@ -1,0 +1,525 @@
+image	element	kind	text	record_ids	left	top	right	bottom	colour	font	px	weight	derivation	x_origin	baseline	glyph_offsets
+ranked_roster_1_of_4.png	1.paper	background			0	0	3000	3720	#faf9f5							
+ranked_roster_1_of_4.png	1.kicker	text	USAID AND THE GATES FOUNDATION	SOURCE:USAID | SOURCE:Gates	131	90	1709	145	#77736a	inter.woff2	72	600		131	144	0 61 117 178 206 266 293 354 417 477 504 560 622 674 701 763 824 880 932 987 1014 1065 1129 1190 1253 1314 1375 1431 1459 1523
+ranked_roster_1_of_4.png	1.page	text	1 / 4		2710	89	2869	152	#77736a	inter.woff2	72	600		2710	144	
+ranked_roster_1_of_4.png	1.mast	rule			131	192	2869	196	#e1dcd0							
+ranked_roster_1_of_4.png	1.title	text	The top 40 of 847 matches	WHOLE:n_orgs | WHOLE:n_drawn | CUT:top | LABEL:IFC	131	230	2437	415	#141413	newsreader.woff2	192	650		131	368	
+ranked_roster_1_of_4.png	1.sub	text	Ranked by net USAID obligations to prime recipients.	SOURCE:USAID | DATES:USAID | S:obligation | WHOLE:n_orgs | WHOLE:n_drawn | CUT:top | LABEL:IFC	131	434	2277	520	#4a4843	inter.woff2	86	450		131	500	
+ranked_roster_1_of_4.png	1.share0.accent	accent		STORY:top40_share	131	553	151	739	#c96442							
+ranked_roster_1_of_4.png	1.share0.numeral	text	90.4%	STORY:top40_share	200	566	841	724	#141413	newsreader.woff2	219	650		200	718	
+ranked_roster_1_of_4.png	1.funder0	text	of USAID obligations	STORY:top40_share | DATES:USAID | DATES:Gates	131	762	959	845	#141413	inter.woff2	83	600		131	826	
+ranked_roster_1_of_4.png	1.amt0	text	$160.27B of $177.30B	STORY:top40_usas | WHOLE:usas	131	858	1077	938	#4a4843	inter.woff2	85	440		131	929	
+ranked_roster_1_of_4.png	1.share1.accent	accent		CUT:gates_share	1546	553	1566	739	#c96442							
+ranked_roster_1_of_4.png	1.share1.numeral	text	49.6%	CUT:gates_share	1615	565	2256	726	#141413	newsreader.woff2	219	650		1615	720	
+ranked_roster_1_of_4.png	1.funder1	text	of Gates grant commitments	CUT:gates_share | DATES:USAID | DATES:Gates	1546	762	2689	845	#141413	inter.woff2	83	600		1546	826	
+ranked_roster_1_of_4.png	1.amt1	text	$26.85B of $54.17B	STORY:gates_top40 | WHOLE:gates_drawn	1546	858	2382	938	#4a4843	inter.woff2	85	440		1546	929	
+ranked_roster_1_of_4.png	1.table.top	rule			131	985	2869	988	#e1dcd0							
+ranked_roster_1_of_4.png	1.table.rank	text	Ranks 1–10 of the top 40	ORG:R0001:rank | ORG:R0010:rank | WHOLE:n_orgs | WHOLE:n_drawn | CUT:top | LABEL:IFC	131	1031	1125	1109	#141413	inter.woff2	81	700		131	1092	
+ranked_roster_1_of_4.png	1.table.guide	text	Bars show net USAID obligations	SOURCE:USAID | DATES:USAID | S:obligation	131	1119	1266	1190	#4a4843	inter.woff2	73	450		131	1174	
+ranked_roster_1_of_4.png	1.table.usaid	text	USAID	SOURCE:USAID | DATES:USAID | S:obligation	2109	1032	2362	1093	#141413	inter.woff2	81	700		2109	1092	
+ranked_roster_1_of_4.png	1.table.gates	text	Gates	SOURCE:Gates | DATES:Gates | S:obligation	2639	1032	2869	1094	#141413	inter.woff2	81	700		2639	1092	
+ranked_roster_1_of_4.png	1.table.uyear	text	FY2001–2025	SOURCE:USAID | DATES:USAID | S:obligation	1860	1120	2362	1175	#4a4843	inter.woff2	72	500		1860	1174	
+ranked_roster_1_of_4.png	1.table.gyear	text	1994–2026	SOURCE:Gates | DATES:Gates | S:obligation	2460	1120	2869	1175	#4a4843	inter.woff2	72	500		2460	1174	
+ranked_roster_1_of_4.png	1.table.head	rule			131	1208	2869	1211	#e1dcd0							
+ranked_roster_1_of_4.png	1.row.ORG:R0001.rank	text	1	ORG:R0001:rank	172	1239	223	1296	#4a4843	inter.woff2	78	550		172	1296	
+ranked_roster_1_of_4.png	1.row.ORG:R0001.label	text	World Bank (IBRD)	ORG:R0001:name | ORG:R0001:print	269	1231	997	1305	#141413	inter.woff2	81	680		269	1298	
+ranked_roster_1_of_4.png	1.row.ORG:R0001.usaid	text	$43.17B	ORG:R0001:total | SOURCE:USAID | DATES:USAID | S:obligation	2020	1231	2362	1306	#141413	inter.woff2	82	650		2020	1298	
+ranked_roster_1_of_4.png	1.row.ORG:R0001.gates	text	$1.83B	ORG:R0001:gates | SOURCE:Gates | DATES:Gates | S:obligation	2581	1230	2869	1307	#141413	inter.woff2	82	560		2581	1298	
+ranked_roster_1_of_4.png	1.row.ORG:R0001.rule	rule			131	1322	2869	1325	#e1dcd0							
+ranked_roster_1_of_4.png	1.row.CH:R0001-C1.indent	indent		CH:R0001-C1:print	269	1360	290	1380	#77736a							
+ranked_roster_1_of_4.png	1.row.CH:R0001-C1.label	text	Three awards for Ukraine	CH:R0001-C1:print | S:usaid_ukraine_row	338	1339	1306	1402	#4a4843	inter.woff2	80	480		338	1399	
+ranked_roster_1_of_4.png	1.row.CH:R0001-C1.usaid	text	$30.21B	CH:R0001-C1:total | SOURCE:USAID | DATES:USAID | S:obligation	2020	1332	2362	1409	#4a4843	inter.woff2	82	560		2020	1400	
+ranked_roster_1_of_4.png	1.row.CH:R0001-C1.gates	text	—	ORG:R0001:gates	2789	1370	2869	1399	#77736a	inter.woff2	80	400	Bank commitments apply to the parent only	2789	1399	
+ranked_roster_1_of_4.png	1.row.CH:R0001-C1.rule	rule			131	1424	2869	1428	#e1dcd0							
+ranked_roster_1_of_4.png	1.row.CH:R0001-C1.usaid.track	track	34216335664.78	ORG:R0002:total	1738	1369	1946	1372	#e1dcd0				Linear scale from zero to ORG:R0002:total			
+ranked_roster_1_of_4.png	1.row.CH:R0001-C1.usaid.value	bar	30213754863.00	CH:R0001-C1:total | ORG:R0002:total	1738	1353	1922	1388	#4a4843				27 * CH:R0001-C1:total / ORG:R0002:total			
+ranked_roster_1_of_4.png	1.row.CH:R0001-C2.indent	indent		CH:R0001-C2:print	269	1462	290	1483	#77736a							
+ranked_roster_1_of_4.png	1.row.CH:R0001-C2.label	text	Bank as trustee for the Global Fund	CH:R0001-C2:name | CH:R0001-C2:print	338	1442	1676	1505	#4a4843	inter.woff2	80	480		338	1502	
+ranked_roster_1_of_4.png	1.row.CH:R0001-C2.usaid	text	$9.25B	CH:R0001-C2:total | SOURCE:USAID | DATES:USAID | S:obligation	2074	1434	2362	1511	#4a4843	inter.woff2	82	560		2074	1502	
+ranked_roster_1_of_4.png	1.row.CH:R0001-C2.gates	text	—	ORG:R0001:gates	2789	1473	2869	1502	#77736a	inter.woff2	80	400	Bank commitments apply to the parent only	2789	1502	
+ranked_roster_1_of_4.png	1.row.CH:R0001-C2.rule	rule			131	1526	2869	1530	#e1dcd0							
+ranked_roster_1_of_4.png	1.row.CH:R0001-C2.usaid.track	track	34216335664.78	ORG:R0002:total	1738	1471	1946	1475	#e1dcd0				Linear scale from zero to ORG:R0002:total			
+ranked_roster_1_of_4.png	1.row.CH:R0001-C2.usaid.value	bar	9248939178.00	CH:R0001-C2:total | ORG:R0002:total	1738	1455	1795	1491	#4a4843				27 * CH:R0001-C2:total / ORG:R0002:total			
+ranked_roster_1_of_4.png	1.row.CH:R0001-C3.indent	indent		CH:R0001-C3:print	269	1564	290	1585	#77736a							
+ranked_roster_1_of_4.png	1.row.CH:R0001-C3.label	text	Research and CGAP awards	CH:R0001-C3:print | BANK:Research | BANK:CGAP	338	1545	1404	1607	#4a4843	inter.woff2	80	480		338	1604	
+ranked_roster_1_of_4.png	1.row.CH:R0001-C3.usaid	text	$1.89B	CH:R0001-C3:total | SOURCE:USAID | DATES:USAID | S:obligation	2074	1536	2362	1613	#4a4843	inter.woff2	82	560		2074	1604	
+ranked_roster_1_of_4.png	1.row.CH:R0001-C3.gates	text	—	ORG:R0001:gates	2789	1575	2869	1604	#77736a	inter.woff2	80	400	Bank commitments apply to the parent only	2789	1604	
+ranked_roster_1_of_4.png	1.row.CH:R0001-C3.rule	rule			131	1629	2869	1632	#e1dcd0							
+ranked_roster_1_of_4.png	1.row.CH:R0001-C3.usaid.track	track	34216335664.78	ORG:R0002:total	1738	1573	1946	1577	#e1dcd0				Linear scale from zero to ORG:R0002:total			
+ranked_roster_1_of_4.png	1.row.CH:R0001-C3.usaid.value	bar	1887479305.00	CH:R0001-C3:total | ORG:R0002:total	1738	1558	1750	1593	#4a4843				27 * CH:R0001-C3:total / ORG:R0002:total			
+ranked_roster_1_of_4.png	1.row.CH:R0001-C4.indent	indent		CH:R0001-C4:print	269	1667	290	1688	#77736a							
+ranked_roster_1_of_4.png	1.row.CH:R0001-C4.label	text	Global Partnership for Education	CH:R0001-C4:name | CH:R0001-C4:print	338	1647	1575	1723	#4a4843	inter.woff2	80	480		338	1707	
+ranked_roster_1_of_4.png	1.row.CH:R0001-C4.usaid	text	$927.5M	CH:R0001-C4:total | SOURCE:USAID | DATES:USAID | S:obligation	1999	1640	2362	1717	#4a4843	inter.woff2	82	560		1999	1708	
+ranked_roster_1_of_4.png	1.row.CH:R0001-C4.gates	text	—	ORG:R0001:gates	2789	1678	2869	1707	#77736a	inter.woff2	80	400	Bank commitments apply to the parent only	2789	1707	
+ranked_roster_1_of_4.png	1.row.CH:R0001-C4.rule	rule			131	1731	2869	1735	#e1dcd0							
+ranked_roster_1_of_4.png	1.row.CH:R0001-C4.usaid.track	track	34216335664.78	ORG:R0002:total	1738	1676	1946	1679	#e1dcd0				Linear scale from zero to ORG:R0002:total			
+ranked_roster_1_of_4.png	1.row.CH:R0001-C4.usaid.value	bar	927500000.00	CH:R0001-C4:total | ORG:R0002:total	1738	1660	1744	1695	#4a4843				27 * CH:R0001-C4:total / ORG:R0002:total			
+ranked_roster_1_of_4.png	1.row.CH:R0001-C5.indent	indent		CH:R0001-C5:print	269	1769	290	1790	#77736a							
+ranked_roster_1_of_4.png	1.row.CH:R0001-C5.label	text	Other World Bank awards	CH:R0001-C5:name | CH:R0001-C5:print	338	1750	1311	1812	#4a4843	inter.woff2	80	480		338	1809	
+ranked_roster_1_of_4.png	1.row.CH:R0001-C5.usaid	text	$890.2M	CH:R0001-C5:total | SOURCE:USAID | DATES:USAID | S:obligation	1999	1742	2362	1819	#4a4843	inter.woff2	82	560		1999	1810	
+ranked_roster_1_of_4.png	1.row.CH:R0001-C5.gates	text	—	ORG:R0001:gates	2789	1780	2869	1809	#77736a	inter.woff2	80	400	Bank commitments apply to the parent only	2789	1809	
+ranked_roster_1_of_4.png	1.row.CH:R0001-C5.rule	rule			131	1834	2869	1837	#e1dcd0							
+ranked_roster_1_of_4.png	1.row.CH:R0001-C5.usaid.track	track	34216335664.78	ORG:R0002:total	1738	1778	1946	1782	#e1dcd0				Linear scale from zero to ORG:R0002:total			
+ranked_roster_1_of_4.png	1.row.CH:R0001-C5.usaid.value	bar	890211511.15	CH:R0001-C5:total | ORG:R0002:total	1738	1762	1744	1798	#4a4843				27 * CH:R0001-C5:total / ORG:R0002:total			
+ranked_roster_1_of_4.png	1.row.ORG:R0002.rank	text	2	ORG:R0002:rank	172	1853	223	1910	#4a4843	inter.woff2	78	550		172	1910	
+ranked_roster_1_of_4.png	1.row.ORG:R0002.label	text	World Food Programme	ORG:R0002:name | ORG:R0002:print	269	1852	1182	1931	#141413	inter.woff2	81	480		269	1912	
+ranked_roster_1_of_4.png	1.row.ORG:R0002.usaid	text	$34.22B	ORG:R0002:total | SOURCE:USAID | DATES:USAID | S:obligation	2020	1844	2362	1921	#141413	inter.woff2	82	560		2020	1912	
+ranked_roster_1_of_4.png	1.row.ORG:R0002.gates	text	$183.6M	ORG:R0002:gates | SOURCE:Gates | DATES:Gates | S:obligation	2506	1844	2869	1921	#141413	inter.woff2	82	560		2506	1912	
+ranked_roster_1_of_4.png	1.row.ORG:R0002.rule	rule			131	1936	2869	1939	#e1dcd0							
+ranked_roster_1_of_4.png	1.row.ORG:R0002.usaid.track	track	34216335664.78	ORG:R0002:total	1738	1881	1946	1884	#e1dcd0				Linear scale from zero to ORG:R0002:total			
+ranked_roster_1_of_4.png	1.row.ORG:R0002.usaid.value	bar	34216335664.78	ORG:R0002:total	1738	1865	1946	1900	#c96442				27 * ORG:R0002:total / ORG:R0002:total			
+ranked_roster_1_of_4.png	1.row.ORG:R0003.rank	text	3	ORG:R0003:rank	172	1957	223	2015	#4a4843	inter.woff2	78	550		172	2014	
+ranked_roster_1_of_4.png	1.row.ORG:R0003.label	text	Global Fund (direct award)	ORG:R0003:name | ORG:R0003:print	269	1951	1296	2025	#141413	inter.woff2	81	480		269	2014	
+ranked_roster_1_of_4.png	1.row.ORG:R0003.usaid	text	$14.67B	ORG:R0003:total | SOURCE:USAID | DATES:USAID | S:obligation	2020	1946	2362	2023	#141413	inter.woff2	82	560		2020	2014	
+ranked_roster_1_of_4.png	1.row.ORG:R0003.gates	text	$4.87B	ORG:R0003:gates | SOURCE:Gates | DATES:Gates | S:obligation	2581	1946	2869	2023	#141413	inter.woff2	82	560		2581	2014	
+ranked_roster_1_of_4.png	1.row.ORG:R0003.rule	rule			131	2038	2869	2042	#e1dcd0							
+ranked_roster_1_of_4.png	1.row.ORG:R0003.usaid.track	track	34216335664.78	ORG:R0002:total	1738	1983	1946	1987	#e1dcd0				Linear scale from zero to ORG:R0002:total			
+ranked_roster_1_of_4.png	1.row.ORG:R0003.usaid.value	bar	14666543530.00	ORG:R0003:total | ORG:R0002:total	1738	1967	1827	2002	#4a4843				27 * ORG:R0003:total / ORG:R0002:total			
+ranked_roster_1_of_4.png	1.row.ORG:R0004.rank	text	4	ORG:R0004:rank	172	2059	223	2116	#4a4843	inter.woff2	78	550		172	2116	
+ranked_roster_1_of_4.png	1.row.ORG:R0004.label	text	GAVI Alliance	ORG:R0004:name | ORG:R0004:print	269	2055	786	2118	#141413	inter.woff2	81	480		269	2116	
+ranked_roster_1_of_4.png	1.row.ORG:R0004.usaid	text	$7.21B	ORG:R0004:total | SOURCE:USAID | DATES:USAID | S:obligation	2074	2048	2362	2125	#141413	inter.woff2	82	560		2074	2116	
+ranked_roster_1_of_4.png	1.row.ORG:R0004.gates	text	$6.46B	ORG:R0004:gates | SOURCE:Gates | DATES:Gates | S:obligation	2581	2048	2869	2125	#141413	inter.woff2	82	560		2581	2116	
+ranked_roster_1_of_4.png	1.row.ORG:R0004.rule	rule			131	2141	2869	2144	#e1dcd0							
+ranked_roster_1_of_4.png	1.row.ORG:R0004.usaid.track	track	34216335664.78	ORG:R0002:total	1738	2085	1946	2089	#e1dcd0				Linear scale from zero to ORG:R0002:total			
+ranked_roster_1_of_4.png	1.row.ORG:R0004.usaid.value	bar	7212978655.00	ORG:R0004:total | ORG:R0002:total	1738	2069	1782	2105	#4a4843				27 * ORG:R0004:total / ORG:R0002:total			
+ranked_roster_1_of_4.png	1.row.ORG:R0005.rank	text	5	ORG:R0005:rank	172	2162	223	2219	#4a4843	inter.woff2	78	550		172	2218	
+ranked_roster_1_of_4.png	1.row.ORG:R0005.label	text	Family Health International	ORG:R0005:name | ORG:R0005:print	269	2159	1298	2237	#141413	inter.woff2	81	480		269	2220	
+ranked_roster_1_of_4.png	1.row.ORG:R0005.usaid	text	$5.51B	ORG:R0005:total | SOURCE:USAID | DATES:USAID | S:obligation	2074	2152	2362	2229	#141413	inter.woff2	82	560		2074	2220	
+ranked_roster_1_of_4.png	1.row.ORG:R0005.gates	text	$455.9M	ORG:R0005:gates | SOURCE:Gates | DATES:Gates | S:obligation	2506	2152	2869	2229	#141413	inter.woff2	82	560		2506	2220	
+ranked_roster_1_of_4.png	1.row.ORG:R0005.rule	rule			131	2243	2869	2247	#e1dcd0							
+ranked_roster_1_of_4.png	1.row.ORG:R0005.usaid.track	track	34216335664.78	ORG:R0002:total	1738	2188	1946	2191	#e1dcd0				Linear scale from zero to ORG:R0002:total			
+ranked_roster_1_of_4.png	1.row.ORG:R0005.usaid.value	bar	5507576133.33	ORG:R0005:total | ORG:R0002:total	1738	2172	1772	2207	#4a4843				27 * ORG:R0005:total / ORG:R0002:total			
+ranked_roster_1_of_4.png	1.row.ORG:R0006.rank	text	6	ORG:R0006:rank	172	2263	223	2321	#4a4843	inter.woff2	78	550		172	2320	
+ranked_roster_1_of_4.png	1.row.ORG:R0006.label	text	Catholic Relief Services	ORG:R0006:name | ORG:R0006:print	269	2260	1183	2324	#141413	inter.woff2	81	480		269	2322	
+ranked_roster_1_of_4.png	1.row.ORG:R0006.usaid	text	$5.11B	ORG:R0006:total | SOURCE:USAID | DATES:USAID | S:obligation	2074	2254	2362	2331	#141413	inter.woff2	82	560		2074	2322	
+ranked_roster_1_of_4.png	1.row.ORG:R0006.gates	text	$73.1M	ORG:R0006:gates | SOURCE:Gates | DATES:Gates | S:obligation	2559	2254	2869	2331	#141413	inter.woff2	82	560		2559	2322	
+ranked_roster_1_of_4.png	1.row.ORG:R0006.rule	rule			131	2346	2869	2349	#e1dcd0							
+ranked_roster_1_of_4.png	1.row.ORG:R0006.usaid.track	track	34216335664.78	ORG:R0002:total	1738	2290	1946	2294	#e1dcd0				Linear scale from zero to ORG:R0002:total			
+ranked_roster_1_of_4.png	1.row.ORG:R0006.usaid.value	bar	5114248026.00	ORG:R0006:total | ORG:R0002:total	1738	2274	1770	2310	#4a4843				27 * ORG:R0006:total / ORG:R0002:total			
+ranked_roster_1_of_4.png	1.row.ORG:R0007.rank	text	7	ORG:R0007:rank	172	2366	223	2423	#4a4843	inter.woff2	78	550		172	2422	
+ranked_roster_1_of_4.png	1.row.ORG:R0007.label	text	UNICEF Headquarters	ORG:R0007:name | ORG:R0007:print	269	2364	1120	2441	#141413	inter.woff2	81	480		269	2424	
+ranked_roster_1_of_4.png	1.row.ORG:R0007.usaid	text	$4.79B	ORG:R0007:total | SOURCE:USAID | DATES:USAID | S:obligation	2074	2356	2362	2433	#141413	inter.woff2	82	560		2074	2424	
+ranked_roster_1_of_4.png	1.row.ORG:R0007.gates	text	$319.2M	ORG:R0007:gates | SOURCE:Gates | DATES:Gates | S:obligation	2506	2356	2869	2433	#141413	inter.woff2	82	560		2506	2424	
+ranked_roster_1_of_4.png	1.row.ORG:R0007.rule	rule			131	2448	2869	2451	#e1dcd0							
+ranked_roster_1_of_4.png	1.row.ORG:R0007.usaid.track	track	34216335664.78	ORG:R0002:total	1738	2392	1946	2396	#e1dcd0				Linear scale from zero to ORG:R0002:total			
+ranked_roster_1_of_4.png	1.row.ORG:R0007.usaid.value	bar	4790012654.00	ORG:R0007:total | ORG:R0002:total	1738	2377	1768	2412	#4a4843				27 * ORG:R0007:total / ORG:R0002:total			
+ranked_roster_1_of_4.png	1.row.ORG:R0008.rank	text	8	ORG:R0008:rank	172	2469	223	2527	#4a4843	inter.woff2	78	550		172	2526	
+ranked_roster_1_of_4.png	1.row.ORG:R0008.label	text	International Organization for Migration	ORG:R0008:name | ORG:R0008:print	269	2466	1690	2541	#141413	inter.woff2	76	480		269	2524	
+ranked_roster_1_of_4.png	1.row.ORG:R0008.usaid	text	$3.85B	ORG:R0008:total | SOURCE:USAID | DATES:USAID | S:obligation	2074	2458	2362	2535	#141413	inter.woff2	82	560		2074	2526	
+ranked_roster_1_of_4.png	1.row.ORG:R0008.gates	text	$18.2M	ORG:R0008:gates | SOURCE:Gates | DATES:Gates | S:obligation	2559	2458	2869	2535	#141413	inter.woff2	82	560		2559	2526	
+ranked_roster_1_of_4.png	1.row.ORG:R0008.rule	rule			131	2550	2869	2554	#e1dcd0							
+ranked_roster_1_of_4.png	1.row.ORG:R0008.usaid.track	track	34216335664.78	ORG:R0002:total	1738	2495	1946	2498	#e1dcd0				Linear scale from zero to ORG:R0002:total			
+ranked_roster_1_of_4.png	1.row.ORG:R0008.usaid.value	bar	3849468722.00	ORG:R0008:total | ORG:R0002:total	1738	2479	1762	2514	#4a4843				27 * ORG:R0008:total / ORG:R0002:total			
+ranked_roster_1_of_4.png	1.row.ORG:R0009.rank	text	9	ORG:R0009:rank	172	2571	223	2629	#4a4843	inter.woff2	78	550		172	2628	
+ranked_roster_1_of_4.png	1.row.ORG:R0009.label	text	World Health Organization	ORG:R0009:name | ORG:R0009:print	269	2567	1285	2647	#141413	inter.woff2	81	480		269	2628	
+ranked_roster_1_of_4.png	1.row.ORG:R0009.usaid	text	$2.74B	ORG:R0009:total | SOURCE:USAID | DATES:USAID | S:obligation	2074	2560	2362	2637	#141413	inter.woff2	82	560		2074	2628	
+ranked_roster_1_of_4.png	1.row.ORG:R0009.gates	text	$4.64B	ORG:R0009:gates | SOURCE:Gates | DATES:Gates | S:obligation	2581	2560	2869	2637	#141413	inter.woff2	82	560		2581	2628	
+ranked_roster_1_of_4.png	1.row.ORG:R0009.rule	rule			131	2653	2869	2656	#e1dcd0							
+ranked_roster_1_of_4.png	1.row.ORG:R0009.usaid.track	track	34216335664.78	ORG:R0002:total	1738	2597	1946	2601	#e1dcd0				Linear scale from zero to ORG:R0002:total			
+ranked_roster_1_of_4.png	1.row.ORG:R0009.usaid.value	bar	2735329390.00	ORG:R0009:total | ORG:R0002:total	1738	2581	1755	2617	#4a4843				27 * ORG:R0009:total / ORG:R0002:total			
+ranked_roster_1_of_4.png	1.row.ORG:R0010.rank	text	10	ORG:R0010:rank	122	2673	223	2731	#4a4843	inter.woff2	78	550		122	2730	
+ranked_roster_1_of_4.png	1.row.ORG:R0010.label	text	Jhpiego Corporation	ORG:R0010:name | ORG:R0010:print	269	2669	1064	2749	#141413	inter.woff2	81	480		269	2730	
+ranked_roster_1_of_4.png	1.row.ORG:R0010.usaid	text	$2.67B	ORG:R0010:total | SOURCE:USAID | DATES:USAID | S:obligation	2074	2662	2362	2739	#141413	inter.woff2	82	560		2074	2730	
+ranked_roster_1_of_4.png	1.row.ORG:R0010.gates	text	$254.8M	ORG:R0010:gates | SOURCE:Gates | DATES:Gates | S:obligation	2506	2662	2869	2739	#141413	inter.woff2	82	560		2506	2730	
+ranked_roster_1_of_4.png	1.row.ORG:R0010.rule	rule			131	2755	2869	2759	#e1dcd0							
+ranked_roster_1_of_4.png	1.row.ORG:R0010.usaid.track	track	34216335664.78	ORG:R0002:total	1738	2700	1946	2703	#e1dcd0				Linear scale from zero to ORG:R0002:total			
+ranked_roster_1_of_4.png	1.row.ORG:R0010.usaid.value	bar	2669868765.30	ORG:R0010:total | ORG:R0002:total	1738	2684	1755	2719	#4a4843				27 * ORG:R0010:total / ORG:R0002:total			
+ranked_roster_1_of_4.png	1.foot.bank.1	text	The World Bank (International Bank for Reconstruction and Development) is	ORG:R0001:name | ORG:R0001:total | ORG:R0001:gates | CH:R0001-C1:total | CH:R0001-C2:total | CH:R0001-C3:total | CH:R0001-C4:total | CH:R0001-C5:total	131	2797	2775	2871	#4a4843	inter.woff2	73	520		131	2856	
+ranked_roster_1_of_4.png	1.foot.bank.2	text	drawn only as its channels, by award. Gates lists the bank as a whole.	ORG:R0001:name | ORG:R0001:total | ORG:R0001:gates | CH:R0001-C1:total | CH:R0001-C2:total | CH:R0001-C3:total | CH:R0001-C4:total | CH:R0001-C5:total	131	2885	2557	2955	#4a4843	inter.woff2	73	520		131	2940	
+ranked_roster_1_of_4.png	1.foot.held.1	text	The International Finance Corporation is held out:	LABEL:IFC | IFC:usas | IFC:gates	131	2975	1840	3045	#4a4843	inter.woff2	73	450		131	3030	
+ranked_roster_1_of_4.png	1.foot.held.2	text	USAspending's figure for it carries other funds' money.	LABEL:IFC | IFC:usas | IFC:gates	131	3059	2044	3130	#4a4843	inter.woff2	73	450		131	3114	
+ranked_roster_1_of_4.png	1.foot.unicef.1	text	"Gates Foundation committed $0.32 billion to ""UNICEF Headquarters"" (two"	S:owner_unicef | S:gates_unicef_807 | GRANTS:UNICEF | GRANTS:USfund | OTHER:n | OTHER:USfund:grants | OTHER:USfund:rank | ORG:R0007:gates	131	3141	2695	3217	#4a4843	inter.woff2	73	445		131	3202	
+ranked_roster_1_of_4.png	1.foot.unicef.2	text	grants of 2008) and $2.14 billion to the United States Fund for UNICEF,	S:owner_unicef | S:gates_unicef_807 | GRANTS:UNICEF | GRANTS:USfund | OTHER:n | OTHER:USfund:grants | OTHER:USfund:rank | ORG:R0007:gates	131	3227	2599	3304	#4a4843	inter.woff2	73	445		131	3288	
+ranked_roster_1_of_4.png	1.foot.unicef.3	text	a separate body counted among the other 807.	S:owner_unicef | S:gates_unicef_807 | GRANTS:UNICEF | GRANTS:USfund | OTHER:n | OTHER:USfund:grants | OTHER:USfund:rank | ORG:R0007:gates	131	3318	1765	3388	#4a4843	inter.woff2	73	445		131	3372	
+ranked_roster_1_of_4.png	1.foot.floor.1	text	The count on proof (848) is a floor. The organisations' figures are floors.	S:floor | S:floors | WHOLE:n_orgs	131	3401	2668	3475	#4a4843	inter.woff2	73	520		131	3460	
+ranked_roster_1_of_4.png	1.method	text	Matched by name with place and counted by script.	S:gates_src | SOURCE:Gates | SOURCE:USAID	131	3499	1902	3569	#4a4843	inter.woff2	72	480		131	3554	
+ranked_roster_1_of_4.png	1.source	text	USAspending.gov  ·  Gates Foundation grant list, Dec. 1, 2026	SOURCE:USAID | SOURCE:Gates	131	3589	2285	3659	#77736a	inter.woff2	73	500		131	3644	
+ranked_roster_2_of_4.png	2.paper	background			0	0	3000	3720	#faf9f5							
+ranked_roster_2_of_4.png	2.kicker	text	USAID AND THE GATES FOUNDATION	SOURCE:USAID | SOURCE:Gates	131	90	1709	145	#77736a	inter.woff2	72	600		131	144	0 61 117 178 206 266 293 354 417 477 504 560 622 674 701 763 824 880 932 987 1014 1065 1129 1190 1253 1314 1375 1431 1459 1523
+ranked_roster_2_of_4.png	2.page	text	2 / 4		2710	89	2869	152	#77736a	inter.woff2	72	600		2710	144	
+ranked_roster_2_of_4.png	2.mast	rule			131	192	2869	196	#e1dcd0							
+ranked_roster_2_of_4.png	2.title	text	Where the Gates total was higher	CUT:larger | CUT:top | WHOLE:usas | WHOLE:gates_drawn	129	231	2867	414	#141413	newsreader.woff2	187	650		131	366	
+ranked_roster_2_of_4.png	2.sub	text	The top 40 of 847 matches by net USAID prime obligations.	WHOLE:n_orgs | WHOLE:n_drawn | CUT:top | LABEL:IFC | SOURCE:USAID | DATES:USAID | S:obligation	131	434	2563	520	#4a4843	inter.woff2	86	450		131	500	
+ranked_roster_2_of_4.png	2.larger.accent	accent		CUT:larger	131	579	151	808	#c96442							
+ranked_roster_2_of_4.png	2.larger.numeral	text	3	CUT:larger	200	597	366	787	#141413	newsreader.woff2	269	650		200	784	
+ranked_roster_2_of_4.png	2.larger.unit	text	of 40	CUT:top	177	858	382	920	#141413	inter.woff2	80	590		177	918	
+ranked_roster_2_of_4.png	2.exceptions.c	text	Organization	CUT:larger | SOURCE:Gates | DATES:Gates | S:obligation	523	549	968	620	#4a4843	inter.woff2	72	590		523	604	
+ranked_roster_2_of_4.png	2.exceptions.u	text	USAID	SOURCE:USAID | DATES:USAID | S:obligation	2138	550	2362	605	#4a4843	inter.woff2	72	610		2138	604	
+ranked_roster_2_of_4.png	2.exceptions.g	text	Gates	SOURCE:Gates | DATES:Gates | S:obligation	2667	550	2869	605	#4a4843	inter.woff2	72	610		2667	604	
+ranked_roster_2_of_4.png	2.larger.n0	text	World Health Organization	ORG:R0009:name | ORG:R0009:gates | ORG:R0009:total	523	647	1570	729	#141413	inter.woff2	83	515		523	710	
+ranked_roster_2_of_4.png	2.larger.u0	text	$2.74B	ORG:R0009:total	2070	641	2362	719	#141413	inter.woff2	83	530		2070	710	
+ranked_roster_2_of_4.png	2.larger.g0	text	$4.64B	ORG:R0009:gates	2577	641	2869	719	#9a3e20	inter.woff2	83	650		2577	710	
+ranked_roster_2_of_4.png	2.larger.n1	text	PATH	ORG:R0033:name | ORG:R0033:gates | ORG:R0033:total	523	753	738	815	#141413	inter.woff2	83	515		523	814	
+ranked_roster_2_of_4.png	2.larger.u1	text	$686.9M	ORG:R0033:total	1995	745	2362	823	#141413	inter.woff2	83	530		1995	814	
+ranked_roster_2_of_4.png	2.larger.g1	text	$3.30B	ORG:R0033:gates	2577	745	2869	823	#9a3e20	inter.woff2	83	650		2577	814	
+ranked_roster_2_of_4.png	2.larger.n2	text	International AIDS Vaccine Initiative	ORG:R0041:name | ORG:R0041:gates | ORG:R0041:total	523	857	1884	919	#141413	inter.woff2	80	515		523	917	
+ranked_roster_2_of_4.png	2.larger.u2	text	$519.9M	ORG:R0041:total	1995	849	2362	927	#141413	inter.woff2	83	530		1995	918	
+ranked_roster_2_of_4.png	2.larger.g2	text	$537.9M	ORG:R0041:gates	2501	849	2869	927	#9a3e20	inter.woff2	83	650		2501	918	
+ranked_roster_2_of_4.png	2.table.top	rule			131	985	2869	988	#e1dcd0							
+ranked_roster_2_of_4.png	2.table.rank	text	Ranks 11–25 of the top 40	ORG:R0011:rank | ORG:R0026:rank | WHOLE:n_orgs | WHOLE:n_drawn | CUT:top | LABEL:IFC	131	1031	1177	1109	#141413	inter.woff2	81	700		131	1092	
+ranked_roster_2_of_4.png	2.table.guide	text	Bars show net USAID obligations	SOURCE:USAID | DATES:USAID | S:obligation	131	1119	1266	1190	#4a4843	inter.woff2	73	450		131	1174	
+ranked_roster_2_of_4.png	2.table.usaid	text	USAID	SOURCE:USAID | DATES:USAID | S:obligation	2109	1032	2362	1093	#141413	inter.woff2	81	700		2109	1092	
+ranked_roster_2_of_4.png	2.table.gates	text	Gates	SOURCE:Gates | DATES:Gates | S:obligation	2639	1032	2869	1094	#141413	inter.woff2	81	700		2639	1092	
+ranked_roster_2_of_4.png	2.table.uyear	text	FY2001–2025	SOURCE:USAID | DATES:USAID | S:obligation	1860	1120	2362	1175	#4a4843	inter.woff2	72	500		1860	1174	
+ranked_roster_2_of_4.png	2.table.gyear	text	1994–2026	SOURCE:Gates | DATES:Gates | S:obligation	2460	1120	2869	1175	#4a4843	inter.woff2	72	500		2460	1174	
+ranked_roster_2_of_4.png	2.table.head	rule			131	1208	2869	1211	#e1dcd0							
+ranked_roster_2_of_4.png	2.row.ORG:R0011.rank	text	11	ORG:R0011:rank	122	1231	223	1288	#4a4843	inter.woff2	78	550		122	1288	
+ranked_roster_2_of_4.png	2.row.ORG:R0011.label	text	Save the Children Federation	ORG:R0011:name | ORG:R0011:print	269	1227	1382	1290	#141413	inter.woff2	81	480		269	1288	
+ranked_roster_2_of_4.png	2.row.ORG:R0011.usaid	text	$2.66B	ORG:R0011:total | SOURCE:USAID | DATES:USAID | S:obligation	2074	1220	2362	1297	#141413	inter.woff2	82	560		2074	1288	
+ranked_roster_2_of_4.png	2.row.ORG:R0011.gates	text	$286.0M	ORG:R0011:gates | SOURCE:Gates | DATES:Gates | S:obligation	2506	1220	2869	1297	#141413	inter.woff2	82	560		2506	1288	
+ranked_roster_2_of_4.png	2.row.ORG:R0011.rule	rule			131	1307	2869	1311	#e1dcd0							
+ranked_roster_2_of_4.png	2.row.ORG:R0011.usaid.track	track	34216335664.78	ORG:R0002:total	1738	1257	1946	1260	#e1dcd0				Linear scale from zero to ORG:R0002:total			
+ranked_roster_2_of_4.png	2.row.ORG:R0011.usaid.value	bar	2657619269.00	ORG:R0011:total | ORG:R0002:total	1738	1241	1755	1276	#4a4843				27 * ORG:R0011:total / ORG:R0002:total			
+ranked_roster_2_of_4.png	2.row.ORG:R0012.rank	text	12	ORG:R0012:rank	122	1359	223	1416	#4a4843	inter.woff2	78	550		122	1416	
+ranked_roster_2_of_4.png	2.row.ORG:R0012.label1	text	Mercy Corps	ORG:R0012:name | ORG:R0012:print | S:owner_mercy	269	1320	738	1391	#141413	inter.woff2	76	510		269	1376	
+ranked_roster_2_of_4.png	2.row.ORG:R0012.label2	text	(Prosper Global since September 2026)	ORG:R0012:name | ORG:R0012:print | S:owner_mercy	269	1392	1688	1470	#4a4843	inter.woff2	75	430		269	1454	
+ranked_roster_2_of_4.png	2.row.ORG:R0012.usaid	text	$2.44B	ORG:R0012:total | SOURCE:USAID | DATES:USAID | S:obligation	2074	1348	2362	1425	#141413	inter.woff2	82	560		2074	1416	
+ranked_roster_2_of_4.png	2.row.ORG:R0012.gates	text	$83.1M	ORG:R0012:gates | SOURCE:Gates | DATES:Gates | S:obligation	2559	1348	2869	1425	#141413	inter.woff2	82	560		2559	1416	
+ranked_roster_2_of_4.png	2.row.ORG:R0012.rule	rule			131	1471	2869	1475	#e1dcd0							
+ranked_roster_2_of_4.png	2.row.ORG:R0012.usaid.track	track	34216335664.78	ORG:R0002:total	1738	1385	1946	1389	#e1dcd0				Linear scale from zero to ORG:R0002:total			
+ranked_roster_2_of_4.png	2.row.ORG:R0012.usaid.value	bar	2439140231.00	ORG:R0012:total | ORG:R0002:total	1738	1369	1753	1405	#4a4843				27 * ORG:R0012:total / ORG:R0002:total			
+ranked_roster_2_of_4.png	2.row.ORG:R0013.rank	text	13	ORG:R0013:rank	122	1487	223	1545	#4a4843	inter.woff2	78	550		122	1544	
+ranked_roster_2_of_4.png	2.row.ORG:R0013.label	text	JSI Research & Training Institute	ORG:R0013:name | ORG:R0013:print	269	1481	1515	1561	#141413	inter.woff2	81	480		269	1542	
+ranked_roster_2_of_4.png	2.row.ORG:R0013.usaid	text	$2.12B	ORG:R0013:total | SOURCE:USAID | DATES:USAID | S:obligation	2074	1476	2362	1553	#141413	inter.woff2	82	560		2074	1544	
+ranked_roster_2_of_4.png	2.row.ORG:R0013.gates	text	$351.7M	ORG:R0013:gates | SOURCE:Gates | DATES:Gates | S:obligation	2506	1476	2869	1553	#141413	inter.woff2	82	560		2506	1544	
+ranked_roster_2_of_4.png	2.row.ORG:R0013.rule	rule			131	1564	2869	1567	#e1dcd0							
+ranked_roster_2_of_4.png	2.row.ORG:R0013.usaid.track	track	34216335664.78	ORG:R0002:total	1738	1513	1946	1517	#e1dcd0				Linear scale from zero to ORG:R0002:total			
+ranked_roster_2_of_4.png	2.row.ORG:R0013.usaid.value	bar	2121120622.00	ORG:R0013:total | ORG:R0002:total	1738	1498	1751	1533	#4a4843				27 * ORG:R0013:total / ORG:R0002:total			
+ranked_roster_2_of_4.png	2.row.ORG:R0014.rank	text	14	ORG:R0014:rank	122	1579	223	1636	#4a4843	inter.woff2	78	550		122	1636	
+ranked_roster_2_of_4.png	2.row.ORG:R0014.label	text	RTI International	ORG:R0014:name | ORG:R0014:print	269	1577	900	1640	#141413	inter.woff2	81	480		269	1638	
+ranked_roster_2_of_4.png	2.row.ORG:R0014.usaid	text	$2.09B	ORG:R0014:total | SOURCE:USAID | DATES:USAID | S:obligation	2074	1570	2362	1647	#141413	inter.woff2	82	560		2074	1638	
+ranked_roster_2_of_4.png	2.row.ORG:R0014.gates	text	$114.2M	ORG:R0014:gates | SOURCE:Gates | DATES:Gates | S:obligation	2506	1570	2869	1647	#141413	inter.woff2	82	560		2506	1638	
+ranked_roster_2_of_4.png	2.row.ORG:R0014.rule	rule			131	1657	2869	1660	#e1dcd0							
+ranked_roster_2_of_4.png	2.row.ORG:R0014.usaid.track	track	34216335664.78	ORG:R0002:total	1738	1606	1946	1610	#e1dcd0				Linear scale from zero to ORG:R0002:total			
+ranked_roster_2_of_4.png	2.row.ORG:R0014.usaid.value	bar	2087806567.00	ORG:R0014:total | ORG:R0002:total	1738	1590	1751	1626	#4a4843				27 * ORG:R0014:total / ORG:R0002:total			
+ranked_roster_2_of_4.png	2.row.ORG:R0015.rank	text	15	ORG:R0015:rank	122	1673	223	1731	#4a4843	inter.woff2	78	550		122	1730	
+ranked_roster_2_of_4.png	2.row.ORG:R0015.label	text	World Vision	ORG:R0015:name | ORG:R0015:print	269	1669	758	1732	#141413	inter.woff2	81	480		269	1730	
+ranked_roster_2_of_4.png	2.row.ORG:R0015.usaid	text	$1.97B	ORG:R0015:total | SOURCE:USAID | DATES:USAID | S:obligation	2074	1662	2362	1739	#141413	inter.woff2	82	560		2074	1730	
+ranked_roster_2_of_4.png	2.row.ORG:R0015.gates	text	$80.3M	ORG:R0015:gates | SOURCE:Gates | DATES:Gates | S:obligation	2559	1662	2869	1739	#141413	inter.woff2	82	560		2559	1730	
+ranked_roster_2_of_4.png	2.row.ORG:R0015.rule	rule			131	1749	2869	1753	#e1dcd0							
+ranked_roster_2_of_4.png	2.row.ORG:R0015.usaid.track	track	34216335664.78	ORG:R0002:total	1738	1699	1946	1702	#e1dcd0				Linear scale from zero to ORG:R0002:total			
+ranked_roster_2_of_4.png	2.row.ORG:R0015.usaid.value	bar	1969524089.00	ORG:R0015:total | ORG:R0002:total	1738	1683	1750	1718	#4a4843				27 * ORG:R0015:total / ORG:R0002:total			
+ranked_roster_2_of_4.png	2.row.ORG:R0016.rank	text	16	ORG:R0016:rank	122	1765	223	1823	#4a4843	inter.woff2	78	550		122	1822	
+ranked_roster_2_of_4.png	2.row.ORG:R0016.label	text	CARE	ORG:R0016:name | ORG:R0016:print	269	1762	485	1823	#141413	inter.woff2	81	480		269	1822	
+ranked_roster_2_of_4.png	2.row.ORG:R0016.usaid	text	$1.77B	ORG:R0016:total | SOURCE:USAID | DATES:USAID | S:obligation	2074	1754	2362	1831	#141413	inter.woff2	82	560		2074	1822	
+ranked_roster_2_of_4.png	2.row.ORG:R0016.gates	text	$470.8M	ORG:R0016:gates | SOURCE:Gates | DATES:Gates | S:obligation	2506	1754	2869	1831	#141413	inter.woff2	82	560		2506	1822	
+ranked_roster_2_of_4.png	2.row.ORG:R0016.rule	rule			131	1842	2869	1846	#e1dcd0							
+ranked_roster_2_of_4.png	2.row.ORG:R0016.usaid.track	track	34216335664.78	ORG:R0002:total	1738	1791	1946	1795	#e1dcd0				Linear scale from zero to ORG:R0002:total			
+ranked_roster_2_of_4.png	2.row.ORG:R0016.usaid.value	bar	1773083956.38	ORG:R0016:total | ORG:R0002:total	1738	1776	1749	1811	#4a4843				27 * ORG:R0016:total / ORG:R0002:total			
+ranked_roster_2_of_4.png	2.row.ORG:R0017.rank	text	17	ORG:R0017:rank	122	1857	223	1915	#4a4843	inter.woff2	78	550		122	1914	
+ranked_roster_2_of_4.png	2.row.ORG:R0017.label	text	Population Services International	ORG:R0017:name | ORG:R0017:print	269	1855	1541	1933	#141413	inter.woff2	81	480		269	1916	
+ranked_roster_2_of_4.png	2.row.ORG:R0017.usaid	text	$1.70B	ORG:R0017:total | SOURCE:USAID | DATES:USAID | S:obligation	2074	1848	2362	1925	#141413	inter.woff2	82	560		2074	1916	
+ranked_roster_2_of_4.png	2.row.ORG:R0017.gates	text	$458.7M	ORG:R0017:gates | SOURCE:Gates | DATES:Gates | S:obligation	2506	1848	2869	1925	#141413	inter.woff2	82	560		2506	1916	
+ranked_roster_2_of_4.png	2.row.ORG:R0017.rule	rule			131	1935	2869	1938	#e1dcd0							
+ranked_roster_2_of_4.png	2.row.ORG:R0017.usaid.track	track	34216335664.78	ORG:R0002:total	1738	1884	1946	1888	#e1dcd0				Linear scale from zero to ORG:R0002:total			
+ranked_roster_2_of_4.png	2.row.ORG:R0017.usaid.value	bar	1704762140.00	ORG:R0017:total | ORG:R0002:total	1738	1868	1749	1904	#4a4843				27 * ORG:R0017:total / ORG:R0002:total			
+ranked_roster_2_of_4.png	2.row.ORG:R0018.rank	text	18	ORG:R0018:rank	122	1951	223	2009	#4a4843	inter.woff2	78	550		122	2008	
+ranked_roster_2_of_4.png	2.row.ORG:R0018.label	text	Johns Hopkins University	ORG:R0018:name | ORG:R0018:print	269	1947	1256	2025	#141413	inter.woff2	81	480		269	2008	
+ranked_roster_2_of_4.png	2.row.ORG:R0018.usaid	text	$1.63B	ORG:R0018:total | SOURCE:USAID | DATES:USAID | S:obligation	2074	1940	2362	2017	#141413	inter.woff2	82	560		2074	2008	
+ranked_roster_2_of_4.png	2.row.ORG:R0018.gates	text	$866.1M	ORG:R0018:gates | SOURCE:Gates | DATES:Gates | S:obligation	2506	1940	2869	2017	#141413	inter.woff2	82	560		2506	2008	
+ranked_roster_2_of_4.png	2.row.ORG:R0018.rule	rule			131	2027	2869	2031	#e1dcd0							
+ranked_roster_2_of_4.png	2.row.ORG:R0018.usaid.track	track	34216335664.78	ORG:R0002:total	1738	1977	1946	1980	#e1dcd0				Linear scale from zero to ORG:R0002:total			
+ranked_roster_2_of_4.png	2.row.ORG:R0018.usaid.value	bar	1632174703.00	ORG:R0018:total | ORG:R0002:total	1738	1961	1748	1996	#4a4843				27 * ORG:R0018:total / ORG:R0002:total			
+ranked_roster_2_of_4.png	2.row.ORG:R0019.rank	text	19	ORG:R0019:rank	122	2043	223	2101	#4a4843	inter.woff2	78	550		122	2100	
+ranked_roster_2_of_4.png	2.row.ORG:R0019.label	text	UN Food and Agriculture Organization	ORG:R0019:name | ORG:R0019:print	269	2040	1699	2118	#141413	inter.woff2	79	480		269	2100	
+ranked_roster_2_of_4.png	2.row.ORG:R0019.usaid	text	$1.62B	ORG:R0019:total | SOURCE:USAID | DATES:USAID | S:obligation	2074	2032	2362	2109	#141413	inter.woff2	82	560		2074	2100	
+ranked_roster_2_of_4.png	2.row.ORG:R0019.gates	text	$159.6M	ORG:R0019:gates | SOURCE:Gates | DATES:Gates | S:obligation	2506	2032	2869	2109	#141413	inter.woff2	82	560		2506	2100	
+ranked_roster_2_of_4.png	2.row.ORG:R0019.rule	rule			131	2120	2869	2124	#e1dcd0							
+ranked_roster_2_of_4.png	2.row.ORG:R0019.usaid.track	track	34216335664.78	ORG:R0002:total	1738	2070	1946	2073	#e1dcd0				Linear scale from zero to ORG:R0002:total			
+ranked_roster_2_of_4.png	2.row.ORG:R0019.usaid.value	bar	1622017058.00	ORG:R0019:total | ORG:R0002:total	1738	2054	1748	2089	#4a4843				27 * ORG:R0019:total / ORG:R0002:total			
+ranked_roster_2_of_4.png	2.row.ORG:R0020.rank	text	20	ORG:R0020:rank	122	2135	223	2193	#4a4843	inter.woff2	78	550		122	2192	
+ranked_roster_2_of_4.png	2.row.ORG:R0020.label	text	Management Sciences for Health	ORG:R0020:name | ORG:R0020:print	269	2132	1554	2213	#141413	inter.woff2	81	480		269	2194	
+ranked_roster_2_of_4.png	2.row.ORG:R0020.usaid	text	$1.54B	ORG:R0020:total | SOURCE:USAID | DATES:USAID | S:obligation	2074	2126	2362	2203	#141413	inter.woff2	82	560		2074	2194	
+ranked_roster_2_of_4.png	2.row.ORG:R0020.gates	text	$79.2M	ORG:R0020:gates | SOURCE:Gates | DATES:Gates | S:obligation	2559	2126	2869	2203	#141413	inter.woff2	82	560		2559	2194	
+ranked_roster_2_of_4.png	2.row.ORG:R0020.rule	rule			131	2213	2869	2216	#e1dcd0							
+ranked_roster_2_of_4.png	2.row.ORG:R0020.usaid.track	track	34216335664.78	ORG:R0002:total	1738	2162	1946	2166	#e1dcd0				Linear scale from zero to ORG:R0002:total			
+ranked_roster_2_of_4.png	2.row.ORG:R0020.usaid.value	bar	1537459512.87	ORG:R0020:total | ORG:R0002:total	1738	2146	1748	2182	#4a4843				27 * ORG:R0020:total / ORG:R0002:total			
+ranked_roster_2_of_4.png	2.row.ORG:R0022.rank	text	21	ORG:R0022:rank	122	2263	223	2320	#4a4843	inter.woff2	78	550		122	2320	
+ranked_roster_2_of_4.png	2.row.ORG:R0022.label1	text	Global Communities, Inc.	ORG:R0022:name | ORG:R0022:print | S:owner_gc	269	2222	1171	2294	#141413	inter.woff2	76	500		269	2280	
+ranked_roster_2_of_4.png	2.row.ORG:R0022.label2	text	(also Global Communities)	ORG:R0022:name | ORG:R0022:print | S:owner_gc	269	2299	1219	2368	#4a4843	inter.woff2	76	430		269	2358	
+ranked_roster_2_of_4.png	2.row.ORG:R0022.usaid	text	$1.40B	ORG:R0022:total | SOURCE:USAID | DATES:USAID | S:obligation	2074	2254	2362	2331	#141413	inter.woff2	82	560		2074	2322	
+ranked_roster_2_of_4.png	2.row.ORG:R0022.gates	text	$35.8M	ORG:R0022:gates | SOURCE:Gates | DATES:Gates | S:obligation	2559	2254	2869	2331	#141413	inter.woff2	82	560		2559	2322	
+ranked_roster_2_of_4.png	2.row.ORG:R0022.rule	rule			131	2377	2869	2380	#e1dcd0							
+ranked_roster_2_of_4.png	2.row.ORG:R0022.usaid.track	track	34216335664.78	ORG:R0002:total	1738	2291	1946	2294	#e1dcd0				Linear scale from zero to ORG:R0002:total			
+ranked_roster_2_of_4.png	2.row.ORG:R0022.usaid.value	bar	1395030476.12	ORG:R0022:total | ORG:R0002:total	1738	2275	1747	2310	#4a4843				27 * ORG:R0022:total / ORG:R0002:total			
+ranked_roster_2_of_4.png	2.row.ORG:R0023.rank	text	22	ORG:R0023:rank	122	2393	223	2450	#4a4843	inter.woff2	78	550		122	2450	
+ranked_roster_2_of_4.png	2.row.ORG:R0023.label	text	International Rescue Committee	ORG:R0023:name | ORG:R0023:print	269	2389	1500	2452	#141413	inter.woff2	81	480		269	2450	
+ranked_roster_2_of_4.png	2.row.ORG:R0023.usaid	text	$1.34B	ORG:R0023:total | SOURCE:USAID | DATES:USAID | S:obligation	2074	2382	2362	2459	#141413	inter.woff2	82	560		2074	2450	
+ranked_roster_2_of_4.png	2.row.ORG:R0023.gates	text	$31.6M	ORG:R0023:gates | SOURCE:Gates | DATES:Gates | S:obligation	2559	2382	2869	2459	#141413	inter.woff2	82	560		2559	2450	
+ranked_roster_2_of_4.png	2.row.ORG:R0023.rule	rule			131	2469	2869	2473	#e1dcd0							
+ranked_roster_2_of_4.png	2.row.ORG:R0023.usaid.track	track	34216335664.78	ORG:R0002:total	1738	2419	1946	2422	#e1dcd0				Linear scale from zero to ORG:R0002:total			
+ranked_roster_2_of_4.png	2.row.ORG:R0023.usaid.value	bar	1335424350.00	ORG:R0023:total | ORG:R0002:total	1738	2403	1747	2438	#4a4843				27 * ORG:R0023:total / ORG:R0002:total			
+ranked_roster_2_of_4.png	2.row.ORG:R0024.rank	text	23	ORG:R0024:rank	122	2485	223	2543	#4a4843	inter.woff2	78	550		122	2542	
+ranked_roster_2_of_4.png	2.row.ORG:R0024.label	text	Abt Global LLC	ORG:R0024:name | ORG:R0024:print	269	2482	842	2544	#141413	inter.woff2	81	480		269	2542	
+ranked_roster_2_of_4.png	2.row.ORG:R0024.usaid	text	$1.23B	ORG:R0024:total | SOURCE:USAID | DATES:USAID | S:obligation	2074	2474	2362	2551	#141413	inter.woff2	82	560		2074	2542	
+ranked_roster_2_of_4.png	2.row.ORG:R0024.gates	text	$13.2M	ORG:R0024:gates | SOURCE:Gates | DATES:Gates | S:obligation	2559	2474	2869	2551	#141413	inter.woff2	82	560		2559	2542	
+ranked_roster_2_of_4.png	2.row.ORG:R0024.rule	rule			131	2562	2869	2566	#e1dcd0							
+ranked_roster_2_of_4.png	2.row.ORG:R0024.usaid.track	track	34216335664.78	ORG:R0002:total	1738	2511	1946	2515	#e1dcd0				Linear scale from zero to ORG:R0002:total			
+ranked_roster_2_of_4.png	2.row.ORG:R0024.usaid.value	bar	1234106016.00	ORG:R0024:total | ORG:R0002:total	1738	2496	1746	2531	#4a4843				27 * ORG:R0024:total / ORG:R0002:total			
+ranked_roster_2_of_4.png	2.row.ORG:R0025.rank	text	24	ORG:R0025:rank	122	2577	223	2634	#4a4843	inter.woff2	78	550		122	2634	
+ranked_roster_2_of_4.png	2.row.ORG:R0025.label	text	Academy for Educational Development	ORG:R0025:name | ORG:R0025:print	269	2575	1696	2650	#141413	inter.woff2	77	480		269	2634	
+ranked_roster_2_of_4.png	2.row.ORG:R0025.usaid	text	$1.19B	ORG:R0025:total | SOURCE:USAID | DATES:USAID | S:obligation	2074	2568	2362	2645	#141413	inter.woff2	82	560		2074	2636	
+ranked_roster_2_of_4.png	2.row.ORG:R0025.gates	text	$620,402	ORG:R0025:gates | SOURCE:Gates | DATES:Gates | S:obligation	2475	2568	2869	2651	#141413	inter.woff2	82	560		2475	2636	
+ranked_roster_2_of_4.png	2.row.ORG:R0025.rule	rule			131	2655	2869	2658	#e1dcd0							
+ranked_roster_2_of_4.png	2.row.ORG:R0025.usaid.track	track	34216335664.78	ORG:R0002:total	1738	2604	1946	2608	#e1dcd0				Linear scale from zero to ORG:R0002:total			
+ranked_roster_2_of_4.png	2.row.ORG:R0025.usaid.value	bar	1192385647.00	ORG:R0025:total | ORG:R0002:total	1738	2588	1746	2624	#4a4843				27 * ORG:R0025:total / ORG:R0002:total			
+ranked_roster_2_of_4.png	2.row.ORG:R0026.rank	text	25	ORG:R0026:rank	122	2671	223	2729	#4a4843	inter.woff2	78	550		122	2728	
+ranked_roster_2_of_4.png	2.row.ORG:R0026.label	text	Palladium International LLC	ORG:R0026:name | ORG:R0026:print	269	2667	1318	2730	#141413	inter.woff2	81	480		269	2728	
+ranked_roster_2_of_4.png	2.row.ORG:R0026.usaid	text	$1.10B	ORG:R0026:total | SOURCE:USAID | DATES:USAID | S:obligation	2074	2660	2362	2737	#141413	inter.woff2	82	560		2074	2728	
+ranked_roster_2_of_4.png	2.row.ORG:R0026.gates	text	$349,980	ORG:R0026:gates | SOURCE:Gates | DATES:Gates | S:obligation	2475	2660	2869	2743	#141413	inter.woff2	82	560		2475	2728	
+ranked_roster_2_of_4.png	2.row.ORG:R0026.rule	rule			131	2747	2869	2751	#e1dcd0							
+ranked_roster_2_of_4.png	2.row.ORG:R0026.usaid.track	track	34216335664.78	ORG:R0002:total	1738	2697	1946	2700	#e1dcd0				Linear scale from zero to ORG:R0002:total			
+ranked_roster_2_of_4.png	2.row.ORG:R0026.usaid.value	bar	1104733406.00	ORG:R0026:total | ORG:R0002:total	1738	2681	1745	2716	#4a4843				27 * ORG:R0026:total / ORG:R0002:total			
+ranked_roster_2_of_4.png	2.foot.who.1	text	The list shows another $1.41B for 13 World Health Organization offices.	S:owner_who | ORG:R0009:name | GRANTS:WHO | GRANTS:WHO_offices	131	2795	2662	2872	#4a4843	inter.woff2	73	550		131	2856	
+ranked_roster_2_of_4.png	2.foot.names.1	text	Committed amounts are from the Gates Foundation's list of committed grants,	S:owner_who | S:owner_jhu | S:owner_path | SOURCE:Gates | GRANTS:Hopkins | GRANTS:WHO_offices | GRANTS:PATH	131	2888	2813	2960	#4a4843	inter.woff2	73	440		131	2944	
+ranked_roster_2_of_4.png	2.foot.names.2	text	each to the name as the list prints it; the list prints some bodies	S:owner_who | S:owner_jhu | S:owner_path | SOURCE:Gates | GRANTS:Hopkins | GRANTS:WHO_offices | GRANTS:PATH	131	2975	2304	3045	#4a4843	inter.woff2	73	440		131	3030	
+ranked_roster_2_of_4.png	2.foot.names.3	text	under other names and splits others into offices.	S:owner_who | S:owner_jhu | S:owner_path | SOURCE:Gates | GRANTS:Hopkins | GRANTS:WHO_offices | GRANTS:PATH	131	3058	1801	3129	#4a4843	inter.woff2	73	440		131	3114	
+ranked_roster_2_of_4.png	2.foot.dates.1	text	USAID: fiscal years 2001 to 2025 as drawn. Gates Foundation: grants dated	S:owner_spans | S:owner_pre2000 | GRANTS:earlier_total | SOURCE:Gates | WHOLE:n_orgs | DATES:USAID | DATES:Gates | DATES:legacy	131	3146	2754	3218	#4a4843	inter.woff2	73	440		131	3202	
+ranked_roster_2_of_4.png	2.foot.dates.2	text	1994 to 2026 (its list as updated Dec. 1, 2026); $851,403,951 of the 848's	S:owner_spans | S:owner_pre2000 | GRANTS:earlier_total | SOURCE:Gates | WHOLE:n_orgs | DATES:USAID | DATES:Gates | DATES:legacy	131	3227	2763	3303	#4a4843	inter.woff2	73	440		131	3288	
+ranked_roster_2_of_4.png	2.foot.dates.3	text	committed total is dated before October 2000.	S:owner_spans | S:owner_pre2000 | GRANTS:earlier_total | SOURCE:Gates | WHOLE:n_orgs | DATES:USAID | DATES:Gates | DATES:legacy	131	3316	1737	3373	#4a4843	inter.woff2	73	440		131	3372	
+ranked_roster_2_of_4.png	2.foot.held.1	text	Both totals omit the International Finance Corporation.	WHOLE:n_orgs | WHOLE:n_drawn | CUT:top | LABEL:IFC | IFC:usas | IFC:gates	131	3405	2017	3475	#4a4843	inter.woff2	73	510		131	3460	
+ranked_roster_2_of_4.png	2.method	text	Matched by name with place and counted by script.	S:gates_src | SOURCE:Gates | SOURCE:USAID	131	3499	1902	3569	#4a4843	inter.woff2	72	480		131	3554	
+ranked_roster_2_of_4.png	2.source	text	USAspending.gov  ·  Gates Foundation grant list, Dec. 1, 2026	SOURCE:USAID | SOURCE:Gates	131	3589	2285	3659	#77736a	inter.woff2	73	500		131	3644	
+ranked_roster_3_of_4.png	3.paper	background			0	0	3000	3720	#faf9f5							
+ranked_roster_3_of_4.png	3.kicker	text	USAID AND THE GATES FOUNDATION	SOURCE:USAID | SOURCE:Gates	131	90	1709	145	#77736a	inter.woff2	72	600		131	144	0 61 117 178 206 266 293 354 417 477 504 560 622 674 701 763 824 880 932 987 1014 1065 1129 1190 1253 1314 1375 1431 1459 1523
+ranked_roster_3_of_4.png	3.page	text	3 / 4		2710	89	2869	152	#77736a	inter.woff2	72	600		2710	144	
+ranked_roster_3_of_4.png	3.mast	rule			131	192	2869	196	#e1dcd0							
+ranked_roster_3_of_4.png	3.title	text	The other 807 matches	OTHER:n | CUT:top | WHOLE:n_drawn	131	252	2108	393	#141413	newsreader.woff2	192	650		131	390	
+ranked_roster_3_of_4.png	3.sub	text	Beyond the top 40 of 847 by net USAID prime obligations.	WHOLE:n_orgs | WHOLE:n_drawn | CUT:top | LABEL:IFC | OTHER:n | SOURCE:USAID | DATES:USAID | S:obligation	131	434	2495	520	#4a4843	inter.woff2	86	450		131	500	
+ranked_roster_3_of_4.png	3.groups.guide	text	USAID balance	SOURCE:USAID | DATES:USAID | S:obligation	131	537	665	593	#4a4843	inter.woff2	74	630		131	592	
+ranked_roster_3_of_4.png	3.groups.count	text	Count	OTHER:n	837	537	1054	593	#4a4843	inter.woff2	74	630		837	592	
+ranked_roster_3_of_4.png	3.groups.usaid	text	USAID	SOURCE:USAID | DATES:USAID | S:obligation	2119	537	2362	595	#141413	inter.woff2	78	650		2119	594	
+ranked_roster_3_of_4.png	3.groups.gates	text	Gates	SOURCE:Gates | DATES:Gates | S:obligation	2649	537	2869	596	#141413	inter.woff2	78	650		2649	594	
+ranked_roster_3_of_4.png	3.SIGN:positive:label	text	Positive	SIGN:positive:count | SOURCE:USAID | DATES:USAID | S:obligation	131	620	436	684	#141413	inter.woff2	81	510		131	682	
+ranked_roster_3_of_4.png	3.SIGN:positive:n	text	451	SIGN:positive:count	891	624	1054	687	#141413	inter.woff2	84	620		891	686	
+ranked_roster_3_of_4.png	3.SIGN:positive:group.track	track	807	OTHER:n	1123	654	1746	657	#e1dcd0				Linear scale from zero to OTHER:n			
+ranked_roster_3_of_4.png	3.SIGN:positive:group.value	bar	451	SIGN:positive:count | OTHER:n	1123	641	1471	670	#4a4843				81 * SIGN:positive:count / OTHER:n			
+ranked_roster_3_of_4.png	3.SIGN:positive:net	text	$17.03B	SIGN:positive:usaid	2016	617	2362	695	#141413	inter.woff2	83	540		2016	686	
+ranked_roster_3_of_4.png	3.SIGN:positive:grants	text	$19.46B	SIGN:positive:gates	2523	617	2869	695	#141413	inter.woff2	83	540		2523	686	
+ranked_roster_3_of_4.png	3.SIGN:zero:label	text	Zero	SIGN:zero:count | SOURCE:USAID | DATES:USAID | S:obligation	131	713	309	774	#141413	inter.woff2	81	510		131	772	
+ranked_roster_3_of_4.png	3.SIGN:zero:n	text	350	SIGN:zero:count	891	714	1054	777	#141413	inter.woff2	84	620		891	776	
+ranked_roster_3_of_4.png	3.SIGN:zero:group.track	track	807	OTHER:n	1123	743	1746	746	#e1dcd0				Linear scale from zero to OTHER:n			
+ranked_roster_3_of_4.png	3.SIGN:zero:group.value	bar	350	SIGN:zero:count | OTHER:n	1123	730	1393	759	#4a4843				81 * SIGN:zero:count / OTHER:n			
+ranked_roster_3_of_4.png	3.SIGN:zero:net	text	$0	SIGN:zero:usaid	2254	707	2362	785	#141413	inter.woff2	83	540		2254	776	
+ranked_roster_3_of_4.png	3.SIGN:zero:grants	text	$5.71B	SIGN:zero:gates	2577	707	2869	785	#141413	inter.woff2	83	540		2577	776	
+ranked_roster_3_of_4.png	3.SIGN:negative:label	text	Negative	SIGN:negative:count | SOURCE:USAID | DATES:USAID | S:obligation	131	800	477	880	#141413	inter.woff2	81	510		131	862	
+ranked_roster_3_of_4.png	3.SIGN:negative:n	text	6	SIGN:negative:count	1000	802	1054	866	#141413	inter.woff2	84	620		1000	865	
+ranked_roster_3_of_4.png	3.SIGN:negative:group.track	track	807	OTHER:n	1123	832	1746	836	#e1dcd0				Linear scale from zero to OTHER:n			
+ranked_roster_3_of_4.png	3.SIGN:negative:group.value	bar	6	SIGN:negative:count | OTHER:n	1123	820	1128	848	#4a4843				81 * SIGN:negative:count / OTHER:n			
+ranked_roster_3_of_4.png	3.SIGN:negative:net	text	−$433,309	SIGN:negative:usaid	1910	795	2362	879	#141413	inter.woff2	83	540		1910	864	
+ranked_roster_3_of_4.png	3.SIGN:negative:grants	text	$2.16B	SIGN:negative:gates	2577	795	2869	873	#141413	inter.woff2	83	540		2577	864	
+ranked_roster_3_of_4.png	3.grp.rule	rule			131	884	2869	887	#e1dcd0							
+ranked_roster_3_of_4.png	3.other.label	text	All 807	OTHER:n	131	901	438	967	#9a3e20	inter.woff2	88	680		131	966	
+ranked_roster_3_of_4.png	3.other.total	text	$17.02B	OTHER:total	1995	893	2362	975	#9a3e20	inter.woff2	88	680		1995	966	
+ranked_roster_3_of_4.png	3.other.grants	text	$27.32B	OTHER:gates	2502	893	2869	975	#9a3e20	inter.woff2	88	680		2502	966	
+ranked_roster_3_of_4.png	3.table.top	rule			131	985	2869	988	#e1dcd0							
+ranked_roster_3_of_4.png	3.table.rank	text	Ranks 26–40 of the top 40	ORG:R0027:rank | ORG:R0041:rank | WHOLE:n_orgs | WHOLE:n_drawn | CUT:top | LABEL:IFC	131	1031	1177	1109	#141413	inter.woff2	81	700		131	1092	
+ranked_roster_3_of_4.png	3.table.guide	text	Bars show net USAID obligations	SOURCE:USAID | DATES:USAID | S:obligation	131	1119	1266	1190	#4a4843	inter.woff2	73	450		131	1174	
+ranked_roster_3_of_4.png	3.table.usaid	text	USAID	SOURCE:USAID | DATES:USAID | S:obligation	2109	1032	2362	1093	#141413	inter.woff2	81	700		2109	1092	
+ranked_roster_3_of_4.png	3.table.gates	text	Gates	SOURCE:Gates | DATES:Gates | S:obligation	2639	1032	2869	1094	#141413	inter.woff2	81	700		2639	1092	
+ranked_roster_3_of_4.png	3.table.uyear	text	FY2001–2025	SOURCE:USAID | DATES:USAID | S:obligation	1860	1120	2362	1175	#4a4843	inter.woff2	72	500		1860	1174	
+ranked_roster_3_of_4.png	3.table.gyear	text	1994–2026	SOURCE:Gates | DATES:Gates | S:obligation	2460	1120	2869	1175	#4a4843	inter.woff2	72	500		2460	1174	
+ranked_roster_3_of_4.png	3.table.head	rule			131	1208	2869	1211	#e1dcd0							
+ranked_roster_3_of_4.png	3.row.ORG:R0027.rank	text	26	ORG:R0027:rank	122	1239	223	1297	#4a4843	inter.woff2	78	550		122	1296	
+ranked_roster_3_of_4.png	3.row.ORG:R0027.label	text	UNAIDS	ORG:R0027:name | ORG:R0027:print	269	1238	580	1299	#141413	inter.woff2	81	480		269	1298	
+ranked_roster_3_of_4.png	3.row.ORG:R0027.usaid	text	$1.04B	ORG:R0027:total | SOURCE:USAID | DATES:USAID | S:obligation	2074	1230	2362	1307	#141413	inter.woff2	82	560		2074	1298	
+ranked_roster_3_of_4.png	3.row.ORG:R0027.gates	text	$32.6M	ORG:R0027:gates | SOURCE:Gates | DATES:Gates | S:obligation	2559	1230	2869	1307	#141413	inter.woff2	82	560		2559	1298	
+ranked_roster_3_of_4.png	3.row.ORG:R0027.rule	rule			131	1322	2869	1325	#e1dcd0							
+ranked_roster_3_of_4.png	3.row.ORG:R0027.usaid.track	track	34216335664.78	ORG:R0002:total	1738	1266	1946	1270	#e1dcd0				Linear scale from zero to ORG:R0002:total			
+ranked_roster_3_of_4.png	3.row.ORG:R0027.usaid.value	bar	1035682776.00	ORG:R0027:total | ORG:R0002:total	1738	1250	1745	1286	#4a4843				27 * ORG:R0027:total / ORG:R0002:total			
+ranked_roster_3_of_4.png	3.row.ORG:R0028.rank	text	27	ORG:R0028:rank	122	1341	223	1399	#4a4843	inter.woff2	78	550		122	1398	
+ranked_roster_3_of_4.png	3.row.ORG:R0028.label	text	Pathfinder International	ORG:R0028:name | ORG:R0028:print	269	1338	1175	1402	#141413	inter.woff2	81	480		269	1400	
+ranked_roster_3_of_4.png	3.row.ORG:R0028.usaid	text	$945.8M	ORG:R0028:total | SOURCE:USAID | DATES:USAID | S:obligation	1999	1332	2362	1409	#141413	inter.woff2	82	560		1999	1400	
+ranked_roster_3_of_4.png	3.row.ORG:R0028.gates	text	$150.8M	ORG:R0028:gates | SOURCE:Gates | DATES:Gates | S:obligation	2506	1332	2869	1409	#141413	inter.woff2	82	560		2506	1400	
+ranked_roster_3_of_4.png	3.row.ORG:R0028.rule	rule			131	1424	2869	1428	#e1dcd0							
+ranked_roster_3_of_4.png	3.row.ORG:R0028.usaid.track	track	34216335664.78	ORG:R0002:total	1738	1369	1946	1372	#e1dcd0				Linear scale from zero to ORG:R0002:total			
+ranked_roster_3_of_4.png	3.row.ORG:R0028.usaid.value	bar	945812873.00	ORG:R0028:total | ORG:R0002:total	1738	1353	1744	1388	#4a4843				27 * ORG:R0028:total / ORG:R0002:total			
+ranked_roster_3_of_4.png	3.row.ORG:R0029.rank	text	28	ORG:R0029:rank	122	1445	223	1503	#4a4843	inter.woff2	78	550		122	1502	
+ranked_roster_3_of_4.png	3.row.ORG:R0029.label	text	International Medical Corps	ORG:R0029:name | ORG:R0029:print	269	1441	1334	1519	#141413	inter.woff2	81	480		269	1502	
+ranked_roster_3_of_4.png	3.row.ORG:R0029.usaid	text	$867.1M	ORG:R0029:total | SOURCE:USAID | DATES:USAID | S:obligation	1999	1434	2362	1511	#141413	inter.woff2	82	560		1999	1502	
+ranked_roster_3_of_4.png	3.row.ORG:R0029.gates	text	$44.0M	ORG:R0029:gates | SOURCE:Gates | DATES:Gates | S:obligation	2559	1434	2869	1511	#141413	inter.woff2	82	560		2559	1502	
+ranked_roster_3_of_4.png	3.row.ORG:R0029.rule	rule			131	1526	2869	1530	#e1dcd0							
+ranked_roster_3_of_4.png	3.row.ORG:R0029.usaid.track	track	34216335664.78	ORG:R0002:total	1738	1471	1946	1475	#e1dcd0				Linear scale from zero to ORG:R0002:total			
+ranked_roster_3_of_4.png	3.row.ORG:R0029.usaid.value	bar	867107281.80	ORG:R0029:total | ORG:R0002:total	1738	1455	1744	1491	#4a4843				27 * ORG:R0029:total / ORG:R0002:total			
+ranked_roster_3_of_4.png	3.row.ORG:R0030.rank	text	29	ORG:R0030:rank	122	1547	223	1605	#4a4843	inter.woff2	78	550		122	1604	
+ranked_roster_3_of_4.png	3.row.ORG:R0030.label	text	IntraHealth International	ORG:R0030:name | ORG:R0030:print	269	1543	1200	1606	#141413	inter.woff2	81	480		269	1604	
+ranked_roster_3_of_4.png	3.row.ORG:R0030.usaid	text	$826.6M	ORG:R0030:total | SOURCE:USAID | DATES:USAID | S:obligation	1999	1536	2362	1613	#141413	inter.woff2	82	560		1999	1604	
+ranked_roster_3_of_4.png	3.row.ORG:R0030.gates	text	$59.7M	ORG:R0030:gates | SOURCE:Gates | DATES:Gates | S:obligation	2559	1536	2869	1613	#141413	inter.woff2	82	560		2559	1604	
+ranked_roster_3_of_4.png	3.row.ORG:R0030.rule	rule			131	1629	2869	1632	#e1dcd0							
+ranked_roster_3_of_4.png	3.row.ORG:R0030.usaid.track	track	34216335664.78	ORG:R0002:total	1738	1573	1946	1577	#e1dcd0				Linear scale from zero to ORG:R0002:total			
+ranked_roster_3_of_4.png	3.row.ORG:R0030.usaid.value	bar	826641090.00	ORG:R0030:total | ORG:R0002:total	1738	1558	1743	1593	#4a4843				27 * ORG:R0030:total / ORG:R0002:total			
+ranked_roster_3_of_4.png	3.row.ORG:R0031.rank	text	30	ORG:R0031:rank	122	1649	223	1707	#4a4843	inter.woff2	78	550		122	1706	
+ranked_roster_3_of_4.png	3.row.ORG:R0031.label	text	Winrock International	ORG:R0031:name | ORG:R0031:print	269	1647	1093	1710	#141413	inter.woff2	81	480		269	1708	
+ranked_roster_3_of_4.png	3.row.ORG:R0031.usaid	text	$750.2M	ORG:R0031:total | SOURCE:USAID | DATES:USAID | S:obligation	1999	1640	2362	1717	#141413	inter.woff2	82	560		1999	1708	
+ranked_roster_3_of_4.png	3.row.ORG:R0031.gates	text	$250,785	ORG:R0031:gates | SOURCE:Gates | DATES:Gates | S:obligation	2475	1640	2869	1723	#141413	inter.woff2	82	560		2475	1708	
+ranked_roster_3_of_4.png	3.row.ORG:R0031.rule	rule			131	1731	2869	1735	#e1dcd0							
+ranked_roster_3_of_4.png	3.row.ORG:R0031.usaid.track	track	34216335664.78	ORG:R0002:total	1738	1676	1946	1679	#e1dcd0				Linear scale from zero to ORG:R0002:total			
+ranked_roster_3_of_4.png	3.row.ORG:R0031.usaid.value	bar	750208486.00	ORG:R0031:total | ORG:R0002:total	1738	1660	1743	1695	#4a4843				27 * ORG:R0031:total / ORG:R0002:total			
+ranked_roster_3_of_4.png	3.row.ORG:R0032.rank	text	31	ORG:R0032:rank	122	1751	223	1809	#4a4843	inter.woff2	78	550		122	1808	
+ranked_roster_3_of_4.png	3.row.ORG:R0032.label	text	KNCV Tuberculosis Foundation	ORG:R0032:name | ORG:R0032:print	269	1749	1471	1812	#141413	inter.woff2	81	480		269	1810	
+ranked_roster_3_of_4.png	3.row.ORG:R0032.usaid	text	$693.8M	ORG:R0032:total | SOURCE:USAID | DATES:USAID | S:obligation	1999	1742	2362	1819	#141413	inter.woff2	82	560		1999	1810	
+ranked_roster_3_of_4.png	3.row.ORG:R0032.gates	text	$7.1M	ORG:R0032:gates | SOURCE:Gates | DATES:Gates | S:obligation	2612	1742	2869	1819	#141413	inter.woff2	82	560		2612	1810	
+ranked_roster_3_of_4.png	3.row.ORG:R0032.rule	rule			131	1834	2869	1837	#e1dcd0							
+ranked_roster_3_of_4.png	3.row.ORG:R0032.usaid.track	track	34216335664.78	ORG:R0002:total	1738	1778	1946	1782	#e1dcd0				Linear scale from zero to ORG:R0002:total			
+ranked_roster_3_of_4.png	3.row.ORG:R0032.usaid.value	bar	693843798.00	ORG:R0032:total | ORG:R0002:total	1738	1762	1743	1798	#4a4843				27 * ORG:R0032:total / ORG:R0002:total			
+ranked_roster_3_of_4.png	3.row.ORG:R0033.rank	text	32	ORG:R0033:rank	122	1853	223	1911	#4a4843	inter.woff2	78	550		122	1910	
+ranked_roster_3_of_4.png	3.row.ORG:R0033.label	text	PATH	ORG:R0033:name | ORG:R0033:print	269	1852	478	1912	#141413	inter.woff2	81	480		269	1912	
+ranked_roster_3_of_4.png	3.row.ORG:R0033.usaid	text	$686.9M	ORG:R0033:total | SOURCE:USAID | DATES:USAID | S:obligation	1999	1844	2362	1921	#141413	inter.woff2	82	560		1999	1912	
+ranked_roster_3_of_4.png	3.row.ORG:R0033.gates	text	$3.30B	ORG:R0033:gates | SOURCE:Gates | DATES:Gates | S:obligation	2581	1844	2869	1921	#141413	inter.woff2	82	560		2581	1912	
+ranked_roster_3_of_4.png	3.row.ORG:R0033.rule	rule			131	1936	2869	1939	#e1dcd0							
+ranked_roster_3_of_4.png	3.row.ORG:R0033.usaid.track	track	34216335664.78	ORG:R0002:total	1738	1881	1946	1884	#e1dcd0				Linear scale from zero to ORG:R0002:total			
+ranked_roster_3_of_4.png	3.row.ORG:R0033.usaid.value	bar	686922837.14	ORG:R0033:total | ORG:R0002:total	1738	1865	1743	1900	#4a4843				27 * ORG:R0033:total / ORG:R0002:total			
+ranked_roster_3_of_4.png	3.row.ORG:R0034.rank	text	33	ORG:R0034:rank	122	1957	223	2015	#4a4843	inter.woff2	78	550		122	2014	
+ranked_roster_3_of_4.png	3.row.ORG:R0034.label	text	Education Development Center	ORG:R0034:name | ORG:R0034:print	269	1953	1470	2031	#141413	inter.woff2	81	480		269	2014	
+ranked_roster_3_of_4.png	3.row.ORG:R0034.usaid	text	$683.3M	ORG:R0034:total | SOURCE:USAID | DATES:USAID | S:obligation	1999	1946	2362	2023	#141413	inter.woff2	82	560		1999	2014	
+ranked_roster_3_of_4.png	3.row.ORG:R0034.gates	text	$4.9M	ORG:R0034:gates | SOURCE:Gates | DATES:Gates | S:obligation	2612	1946	2869	2023	#141413	inter.woff2	82	560		2612	2014	
+ranked_roster_3_of_4.png	3.row.ORG:R0034.rule	rule			131	2038	2869	2042	#e1dcd0							
+ranked_roster_3_of_4.png	3.row.ORG:R0034.usaid.track	track	34216335664.78	ORG:R0002:total	1738	1983	1946	1987	#e1dcd0				Linear scale from zero to ORG:R0002:total			
+ranked_roster_3_of_4.png	3.row.ORG:R0034.usaid.value	bar	683265369.74	ORG:R0034:total | ORG:R0002:total	1738	1967	1743	2002	#4a4843				27 * ORG:R0034:total / ORG:R0002:total			
+ranked_roster_3_of_4.png	3.row.ORG:R0035.rank	text	34	ORG:R0035:rank	122	2059	223	2117	#4a4843	inter.woff2	78	550		122	2116	
+ranked_roster_3_of_4.png	3.row.ORG:R0035.label	text	University of North Carolina at Chapel Hill	ORG:R0035:name | ORG:R0035:print	269	2059	1695	2129	#141413	inter.woff2	72	480		269	2114	
+ranked_roster_3_of_4.png	3.row.ORG:R0035.usaid	text	$635.5M	ORG:R0035:total | SOURCE:USAID | DATES:USAID | S:obligation	1999	2048	2362	2125	#141413	inter.woff2	82	560		1999	2116	
+ranked_roster_3_of_4.png	3.row.ORG:R0035.gates	text	$202.3M	ORG:R0035:gates | SOURCE:Gates | DATES:Gates | S:obligation	2506	2048	2869	2125	#141413	inter.woff2	82	560		2506	2116	
+ranked_roster_3_of_4.png	3.row.ORG:R0035.rule	rule			131	2141	2869	2144	#e1dcd0							
+ranked_roster_3_of_4.png	3.row.ORG:R0035.usaid.track	track	34216335664.78	ORG:R0002:total	1738	2085	1946	2089	#e1dcd0				Linear scale from zero to ORG:R0002:total			
+ranked_roster_3_of_4.png	3.row.ORG:R0035.usaid.value	bar	635531914.00	ORG:R0035:total | ORG:R0002:total	1738	2069	1742	2105	#4a4843				27 * ORG:R0035:total / ORG:R0002:total			
+ranked_roster_3_of_4.png	3.row.ORG:R0036.rank	text	35	ORG:R0036:rank	122	2161	223	2219	#4a4843	inter.woff2	78	550		122	2218	
+ranked_roster_3_of_4.png	3.row.ORG:R0036.label	text	The Asia Foundation	ORG:R0036:name | ORG:R0036:print	269	2159	1059	2222	#141413	inter.woff2	81	480		269	2220	
+ranked_roster_3_of_4.png	3.row.ORG:R0036.usaid	text	$614.0M	ORG:R0036:total | SOURCE:USAID | DATES:USAID | S:obligation	1999	2152	2362	2229	#141413	inter.woff2	82	560		1999	2220	
+ranked_roster_3_of_4.png	3.row.ORG:R0036.gates	text	$508,823	ORG:R0036:gates | SOURCE:Gates | DATES:Gates | S:obligation	2475	2152	2869	2235	#141413	inter.woff2	82	560		2475	2220	
+ranked_roster_3_of_4.png	3.row.ORG:R0036.rule	rule			131	2243	2869	2247	#e1dcd0							
+ranked_roster_3_of_4.png	3.row.ORG:R0036.usaid.track	track	34216335664.78	ORG:R0002:total	1738	2188	1946	2191	#e1dcd0				Linear scale from zero to ORG:R0002:total			
+ranked_roster_3_of_4.png	3.row.ORG:R0036.usaid.value	bar	614010930.00	ORG:R0036:total | ORG:R0002:total	1738	2172	1742	2207	#4a4843				27 * ORG:R0036:total / ORG:R0002:total			
+ranked_roster_3_of_4.png	3.row.ORG:R0037.rank	text	36	ORG:R0037:rank	122	2263	223	2321	#4a4843	inter.woff2	78	550		122	2320	
+ranked_roster_3_of_4.png	3.row.ORG:R0037.label	text	Anova Health Institute	ORG:R0037:name | ORG:R0037:print	269	2261	1121	2324	#141413	inter.woff2	81	480		269	2322	
+ranked_roster_3_of_4.png	3.row.ORG:R0037.usaid	text	$596.7M	ORG:R0037:total | SOURCE:USAID | DATES:USAID | S:obligation	1999	2254	2362	2331	#141413	inter.woff2	82	560		1999	2322	
+ranked_roster_3_of_4.png	3.row.ORG:R0037.gates	text	$2.0M	ORG:R0037:gates | SOURCE:Gates | DATES:Gates | S:obligation	2612	2254	2869	2331	#141413	inter.woff2	82	560		2612	2322	
+ranked_roster_3_of_4.png	3.row.ORG:R0037.rule	rule			131	2346	2869	2349	#e1dcd0							
+ranked_roster_3_of_4.png	3.row.ORG:R0037.usaid.track	track	34216335664.78	ORG:R0002:total	1738	2290	1946	2294	#e1dcd0				Linear scale from zero to ORG:R0002:total			
+ranked_roster_3_of_4.png	3.row.ORG:R0037.usaid.value	bar	596743652.00	ORG:R0037:total | ORG:R0002:total	1738	2274	1742	2310	#4a4843				27 * ORG:R0037:total / ORG:R0002:total			
+ranked_roster_3_of_4.png	3.row.ORG:R0038.rank	text	37	ORG:R0038:rank	122	2365	223	2423	#4a4843	inter.woff2	78	550		122	2422	
+ranked_roster_3_of_4.png	3.row.ORG:R0038.label	text	Elizabeth Glaser Pediatric AIDS Foundation	ORG:R0038:name | ORG:R0038:print	269	2367	1697	2421	#141413	inter.woff2	70	480		269	2420	
+ranked_roster_3_of_4.png	3.row.ORG:R0038.usaid	text	$579.5M	ORG:R0038:total | SOURCE:USAID | DATES:USAID | S:obligation	1999	2356	2362	2433	#141413	inter.woff2	82	560		1999	2424	
+ranked_roster_3_of_4.png	3.row.ORG:R0038.gates	text	$39.5M	ORG:R0038:gates | SOURCE:Gates | DATES:Gates | S:obligation	2559	2356	2869	2433	#141413	inter.woff2	82	560		2559	2424	
+ranked_roster_3_of_4.png	3.row.ORG:R0038.rule	rule			131	2448	2869	2451	#e1dcd0							
+ranked_roster_3_of_4.png	3.row.ORG:R0038.usaid.track	track	34216335664.78	ORG:R0002:total	1738	2392	1946	2396	#e1dcd0				Linear scale from zero to ORG:R0002:total			
+ranked_roster_3_of_4.png	3.row.ORG:R0038.usaid.value	bar	579504877.00	ORG:R0038:total | ORG:R0002:total	1738	2377	1742	2412	#4a4843				27 * ORG:R0038:total / ORG:R0002:total			
+ranked_roster_3_of_4.png	3.row.ORG:R0039.rank	text	38	ORG:R0039:rank	122	2469	223	2527	#4a4843	inter.woff2	78	550		122	2526	
+ranked_roster_3_of_4.png	3.row.ORG:R0039.label	text	ACTED	ORG:R0039:name | ORG:R0039:print	269	2466	543	2527	#141413	inter.woff2	81	480		269	2526	
+ranked_roster_3_of_4.png	3.row.ORG:R0039.usaid	text	$559.9M	ORG:R0039:total | SOURCE:USAID | DATES:USAID | S:obligation	1999	2458	2362	2535	#141413	inter.woff2	82	560		1999	2526	
+ranked_roster_3_of_4.png	3.row.ORG:R0039.gates	text	$13,400	ORG:R0039:gates | SOURCE:Gates | DATES:Gates | S:obligation	2528	2458	2869	2541	#141413	inter.woff2	82	560		2528	2526	
+ranked_roster_3_of_4.png	3.row.ORG:R0039.rule	rule			131	2550	2869	2554	#e1dcd0							
+ranked_roster_3_of_4.png	3.row.ORG:R0039.usaid.track	track	34216335664.78	ORG:R0002:total	1738	2495	1946	2498	#e1dcd0				Linear scale from zero to ORG:R0002:total			
+ranked_roster_3_of_4.png	3.row.ORG:R0039.usaid.value	bar	559864199.00	ORG:R0039:total | ORG:R0002:total	1738	2479	1742	2514	#4a4843				27 * ORG:R0039:total / ORG:R0002:total			
+ranked_roster_3_of_4.png	3.row.ORG:R0040.rank	text	39	ORG:R0040:rank	122	2571	223	2629	#4a4843	inter.woff2	78	550		122	2628	
+ranked_roster_3_of_4.png	3.row.ORG:R0040.label	text	Wits Health Consortium	ORG:R0040:name | ORG:R0040:print	269	2567	1185	2630	#141413	inter.woff2	81	480		269	2628	
+ranked_roster_3_of_4.png	3.row.ORG:R0040.usaid	text	$539.6M	ORG:R0040:total | SOURCE:USAID | DATES:USAID | S:obligation	1999	2560	2362	2637	#141413	inter.woff2	82	560		1999	2628	
+ranked_roster_3_of_4.png	3.row.ORG:R0040.gates	text	$334.3M	ORG:R0040:gates | SOURCE:Gates | DATES:Gates | S:obligation	2506	2560	2869	2637	#141413	inter.woff2	82	560		2506	2628	
+ranked_roster_3_of_4.png	3.row.ORG:R0040.rule	rule			131	2653	2869	2656	#e1dcd0							
+ranked_roster_3_of_4.png	3.row.ORG:R0040.usaid.track	track	34216335664.78	ORG:R0002:total	1738	2597	1946	2601	#e1dcd0				Linear scale from zero to ORG:R0002:total			
+ranked_roster_3_of_4.png	3.row.ORG:R0040.usaid.value	bar	539634775.00	ORG:R0040:total | ORG:R0002:total	1738	2581	1742	2617	#4a4843				27 * ORG:R0040:total / ORG:R0002:total			
+ranked_roster_3_of_4.png	3.row.ORG:R0041.rank	text	40	ORG:R0041:rank	122	2673	223	2731	#4a4843	inter.woff2	78	550		122	2730	
+ranked_roster_3_of_4.png	3.row.ORG:R0041.label	text	International AIDS Vaccine Initiative	ORG:R0041:name | ORG:R0041:print	269	2669	1639	2732	#141413	inter.woff2	81	480		269	2730	
+ranked_roster_3_of_4.png	3.row.ORG:R0041.usaid	text	$519.9M	ORG:R0041:total | SOURCE:USAID | DATES:USAID | S:obligation	1999	2662	2362	2739	#141413	inter.woff2	82	560		1999	2730	
+ranked_roster_3_of_4.png	3.row.ORG:R0041.gates	text	$537.9M	ORG:R0041:gates | SOURCE:Gates | DATES:Gates | S:obligation	2506	2662	2869	2739	#141413	inter.woff2	82	560		2506	2730	
+ranked_roster_3_of_4.png	3.row.ORG:R0041.rule	rule			131	2755	2869	2759	#e1dcd0							
+ranked_roster_3_of_4.png	3.row.ORG:R0041.usaid.track	track	34216335664.78	ORG:R0002:total	1738	2700	1946	2703	#e1dcd0				Linear scale from zero to ORG:R0002:total			
+ranked_roster_3_of_4.png	3.row.ORG:R0041.usaid.value	bar	519881737.00	ORG:R0041:total | ORG:R0002:total	1738	2684	1742	2719	#4a4843				27 * ORG:R0041:total / ORG:R0002:total			
+ranked_roster_3_of_4.png	3.foot.subs.1	text	339 of the 350 zero balances matched only as subrecipients.	SIGN:sub | SIGN:zero:count	131	2801	2285	2871	#4a4843	inter.woff2	73	560		131	2856	
+ranked_roster_3_of_4.png	3.foot.balance.1	text	A net balance cannot establish payment or rule out other aid.	S:obligation | SOURCE:USAID | SIGN:prime_zero	131	2889	2241	2959	#4a4843	inter.woff2	73	460		131	2944	
+ranked_roster_3_of_4.png	3.foot.amounts.1	text	An obligation is a commitment in USAID's books, not a payment; the	S:obligation | DATES:USAID | DATES:Gates	131	2979	2474	3050	#4a4843	inter.woff2	73	440		131	3034	
+ranked_roster_3_of_4.png	3.foot.amounts.2	text	foundation's amounts are commitments, not payments.	S:obligation | DATES:USAID | DATES:Gates	131	3062	2031	3133	#4a4843	inter.woff2	73	440		131	3118	
+ranked_roster_3_of_4.png	3.foot.separate.1	text	Two funders giving to the same organisation does not mean either paid	S:twofunders | SOURCE:USAID | SOURCE:Gates	131	3150	2587	3222	#4a4843	inter.woff2	73	440		131	3206	
+ranked_roster_3_of_4.png	3.foot.separate.2	text	the other, and none of these records shows what	S:twofunders | SOURCE:USAID | SOURCE:Gates	131	3236	1824	3305	#4a4843	inter.woff2	73	440		131	3292	
+ranked_roster_3_of_4.png	3.foot.separate.3	text	any organisation did with either sum.	S:twofunders | SOURCE:USAID | SOURCE:Gates	131	3321	1400	3392	#4a4843	inter.woff2	73	440		131	3376	
+ranked_roster_3_of_4.png	3.foot.held.1	text	Totals use unrounded sums. Both omit the International Finance Corporation.	WHOLE:n_orgs | WHOLE:n_drawn | CUT:top | LABEL:IFC | OTHER:total | OTHER:gates	131	3409	2800	3479	#4a4843	inter.woff2	73	490		131	3464	
+ranked_roster_3_of_4.png	3.method	text	Matched by name with place and counted by script.	S:gates_src | SOURCE:Gates | SOURCE:USAID	131	3499	1902	3569	#4a4843	inter.woff2	72	480		131	3554	
+ranked_roster_3_of_4.png	3.source	text	USAspending.gov  ·  Gates Foundation grant list, Dec. 1, 2026	SOURCE:USAID | SOURCE:Gates	131	3589	2285	3659	#77736a	inter.woff2	73	500		131	3644	
+ranked_roster_4_of_4.png	4.paper	background			0	0	3000	3720	#faf9f5							
+ranked_roster_4_of_4.png	4.kicker	text	USAID AND THE GATES FOUNDATION	SOURCE:USAID | SOURCE:Gates	131	90	1709	145	#77736a	inter.woff2	72	600		131	144	0 61 117 178 206 266 293 354 417 477 504 560 622 674 701 763 824 880 932 987 1014 1065 1129 1190 1253 1314 1375 1431 1459 1523
+ranked_roster_4_of_4.png	4.page	text	4 / 4		2710	89	2869	152	#77736a	inter.woff2	72	600		2710	144	
+ranked_roster_4_of_4.png	4.mast	rule			131	192	2869	196	#e1dcd0							
+ranked_roster_4_of_4.png	4.title	text	USAID obligations by category	SOURCE:FA | S:section5 | CUT:reach | S:joined	131	228	2758	415	#141413	newsreader.woff2	192	650		131	366	
+ranked_roster_4_of_4.png	4.health.accent	accent		STORY:topcat_count:Health | CUT:top	131	487	151	716	#c96442							
+ranked_roster_4_of_4.png	4.health.numeral	text	23	STORY:topcat_count:Health | CUT:top	200	503	532	696	#141413	newsreader.woff2	269	650		200	690	
+ranked_roster_4_of_4.png	4.health.desc	text	of the top 40 by net USAID obligations had Health	STORY:topcat_count:Health | CUT:top | SOURCE:USAID | DATES:USAID | S:obligation	592	466	2679	551	#141413	inter.woff2	87	590		592	532	
+ranked_roster_4_of_4.png	4.health.desc2	text	as their largest category on the linked awards.	STORY:topcat_count:Health | S:usaid_sub_reached	592	570	2500	656	#4a4843	inter.woff2	87	465		592	636	
+ranked_roster_4_of_4.png	4.health.desc3	text	Humanitarian Assistance led for 13.	STORY:topcat_count:Humanitarian Assistance	592	674	2070	742	#4a4843	inter.woff2	87	465		592	740	
+ranked_roster_4_of_4.png	4.guide.a	text	FY2001–2025 · Awards linked within the 847 matches	STRIP:shared:TOTAL reached by award number:usd | WHOLE:n_drawn | DATES:USAID	131	775	2225	838	#141413	inter.woff2	80	560		131	836	
+ranked_roster_4_of_4.png	4.guide.at	text	$163.02B	STRIP:shared:TOTAL reached by award number:usd	2460	767	2869	847	#9a3e20	inter.woff2	85	640		2460	838	
+ranked_roster_4_of_4.png	4.guide.b	text	All activities managed by USAID	STRIP:all:TOTAL:usd | S:section5	131	868	1370	948	#141413	inter.woff2	81	510		131	930	
+ranked_roster_4_of_4.png	4.guide.bt	text	$483.17B	STRIP:all:TOTAL:usd	2460	861	2869	941	#141413	inter.woff2	85	620		2460	932	
+ranked_roster_4_of_4.png	4.cat.start	rule			131	965	2869	968	#e1dcd0							
+ranked_roster_4_of_4.png	4.head.0	text	US Category	SOURCE:FA | S:section5 | CUT:reach | S:joined	131	999	612	1074	#4a4843	inter.woff2	78	650		131	1056	
+ranked_roster_4_of_4.png	4.head.1	text	Largest for	STORY:topcat_count:Health | STORY:topcat_count:Humanitarian Assistance	1348	997	1762	1074	#4a4843	inter.woff2	78	650		1348	1056	
+ranked_roster_4_of_4.png	4.head.2	text	Linked	STRIP:shared:TOTAL reached by award number:usd	2111	997	2362	1058	#4a4843	inter.woff2	78	650		2111	1056	
+ranked_roster_4_of_4.png	4.head.3	text	All USAID	STRIP:all:TOTAL:usd	2506	999	2869	1057	#4a4843	inter.woff2	78	650		2506	1056	
+ranked_roster_4_of_4.png	4.cat.head	rule			131	1088	2869	1092	#e1dcd0							
+ranked_roster_4_of_4.png	4.c0.label	text	Health	STRIP:shared:Health:pct | STRIP:all:Health:pct	131	1111	390	1172	#141413	inter.woff2	82	580		131	1170	
+ranked_roster_4_of_4.png	4.c0.led	text	23	STORY:topcat_count:Health	1653	1109	1762	1173	#141413	inter.woff2	84	610		1653	1172	
+ranked_roster_4_of_4.png	4.c0.match	text	40.2%	STRIP:shared:Health:pct	2092	1109	2362	1173	#9a3e20	inter.woff2	84	650		2092	1172	
+ranked_roster_4_of_4.png	4.c0.all	text	29.1%	STRIP:all:Health:pct | STRIP:all:Health:usd	2600	1109	2869	1173	#4a4843	inter.woff2	84	530		2600	1172	
+ranked_roster_4_of_4.png	4.c0.rule	rule			131	1192	2869	1195	#e1dcd0							
+ranked_roster_4_of_4.png	4.c1.label	text	Humanitarian Assistance	STRIP:shared:Humanitarian Assistance:pct | STRIP:all:Humanitarian Assistance:pct	131	1205	1102	1268	#141413	inter.woff2	82	470		131	1266	
+ranked_roster_4_of_4.png	4.c1.led	text	13	STORY:topcat_count:Humanitarian Assistance	1653	1206	1762	1269	#141413	inter.woff2	84	610		1653	1268	
+ranked_roster_4_of_4.png	4.c1.match	text	28.4%	STRIP:shared:Humanitarian Assistance:pct	2092	1205	2362	1269	#141413	inter.woff2	84	650		2092	1268	
+ranked_roster_4_of_4.png	4.c1.all	text	22.2%	STRIP:all:Humanitarian Assistance:pct | STRIP:all:Humanitarian Assistance:usd	2600	1205	2869	1269	#4a4843	inter.woff2	84	530		2600	1268	
+ranked_roster_4_of_4.png	4.c1.rule	rule			131	1288	2869	1292	#e1dcd0							
+ranked_roster_4_of_4.png	4.c2.label	text	Economic Development	STRIP:shared:Economic Development:pct | STRIP:all:Economic Development:pct	131	1303	1054	1381	#141413	inter.woff2	82	470		131	1364	
+ranked_roster_4_of_4.png	4.c2.led	text	2	STORY:topcat_count:Economic Development	1708	1302	1762	1365	#141413	inter.woff2	84	610		1708	1365	
+ranked_roster_4_of_4.png	4.c2.match	text	23.8%	STRIP:shared:Economic Development:pct	2092	1302	2362	1366	#141413	inter.woff2	84	650		2092	1365	
+ranked_roster_4_of_4.png	4.c2.all	text	20.3%	STRIP:all:Economic Development:pct | STRIP:all:Economic Development:usd	2600	1302	2869	1366	#4a4843	inter.woff2	84	530		2600	1365	
+ranked_roster_4_of_4.png	4.c2.rule	rule			131	1385	2869	1388	#e1dcd0							
+ranked_roster_4_of_4.png	4.c3.label	text	Macroeconomic Foundation for Growth	STRIP:shared:Macroeconomic Foundation for Growth:pct | STRIP:all:Macroeconomic Foundation for Growth:pct	200	1400	1590	1458	#4a4843	inter.woff2	74	540		200	1457	
+ranked_roster_4_of_4.png	4.c3.gloss	text	Part of Economic Development	STRIP:shared:Macroeconomic Foundation for Growth:pct | STRIP:all:Macroeconomic Foundation for Growth:pct	200	1478	1240	1546	#4a4843	inter.woff2	71	430		200	1532	
+ranked_roster_4_of_4.png	4.c3.match	text	19.2%	STRIP:shared:Macroeconomic Foundation for Growth:pct	2092	1398	2362	1462	#141413	inter.woff2	84	650		2092	1461	
+ranked_roster_4_of_4.png	4.c3.all	text	9.4%	STRIP:all:Macroeconomic Foundation for Growth:pct | STRIP:all:Macroeconomic Foundation for Growth:usd	2654	1398	2869	1462	#4a4843	inter.woff2	84	530		2654	1461	
+ranked_roster_4_of_4.png	4.c3.rule	rule			131	1557	2869	1561	#e1dcd0							
+ranked_roster_4_of_4.png	4.c4.label	text	Education and Social Services	STRIP:shared:Education and Social Services:pct | STRIP:all:Education and Social Services:pct	131	1571	1310	1634	#141413	inter.woff2	82	470		131	1632	
+ranked_roster_4_of_4.png	4.c4.led	text	1	STORY:topcat_count:Education and Social Services	1708	1571	1762	1633	#141413	inter.woff2	84	610		1708	1633	
+ranked_roster_4_of_4.png	4.c4.match	text	3.6%	STRIP:shared:Education and Social Services:pct	2146	1570	2362	1634	#141413	inter.woff2	84	650		2146	1633	
+ranked_roster_4_of_4.png	4.c4.all	text	6.4%	STRIP:all:Education and Social Services:pct | STRIP:all:Education and Social Services:usd	2654	1570	2869	1634	#4a4843	inter.woff2	84	530		2654	1633	
+ranked_roster_4_of_4.png	4.c4.rule	rule			131	1654	2869	1657	#e1dcd0							
+ranked_roster_4_of_4.png	4.c5.label	text	Democracy, Human Rights, and Governance	STRIP:shared:Democracy, Human Rights, and Governance:pct | STRIP:all:Democracy, Human Rights, and Governance:pct	131	1671	1621	1740	#141413	inter.woff2	71	470		131	1724	
+ranked_roster_4_of_4.png	4.c5.led	text	1	STORY:topcat_count:Democracy, Human Rights, and Governance	1708	1668	1762	1730	#141413	inter.woff2	84	610		1708	1730	
+ranked_roster_4_of_4.png	4.c5.match	text	2.1%	STRIP:shared:Democracy, Human Rights, and Governance:pct	2146	1667	2362	1731	#141413	inter.woff2	84	650		2146	1730	
+ranked_roster_4_of_4.png	4.c5.all	text	7.3%	STRIP:all:Democracy, Human Rights, and Governance:pct | STRIP:all:Democracy, Human Rights, and Governance:usd	2654	1667	2869	1731	#4a4843	inter.woff2	84	530		2654	1730	
+ranked_roster_4_of_4.png	4.c5.rule	rule			131	1750	2869	1754	#e1dcd0							
+ranked_roster_4_of_4.png	4.c6.label	text	Peace and Security	STRIP:shared:Peace and Security:pct | STRIP:all:Peace and Security:pct	131	1765	889	1843	#141413	inter.woff2	82	470		131	1826	
+ranked_roster_4_of_4.png	4.c6.led	text	0	STORY:topcat_count:Peace and Security	1708	1765	1762	1828	#141413	inter.woff2	84	610		1708	1827	
+ranked_roster_4_of_4.png	4.c6.match	text	0.8%	STRIP:shared:Peace and Security:pct	2146	1764	2362	1828	#141413	inter.woff2	84	650		2146	1827	
+ranked_roster_4_of_4.png	4.c6.all	text	2.6%	STRIP:all:Peace and Security:pct | STRIP:all:Peace and Security:usd	2654	1764	2869	1828	#4a4843	inter.woff2	84	530		2654	1827	
+ranked_roster_4_of_4.png	4.c6.rule	rule			131	1847	2869	1850	#e1dcd0							
+ranked_roster_4_of_4.png	4.c7.label	text	Environment	STRIP:shared:Environment:pct | STRIP:all:Environment:pct	131	1861	621	1924	#141413	inter.woff2	82	470		131	1922	
+ranked_roster_4_of_4.png	4.c7.led	text	0	STORY:topcat_count:Environment	1708	1861	1762	1924	#141413	inter.woff2	84	610		1708	1923	
+ranked_roster_4_of_4.png	4.c7.match	text	0.6%	STRIP:shared:Environment:pct	2146	1860	2362	1924	#141413	inter.woff2	84	650		2146	1923	
+ranked_roster_4_of_4.png	4.c7.all	text	1.3%	STRIP:all:Environment:pct | STRIP:all:Environment:usd	2654	1860	2869	1924	#4a4843	inter.woff2	84	530		2654	1923	
+ranked_roster_4_of_4.png	4.c7.rule	rule			131	1943	2869	1947	#e1dcd0							
+ranked_roster_4_of_4.png	4.c8.label	text	Program Support	STRIP:shared:Program Support:pct | STRIP:all:Program Support:pct	131	1958	799	2037	#141413	inter.woff2	82	470		131	2018	
+ranked_roster_4_of_4.png	4.c8.led	text	0	STORY:topcat_count:Program Support	1708	1958	1762	2021	#141413	inter.woff2	84	610		1708	2020	
+ranked_roster_4_of_4.png	4.c8.match	text	0.4%	STRIP:shared:Program Support:pct	2146	1957	2362	2021	#141413	inter.woff2	84	650		2146	2020	
+ranked_roster_4_of_4.png	4.c8.all	text	10.8%	STRIP:all:Program Support:pct | STRIP:all:Program Support:usd	2600	1957	2869	2021	#4a4843	inter.woff2	84	530		2600	2020	
+ranked_roster_4_of_4.png	4.c8.rule	rule			131	2040	2869	2043	#e1dcd0							
+ranked_roster_4_of_4.png	4.c9.label	text	Multi-sector	STRIP:shared:Multi-sector:pct | STRIP:all:Multi-sector:pct	131	2053	624	2116	#141413	inter.woff2	82	470		131	2114	
+ranked_roster_4_of_4.png	4.c9.led	text	0	STORY:topcat_count:Multi-sector	1708	2054	1762	2117	#141413	inter.woff2	84	610		1708	2116	
+ranked_roster_4_of_4.png	4.c9.match	text	0%	STRIP:shared:Multi-sector:pct	2223	2053	2362	2117	#141413	inter.woff2	84	650		2223	2116	
+ranked_roster_4_of_4.png	4.c9.all	text	<0.1%	STRIP:all:Multi-sector:pct | STRIP:all:Multi-sector:usd	2600	2053	2869	2117	#4a4843	inter.woff2	84	530		2600	2116	
+ranked_roster_4_of_4.png	4.c9.rule	rule			131	2136	2869	2140	#e1dcd0							
+ranked_roster_4_of_4.png	4.gloss	text	Program Support covers USAID's administrative costs, monitoring and evaluation.	S:program_support_gloss	131	2161	2857	2230	#4a4843	inter.woff2	70	500		131	2214	
+ranked_roster_4_of_4.png	4.missing	text	13.4% of the USAspending total was not reached by award number.	CUT:unlinked | WHOLE:reached | WHOLE:usas	131	2248	2580	2323	#4a4843	inter.woff2	75	540		131	2306	
+ranked_roster_4_of_4.png	4.diff.1	text	On the same award numbers ForeignAssistance.gov records $163.02 billion	S:twofa | S:titleII | SOURCE:FA | WHOLE:reached | STRIP:shared:TOTAL reached by award number:usd	131	2335	2783	2411	#4a4843	inter.woff2	73	500		131	2396	
+ranked_roster_4_of_4.png	4.diff.2	text	against USAspending's $153.57 billion for the awards found. The	S:twofa | S:titleII | SOURCE:FA | WHOLE:reached | STRIP:shared:TOTAL reached by award number:usd	131	2415	2412	2491	#4a4843	inter.woff2	73	500		131	2476	
+ranked_roster_4_of_4.png	4.diff.3	text	government's two records do not agree award by award.	S:twofa | S:titleII | SOURCE:FA | WHOLE:reached | STRIP:shared:TOTAL reached by award number:usd	131	2505	2105	2573	#4a4843	inter.woff2	73	500		131	2558	
+ranked_roster_4_of_4.png	4.diff.4	text	ForeignAssistance.gov lists food-aid lines named 'Title II' under the same	S:twofa | S:titleII | SOURCE:FA | WHOLE:reached | STRIP:shared:TOTAL reached by award number:usd	131	2583	2696	2653	#4a4843	inter.woff2	73	500		131	2638	
+ranked_roster_4_of_4.png	4.diff.5	text	award numbers, which USAspending's award records do not carry. So	S:twofa | S:titleII | SOURCE:FA | WHOLE:reached | STRIP:shared:TOTAL reached by award number:usd	131	2663	2578	2733	#4a4843	inter.woff2	73	500		131	2718	
+ranked_roster_4_of_4.png	4.diff.6	text	for food-aid organisations its sums run higher.	S:twofa | S:titleII | SOURCE:FA | WHOLE:reached | STRIP:shared:TOTAL reached by award number:usd	131	2745	1757	2815	#4a4843	inter.woff2	73	500		131	2800	
+ranked_roster_4_of_4.png	4.owner.1	text	Categories are the U.S. government's own: ForeignAssistance.gov labels each	SOURCE:FA | S:section5 | CUT:reach | S:joined	131	2839	2854	2912	#4a4843	inter.woff2	74	400		131	2895	
+ranked_roster_4_of_4.png	4.owner.2	text	activity with a US Category and a US Sector. A label says how an activity was	SOURCE:FA | S:section5 | CUT:reach | S:joined	131	2920	2822	2993	#4a4843	inter.woff2	74	400		131	2976	
+ranked_roster_4_of_4.png	4.owner.3	text	filed, not what was done. Amounts are obligations: money committed for	SOURCE:FA | S:section5 | CUT:reach | S:joined	131	3000	2649	3073	#4a4843	inter.woff2	74	400		131	3056	
+ranked_roster_4_of_4.png	4.owner.4	text	activities USAID managed, fiscal years 2001 to 2025, in the dollars of	SOURCE:FA | S:section5 | CUT:reach | S:joined	131	3081	2561	3154	#4a4843	inter.woff2	74	400		131	3137	
+ranked_roster_4_of_4.png	4.owner.5	text	each year (not adjusted for inflation), from the file	SOURCE:FA | S:section5 | CUT:reach | S:joined	131	3160	1861	3233	#4a4843	inter.woff2	74	400		131	3218	
+ranked_roster_4_of_4.png	4.owner.6	text	the site built on September 2, 2026.	SOURCE:FA | S:section5 | CUT:reach | S:joined	131	3242	1387	3313	#4a4843	inter.woff2	74	400		131	3298	
+ranked_roster_4_of_4.png	4.coverage.1	text	Joined by award number: 86.6% of the shared organisations'	SOURCE:FA | S:section5 | CUT:reach | S:joined | WHOLE:usas | WHOLE:reached	131	3337	2299	3410	#4a4843	inter.woff2	74	520		131	3393	
+ranked_roster_4_of_4.png	4.coverage.2	text	USAspending obligations of fiscal years 2001 to 2025.	SOURCE:FA | S:section5 | CUT:reach | S:joined | WHOLE:usas | WHOLE:reached	131	3418	2078	3491	#4a4843	inter.woff2	74	520		131	3474	
+ranked_roster_4_of_4.png	4.withheld.1	text	ForeignAssistance.gov lists $163.02B on the linked awards.	SOURCE:FA | S:withheld | CUT:withheld | STRIP:shared:TOTAL reached by award number:usd	131	3503	2226	3579	#4a4843	inter.woff2	73	540		131	3564	
+ranked_roster_4_of_4.png	4.withheld.2	text	The government withholds the partner's name for 15.6% of these dollars.	SOURCE:FA | S:withheld | CUT:withheld | STRIP:shared:TOTAL reached by award number:usd	131	3589	2711	3659	#4a4843	inter.woff2	73	540		131	3644	

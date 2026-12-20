@@ -1,0 +1,30 @@
+element	kind	text	groups	reader_lines	sources	calculation	left	top	right	bottom	colour	font	px	weight	origin	baseline	tracking
+paper	paper		ranked	N3	U1 U2 U3 G1	Paper behind the complete comparison.	0	0	3000	3000	#faf9f5						
+kicker	text	USAID AND THE GATES FOUNDATION	ranked	N5 N7 N15	U1 U2 U3 G1	Names of the awarding agency and grant list publisher.	131	89	1827	147	#77736a	inter.woff2	77	600	131	146	1.22
+kicker.rule	rule		ranked	N3 N15	U1 U2 U3 G1	Separator between sections. No quantitative scale.	131	192	2869	196	#e1dcd0						
+headline	text	The same 40 organizations	top ranked	L9 L17 N13	U1 U2 U3 G1	Count distinct organizations at the cutoff. Keep them fixed in both bars.	131	248	2604	451	#141413	newsreader.woff2	208	650	131	398	0
+selection.1	text	Both totals cover 847 matches. These 40 rank highest	top ranked	L9 L17 N3	U1 U2 U3 G1	Use one ranking and one cutoff for both columns.	131	470	2661	566	#4a4843	inter.woff2	98	475	131	544	0
+selection.2	text	by net USAID prime assistance obligations.	top ranked	L9 L11 N5	U1 U2 U3 G1	Sort by signed prime assistance obligations, largest first.	131	588	2133	684	#4a4843	inter.woff2	98	475	131	662	0
+usa.share	text	90.4%	top ranked	L11 N5 N13 L17	U1 U2 U3 G1	Sum net_usaid_usd for top divided by sum for ranked. Same recipients in both bars. Round the percentage once to one decimal place.	131	728	965	934	#141413	newsreader.woff2	285	650	131	926	0
+usa.label	text	of net USAID prime obligations	top ranked	L11 N5 N13	U1 U2 U3 G1	Measure within the matched group.	1069	725	2728	832	#141413	inter.woff2	111	650	1069	809	0
+usa.dates	text	Fiscal years 2001–2025	top ranked	L11 N5 N13 N15	U1 U2	Period of the amounts. The identity search uses additional fiscal years.	1069	865	2138	953	#4a4843	inter.woff2	92	460	1069	934	0
+usa.track	track		ranked	L11 N5 N13 L17	U1 U2 U3 G1	Full track represents the total net_usaid_usd for ranked organizations.	131	1008	2869	1077	#e1dcd0						
+usa.bar	bar		top ranked	L11 N5 N13 L17	U1 U2 U3 G1	Sum net_usaid_usd for top divided by sum for ranked. Same recipients in both bars. Multiply the exact ratio by the common track width and round to one pixel.	131	1008	2606	1077	#c96442						
+usa.amounts	text	$160.27 billion of $177.30 billion	top ranked	L11 N5 N13 L17	U1 U2 U3 G1	Sums of net_usaid_usd for top and ranked. Divide each by one billion and round to two decimals.	131	1132	1777	1229	#141413	inter.woff2	102	580	131	1218	0
+comparison.rule	rule		ranked	N3 N15	U1 U2 U3 G1	Separator between sections. No quantitative scale.	131	1277	2869	1281	#e1dcd0						
+gates.share	text	49.6%	top ranked	L13 N7 N13 L17	U1 U2 U3 G1	Sum gates_commitments_usd for top divided by sum for ranked. Same recipients in both bars. Round the percentage once to one decimal place.	131	1349	965	1559	#141413	newsreader.woff2	285	650	131	1551	0
+gates.label	text	of listed Gates commitments	top ranked	L13 N7 N13	U1 U2 U3 G1	Measure within the matched group.	1069	1348	2618	1434	#141413	inter.woff2	111	650	1069	1432	0
+gates.dates	text	Grants dated 1994–2026	top ranked	L13 N7 N13 N15	G1	Period of the amounts. The identity search uses additional fiscal years.	1069	1488	2180	1558	#4a4843	inter.woff2	92	460	1069	1556	0
+gates.track	track		ranked	L13 N7 N13 L17	U1 U2 U3 G1	Full track represents the total gates_commitments_usd for ranked organizations.	131	1631	2869	1700	#e1dcd0						
+gates.bar	bar		top ranked	L13 N7 N13 L17	U1 U2 U3 G1	Sum gates_commitments_usd for top divided by sum for ranked. Same recipients in both bars. Multiply the exact ratio by the common track width and round to one pixel.	131	1631	1488	1700	#c96442						
+gates.amounts	text	$26.85 billion of $54.17 billion	top ranked	L13 N7 N13 L17	U1 U2 U3 G1	Sums of gates_commitments_usd for top and ranked. Divide each by one billion and round to two decimals.	131	1756	1645	1853	#141413	inter.woff2	102	580	131	1842	0
+foot.rule	rule		ranked	N3 N15	U1 U2 U3 G1	Separator between sections. No quantitative scale.	131	1908	2869	1912	#e1dcd0						
+sub.1	text	339 of the 847 matched only as subrecipients.	subrecipient_only ranked	L5 L26 N133	U1 U2 U3 G1	Relationship set is sub alone.	131	1966	2065	2048	#141413	inter.woff2	85	660	131	2031	0
+sub.2	text	They add $0 in prime obligations. Gates commitments to them count.	subrecipient_only ranked	N13 N133 N135 L17	U1 U2 U3 G1	Sum net prime obligations for this subset. Keep its listed commitments.	131	2062	2849	2151	#4a4843	inter.woff2	83	465	131	2132	0
+sub.3	text	The USAID total excludes subaward amounts.	ranked	L11 N13	U1 U2 U3 G1	No subaward dollars are summed.	131	2171	1973	2236	#4a4843	inter.woff2	85	465	131	2234	0
+match	text	Names, places and other records support at least 848 matches.	all	L5 L7 N9	U1 U2 U3 G1	Count all accepted identities, including additional identity decisions.	131	2305	2701	2385	#4a4843	inter.woff2	85	465	131	2368	0
+excluded.1	text	Both totals omit the International Finance Corporation.	all excluded ranked	L9 N11	U1 U2 U3 G1	Remove the unranked organization from both denominators.	131	2405	2312	2486	#4a4843	inter.woff2	85	465	131	2469	0
+excluded.2	text	Its USAspending entry includes money for other funds.	excluded	L9 N11	U1 U2 U3 G1	The agency record combines funds.	131	2507	2347	2590	#4a4843	inter.woff2	85	465	131	2571	0
+limit.1	text	Neither total shows who was paid, whether one funder	ranked	N17 L13 L111	U1 U2 U3 G1	Neither measure establishes a disbursement or transfer.	131	2633	2376	2715	#141413	inter.woff2	85	595	131	2698	0
+limit.2	text	paid the other or how a recipient used the money.	ranked	N17 L13 L111	U1 U2 U3 G1	The records do not establish use by the recipient.	131	2734	2170	2816	#141413	inter.woff2	85	595	131	2799	0
+source	text	USAspending.gov  ·  Gates Foundation grant list, Dec. 1, 2026	all	N5 N7 N15	U1 U2 U3 G1	Public sources and grant list update date.	131	2857	2432	2933	#77736a	inter.woff2	78	500	131	2916	0

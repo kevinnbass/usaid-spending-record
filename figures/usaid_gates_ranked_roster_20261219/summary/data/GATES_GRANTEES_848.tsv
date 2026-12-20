@@ -1,0 +1,862 @@
+gates_id	grantee_as_printed	country_as_printed	cities_as_printed	websites	n_grants	committed_usd	first_date	last_date
+G00001	GAVI Alliance	Switzerland	Geneva	http://www.gavi.org/	12	6455053084	2009-12	2026-06
+G00002	The Global Fund to Fight AIDS, Tuberculosis and Malaria	Switzerland	Grand-Saconnex	http://www.theglobalfund.org	50	4871233624	2001-08	2026-11
+G00003	World Health Organization	Switzerland	Geneva	http://www.who.int	580	4637576406	1998-10	2026-11
+G00004	PATH	United States	Seattle	http://www.path.org	464	3303363724	1995-06	2026-11
+G00006	United States Fund for UNICEF	United States	New York	http://www.unicefusa.org	294	2142825783	1999-09	2026-11
+G00007	The Rotary Foundation of Rotary International	United States	Evanston	http://www.rotary.org	10	1898746700	2007-10	2026-01
+G00008	International Bank for Reconstruction and Development	United States	Washington	http://www.worldbank.org	257	1827856781	2000-04	2026-11
+G00012	MMV Medicines for Malaria Venture	Switzerland	Geneva	http://www.mmv.org	34	949879272	2000-04	2026-11
+G00014	Johns Hopkins University	United States	Baltimore	http://www.jhu.edu/	205	866071696	1997-04	2026-10
+G00015	Clinton Health Access Initiative Inc	United States	Boston	http://www.clintonhealthaccess.org	211	855004055	2009-03	2026-11
+G00017	Foundation for the National Institutes of Health (FNIH)	United States	North Bethesda	http://www.fnih.org	40	541780579	2002-11	2025-10
+G00018	International AIDS Vaccine Initiative	United States	New York	http://www.iavi.org	55	537870766	1998-04	2026-10
+G00019	Centro Internacional de Mejoramiento de Maiz y Trigo	Mexico	El Batan Texcoco Edo de Mexico	http://www.cimmyt.org	50	517826592	2006-12	2026-11
+G00022	CARE	United States	Atlanta	http://careinternational.org/|https://www.care.org/	140	470836753	1998-06	2026-10
+G00023	Population Services International	United States	Washington	http://www.psi.org	73	458733399	1999-09	2026-09
+G00024	Family Health International	United States	Durham	http://www.fhi360.org	67	455936598	2002-09	2026-11
+G00026	United Nations Foundation	United States	Washington	http://www.unfoundation.org	98	433215374	1999-05	2026-11
+G00028	University of Manitoba	Canada	Winnipeg	http://www.umanitoba.ca	61	415511426	2002-03	2026-10
+G00029	University of Oxford	United Kingdom	Oxford	https://www.ox.ac.uk/|https://www.stevensgroup.org/	205	414583679	2000-11	2026-11
+G00030	Emory University	United States	Atlanta	http://www.emory.edu	96	402422698	2001-10	2026-11
+G00032	New Venture Fund	United States	Washington	http://www.newventurefund.org	109	392767249	2008-01	2024-10
+G00033	Duke University	United States	Durham	http://www.duke.edu/index.html	98	388398807	1997-03	2026-11
+G00034	Harvard University	United States	Cambridge	http://www.harvard.edu	187	371479677	1996-10	2026-11
+G00035	University of California San Francisco	United States	San Francisco	http://www.ucsf.edu	130	370171334	2007-09	2026-11
+G00036	London School of Hygiene and Tropical Medicine	United Kingdom	London	http://www.lshtm.ac.uk/	177	369348471	2000-08	2026-11
+G00039	JSI Research & Training Institute, Inc.	United States	Boston	http://www.jsi.com	69	351650341	1999-01	2026-11
+G00040	The Task Force for Global Health, Inc.	United States	Decatur	http://www.taskforce.org	37	345002629	1998-10	2026-09
+G00042	Wits Health Consortium (Pty) Ltd	South Africa	Parktown	https://www.witshealth.co.za/	174	334320931	2010-10	2026-11
+G00045	Massachusetts General Hospital	United States	Boston	http://www.massgeneral.org/	96	327200280	2004-01	2026-11
+G00046	UNICEF Headquarters	United States	New York	http://www.unicef.org	2	319176587	2008-04	2008-07
+G00048	Columbia University	United States	New York	http://www.columbia.edu/	105	312996494	1998-04	2026-11
+G00049	The Carter Center	United States	Atlanta	http://www.cartercenter.org	20	309385456	2000-08	2026-05
+G00050	International Food Policy Research Institute	United States	Washington	http://www.ifpri.org/	79	306685223	2003-09	2026-11
+G00051	University of Maryland, Baltimore	United States	Baltimore	http://www.umaryland.edu	60	295086427	2000-08	2026-11
+G00052	University of Washington	United States	Seattle	http://www.washington.edu/president/	88	293001617	2001-01	2025-12
+G00053	Save the Children Federation, Inc.	United States	Fairfield	http://www.savethechildren.org	90	286005258	1998-10	2026-11
+G00054	Cornell University	United States	Ithaca	https://www.cornell.edu	85	281546889	2005-11	2026-11
+G00056	Global Alliance for Improved Nutrition	Switzerland	Geneva	http://www.gainhealth.org	26	272321770	2005-11	2025-12
+G00059	Jhpiego Corporation	United States	Baltimore	http://www.jhpiego.org	71	254843284	2009-11	2026-11
+G00063	Liverpool School of Tropical Medicine	United Kingdom	Liverpool	https://www.lstmed.ac.uk/	79	237922587	2005-09	2026-11
+G00065	International Institute of Tropical Agriculture	Nigeria	Ibadan	http://www.iita.org/	40	232743703	2008-03	2025-10
+G00067	Massachusetts Institute of Technology	United States	Cambridge	http://www.mit.edu	110	227661884	1998-02	2026-12
+G00068	International Rice Research Institute	Philippines	Metro Manila	http://www.irri.org/	23	224446863	2007-11	2025-11
+G00069	Foundation for Innovative New Diagnostics (FIND)	Switzerland	Geneva	https://www.finddx.org/	45	219293361	2003-12	2026-09
+G00070	International Development Association	United States	Washington	http://www.worldbank.org	5	216744358	2009-04	2025-11
+G00072	African Agricultural Technology Foundation	Kenya	Nairobi	http://www.aatf-africa.org/	24	215525033	2008-02	2026-10
+G00073	United Nations Population Fund	United States	New York	http://www.unfpa.org	38	214025963	1998-02	2026-11
+G00074	University of North Carolina at Chapel Hill	United States	Chapel Hill	http://www.unc.edu	76	202311986	2000-06	2026-11
+G00075	Aga Khan University	Pakistan	Karachi	http://www.aku.edu	93	201592927	2007-10	2026-11
+G00076	MSI Reproductive Choices	United Kingdom	London	https://www.msichoices.org/	20	190903370	2012-07	2026-11
+G00078	Deutsche Gesellschaft für Internationale Zusammenarbeit (GIZ) GmbH	Germany	Bonn	http://www.giz.de/	38	186718757	2008-09	2026-12
+G00079	Fred Hutchinson Cancer Center	United States	Seattle		30	185977728	2014-11	2026-10
+G00080	World Food Programme	Italy	Rome	http://www.wfp.org/	42	183554962	2007-03	2026-11
+G00081	Rockefeller Philanthropy Advisors, Inc.	United States	New York	http://www.rockpa.org	66	179849867	2007-02	2026-10
+G00091	Food and Agriculture Organization of the United Nations	Italy	Rome	http://www.fao.org/	45	159625379	2007-12	2026-11
+G00094	Pathfinder International	United States	Washington DC	http://www.pathfind.org	34	150797273	1999-04	2026-11
+G00095	International Partnership for Microbicides	United States	Silver Spring	http://www.ipm-microbicides.org	3	150730065	2003-06	2009-11
+G00096	Washington University	United States	St. Louis	https://wustl.edu/	61	149700538	2008-11	2026-11
+G00100	University of Cape Town	South Africa	Rondebosch	https://gift-africa.org.za/	94	143187636	2008-10	2026-11
+G00102	TechnoServe, Inc.	United States	Arlington	http://www.technoserve.org/	23	142447245	2007-07	2026-11
+G00103	United Nations Development Programme	United States	New York	http://www.undp.org/content/undp/en/home.html	45	142206039	2003-01	2026-11
+G00105	Results for Development Institute, Inc.	United States	Washington	http://www.r4d.org/	68	137411172	2004-02	2026-11
+G00106	International Crops Research Institute for the Semi-Arid Tropics	India	Patancheru	http://www.icrisat.org/	15	136277369	2007-08	2026-10
+G00107	International Livestock Research Institute	Kenya	Nairobi	http://ilri.org/	25	134716720	2010-10	2026-11
+G00108	Population Council, Inc.	United States	New York	http://www.popcouncil.org	52	132877073	1998-04	2026-10
+G00109	The Aspen Institute Inc	United States	Washington	http://www.aspeninstitute.org/	105	131511919	2002-02	2026-11
+G00112	Oregon Health & Science University	United States	Portland	https://www.ohsu.edu/xd/	42	126066688	2009-11	2026-11
+G00114	International Potato Center	Peru	Lima	http://www.cipotato.org	17	124713148	2008-06	2025-11
+G00115	Georgetown University	United States	Washington	http://www.georgetown.edu/	75	123624232	2003-12	2026-11
+G00116	Global Impact	United States	Washington	http://www.charity.org	31	121144836	2013-02	2026-09
+G00120	International Centre for Diarrhoeal Disease Research, Bangladesh	Bangladesh	Dhaka	http://www.icddrb.org	82	118483189	2003-06	2026-10
+G00122	VillageReach	United States	Seattle	http://www.villagereach.org	43	116006057	2004-03	2026-11
+G00125	DKT International, Inc.	United States	Washington	http://www.dktinternational.org	24	114406144	1999-11	2025-11
+G00126	RTI International	United States	Research Triangle Park	http://www.rti.org/	50	114175369	2007-11	2026-08
+G00127	AIDS Vaccine Advocacy Coalition Inc.	United States	New York	https://www.avac.org/	24	112891791	2001-11	2026-09
+G00129	Beth Israel Deaconess Medical Center Inc.	United States	Boston	http://www.bidmc.harvard.edu	18	110787320	2006-07	2026-09
+G00134	International Center for Tropical Agriculture	Colombia	Palmira, Valle del Cauca	http://www.ciat.cgiar.org/	36	107021561	2005-11	2026-11
+G00138	The Scripps Research Institute	United States	La Jolla	http://www.scripps.edu	31	104784034	2014-04	2026-11
+G00140	Fred Hutchinson Cancer Research Center	United States	Seattle	http://www.fhcrc.org	30	104325374	1996-08	2019-08
+G00141	University of California San Diego	United States	La Jolla	http://www.ucsd.edu/	70	103253155	2003-01	2026-11
+G00142	International Initiative for Impact Evaluation Inc.	United States	Washington	http://www.3ieimpact.org/	20	102621724	2008-10	2025-11
+G00146	Broad Institute, Inc.	United States	Cambridge	http://www.broadinstitute.org/	30	100757402	2009-11	2026-09
+G00148	AMREF Health Africa	Kenya	Nairobi	http://www.amref.org	32	99732843	2019-03	2026-10
+G00152	Urban Institute	United States	Washington	http://www.urban.org/	60	98493014	2005-05	2026-10
+G00154	Inter-American Development Bank	United States	Washington		2	96706173	2009-11	2017-11
+G00156	University of California, Berkeley	United States	Berkeley	http://www.spo.berkeley.edu/	65	95196537	2004-08	2026-09
+G00163	Public Health Foundation of India	India	New Delhi	http://www.phfi.org	28	89362672	2006-03	2026-10
+G00165	University College London	United Kingdom	London	https://www.ucl.ac.uk/	50	86936949	2006-07	2026-11
+G00173	The International Research & Exchanges Board	United States	Washington	http://www.irex.org/	13	83426227	2007-09	2025-08
+G00174	Prosper Global	United States	Portland	https://www.prosperglobal.org/mercy-corps	52	83053355	2000-09	2026-09
+G00175	The University of Edinburgh	United Kingdom	Edinburgh	http://www.ed.ac.uk/home	16	82440458	2008-11	2026-09
+G00179	World Vision	United States	Federal Way	http://www.worldvision.org	66	80253615	2000-02	2026-06
+G00180	University of Greenwich	United Kingdom	Chatham	http://www.nri.org	15	79580221	2008-04	2025-11
+G00181	Management Sciences for Health	United States	Arlington	http://www.msh.org	19	79235413	1999-05	2025-09
+G00187	Heifer Project International	United States	Little Rock	http://www.heifer.org	4	76704623	2007-12	2019-10
+G00188	EngenderHealth, Inc.	United States	Washington	http://www.engenderhealth.org	19	76518065	1998-02	2025-11
+G00190	Smithsonian Institution	United States	Washington	http://www.si.edu/	13	76069483	1998-09	2026-04
+G00192	International Federation of Red Cross and Red Crescent Societies	Switzerland	Geneva 19	http://www.ifrc.org	26	75350867	2000-10	2026-11
+G00195	Tulane University	United States	New Orleans	http://www.tulane.edu	37	74250246	2006-07	2026-08
+G00196	Virginia Commonwealth University	United States	Richmond	https://www.vcu.edu/	14	73584798	2009-11	2026-09
+G00197	Partners In Health A Nonprofit Corporation	United States	Boston	http://www.pih.org	11	73501917	2006-02	2023-04
+G00200	Catholic Relief Services, Inc.	United States	Baltimore	http://www.crs.org/	51	73074409	2003-01	2026-11
+G00205	UNIVERSITY OF CHICAGO	United States	Chicago	http://www.uchicago.edu	45	71437486	2004-03	2026-11
+G00211	University of California, Davis	United States	Davis	http://ucdavis.edu	46	69121754	2008-10	2026-11
+G00213	African Population & Health Research Center	Kenya	Nairobi	http://www.aphrc.org	37	68703512	2007-10	2026-10
+G00216	Malaria Consortium	United Kingdom	London	https://www.malariaconsortium.org/	20	67569778	2009-10	2026-09
+G00218	Avenir Health, Inc.	United States	Glastonbury	http://www.AvenirHealth.org	24	67043099	2009-08	2025-10
+G00220	RAND Corporation	United States	Santa Monica	http://www.rand.org	32	65804067	2004-04	2026-01
+G00227	BBC Media Action	United Kingdom	London	http://www.bbc.co.uk/mediaaction/	20	64067645	2006-08	2026-10
+G00231	Global Health Strategies LLC	United States	New York	http://www.globalhealthstrategies.com/	41	63308401	2014-10	2026-10
+G00232	University of Texas at Austin	United States	Austin	http://www.utexas.edu	46	62721077	1999-04	2025-12
+G00233	Donald Danforth Plant Science Center	United States	St Louis	http://www.danforthcenter.org	11	62504054	2008-09	2026-08
+G00243	Michigan State University	United States	East Lansing	https://www.cga.msu.edu/	25	60280840	2006-11	2025-09
+G00246	Institute for Healthcare Improvement	United States	Boston	http://www.ihi.org	15	59804606	2007-10	2025-12
+G00247	IntraHealth International Inc.	United States	Chapel Hill	http://www.intrahealth.org	14	59735617	2009-01	2024-10
+G00251	Genesis Analytics	South Africa	Johannesburg	https://www.genesis-analytics.com/	24	59342996	2018-09	2026-11
+G00253	African Field Epidemiology Network	Uganda	Kampala	http://www.afenet.net	28	59145648	2013-10	2026-11
+G00255	Carnegie Mellon University	United States	Pittsburgh	http://www.cmu.edu/	23	58969179	2004-09	2026-11
+G00258	Institute for Financial Management and Research	India	Chennai	http://ifmr.ac.in/	29	58181254	2010-04	2026-09
+G00262	Helen Keller International	United States	New York	http://www.hki.org/	17	57243142	1999-08	2024-10
+G00264	Society for Family Health	Nigeria	Abuja		6	56774023	2012-06	2025-11
+G00265	Northwestern University	United States	Chicago	https://www.mccormick.northwestern.edu/research/innovation-global-health-technologies-center/	36	56541838	1999-06	2026-07
+G00271	Brigham and Women's Hospital, Inc.	United States	Boston	http://www.brighamandwomens.org/	37	55571607	2008-11	2026-11
+G00275	UN Women	United States	New York	http://www.unwomen.org/en	19	54292462	2015-11	2026-12
+G00276	Monash University	Australia	Clayton	http://www.monash.edu.au	22	54232480	2009-05	2026-09
+G00278	Dimagi Inc.	United States	Cambridge	http://www.dimagi.com/	18	54079632	2014-02	2025-11
+G00279	International Finance Corporation	United States	Washington	http://www.ifc.org/	16	53831584	2006-06	2023-11
+G00286	The George Washington University	United States	Washington	http://www.gwu.edu/	36	52142832	2003-08	2025-11
+G00291	University of California, Los Angeles	United States	Los Angeles	http://www.ucla.edu/	52	51310652	2005-05	2026-10
+G00297	The Aurum Institute NPC	South Africa	Johannesburg	http://www.auruminstitute.org	15	50294632	2011-10	2026-08
+G00298	Synergos Institute, Inc	United States	New York	http://www.synergos.org	12	50293436	2008-01	2019-11
+G00300	INDEPTH Network	Ghana	Accra	http://www.indepth-network.org	6	49606848	2004-11	2014-10
+G00301	Georgia Tech Research Corporation	United States	Atlanta	https://gtrc.gatech.edu/	22	49461740	2010-03	2026-11
+G00302	Center for Strategic & International Studies, Inc.	United States	Washington	http://www.csis.org	20	49433747	2001-09	2024-09
+G00303	International Development Enterprises	United States	Denver	http://www.ideorg.org	5	49377501	2006-11	2013-07
+G00305	Teachers College, Columbia University	United States	New York	http://www.tc.columbia.edu/	39	48884514	2006-11	2026-10
+G00309	Project Concern International	United States	San Diego	https://www.pciglobal.org/	14	47821539	2004-12	2021-11
+G00316	Purdue University	United States	West Lafayette	http://www.purdue.edu	24	46417637	2007-06	2026-10
+G00320	GSMA Mobile for Development Foundation Inc.	United States	Atlanta	http://www.gsma.com/mmu	12	46142386	2008-10	2025-09
+G00322	Development Gateway, Inc.	United States	Washington	http://www.developmentgateway.org/	14	45790400	2013-10	2026-09
+G00329	University of Queensland	Australia	Brisbane	https://www.uq.edu.au/about/history-of-uq	25	45306621	2008-10	2026-05
+G00330	Health Strategy & Delivery Foundation	Nigeria	Abuja	http://www.hsdf.org.ng/	11	45173582	2014-06	2026-05
+G00333	University of York	United Kingdom	York	http://www.york.ac.uk/	10	45009743	2006-06	2026-04
+G00336	Colorado State University	United States	Fort Collins	http://www.colostate.edu/	29	44927988	2007-10	2026-11
+G00338	Brookings Institution	United States	Washington	http://www.brookings.edu	37	44488506	2001-10	2026-11
+G00339	Tufts University	United States	Boston	http://www.tufts.edu	37	44342271	2006-02	2026-04
+G00343	International Medical Corps	United States	Los Angeles	http://www.InternationalMedicalCorps.org	46	43966819	1999-08	2026-10
+G00346	BRAC USA	United States	New York	http://www.brac.net/usa	24	43760303	2007-08	2024-10
+G00352	ACCESS Health International, Inc.	United States	Ridgefield	http://accessh.org/	19	43357140	2015-08	2026-11
+G00354	ICF Incorporated, L.L.C.	United States	Reston	https://www.icf.com/	3	42714230	2025-07	2026-11
+G00356	Grameen Foundation USA	United States	Washington	http://www.grameenfoundation.org	14	42510724	2006-07	2020-11
+G00360	University of California, Santa Barbara	United States	Santa Barbara	http://www.ucsb.edu/	19	41997670	1999-11	2025-03
+G00363	Strathmore University	Kenya	Nairobi	https://www.strathmore.edu/	15	41932424	2021-09	2025-11
+G00370	University of Georgia Research Foundation, Inc.	United States	Athens	http://ovpr.uga.edu/ugarf/	19	40762907	2008-12	2026-11
+G00372	Central Square Foundation	India	New Delhi	http://centralsquarefoundation.org/	6	40439498	2018-08	2026-10
+G00379	Elizabeth Glaser Pediatric AIDS Foundation	United States	Washington	http://www.pedaids.org	11	39519525	2000-04	2025-10
+G00404	BRAC	Bangladesh	Dhaka	http://www.brac.net/	5	36761472	2007-01	2023-11
+G00408	New York University	United States	New York	http://www.nyu.edu	39	36256795	2006-07	2026-11
+G00414	Concern Worldwide U S INC	United States	New York		1	35739465	2008-11	2008-11
+G00415	International Fund for Agricultural Development	Italy	Rome	http://www.ifad.org	8	35615279	2008-08	2025-11
+G00420	University of Florida	United States	Gainesville	http://www.ufl.edu	39	35253700	2008-11	2026-08
+G00421	Centers for Disease Control and Prevention	United States	Atlanta	http://www.cdc.gov	16	35245650	2004-04	2017-11
+G00428	Candid	United States	New York	http://www.candid.org	22	34595131	1999-08	2026-04
+G00430	South African Medical Research Council	South Africa	Cape Town	http://www.mrc.ac.za/	22	34477379	2006-03	2026-10
+G00431	International Center for Research on Women	United States	Washington	http://www.icrw.org	28	34342791	2003-07	2026-09
+G00432	Tides Center	United States	San Francisco	http://www.tides.org/	34	34319103	2000-12	2026-08
+G00433	Nutrition International	Canada	Ottawa	https://www.nutritionintl.org/	15	34269159	2012-10	2025-11
+G00438	National Academy of Sciences	United States	Washington	http://www.nasonline.org	40	33328344	1999-08	2025-02
+G00439	International Institute for Environment and Development	United Kingdom	London	http://www.iied.org/ | https://www.iied.org/	8	33187100	2007-10	2024-10
+G00446	Stellenbosch University	South Africa	STELLENBOSCH	https://www.su.ac.za/en	33	32862190	2008-09	2026-11
+G00448	Joint United Nations Programme on HIV/AIDS	Switzerland	Geneva	http://www.unaids.org	25	32552341	2002-10	2026-08
+G00451	University of Melbourne	Australia	Melbourne	http://www.unimelb.edu.au/	18	32390271	2009-05	2026-11
+G00457	King's College London	United Kingdom	London	https://www.kcl.ac.uk/	16	31988367	2006-06	2026-11
+G00465	International Rescue Committee	United States	New York	http://www.theirc.org	58	31593893	1996-10	2025-11
+G00467	International Foundation for Research and Education	India	Delhi	http://ifre.org.in/index.php/about-us/	19	31458425	2016-11	2026-10
+G00469	World Cocoa Foundation	United States	Washington		2	31329066	2009-02	2014-01
+G00475	University of Nairobi	Kenya	Nairobi	http://www.uonbi.ac.ke	22	30883209	2010-05	2026-11
+G00485	North Carolina State University	United States	Raleigh	https://www.ncsu.edu	25	30333844	2010-10	2025-11
+G00491	White Ribbon Alliance	United States	Washington	http://www.whiteribbonalliance.org/	6	29756652	2007-09	2021-11
+G00506	Asian Disaster Preparedness Center	Thailand	Bangkok	http://adpc.net	22	29050319	2015-11	2026-09
+G00509	Enclude, Ltd.	United States	Washington	http://www.sbksbi.com/	6	28864983	2009-10	2014-07
+G00512	African Economic Research Consortium	Kenya	Nairobi	http://www.aercafrica.org	15	28644700	2007-11	2026-11
+G00514	Africa Resource Centre NPC	South Africa	Cape Town	https://www.africaresourcecentre.org/	9	28607732	2017-07	2024-09
+G00519	Asian Institute of Technology	Thailand	Bangkok	https://www.ait.ac.th/	9	28325653	2011-09	2026-06
+G00521	Association of Public and Land-Grant Universities	United States	Washington	http://www.aplu.org	27	28201849	2009-08	2026-11
+G00523	Asian Development Bank	Philippines	Metro Manila	http://adb.org/	2	28023741	2013-07	2014-11
+G00531	Brown University	United States	Providence	http://www.brown.edu	24	27788282	2003-12	2026-11
+G00534	Meridian Institute	United States	Dillon	http://www.merid.org	8	27458524	2008-11	2023-11
+G00538	Action Contre La Faim	France	Montreuil	http://www.actioncontrelafaim.org/fr/dijon/content/nous-contacter	8	27216789	2013-09	2025-12
+G00540	University of Southern California	United States	Los Angeles	http://www.usc.edu/	38	26945609	2000-06	2026-11
+G00543	University of Global Health Equity	Rwanda	Kigali	http://ughe.org/	13	26839078	2019-05	2026-11
+G00552	GHP Solutions LLC	United States	New York	http://www.gynuity.org	2	26597451	2009-11	2011-09
+G00556	Washington State University	United States	Pullman	http://www.wsu.edu/	8	26093491	2008-02	2019-05
+G00559	ACCION International	United States	Washington	http://www.accion.org	14	25920177	2005-11	2026-10
+G00568	Hindustan Latex Family Planning Promotion Trust	India	Noida	http://www.hlfppt.org	5	25094797	2003-12	2014-11
+G00575	Arizona State University	United States	Tempe	http://www.asu.edu	13	24480178	2004-12	2020-10
+G00582	National University of Singapore	Singapore	Singapore	http://nus.edu.sg/	23	24188332	2008-10	2026-11
+G00593	Cooper Smith Global, LLC	United States	Austin	https://coopersmith.org/	7	23651807	2015-10	2021-11
+G00594	Voluntary Health Services	India	Chennai	https://vhschennai.org/	3	23601557	2004-04	2020-08
+G00595	Development Initiatives Poverty Research Ltd	United Kingdom	Bristol	http://www.devinit.org/	12	23542916	2008-04	2023-10
+G00597	ALIMA USA, Inc.	United States	New York	https://alima.ngo/en/	19	23417687	2014-11	2026-11
+G00598	Global HIV Vaccine Enterprise	United States	New York		7	23412041	2006-06	2017-10
+G00600	Organisation for Economic Co-operation and Development (OECD)	France	Paris	http://www.oecd.org/	11	23314610	2008-05	2026-11
+G00601	University of South Florida	United States	Tampa	http://www.usf.edu	22	23287981	1999-09	2026-11
+G00610	American Indian Higher Education Consortium	United States	Alexandria	http://www.aihec.org/	11	22945507	2019-07	2024-09
+G00614	Vanderbilt University	United States	Nashville	http://www.vanderbilt.edu/	31	22755414	2001-10	2024-09
+G00627	International Center for Journalists, Inc.	United States	Washington	http://www.icfj.org	14	22265170	2005-09	2025-10
+G00630	Public Health Institute	United States	Oakland	http://www.phi.org	11	22168319	1999-11	2018-09
+G00632	African Academy of Sciences	Kenya	Nairobi	https://www.aasciences.africa/	18	22129453	2014-12	2020-10
+G00635	Seattle Children's Hospital	United States	Seattle	http://www.seattlechildrens.org/	14	21985726	2011-10	2026-01
+G00641	Desmond Tutu Health Foundation NPC	South Africa	Cape Town	https://desmondtutuhealthfoundation.org.za/	6	21646050	2020-10	2026-09
+G00645	WaterAid America Inc.	United States	New York	http://www.wateraid.org/usa	7	21411452	2009-04	2024-05
+G00655	The Institute of Development Studies	United Kingdom	Brighton	http://www.ids.ac.uk/	13	20937263	2007-11	2026-01
+G00658	University of California, Irvine	United States	Irvine	http://uci.edu/	21	20850212	2008-09	2026-11
+G00660	Texas A&M Research Foundation	United States	College Station		9	20801465	2007-12	2025-10
+G00663	University of Maryland	United States	College Park	http://www.umd.edu	20	20630176	2003-04	2026-11
+G00672	Confederation of Indian Industry	India	New Delhi	http://www.cii.in	9	20358996	2021-05	2025-11
+G00676	One Acre Fund	United States	Highland Park	http://www.oneacrefund.org/	4	20148179	2013-07	2026-11
+G00689	Population Reference Bureau	United States	Washington	http://www.prb.org	7	19699412	1999-09	2026-08
+G00690	Mennonite Economic Development Associates	Canada	Waterloo	http://www.meda.org/	4	19661287	2012-02	2019-02
+G00693	World Council of Credit Unions, Inc.	United States	Madison	http://www.woccu.org	3	19612703	2006-11	2011-03
+G00698	Nigerian Institute of Medical Research	Nigeria	Lagos	http://www.nimr.gov.ng	5	19519510	2022-11	2024-11
+G00699	Research Foundation of the City University of New York	United States	New York	http://www.rfcuny.org/rfwebsite/	18	19510075	2003-09	2026-11
+G00701	Acumen Fund, Inc.	United States	New York	http://www.acumenfund.org	8	19378002	2006-01	2026-10
+G00703	Addis Ababa University	Ethiopia	Addis Ababa	http://www.aau.edu.et/	13	19321338	2015-11	2026-11
+G00705	InSupply Health Limited	Kenya	Nairobi	https://insupplyhealth.com/	5	19279023	2020-07	2026-06
+G00706	Magee-Women's Research Institute and Foundation	United States	Pittsburgh		12	19234556	2007-08	2025-10
+G00714	Sambodhi Research & Communications	India	Noida	http://www.sambodhi.co.in	14	18864259	2013-11	2023-10
+G00715	Ethiopian Institute of Agricultural Research	Ethiopia	Addis Ababa	http://www.eiar.gov.et	4	18849677	2016-05	2023-11
+G00716	The University of Southampton	United Kingdom	Southampton	https://www.southampton.ac.uk/	16	18797870	2009-11	2025-09
+G00733	Global Communities, Inc.	United States	Bethesda	https://www.globalcommunities.org/	5	18300763	2021-09	2026-11
+G00736	International Organization for Migration	Switzerland	Geneva	https://www.iom.int/	4	18150901	2024-01	2025-12
+G00740	Land O'Lakes Venture37	United States	St. Paul	https://www.landolakes.org/	1	18101476	2015-10	2015-10
+G00741	Kenya Medical Research Institute	Kenya	Nairobi	http://www.kemri.go.ke	24	18077214	2008-09	2026-11
+G00747	William J. Clinton Foundation	India	New Delhi	https://www.clintonhealthaccess.org	21	18004640	2023-09	2026-10
+G00748	Baylor College of Medicine	United States	Houston	https://bcm.edu	15	18002980	2009-11	2026-01
+G00750	Camber Collective LLC	United States	Seattle	http://www.cambercollective.com	11	17946369	2014-07	2026-08
+G00757	Makerere University School of Public Health	Uganda	Kampala		14	17786164	2020-09	2025-09
+G00762	London School of Economics and Political Science	United Kingdom	London	http://www.lse.ac.uk	11	17610867	2017-09	2025-11
+G00765	University of Bristol	United Kingdom	Bristol	http://www.ucl.ac.uk/infection-immunity/	6	17540703	2007-08	2026-07
+G00766	Global Communities	United States	Silver Spring	http://www.globalcommunities.org/	3	17537899	2007-10	2011-10
+G00770	Vital Strategies, Inc.	United States	New York	https://www.vitalstrategies.org/	14	17496601	1999-11	2026-10
+G00771	International Center for Living Aquatic Resources Management	Malaysia	Bayan Lepas	https://worldfishcenter.org/	2	17452942	2018-11	2024-04
+G00780	Maisha Meds, Inc.	United States	San Francisco	http://maishameds.org/	7	17053700	2017-10	2025-10
+G00781	American International Health Alliance	United States	Washington	http://www.aiha.com	6	17004186	2016-11	2023-11
+G00788	International City County Management Association	United States	Washington	http://www.icma.org | http://icma.org	6	16733964	2007-06	2024-11
+G00792	Trustees of Indiana University	United States	Bloomington	http://www.indiana.edu/	33	16643498	2001-05	2026-08
+G00794	Opportunity International Inc.	United States	Chicago	http://www.opportunity.org	4	16582743	2005-12	2016-08
+G00797	Lutheran World Relief	United States	Baltimore	http://www.lwr.org	24	16563847	2005-03	2024-10
+G00800	Curtin University	Australia	Perth	https://www.curtin.edu.au/	4	16482596	2018-11	2024-10
+G00804	University of Massachusetts Medical School	United States	Worcester		11	16387804	2013-04	2026-06
+G00812	Natural Resource Governance Institute	United States	New York		5	16140790	2007-12	2018-09
+G00813	Makerere University	Uganda	Kampala	https://ocular-project.com/	12	16110324	2003-06	2026-10
+G00815	Kintampo Health Research Centre	Ghana	Kintampo	http://www.kintampo-hrc.org	7	16090385	2019-08	2025-12
+G00825	Water and Sanitation for the Urban Poor	United Kingdom	London	http://www.wsup.com	3	15845490	2007-12	2014-11
+G00831	University of Kentucky Research Foundation	United States	Lexington	http://www.research.uky.edu/	8	15717555	1999-05	2018-10
+G00836	Lords Education And Health Society	India	New Delhi	https://www.wadhwaniai.org	8	15529048	2024-10	2026-11
+G00837	Well Told Story Limited	Kenya	Nairobi	http://www.welltoldstory.co.ke	4	15519892	2013-11	2018-11
+G00844	African Institute for Development Policy	Kenya	Nairobi	https://www.afidep.org/	7	15292059	2020-07	2025-11
+G00849	Rutgers, The State University of New Jersey	United States	Newark	http://www.rutgers.edu/	22	15198889	2009-05	2026-04
+G00852	Fraym, Inc.	United States	Arlington	http://www.fraym.io	4	15176263	2021-11	2026-10
+G00853	International Monetary Fund	United States	Washington	http://www.imf.org	9	15155751	2013-06	2026-11
+G00858	African Union Commission	Ethiopia	Addis Ababa	https://au.int/en/commission	7	15079551	2012-12	2024-10
+G00866	Stichting IDH Sustainable Trade Initiative	Netherlands	Utrecht	http://www.idhsustainabletrade.com	1	15000000	2018-11	2018-11
+G00872	Co-Creation Hub	Nigeria	Yaba	https://cchub.africa/	10	14856666	2019-09	2026-11
+G00873	University of Pretoria	South Africa	Pretoria	http://www.up.ac.za	13	14827722	2009-05	2026-06
+G00887	University of Nottingham	United Kingdom	Nottingham	http://www.nottingham.ac.uk/	9	14549394	2008-10	2026-09
+G00891	Infectious Diseases Research Collaboration	Uganda	Kampala	http://idrc-uganda.org/index.html	11	14481732	2020-10	2025-10
+G00898	Water Research Commission	South Africa	Pretoria	http://www.wrc.org.za/	6	14243489	2012-11	2024-11
+G00906	University of Nebraska-Lincoln	United States	Lincoln		10	14102401	2011-05	2024-12
+G00907	San Diego State University Foundation	United States	San Diego	http://www.foundation.sdsu.edu/	2	14100000	2001-12	2011-09
+G00909	University of Arizona	United States	Tucson	https://research.arizona.edu/services/sponsored-projects-services	18	14039369	2000-08	2026-11
+G00915	Pan American Health Organization	United States	Washington	http://new.paho.org/	18	13788528	2011-11	2025-12
+G00916	Karolinska Institutet	Sweden	Stockholm	https://ki.se/en	19	13784922	2010-05	2026-06
+G00924	Conservation International Foundation	United States	Arlington	http://www.conservation.org	4	13534721	2009-10	2015-09
+G00934	Fundação Manhiça	Mozambique	Manhiça	http://www.manhica.org	4	13343162	2021-03	2024-03
+G00935	The University of Indonesia	Indonesia	Depok	https://www.ui.ac.id/en/	1	13333333	2026-04	2026-04
+G00943	Abt Global LLC	United States	Bethesda	http://www.abtassociates.com	3	13195754	2013-10	2017-10
+G00948	American National Standards Institute	United States	Washington		7	13075930	2015-07	2026-09
+G00960	Centre for Research in Infectious Diseases (CRID)	Cameroon	Yaoundé	https://crid-cam.net/	3	12911261	2020-09	2024-10
+G00963	Riders for Health	United Kingdom	Daventry		1	12884506	2008-11	2008-11
+G00970	Thrive Networks Global	United States	Oakland	http://www.eastmeetswest.org/	2	12804355	2012-05	2016-07
+G00971	Lahore University of Management Sciences	Pakistan	Lahore	https://lums.edu.pk/	4	12779819	2023-07	2026-11
+G00977	Indian Council of Medical Research	India	New Delhi	https://icmr.nic.in/	12	12618320	2017-11	2026-11
+G00983	Kano State Government	Nigeria	Kano	https://kanostate.gov.ng/	6	12552255	2013-03	2026-11
+G00987	University of Minnesota Foundation	United States	Minneapolis	http://www.foundation.umn.edu	3	12483333	2000-08	2017-06
+G00990	Asian Vegetable Research and Development Center		Tainan	http://www.avrdc.org	2	12333990	2006-12	2010-03
+G00995	TCI Foundation	India	Gurgaon		1	12267588	2003-12	2003-12
+G01004	World University Service of Canada	Canada	Ottawa	http://www.wusc.ca	5	12127622	2007-04	2014-05
+G01005	Nossal Institute Limited	Australia	Melbourne	http://mspgh.unimelb.edu.au/centres-institutes/nossal-institute-for-global-health	6	12125208	2004-03	2021-09
+G01010	Centre for Catalyzing Change	India	New Delhi	http://www.c3india.org/	6	12087038	2014-10	2020-11
+G01021	India HIV/AIDS Alliance	India	New Delhi	http://www.allianceindia.org/	1	11989169	2009-04	2009-04
+G01041	Instituto Nacional de Saúde	Mozambique	Marracuene	http://www.ins.gov.mz/	11	11671521	2016-05	2026-10
+G01053	AKADEMIYA2063	Rwanda	Kigali	https://www.akademiya2063.org/	4	11494502	2020-11	2026-10
+G01060	United Nations Department of Economic and Social Affairs	United States	New York		5	11400141	2014-11	2024-10
+G01062	Nelson Mandela Children's Fund USA Inc	United States	Boston	http://nelsonmandelachildrensfundusa.org/nmcfus/contact-us/	3	11325492	2000-05	2019-01
+G01067	International Water Management Institute	Sri Lanka	Pelawatte Battaramulla	http://www.iwmi.org	5	11231610	2008-11	2023-02
+G01069	National Agricultural Research Organization	Uganda	Entebbe	http://www.naro.go.ug	4	11204101	2013-10	2021-11
+G01070	Food, Agriculture and Natural Resources Policy Analysis Network	South Africa	Pretoria	http://www.fanrpan.org	2	11198490	2009-06	2014-08
+G01075	Population Foundation of India	India	New Delhi	http://www.populationfoundation.in/	6	11143014	2014-06	2019-11
+G01090	IDEO.org	United States	San Francisco	http://www.ideo.org	7	10901778	2010-10	2020-10
+G01095	Jacaranda Health	United States	Durham	http://jacarandahealth.org/	5	10877564	2016-04	2024-07
+G01102	FINCA International, Inc.	United States	Washington		6	10751735	2005-03	2026-09
+G01103	Association for Reproductive and Family Health	Nigeria	Abuja		3	10749998	2018-07	2025-10
+G01110	Bu Ali Rehabilitation & Aid Network	Afghanistan	Kabul	http://www.baran.org.af/	2	10573989	2019-06	2021-09
+G01116	Aga Khan Foundation USA	United States	Washington | Washington DC	https://www.akfusa.org/	3	10506902	2005-12	2022-10
+G01124	Impact Foundation (India)	India	Mumbai	http://www.dasra.org/	4	10395082	2015-10	2020-09
+G01129	International Water Association	United Kingdom	London	https://iwa-network.org | http://www.iwahq.org	6	10360562	2009-10	2026-07
+G01133	Wadhwani Institute for Artificial Intelligence Foundation	United States	Bridgeville	https://wadhwanifoundation.org/	5	10315329	2019-11	2026-11
+G01138	Pangaea Global AIDS Foundation	United States	Oakland	http://www.pgaf.org	5	10241041	2009-11	2016-07
+G01144	Pangaea Zimbabwe	Zimbabwe	Harare	https://www.pangaeazw.org	3	10198495	2023-11	2026-07
+G01153	Translational Health Science and Technology Institute	India	Faridabad	http://thsti.res.in/	8	10076871	2015-06	2026-08
+G01156	Northeastern University	United States	Boston	http://www.neu.edu	13	10041589	2007-11	2026-04
+G01171	Bangladesh Rice Research Institute	Bangladesh	Gazipur		3	9999717	2015-11	2024-10
+G01172	The Health Foundation of South Africa NPC	South Africa	Century City	http://www.thehealthfoundation.org.za/	5	9998163	2020-04	2023-09
+G01190	University of KwaZulu-Natal	South Africa	Durban	http://www.ukzn.ac.za	10	9872729	2011-06	2024-10
+G01194	University of Texas Medical Branch at Galveston	United States	Galveston		3	9798598	2006-10	2016-11
+G01201	Busara Center for Behavioral Economics	United States	Princeton	http://www.busaracenter.org	8	9724402	2015-11	2022-10
+G01214	Georgia State University Research Foundation Inc.	United States	Atlanta	https://ursa.research.gsu.edu/	11	9547431	2019-08	2024-11
+G01217	The INCLEN Trust International	India	New Delhi	http://inclenturst.org	6	9436294	2013-11	2023-11
+G01218	Institut de Recherche en Sciences de la Sante	Burkina Faso	Ouagadougou 03	https://irss-cnrst.bf/	10	9430071	2018-06	2025-08
+G01219	ACCESS Development Services	India	New Delhi	http://www.accessdev.org	19	9414420	2014-10	2026-10
+G01228	Sister Cities International	United States	Washington		2	9350761	2009-04	2011-10
+G01229	Muhimbili University of Health and Allied Sciences	Tanzania, United Republic of	Dara Es Salaam		5	9311661	2024-08	2026-11
+G01231	Global Green Growth Institute	Korea, Republic of	Seoul	http://gggi.org/	3	9294070	2019-03	2023-08
+G01238	BroadReach Group LLC	United States	Washington	https://www.broadreachcorporation.com/	3	9177088	2019-11	2025-11
+G01246	Research Foundation for the State University of New York	United States	Albany	http://www.rfsuny.org	23	9057605	2001-01	2026-10
+G01247	African Ministers' Council on Water	Nigeria	Abuja	http://www.amcow-online.org/	5	9045744	2012-10	2024-10
+G01248	University of Rwanda	Rwanda	Kigali	http://www.kist.ac.rw	5	9036753	2015-09	2026-11
+G01269	Aceli Africa Inc.	United States	Washington	http://www.aceliafrica.org	2	8750644	2023-10	2025-11
+G01270	BRAC University	Bangladesh	Mohakhali	http://bigd.bracu.ac.bd/	2	8749997	2019-11	2023-11
+G01272	University of Connecticut	United States	Storrs	http://www.uconn.edu/	9	8721222	2012-04	2026-06
+G01297	Africare	United States	Washington	http://www.africare.org	13	8440165	1999-05	2015-06
+G01311	Uganda Virus Research Institute	Uganda	Entebbe	https://www.uvri.go.ug/	7	8311510	2021-04	2025-08
+G01315	World Economic Forum	Switzerland	Geneva	https://www.weforum.org/	8	8297168	2002-12	2026-11
+G01343	Health Systems Consult Limited	Nigeria	Abuja	http://www.hscgroup.org	3	8073974	2018-08	2026-10
+G01358	Centre for Development and Population Activities	United States	Washington	http://www.cedpa.org	6	7969059	1998-06	2005-09
+G01362	United Nations Educational, Scientific, and Cultural Organization	France	Paris	http://www.unesco.org	7	7918517	2015-11	2026-09
+G01374	University of the Western Cape	South Africa	Belville	https://www.uwc.ac.za/Pages/default.aspx	11	7866181	2019-11	2026-11
+G01379	Kenyatta University	Kenya	Nairobi	http://www.ku.ac.ke	4	7842033	2018-11	2023-09
+G01385	Human Sciences Research Council	South Africa	Pretoria	http://www.hsrc.ac.za	8	7812023	2005-02	2025-04
+G01388	The Small Enterprise Education and Promotion Network	United States	Arlington	http://www.seepnetwork.org	5	7798480	2007-11	2020-09
+G01394	Sanru Asbl	Congo, The Democratic Republic of the	Kinshasa	http://www.sanru.cd/	6	7738123	2015-07	2026-11
+G01396	National Institute for Medical Research	Tanzania, United Republic of	Dar es Salaam	http://testnimr.eganet.go.tz/	3	7717993	2014-10	2020-05
+G01410	International Centre for Reproductive Health Kenya	Kenya	Mombasa	http://icrhk.org/	5	7580107	2014-04	2026-09
+G01415	HJF Medical Research International Inc.	United States	Bethesda	http://www.hjfmri.org	5	7555751	2016-10	2020-06
+G01419	College of Medicine, University of Ibadan	Nigeria	Ibadan	https://www.com.ui.edu.ng/	15	7532124	2015-11	2026-11
+G01421	Old Dominion University	United States	Norfolk	https://www.odu.edu/	2	7508960	2025-11	2026-07
+G01422	Root Capital Inc.	United States	Cambridge	http://www.rootcapital.org	1	7500000	2009-11	2009-11
+G01447	Vital Voices Global Partnership	United States	Washington	http://www.vitalvoices.org/	9	7282035	2006-11	2024-10
+G01452	The Global Fund for Women, Inc.	United States	San Francisco	https://www.globalfundforwomen.org	5	7245782	2000-02	2022-07
+G01453	Sydani Initiative for International Development	Nigeria	Abuja	http://www.sydani.org	6	7243562	2017-10	2025-09
+G01460	World Resources Institute	United States	Washington	http://www.wri.org	9	7167322	2000-04	2024-07
+G01462	National Institute of Urban Affairs	India	New Delhi	http://www.niua.org	3	7158858	2015-11	2023-10
+G01467	KNCV Tuberculosis Foundation	Netherlands	Den Haag	https://www.kncvtbc.org/en/	5	7114362	2017-10	2022-05
+G01470	Urban Management Centre	India	Ahmedabad	http://umcasia.org	2	7073778	2017-09	2019-10
+G01474	The William Davidson Institute at the University of Michigan	United States	Ann Arbor	http://www.wdi.umich.edu	11	7039809	2013-10	2021-03
+G01482	Hivos	Netherlands	The Hague	https://hivos.org/	1	7000000	2023-08	2023-08
+G01484	WGBH Educational Foundation	United States	Boston	http://www.wgbh.org	2	6999999	2003-04	2009-11
+G01488	National Bureau of Economic Research Inc.	United States	Cambridge	http://www.nber.org/	4	6948405	2007-11	2024-06
+G01493	International Fertilizer Development Center (IFDC)	United States	Muscle Shoals	https://ifdc.org/	4	6906192	2021-10	2026-11
+G01503	Voluntary Service Overseas	United Kingdom	Kingston upon Thames	https://www.vsointernational.org/	2	6785755	2020-06	2021-06
+G01509	Chapman University	United States	Orange	http://chapman.edu	5	6766129	2019-09	2025-07
+G01512	Transparency International	Germany	Berlin	http://www.transparency.org/	1	6741536	2008-07	2008-07
+G01513	Kaivalya Education Foundation	India	Mumbai	http://www.kefindia.org/	3	6735404	2020-11	2025-05
+G01521	Diagnostics for All	United States	Cambridge	http://www.dfa.org/	6	6686121	2010-04	2014-04
+G01526	National Agricultural Research Laboratories	Uganda	Kampala	http://www.narl.co.ug	2	6648864	2014-10	2016-09
+G01534	Bangladesh University of Engineering & Technology	Bangladesh	Dhaka	http://www.buet.ac.bd/	3	6600028	2018-09	2024-10
+G01535	Centre for Communication and Social Impact	Nigeria	Abuja	https://www.ccsimpact.org/	5	6600000	2024-10	2025-10
+G01536	University of Gondar	Ethiopia	Gondar	http://www.uog.edu.et/en/	3	6599755	2018-04	2025-09
+G01545	Zenysis Technologies Inc.	United States	San Francisco	http://www.zenysis.com	4	6561668	2016-07	2025-10
+G01557	Obafemi Awolowo University	Nigeria	Ile-Ife	http://www.oauife.edu.ng/	2	6494666	2016-10	2026-09
+G01560	University Research Corporation International	United States	College Park	http://www.iris.umd.edu	2	6469535	2006-01	2006-08
+G01561	TechSoup Global	United States	San Francisco	http://www.techsoupglobal.org	9	6466700	2004-07	2018-11
+G01563	Practical Action	United Kingdom	Rugby	http://www.practicalaction.org	5	6432085	2014-02	2022-11
+G01564	Brink Foundation CIC	United Kingdom	London	https://find-and-update.company-information.service.gov.uk/company/13505338	2	6417551	2023-10	2025-07
+G01565	University of Utah	United States	Salt Lake City	http://www.utah.edu/	11	6403302	2009-05	2026-10
+G01574	Precise Consult International	Ethiopia	Addis Ababa	http://preciseethiopia.com/	7	6341710	2015-10	2024-11
+G01602	American Council on Education	United States	Washington	http://www.acenet.edu/	14	6141539	2004-05	2026-11
+G01605	National Institutes of Health	United States	Bethesda	https://www.nih.gov/	10	6132256	2002-04	2019-11
+G01610	Myriad USA	United States	New York	https://myriadusa.org/	5	6093078	2013-06	2026-09
+G01643	FSG, Inc.	United States	Boston	http://www.fsg.org	13	5937426	2009-09	2021-09
+G01645	Freedom from Hunger	United States	Davis	http://www.freefromhunger.org	1	5931291	2005-11	2005-11
+G01647	American University	United States	Washington	https://www.american.edu/	7	5924972	2009-01	2026-09
+G01650	Loyola University of Chicago	United States	Chicago	http://www.luc.edu/	6	5921020	2010-06	2021-12
+G01653	Alliance to End Hunger	United States	Washington	http://alliancetoendhunger.org/	4	5876303	2018-08	2025-11
+G01661	Universitas Padjadjaran	Indonesia	Kabupaten Sumedang	https://www.unpad.ac.id/en/	3	5831470	2023-11	2024-11
+G01673	Pendulum Systems, Inc.	United States	Washington	https://macro-eyes.com/	7	5758379	2017-10	2024-08
+G01687	Water for People	United States	Denver	http://www.waterforpeople.org	2	5679264	2010-07	2014-02
+G01689	Living Goods	United States	San Francisco	http://www.livinggoods.org	3	5676857	2017-09	2020-10
+G01713	Kansas State University	United States	Manhattan	http://www.k-state.edu/research/preaward/	3	5546584	2009-07	2020-10
+G01722	CARE India Solutions For Sustainable Development	India	New Delhi	http://www.careindia.org/	5	5511691	2017-11	2021-10
+G01730	West African Health Organisation	Burkina Faso	Bobo-Dioulasso	http://www.wahooas.org	2	5484204	2017-11	2020-11
+G01742	Viamo	Canada	Saskatoon	https://viamo.io/about-viamo/	2	5417013	2022-11	2025-06
+G01748	Institut Bouisson Bertrand	France	Montpellier	http://www.bouisson-bertrand.fr/	1	5373700	2011-11	2011-11
+G01753	Collective Good Foundation	India	Bengaluru	https://collectivegood.in/	5	5359319	2017-11	2026-08
+G01755	Université Gaston Berger	Senegal	Saint Louis		2	5349999	2024-11	2026-11
+G01758	Rainforest Alliance, Inc.	United States	New York	http://www.rainforest-alliance.org/	1	5343025	2007-11	2007-11
+G01807	Rensselaer Polytechnic Institute	United States	Troy	http://www.rpi.edu	4	5073243	2008-12	2025-11
+G01815	University of Liverpool	United Kingdom	Liverpool	http://www.liverpool.ac.uk	15	5048644	2010-11	2026-09
+G01816	Milken Institute	United States	Santa Monica	http://www.milkeninstitute.org	15	5045627	2007-02	2025-10
+G01826	International Justice Mission	United States	Washington	http://www.ijm.org	2	5005000	2006-01	2014-10
+G01832	Thamini Uhai	Tanzania, United Republic of			1	5000000	2025-09	2025-09
+G01845	Institute of International Education	United States	New York	http://www.iie.org/	1	5000000	2007-07	2007-07
+G01846	World Neighbors	United States	Oklahoma City	http://www.wn.org	2	5000000	1999-08	2003-04
+G01880	The Nelson Mandela African Institution of Science and Technology	Tanzania, United Republic of	Arusha	http://www.nm-aist.ac.tz/	2	4979668	2014-11	2014-11
+G01889	IPE Global Limited	India	New Delhi	http://www.ipeglobal.com	2	4965567	2017-10	2022-07
+G01890	Partners in Hope	Malawi	Lilongwe	https://www.pihmalawi.com/	2	4960548	2023-11	2023-11
+G01894	Ohio State University Research Foundation	United States	Columbus	http://www.rf.osu.edu	3	4953705	2005-07	2009-11
+G01901	Education Development Center, Inc.	United States	Waltham	http://www.edc.org	5	4921775	2002-03	2017-07
+G01909	National Opinion Research Center	United States	Chicago	http://www.norc.org	5	4900691	2011-11	2023-11
+G01912	Ohio State University	United States	Columbus	http://osu.edu/	11	4897617	2010-11	2023-05
+G01916	PPHI Sindh	Pakistan	Karachi	https://pphisindh.org/home/	1	4894199	2025-11	2025-11
+G01936	Centre for Economic Research in Pakistan	Pakistan	Lahore	https://www.cerp.org.pk/	5	4822431	2024-09	2026-11
+G01947	International Centre of Insect Physiology and Ecology	Kenya	Nairobi	http://www.icipe.org/	4	4799871	2018-09	2025-02
+G01952	ThinkPlace Kenya Ltd.	Kenya	Kilimani	https://www.thinkplaceglobal.com/company/who-we-are	1	4783333	2022-11	2022-11
+G01964	Sanergy	United States	Atlanta	http://www.saner.gy/	2	4747480	2014-11	2017-06
+G01965	Search Institute	United States	Minneapolis	https://www.search-institute.org/	5	4745751	2019-10	2021-10
+G01969	Council for Scientific and Industrial Research (South Africa)	South Africa	Pretoria	https://www.csir.co.za/	3	4739730	2021-04	2022-11
+G01993	AMREF Health Africa, Inc.	United States	New York	http://www.amrefusa.org	2	4620642	2017-07	2019-06
+G01997	Institut Supérieur des Sciences de la Population	Burkina Faso	Ouagadougou	http://www.issp.bf/	4	4615993	2021-03	2026-10
+G01999	Ecumenical Pharmaceutical Network	Kenya	Kilimani	https://www.epnetwork.org/	1	4603952	2024-06	2024-06
+G02003	North Carolina Agricultural and Technical State University	United States	Greensboro	https://www.ncat.edu/	1	4593643	2026-04	2026-04
+G02004	United Nations Human Settlements Programme (UN-Habitat)	Kenya	Nairobi	https://mirror.unhabitat.org/content.asp?typeid=9&catid=1&cid=150	1	4592820	2020-11	2020-11
+G02013	Hanns R. Neumann Stiftung	Germany	Hamburg		2	4564895	2008-12	2009-11
+G02021	Policy Innovation Centre LTD/GTE	Nigeria	Abuja	https://policyinnovationcentre.org/	4	4551505	2024-11	2026-10
+G02029	University of Iowa	United States	Iowa City	http://www.uiowa.edu/	10	4538861	2004-05	2019-07
+G02037	Jembi Health Systems	South Africa	Tokai	http://www.jembi.org	1	4501980	2025-09	2025-09
+G02049	SEWA BHARAT	India	New Delhi	http://www.sewabharat.org	1	4488527	2018-11	2018-11
+G02050	Sidai Africa (Kenya) Limited	Kenya	Nairobi	http://www.sidai.com	1	4485000	2016-09	2016-09
+G02054	Women's Refugee Commission	United States	New York	http://womensrefugeecommission.org	3	4470691	2017-11	2021-11
+G02087	Temple University - Of The Commonwealth System of Higher Education	United States	Philadelphia	https://www.temple.edu/	7	4330223	2014-10	2025-11
+G02099	University of Massachusetts	United States	Worcester		9	4295251	2009-05	2014-04
+G02109	New York Academy of Sciences	United States	New York		8	4256564	2007-05	2017-10
+G02121	Vayu Global Health Innovations, Public Benefit Corporation	United States	Medford	http://www.vayuinnovations.org	2	4213165	2025-03	2026-06
+G02123	National Crops Resources Research Institute	Uganda	Kampala	http://www.nacrri.go.ug	3	4206468	2013-09	2015-08
+G02126	Relief International	United States	Washington	http://www.ri.org	1	4183733	2008-06	2008-06
+G02129	Tostan	United States	Washington	http://www.tostan.org	3	4176925	2001-10	2020-08
+G02131	University of Alabama	United States	Birmingham | Tuscaloosa	http://www.uab.edu	4	4173711	1997-09	2010-05
+G02147	American Academy of Pediatrics	United States	Itasca		5	4109168	2011-10	2025-10
+G02149	International Center for Not for Profit Law Inc.	United States	Washington	http://www.icnl.org/	7	4100000	2010-05	2024-10
+G02162	National Conference of State Legislatures	United States	Denver	http://www.ncsl.org	10	4063874	2013-11	2026-10
+G02176	Room to Read	United States	San Francisco	http://www.roomtoread.org	3	4007133	2005-06	2016-06
+G02190	Albert Einstein College of Medicine	United States	Bronx	https://www.einstein.yu.edu/	3	3996815	2018-11	2026-11
+G02200	Mahidol University	Thailand	Nakhon Pathom	http://www.mahidol.ac.th/	7	3953487	2008-10	2024-12
+G02202	Georgetown Global Health Nigeria LTD/GTE	Nigeria	Abuja	https://www.gghnigeria.org/	3	3949620	2025-10	2026-11
+G02208	North Dakota State University	United States	Fargo	https://www.ndsu.edu/	1	3933054	2026-10	2026-10
+G02210	University of Miami	United States	Coral Gables		4	3921733	2016-06	2026-10
+G02214	Ghana Health Service	Ghana	Accra	http://www.ghanahealthservice.org/	2	3913072	2012-10	2024-11
+G02222	JET Education Services	South Africa	Johannesburg	https://www.jet.org.za/	1	3900197	2025-09	2025-09
+G02228	Child Trends Incorporated	United States	Rockville	http://www.childtrends.org	3	3866448	2017-12	2024-06
+G02238	Makerere University College of Health Sciences	Uganda	Kampala		6	3816844	2021-10	2026-10
+G02243	Institut de recherche pour le développement	France	Marseille	http://en.ird.fr/ird.fr	3	3804060	2012-05	2026-09
+G02279	Urgent Action Fund - Africa	Kenya	Nairobi	http://www.urgentactionfund-africa.or.ke	2	3700000	2018-11	2022-11
+G02284	Christian Connections for International Health	United States	Alexandria	http://www.ccih.org	4	3674828	2014-10	2026-11
+G02285	British Broadcasting Corporation	United Kingdom	London	http://www.bbc.co.uk	3	3668657	2015-10	2020-09
+G02296	Reos US Inc	United States	Cambridge	http://www.reospartners.com	1	3636289	2016-09	2016-09
+G02299	World Affairs Council of Northern California	United States	San Francisco		3	3623309	2008-04	2010-06
+G02307	Amira Learning	United States	San Francisco	http://amiralearning.com	2	3595971	2024-10	2025-07
+G02315	The CBCI Society for Medical Education	India	Bangalore		8	3574503	2015-10	2026-10
+G02317	Ethiopian Economics Association	Ethiopia	Addis Ababa	https://www.eeaecon.org/	3	3569214	2019-10	2026-11
+G02330	Restless Development	Tanzania, United Republic of	Iringa	http://www.restlessdevelopment.org	2	3523311	2012-11	2017-11
+G02339	J. Craig Venter Institute	United States	Rockville	http://www.jcvi.org	1	3500051	2011-09	2011-09
+G02344	Vital Wave Consulting, Inc.	United States	Palo Alto	http://vitalwave.com/	2	3497006	2015-10	2020-04
+G02348	InSight Health Consulting Ltd	Nigeria	Abuja	https://insighthealth.group/	1	3490636	2026-06	2026-06
+G02349	Children's Hospital of Philadelphia	United States	Philadelphia	http://www.chop.edu/	3	3488270	2022-11	2024-10
+G02364	The Howard University	United States	Washington		7	3447783	2020-08	2025-08
+G02392	The University of Sydney	Australia	Sydney	http://www.usyd.edu.au/ro	9	3358707	2009-11	2026-07
+G02393	University of Maryland, Baltimore County	United States	Baltimore	http://www.umbc.edu	3	3356556	2011-06	2018-02
+G02439	Sarhad Rural Support Programme (Guarantee) Limited	Pakistan	Peshawar	http://www1.srsp.org.pk/site/	2	3246499	2020-10	2025-10
+G02467	Tegemeo Institute of Agricultural Policy & Development	Kenya	Nairobi	http://tegemeo.org/	2	3153790	2013-11	2015-11
+G02474	DePaul University	United States	Chicago	http://depaul.edu	4	3143922	2010-07	2020-08
+G02498	University of Chicago Trust	India	Bangalore		7	3088320	2022-05	2026-08
+G02499	The Trustees of Columbia University in the City of New York	United States	New York	http://www.columbia.edu	3	3082602	2008-11	2016-09
+G02503	Center for Public Health Kinetics	Tanzania, United Republic of	Zanzibar City		3	3081006	2019-03	2024-04
+G02542	Research ICT Africa	South Africa	Cape Town	https://researchictafrica.net/	1	2999490	2021-10	2021-10
+G02559	Christian Health Association of Kenya	Kenya	Nairobi	https://www.chak.or.ke/	1	2978756	2024-11	2024-11
+G02570	Sesame Workshop	United States	New York	http://www.sesameworkshop.org/	3	2957807	2012-11	2025-05
+G02576	Mount Kenya University	Kenya	Thika		3	2949633	2021-10	2026-10
+G02592	PULA Advisors Ag	Switzerland	Mollis	https://www.pula-advisors.com/	1	2914964	2019-11	2019-11
+G02593	CNFA	United States	Washington	http://www.cnfa.org	1	2913700	2009-02	2009-02
+G02598	Cepheid	United States	Sunnyvale	http://www.cepheid.com	2	2903263	2014-11	2016-08
+G02621	Ben-Gurion University of the Negev	Israel	Beer-Sheva	https://www.bgu.ac.il/en/	4	2871886	2011-04	2025-09
+G02628	The Grant Foundation	United States	Pittsburgh	http://www.hashaiti.org	2	2850000	1999-08	2016-09
+G02636	Fund for the City of New York	United States	New York	http://www.fcny.org/fcny/?	3	2826369	2020-04	2024-11
+G02637	The University of Alabama at Birmingham	United States	Birmingham	https://www.uab.edu/home/	4	2826071	2020-04	2026-05
+G02645	Instituto Chileno de Medicina Reproductiva	Chile	Santiago		1	2805157	2000-04	2000-04
+G02647	ThinkMD, Pbc.	United States	Burlington	http://www.thinkmd.org/	2	2800000	2019-11	2021-07
+G02654	WWF	United States	Washington	https://www.worldwildlife.org/	2	2790445	2022-11	2024-05
+G02655	Oregon State University	United States	Corvallis	http://oregonstate.edu/	6	2789580	2000-04	2026-10
+G02656	George Mason University	United States	Fairfax	http://osp.gmu.edu/	7	2788270	2014-04	2026-11
+G02667	TradeMark Africa Limited	Kenya	Nairobi	https://www.trademarkafrica.com/	2	2772634	2022-08	2023-11
+G02671	The Infectious Diseases Institute Limited	Uganda	Kampala	https://idi.mak.ac.ug/	6	2765172	2023-07	2026-10
+G02714	Northern Arizona University	United States	Flagstaff		1	2700000	2001-06	2001-06
+G02730	Microfinance Information Exchange, Inc.	United States	Washington	http://www.themix.org	4	2663152	2008-02	2014-04
+G02741	Medical Teams International	United States	Tigard	http://www.nwmti.org	7	2645732	2000-08	2026-11
+G02746	Thomas Jefferson University	United States	Philadelphia	http://www.tju.edu/	3	2633708	2013-10	2022-08
+G02754	The Royal United Services Institute for Defence and Security Studies	United Kingdom	London	https://rusi.org/	6	2609082	2019-11	2026-11
+G02755	Grand Challenges Canada	Canada	Toronto	http://www.grandchallenges.ca	2	2606978	2015-11	2022-11
+G02757	Worldwide Foundation for Credit Unions	United States	Madison	http://www.doglobalgood.org/?ref=woccu	2	2604192	2006-11	2018-09
+G02790	Vanderbilt University Medical Center	United States	Nashville		5	2545026	2015-11	2021-11
+G02794	Tuskegee University	United States	Tuskegee	https://www.tuskegee.edu/	2	2535000	2020-10	2021-04
+G02817	Stichting BRAC International	Netherlands	Den Haag	https://bracinternational.org/tanzania/	1	2500000	2025-11	2025-11
+G02820	Affordable Housing Institute	United States	Boston	http://www.affordablehousinginstitute.org	1	2500000	2008-04	2008-04
+G02824	BK TecHouse Limited	Rwanda	Kigali	http://www.bktechouse.rw	1	2498432	2020-12	2020-12
+G02836	International Society for Infectious Diseases Inc	United States	Boston	http://www.isid.org	9	2485473	2000-06	2026-01
+G02841	Agriculture & Food Systems Institute	United States	Washington	https://foodsystems.org	3	2470651	2018-03	2025-04
+G02842	Forum for Family Planning & Development	Philippines	Quezon City	http://www.forum4fp.org	2	2468538	2014-11	2017-04
+G02848	African Diaspora Network	United States	Santa Clara	http://www.africandiasporanetwork.org/	8	2454880	2021-09	2026-09
+G02852	Marquette University	United States	Milwaukee	http://www.marquette.edu	4	2450000	2005-12	2016-07
+G02861	Rwanda Agriculture Board	Rwanda	Kigali	https://www.rab.gov.rw	2	2414677	2014-10	2019-11
+G02877	Equimundo Center for Masculinities and Social Justice	United States	Washington	http://www.equimundo.org	4	2384284	2015-10	2025-09
+G02892	Research and Development Solutions (Private) Limited	Pakistan	Islamabad	http://www.resdev.org/	5	2356808	2021-01	2025-03
+G02898	Asociación Benéfica PRISMA	Peru	Lima	http://www.prisma.org.pe	5	2345248	2010-11	2026-09
+G02905	The United States Pharmacopeial Convention, Inc.	United States	Rockville	http://usp.org	2	2323272	2024-09	2025-12
+G02906	St. Stephen's AIDS Trust	United Kingdom	London	http://www.ssat.org.uk/	1	2323153	2009-11	2009-11
+G02919	Population Solutions for Health	Zimbabwe	Borrowdale	https://psh.org.zw	1	2302102	2026-02	2026-02
+G02927	IRD Global	Singapore	Singapore		7	2294606	2018-10	2021-11
+G02930	MAMTA HEALTH INSTITUTE FOR MOTHER AND CHILD	India	New Delhi	http://www.mamta-himc.org	3	2289561	2018-10	2023-09
+G02966	Voxelgrids Innovations Private Limited	India	Bangalore	https://www.voxelgrids.com/products/	2	2231512	2025-11	2026-10
+G02968	The Vellore Christian Medical College Foundation, Inc.	United States	New York	http://www.vellorecmc.org	5	2230533	2010-07	2025-02
+G02994	Athena Infonomics LLC	United States	Bethesda	https://www.athenainfonomics.in/	1	2199694	2022-09	2022-09
+G03007	IPE Global Centre for Knowledge and Development	India	New Delhi	https://www.ipeckd.org/	3	2172259	2023-11	2026-11
+G03008	Caritas Congo Asbl	Congo, The Democratic Republic of the	Kinshasa		1	2171753	2017-04	2017-04
+G03027	University of Tennessee	United States	Knoxville	http://www.utk.edu/	5	2146226	2013-10	2024-05
+G03028	IntelliSOFT Consulting Limited	Kenya	Nairobi	http://www.intellisoftkenya.com	2	2144712	2023-07	2026-08
+G03029	University of Dodoma	Tanzania, United Republic of	Dodoma		1	2143504	2025-12	2025-12
+G03039	Federation of Indian Chambers of Commerce and Industry	India	New Delhi	http://www.ficci.com/about-ficci.asp	2	2125467	2015-11	2018-10
+G03052	Kwame Nkrumah University of Science and Technology	Ghana	Kumasi	https://www.knust.edu.gh/	3	2104198	2022-11	2024-08
+G03069	Flinders University	Australia	Adelaide SA	http://www.flinders.edu.au/	2	2082892	2012-01	2025-08
+G03088	Carnegie Endowment for International Peace	United States	Washington	http://www.carnegieendowment.org	3	2050000	2018-10	2026-09
+G03096	IMA World Health	United States	Washington	http://www.imaworldhealth.org	3	2044547	2019-02	2025-11
+G03103	George Institute for Global Health	India	Hyderabad	https://www.georgeinstitute.org.in/	6	2037323	2019-11	2026-11
+G03108	The New School	United States	New York	http://www.newschool.edu/	1	2033455	2022-11	2022-11
+G03117	Tanzania Food and Nutrition Centre	Tanzania, United Republic of	Dar es salaam	https://www.tfnc.go.tz/	2	2014742	2024-06	2026-01
+G03156	Bard College	United States	Annandale	http://www.bard.edu	2	1999900	2001-08	2005-01
+G03160	Anova Health Institute	South Africa	Johannesburg	https://anovahealth.co.za/	1	1999344	2026-07	2026-07
+G03169	NABG ASSOCIATES UNLIMITED	Nigeria	Abuja	https://nabg.org/	1	1994503	2021-09	2021-09
+G03174	The Regents of The University of Colorado	United States	Denver		1	1988151	2026-11	2026-11
+G03178	Faculty of Medicine and Health Sciences University of Zimbabwe	Zimbabwe	Mount Pleasant	http://www.uz.ac.zw	2	1986643	2016-10	2026-11
+G03184	The Nature Conservancy	United States	Arlington | Seattle	http://www.nature.org/washington	4	1976188	2014-10	2026-08
+G03186	Regional Centre for Mapping of Resources for Development	Kenya	Kasarani	https://www.rcmrd.org/	1	1972261	2022-08	2022-08
+G03191	Iris Group, Inc.	United States	Chapel Hill	https://www.irisgroupinternational.com/	1	1966042	2023-01	2023-01
+G03193	Partners for Health and Development in Africa (PHDA)	Kenya	Nairobi	http://www.phdaf.org/#:~:text=Partners%20for%20Health%20and%20Development,Kenya%20and%20elsewhere%20in%20Africa.	5	1961747	2021-10	2023-11
+G03200	Digital Green Trust	India	New Delhi	http://digitalgreentrust.org/	1	1950000	2026-08	2026-08
+G03201	Muso Inc.	United States	San Francisco	https://www.musohealth.org/	2	1949998	2017-11	2019-11
+G03213	University of East Anglia	United Kingdom	Norwich		2	1934202	2011-04	2016-11
+G03220	Clemson University	United States	Clemson	http://www.clemson.edu	6	1927869	2010-05	2025-11
+G03235	OnionDev Technologies Private Limited	India	Gurgaon	http://www.gramvaani.org/oniondev/	3	1904101	2018-11	2022-09
+G03240	Health Research Inc	United States	Menands	https://www.healthresearch.org/	2	1902789	2017-06	2025-10
+G03247	BRAC Afghanistan	Afghanistan	Kabul	http://www.bracinternational.nl/en/where-we-work/afghanistan/	1	1899645	2019-06	2019-06
+G03272	Transatlantic Partners Against AIDS	United States	New York	http://www.tpaa.net/	1	1864146	2005-02	2005-02
+G03279	Trustees of Dartmouth College	United States	Hanover		7	1850034	2008-10	2025-08
+G03291	Rural Support Programmes Network	Pakistan	Islamabad	http://www.rspn.org/	1	1840818	2021-12	2021-12
+G03295	Swaziland Action Group Against Abuse (SWAGAA)	Eswatini	Manzini		1	1832169	2016-02	2016-02
+G03304	Old Dominion University Research Foundation	United States	Norfolk	https://researchfoundation.odu.edu/	1	1813788	2024-02	2024-02
+G03350	Metrics for Management	United States	Baltimore	https://m4mgmt.org/	3	1764761	2023-05	2024-07
+G03373	Particip GmbH	Germany	Freiburg	https://www.particip.de/	3	1727637	2024-06	2026-11
+G03404	Global Environment & Technology Foundation	United States	Arlington	http://www.getf.org/	3	1699651	2020-10	2024-02
+G03410	Jackson State University	United States	Jackson	http://www.jsums.edu/	2	1698729	2014-08	2015-10
+G03415	Grassroot Soccer, Inc.	United States	Nowich		4	1695000	2003-03	2012-09
+G03418	University of Denver	United States	Denver	http://www.du.edu/	6	1689513	2001-09	2025-03
+G03430	Associação Progresso	Mozambique	Maputo	http://www.progresso.co.mz	1	1675000	2026-05	2026-05
+G03432	GOAL	Ireland	Dublin	https://www.goalglobal.org/	4	1674498	2014-02	2017-05
+G03445	Institut Pasteur de Tunis	Tunisia	Tunis-Belvedere	http://www.pasteur.tn/	3	1651398	2021-06	2023-08
+G03461	Nathan Associates Inc.	United States	Arlington	https://www.nathaninc.com/	1	1626403	2020-11	2020-11
+G03475	The Foundation for Medical Research	India	Mumbai	http://www.fmrindia.org	1	1610000	2021-09	2021-09
+G03490	Global Rights	United States	Washington	http://www.globalrights.org	1	1600000	2009-01	2009-01
+G03493	Help the Afghan Children, Inc.	United States	Vienna	http://www.helptheafghanchildren.org	1	1600000	1999-11	1999-11
+G03498	University of Surrey	United Kingdom	Guildford	http://www.surrey.ac.uk/about/	2	1595720	2014-04	2026-05
+G03503	Griffith University	Australia	Brisbane	http://www.griffith.edu.au	5	1592560	2009-11	2017-06
+G03506	University of Buea	Cameroon	Buea	https://www.ubuea.cm/	4	1591427	2013-10	2026-11
+G03508	Solidaridad North America	United States	Berkeley	https://www.solidaridadnetwork.org/	2	1590000	2022-11	2025-06
+G03516	Massachusetts Eye and Ear Infirmary	United States	Boston	https://www.masseyeandear.org/	1	1582691	2020-10	2020-10
+G03523	North-West University	South Africa	Potchefstroom	http://www.nwu.ac.za	4	1576486	2021-12	2026-10
+G03525	LVCT Health	Kenya	NAIROBI	http://www.lvct.org/	1	1571731	2014-05	2014-05
+G03529	The International Centre for Evaluation and Development	United States	Laurel	https://www.iced-eval.org/	1	1567175	2021-11	2021-11
+G03541	University of Dar es Salaam	Tanzania, United Republic of	Dar es Salaam	http://www.udbs.udsm.ac.tz	4	1550421	2013-05	2026-11
+G03552	University of Calcutta	India	Kolkata	http://www.caluniv.ac.in/	1	1538032	2025-11	2025-11
+G03564	AIDS Project Los Angeles, Inc.	United States	Los Angeles		2	1525003	1996-07	2009-11
+G03584	Seeking Modern Applications for Real Transformation (SMART)	India	New Delhi	http://smartngo.org	3	1502858	2021-08	2024-09
+G03591	Hello Tractor, Inc.	United States	Washington	https://hellotractor.com/	1	1500000	2024-09	2024-09
+G03592	Imbuto Foundation	Rwanda	Kigali	http://imbutofoundation.org/	1	1500000	2024-08	2024-08
+G03606	The MENTOR Initiative	United Kingdom	Haywards Heath	https://mentor-initiative.org/	1	1499998	2026-08	2026-08
+G03609	Mann Global Health LLC	United States	Asheville		1	1499962	2025-06	2025-06
+G03615	Generation - You Employed, Inc.	United States	Washington	https://www.generation.org/	1	1499918	2018-11	2018-11
+G03618	Shell Foundation	United Kingdom	London	http://www.shellfoundation.org/	1	1499616	2024-12	2024-12
+G03620	Maisha Meds	United States	San Francisco	https://www.maishahealthcare.com/	1	1499449	2025-03	2025-03
+G03621	EcoHealth Alliance Inc	United States	New York	https://www.ecohealthalliance.org/	1	1499414	2020-08	2020-08
+G03629	Evidence Action Inc.	United States	Washington	https://www.evidenceaction.org/	1	1498019	2025-10	2025-10
+G03631	Frontline AIDS	United Kingdom	Brighton, East Sussex	https://frontlineaids.org/	1	1497466	2023-04	2023-04
+G03642	Recherche pour la Sante et le Developpement	Burkina Faso	Ouagadougou		1	1492140	2023-11	2023-11
+G03652	University of Technology Sydney	Australia	Ultimo	https://www.uts.edu.au/	2	1488731	2015-03	2021-10
+G03653	Lixil	Japan	Tokyo	http://global.lixil.co.jp/	1	1487500	2016-08	2016-08
+G03664	United Nations Office on Drugs and Crime	Austria	Vienna	https://unodc.org	1	1470921	2026-11	2026-11
+G03683	BRAC Bank PLC	Bangladesh	Dhaka	https://www.bracbank.com/	1	1452228	2023-11	2023-11
+G03685	Pratham Education Foundation	India	New Delhi	http://www.pratham.org	5	1451767	2013-07	2023-11
+G03701	SRI International	United States	Menlo Park	http://www.sri.com	6	1440620	2009-05	2026-08
+G03715	Drugs and Diagnostics for Tropical Diseases	United States	San Diego	https://www.ddtd.org/	4	1429109	2023-04	2026-09
+G03739	African Evaluation Association	Ghana	Accra	http://www.afrea.org	3	1401925	2011-10	2022-11
+G03744	Samasha Medical Foundation	Uganda	Kampala	https://samasha.org/	1	1400000	2024-06	2024-06
+G03748	Build Health International Inc.	United States	Beverly	https://www.buildhealthinternational.org/	1	1399886	2021-11	2021-11
+G03759	Tearfund	United Kingdom	Teddington	https://www.tearfund.org/	1	1392250	2025-09	2025-09
+G03778	D-tree International	United States	Norwell	http://www.d-tree.org	5	1362420	2010-11	2024-11
+G03784	University of Malawi	Malawi	Blantyre		3	1359624	2016-05	2019-05
+G03830	Institut Supérieur de Recherche Scientifique et Médicale	Cameroon	Yaounde	http://www.crfilmt.org/	2	1318279	2018-06	2022-11
+G03832	University of Texas at San Antonio	United States	San Antonio	http://utsa.edu/	4	1317172	2011-10	2018-03
+G03844	National Entrepreneurship Network	India	Bangalore	https://www.wfglobal.org/entrepreneur/	1	1301233	2019-10	2019-10
+G03878	Luminos Fund	United States	Boston	https://luminosfund.org/our-story/	1	1271154	2021-08	2021-08
+G03880	Center for Human Services	United States	Chevy Chase		1	1267366	2017-02	2017-02
+G03884	Global Health Corps	United States	New York	http://ghcorps.org	3	1261123	2014-06	2016-07
+G03938	National Peace Corps Association	United States	Washington	http://www.AfricaRuralConnect.org	2	1213748	2009-03	2009-11
+G03940	Indian Institute of Technology Kanpur	India	Kanpur	https://www.iitk.ac.in/	2	1210361	2025-10	2026-07
+G03945	National Institute for Research in Tuberculosis	India	Chennai	http://www.nirt.res.in/	2	1201143	2016-11	2025-04
+G03947	Centre de Recherche Entomologique de Cotonou	Benin	Cotonou	https://crec-lshtm.org	1	1200352	2024-12	2024-12
+G03964	Medic Mobile Inc.	United States	San Francisco		1	1199561	2024-11	2024-11
+G03969	Greenstar Social Marketing Pakistan (Guarantee) Limited	Pakistan	Karachi		1	1197053	2021-11	2021-11
+G03990	H3D Foundation	South Africa	Cape Town	https://h3dfoundation.org/	3	1171977	2023-09	2025-06
+G03993	Global Development Incubator	United States	Washington	http://www.globaldevincubator.org	5	1168294	2015-11	2019-02
+G03997	Karnataka Health Promotion Trust	India	Bangalore	http://www.khpt.org/	2	1164628	2024-01	2024-11
+G04028	Indian Institute of Technology Roorkee	India	Roorkee	https://www.iitr.ac.in	2	1130481	2026-08	2026-09
+G04038	Equity Group Foundation	Kenya	Nairobi	https://equitygroupfoundation.com/	1	1120548	2021-10	2021-10
+G04062	Bank Asia Limited	Bangladesh	Dhaka	https://www.bankasia-bd.com/	1	1101377	2021-10	2021-10
+G04063	The Center for Water Security and Cooperation	United States	Washington	http://www.ourwatersecurity.org/	1	1100382	2017-11	2017-11
+G04071	mClinica Pte. Ltd.	Singapore	Singapore	https://mclinica.com/	1	1100000	2023-09	2023-09
+G04074	State of Rhode Island	United States	Providence	https://www.ride.ri.gov/	2	1100000	2021-02	2021-08
+G04087	Texas A&M Engineering Experiment Station	United States	College Station	https://tees.tamu.edu/	2	1097591	2018-11	2025-12
+G04106	Institute of Economic Affairs Limited	Kenya	Nairobi	https://ieakenya.or.ke/	1	1083333	2026-11	2026-11
+G04144	Rhodes University	South Africa	Grahamstown	http://www.ru.ac.za/	4	1049497	2009-09	2018-10
+G04153	Tamil Nadu Agricultural University	India	Coimbatore	https://tnau.ac.in/	1	1043100	2023-05	2023-05
+G04157	Lightful Ltd	United Kingdom	London	http://www.lightful.com	3	1039548	2022-10	2024-05
+G04175	Data Research and Mapping Consult Ltd	Nigeria	Abuja	http://www.drmcltd.org	1	1025837	2023-11	2023-11
+G04190	Emergency Nutrition Network	United Kingdom	Oxford	http://ennonline.net	1	1009120	2022-09	2022-09
+G04194	Kenya Private Sector Alliance	Kenya	Nairobi	https://kepsa.or.ke/	1	1003068	2025-09	2025-09
+G04207	The Benjamin William Mkapa Foundation	Tanzania, United Republic of	Mbezi Beach, Kawe	https://mkapafoundation.or.tz/	1	1000000	2026-10	2026-10
+G04221	University of Central Asia	Kyrgyzstan	Bishkek	http://www.ucentralasia.org	1	1000000	2024-11	2024-11
+G04232	Special Olympics, Inc.	United States	Washington	https://www.specialolympics.org/	1	1000000	2020-11	2020-11
+G04266	Hands Along the Nile Development Services, Inc.	United States	Arlington	http://www.handsalongthenile.org	1	1000000	2009-10	2009-10
+G04275	Calvert Social Investment Foundation	United States	Bethesda	http://www.calvertfoundation.org//index.html?source=	1	1000000	2006-12	2006-12
+G04282	Global AIDS Interfaith Alliance	United States	San Francisco	http://www.thegaia.org	1	1000000	2003-02	2003-02
+G04286	The Vishnevskaya-Rostropovich Foundation	United States	Washington		1	1000000	2001-08	2001-08
+G04303	Health Alliance International	United States	Seattle		1	999976	2002-10	2002-10
+G04307	Mzuzu University	Malawi	Mzuzu	https://www.mzuni.ac.mw/	1	999599	2026-10	2026-10
+G04310	Everwell Health Solutions	India	Bangalore		1	999405	2017-05	2017-05
+G04324	Stichting PharmAccess International	Netherlands	Amsterdam	https://www.pharmaccess.org/	1	997435	2024-08	2024-08
+G04334	Brigham Young University	United States	Provo	http://www.byu.edu/	2	994964	2012-09	2022-10
+G04347	Aminu Kano Teaching Hospital	Nigeria	Kano	https://akth.gov.ng/	1	988713	2024-01	2024-01
+G04355	Search for Common Ground	United States	Washington	https://www.sfcg.org/	1	985555	2020-09	2020-09
+G04356	Internews Network	United States	Arcata	http://www.internews.org	3	985126	2005-10	2009-07
+G04381	Environment and Public Health Organization (ENPHO)	Nepal	Kathmandu	http://www.enpho.org	3	965814	2014-03	2021-06
+G04382	Consortium of Universities for Global Health	United States	Washington	http://www.cugh.org/	3	965763	2012-10	2021-11
+G04389	University of Montana	United States	Missoula		1	959989	2001-06	2001-06
+G04400	Children's AIDS Fund International	United States	Herndon	http://www.childrensaidsfund.org/	3	949998	2015-10	2026-09
+G04438	Clear Global Inc.	United States	Garden City		1	914989	2024-08	2024-08
+G04441	Teach For All	United States	New York	http://www.teachforall.org	2	911514	2015-11	2023-04
+G04443	The Corporate Council on Africa (CCA)	United States	Washington		2	910000	2003-08	2008-06
+G04444	Premiere Urgence Internationale	France	Paris	https://www.premiere-urgence.org/en/	1	908423	2012-07	2012-07
+G04460	DOPASI Foundation	Pakistan	Islamabad	http://dopasi.org	1	900000	2026-11	2026-11
+G04465	Medical College of Wisconsin	United States	Milwaukee	https://www.mcw.edu/	1	900000	2025-09	2025-09
+G04477	Civil Society Legislative Advocacy Centre	Nigeria	Federal Capital Territory	http://www.cislacnigeria.net/	2	899901	2014-10	2018-07
+G04505	Federación Red NicaSalud	Nicaragua	Managua	http://www.nicasalud.org.ni	1	875236	2005-04	2005-04
+G04511	Fundação Getulio Vargas	Brazil	Rio de Janeiro, RJ / Brazil	https://portal.fgv.br/	3	871821	2018-10	2024-02
+G04525	The Henry L. Stimson Center	United States	Washington		1	856291	2008-09	2008-09
+G04529	International Planned Parenthood Federation	United Kingdom	London	https://www.ippf.org/	2	850163	2026-09	2026-10
+G04619	Media 365 Limited	Zambia		https://media365.co.zm/services/	1	799099	2026-10	2026-10
+G04654	International Institute of Rural Reconstruction	United States	New York		1	765724	2001-09	2001-09
+G04669	Safe Water & AIDS Project	Kenya	Kisumu	http://www.swapkenya.org	1	754308	2020-08	2020-08
+G04673	Rochester Institute of Technology	United States	Rochester	http://www.rit.edu/	2	752929	2016-06	2022-11
+G04697	Invisible Children	United States	San Diego	http://invisiblechildren.com	1	750000	2014-03	2014-03
+G04711	Intergovernmental Authority on Development	Djibouti	Nairobi	https://igad.int/	1	749864	2026-11	2026-11
+G04728	Pennsylvania State University (DFID)	United States	State College		2	740899	2024-07	2026-06
+G04735	Indus Tree Crafts Foundation	India	Bengaluru	http://industree.org.in	1	736439	2024-10	2024-10
+G04761	Maseno University	Kenya	Maseno	https://www.maseno.ac.ke/	1	719785	2024-06	2024-06
+G04784	Bibliotheques Sans Frontieres	France	Paris	http://www.bibliosansfrontieres.org/	1	706391	2014-11	2014-11
+G04798	World Wide Web Foundation	United States	Washington	https://webfoundation.org/	1	700000	2023-03	2023-03
+G04833	Council on Energy, Environment and Water	India	New Delhi	https://www.ceew.in/	2	684695	2021-11	2026-02
+G04836	Ethiopian Pediatrics Society	Ethiopia	Addis Ababa	https://epseth.com/	1	681458	2023-11	2023-11
+G04846	Universitas Gadjah Mada	Indonesia	Sleman	http://ugm.ac.id	1	675948	2025-12	2025-12
+G04857	WaterSHED Cambodia	Cambodia	Phnom Penh		1	669905	2015-11	2015-11
+G04864	National TB Control Program	Pakistan	Islamabad	https://ntp.gov.pk/	1	665188	2022-03	2022-03
+G04865	Global Integrity	United States	Washington	https://www.globalintegrity.org	1	665043	2019-10	2019-10
+G04871	American Society for Microbiology	United States	Washington	http://www.asm.org	6	661976	2009-03	2022-09
+G04879	MU-JHU Care Limited	Uganda	Kampala	http://www.mujhu.org	2	658779	2018-11	2026-08
+G04884	The BOMA Project, Inc.	United States	Manchester Center	http://www.bomaproject.org	1	653393	2015-10	2015-10
+G04898	CrossBoundary LLC	United States	Washington	https://crossboundary.com/	1	649893	2026-10	2026-10
+G04902	Haramaya University	Ethiopia	Dire Dawa	http://www.haramaya.edu.et/	2	649028	2025-08	2025-10
+G04906	Sokoine University of Agriculture	Tanzania, United Republic of	Morogoro		2	647550	2014-11	2023-07
+G04910	University of California, Berkeley (DNU)	United States	Berkeley	http://garnet.berkeley.edu/~sph	1	645000	1999-11	1999-11
+G04935	Academy for Educational Development	United States	Washington	http://www.aed.org	3	620402	2005-07	2008-06
+G05003	University of Texas System	United States	Austin	https://www.utsystem.edu/	3	599983	2014-04	2016-11
+G05016	University of Ibadan	Nigeria	Ibadan		2	592478	2014-11	2017-10
+G05017	Valid International	United Kingdom	Oxford	http://www.validinternational.org	1	589160	2017-06	2017-06
+G05021	Endeavor Global, Inc.	United States	New York	http://www.endeavor.org	1	587610	2016-08	2016-08
+G05025	Pontificia Universidad Javeriana	Colombia	Bogotá	https://www.javeriana.edu.co/inicio	1	586000	2023-08	2023-08
+G05096	Save the Children Australia	Australia	Carlton	http://www.savethechildren.org.au/	6	550000	2018-11	2023-06
+G05097	Institute of International Education, Inc.	United States	New York	http://www.iie.org	1	550000	2020-11	2020-11
+G05112	The Research Institute at Nationwide Childrens Hospital	United States	Columbus		1	544303	2017-05	2017-05
+G05117	NetHope	United States	Fairfax		2	542144	2010-10	2013-10
+G05136	Child In Need Institute	India	Pin		1	532255	2016-08	2016-08
+G05137	International Service for the Acquisition of Agri-Biotech Applications	Kenya	Nairobi	https://africenter.isaaa.org/	1	532157	2026-10	2026-10
+G05174	Fund for the City of New York, Inc.	United States	New York		1	513219	2008-05	2008-05
+G05186	Particle Sciences, Inc.	United States	Bethlehem	http://www.particlesciences.com	2	509581	2020-04	2024-11
+G05190	The Asia Foundation	United States	San Francisco	http://www.asiafoundation.org	1	508823	2009-01	2009-01
+G05237	International Committee of the Red Cross	Switzerland	Geneva	https://www.icrc.org/en	1	500000	2023-05	2023-05
+G05251	Development Consortium	India	New Delhi	http://devcons.org/	2	500000	2019-10	2019-11
+G05277	Millennium Promise Alliance	United States	New York	http://www.millenniumpromise.org	1	500000	2008-10	2008-10
+G05325	Jimma University	Ethiopia	Jimma	http://www.ju.edu.et	1	499950	2014-10	2014-10
+G05327	University of Calabar	Nigeria	Calabar	http://www.unical.edu.ng/	1	499936	2015-08	2015-08
+G05329	Pwani University	Kenya	Kilifi	http://www.pu.ac.ke	1	499928	2015-08	2015-08
+G05330	Gulu University	Uganda	Gulu	http://www.gu.ac.ug	1	499928	2014-09	2014-09
+G05331	Manusher Jonno Foundation	Bangladesh	Dhaka	http://www.manusherjonno.org	1	499920	2021-10	2021-10
+G05365	King Faisal Hospital Rwanda Foundation (KFHRF)	Rwanda	Gasabo	https://kfh.rw/ffhr-foundation/	1	497556	2025-01	2025-01
+G05418	Portland State University	United States	Portland	http://www.pdx.edu/	4	475000	2010-08	2016-11
+G05421	Gobee Group LLC	United States	San Francisco		1	473436	2020-09	2020-09
+G05424	Ethiopian Midwives Association	Ethiopia	Addis Ababa	http://www.midwives.org.et	1	472179	2022-11	2022-11
+G05427	CCX Inclusive Business Sarl	Switzerland	Cudrefin	http://www.ccxinclusive.com	1	470396	2020-04	2020-04
+G05431	Youth Development Labs Inc.	United States	San Francisco	http://y-labs.org/#ylabs	3	469805	2016-11	2023-11
+G05443	Intellecap Advisory Services Private Limited	India	Mumbai	http://www.intellecap.com	1	463643	2024-11	2024-11
+G05478	Ghana Center for Democratic Development	Ghana	Accra	http://www.cddgh.org/	1	450000	2016-10	2016-10
+G05482	The Global Fund for Children	United States	Washington	http://www.globalfundforchildren.org	1	450000	2001-07	2001-07
+G05508	Woodrow Wilson International Center for Scholars	United States	Washington		4	440000	2007-07	2012-04
+G05517	Indian Institute of Public Health Gandhinagar (IIPHG)	India	GANDHINAGAR	https://iiphg.edu.in/	2	433028	2023-08	2026-01
+G05547	What Works Association, Inc.	United States	Morristown		2	417474	2015-10	2020-07
+G05570	World Relief	United States	Towson	https://worldrelief.org/	2	410000	2025-09	2026-09
+G05572	The University of the West Indies	Trinidad and Tobago	St. Augustine	http://www.uwi.edu/index.asp	1	409708	2016-02	2016-02
+G05593	Social and Environmental Entrepreneurs	United States	Calabasas	https://saveourplanet.org/	1	401100	2024-08	2024-08
+G05611	Kenya Red Cross Society	Kenya	Nairobi	https://www.redcross.or.ke	1	400000	2024-07	2024-07
+G05635	Texas State University	United States	San Marcos	http://Txstate.edu	1	399998	2021-08	2021-08
+G05647	Catholic Medical Mission Board	United States	New York	https://cmmb.org/	1	399646	2026-09	2026-09
+G05651	Makerere University College of Computing and Information Sciences	Uganda	Kampala	https://cis.mak.ac.ug/	2	399400	2023-07	2024-03
+G05663	Educational Initiatives	India	Bangalore	https://ei.study/	1	394152	2026-11	2026-11
+G05671	Université catholique de Louvain	Belgium	Louvain-la-Neuve	https://uclouvain.be/en/index.html	1	390781	2025-11	2025-11
+G05681	Chemonics International	United States	Washington	https://www.chemonics.com/	1	386680	2018-11	2018-11
+G05685	Durban University of Technology	South Africa	Durban		1	385363	2015-01	2015-01
+G05725	Duquesne University of the Holy Spirit	United States	Pittsburgh	http://www.duq.edu	2	367907	2019-06	2022-11
+G05739	Palindrome Data	South Africa	Cape Town	https://www.palindromedata.com/	1	359190	2024-08	2024-08
+G05758	Global Impact Investing Network, Inc.	United States	New York	https://thegiin.org/	1	350000	2025-11	2025-11
+G05759	Economic Policy Research Centre	Uganda	Kampala	https://eprcug.org/	1	350000	2025-09	2025-09
+G05784	Palladium International LLC	United States	Washington	http://thepalladiumgroup.com/	1	349980	2017-12	2017-12
+G05795	Rakai Health Sciences Program	Uganda	Kalisizo	http://www.rhsp.org/	2	348999	2014-10	2025-09
+G05806	Babson College	United States	Babson Park	http://www.babson.edu/Pages/default.aspx	1	345866	2015-05	2015-05
+G05829	Worcester Polytechnic Institute	United States	Worcester	http://www.wpi.edu	2	336105	2011-11	2013-08
+G05856	Moi University College of Health Sciences	Kenya	Eldoret		1	324343	2026-10	2026-10
+G05859	Auburn University	United States	Auburn	http://www.auburn.edu/	2	321418	2020-11	2022-06
+G05896	International Crisis Group	United States	Washington		2	305000	2001-04	2004-06
+G05924	Financial Services Volunteer Corps	United States	New York	https://www.fsvc.org/	1	300000	2024-08	2024-08
+G05939	Henry Ford Health System	United States	Detroit	http://www.henryford.com	1	300000	2020-06	2020-06
+G05948	Independent Television Service, Inc.	United States	San Francisco	http://www.itvs.org	2	300000	2005-05	2016-07
+G06008	Texas A&M AgriLife Research	United States	College Station	http://agriliferesearch.tamu.edu/	3	296097	2014-04	2016-04
+G06038	Future Generations	United States	Franklin	http://www.future.org	1	288000	1998-10	1998-10
+G06097	Oklahoma State University	United States	Stillwater		2	272177	2012-10	2013-10
+G06099	National Democratic Institute for International Affairs (NDI)	United States	Washington		5	271426	2004-12	2010-05
+G06102	Society of Gynaecology and Obstetrics of Nigeria	Nigeria	Maiduguri		1	270189	2015-11	2015-11
+G06116	Digital Empowerment Foundation	India	New Delhi	http://defindia.net/	2	267350	2013-06	2014-09
+G06125	Syracuse University	United States	Syracuse	http://www.syr.edu	4	263059	2001-01	2026-07
+G06133	Montclair State University	United States	Montclair	https://centerforcooperativemedia.org/	2	260460	2020-08	2025-07
+G06170	Winrock International	United States	Little Rock	http://www.winrock.org/	1	250785	2007-08	2007-08
+G06234	University of Oregon	United States	Eugene	http://uoregon.edu/	3	250000	2013-04	2014-08
+G06244	Beneficent Technology Inc.	United States	Palo Alto	http://www.benetech.org	1	250000	2012-10	2012-10
+G06306	Action for Enterprise	United States	Arlington	http://www.actionforenterprise.org	1	249435	2012-09	2012-09
+G06310	Perkins School for the Blind	United States	Watertown	http://www.perkins.org	1	249113	2013-07	2013-07
+G06314	Fondation Mérieux USA, Inc.	United States	Washington	http://fondation-merieuxusa.org	2	248900	2018-07	2024-12
+G06327	SAVE the Children Canada	Canada	Toronto	https://www.savethechildren.ca/	1	245177	2022-10	2022-10
+G06353	E & Co	United States	Bloomfield	http://www.energyhouse.com	1	235600	2000-05	2000-05
+G06383	Social Empowerment and Building Accessibility Centre Nepal (SEBAC-Nepal)	Nepal	Kathmandu	https://www.sebac.org.np/	1	228000	2026-08	2026-08
+G06412	African Seed Trade Association (AFSTA)	Kenya	Nairobi	https://www.afsta.org/	1	221130	2020-10	2020-10
+G06432	American Association for the Advancement of Science	United States	Washington	http://www.aaas.org/ | http://www.aaas.org	3	217500	2004-01	2022-10
+G06500	Alliance Technique d’Assistance au Développement	Burkina Faso	Kaya	http://www.atad-bf.net	1	201241	2025-09	2025-09
+G06530	University of the Philippines Los Baños Foundation	Philippines	Laguna	https://uplbfi.org/	1	200000	2025-01	2025-01
+G06565	Mali Health Organizing Project	United States	Durham	http://www.malihealth.org/	2	200000	2014-04	2018-04
+G06573	New Mexico State University	United States	Las Cruces	http://www.nmsu.edu/	2	200000	2010-05	2015-04
+G06580	Council for Scientific and Industrial Research	South Africa	Pretoria	http://www.csir.co.za/	2	200000	2009-05	2013-10
+G06592	Egerton University	Kenya	Njoro	http://www.egerton.ac.ke/	2	200000	2011-10	2012-05
+G06594	West Virginia University Research Corporation	United States	Morgantown		2	200000	2009-05	2012-04
+G06645	University of Eldoret	Kenya	Rift Valley Province	https://www.uoeld.ac.ke/	1	199993	2024-09	2024-09
+G06651	Association of Voluntary Actions for Society (AVAS)	Bangladesh	Barishal	https://www.avas.org.bd/ind_desk.php	1	199931	2024-10	2024-10
+G06692	One Economy Corporation	United States	Washington	http://www.one-economy.com	3	196275	2005-12	2007-08
+G06727	East Carolina University	United States	Greenville	https://www.ecu.edu/	1	188507	2022-11	2022-11
+G06731	National Center for State Courts	United States	Williamsburg		8	187500	1995-12	2009-11
+G06739	Wright State University	United States	Dayton	http://www.wright.edu/	1	184916	2015-07	2015-07
+G06741	Youth Venture Inc	United States	Arlington	http://www.YouthVenture.org	2	184550	2006-09	2008-03
+G06767	Viamo PBC	United States	Washington	https://viamo.io/	1	178375	2021-04	2021-04
+G06772	International Community of Women Living with HIV Eastern Africa	Uganda	Kampala	https://www.icwea.org/	1	177554	2021-04	2021-04
+G06833	Florida State College at Jacksonville	United States	Jacksonville	http://www.fccj.edu/	1	163963	2009-10	2009-10
+G06844	Pratham USA	United States	Houston	http://www.prathamusa.org/	9	160000	2011-09	2021-08
+G06850	TechChange, Inc.	United States	Washington, DC	https://www.techchange.org/	1	159831	2025-10	2025-10
+G06927	Edesia	United States	North Kingstown	https://www.edesianutrition.org/	1	150000	2024-08	2024-08
+G06939	THINK Tuberculosis and HIV Investigative Network (RF) NPC	South Africa	Hillcrest	http://www.think.international	1	150000	2023-07	2023-07
+G06951	Impact Research and Development Organization	Kenya	Kisumu	http://www.impact-rdo.org/index.html	1	150000	2019-09	2019-09
+G06959	Salvation Army World Service Office	United States	Alexandria		1	150000	2015-07	2015-07
+G06962	Kilimo Trust	Uganda	Bugolobi	http://www.kilimotrust.org/	1	150000	2013-10	2013-10
+G06989	Makerere University Walter Reed Program Limited	Uganda	Kampala		1	149989	2026-03	2026-03
+G07043	Fulbright University Vietnam	Viet Nam	Ho Chi Minh City	https://fulbright.edu.vn/	1	143156	2023-07	2023-07
+G07111	Lilongwe Medical Relief Fund Trust	Malawi	Lilongwe	https://www.med.unc.edu/infdis/malawi	1	130000	2019-05	2019-05
+G07137	Deakin University	Australia	Geelong	http://deakin.edu.au/	2	125000	2011-10	2025-02
+G07189	Neil Butcher and Associates	South Africa	Parkview	http://www.nba.co.za	1	119169	2024-03	2024-03
+G07218	The Energy and Resources Institute	India	New Delhi		1	114008	2022-10	2022-10
+G07229	The Africa-America Institute	United States	New York		6	113000	2001-10	2006-09
+G07230	Pacific Community	New Caledonia	Noumea	https://spc.int/	1	112755	2025-06	2025-06
+G07267	Cherie Blair Foundation for Women	United Kingdom	London	http://www.cherieblairfoundation.org/	1	109161	2015-06	2015-06
+G07270	NSF International	United States	Ann Arbor	https://www.nsf.org/	1	108819	2025-11	2025-11
+G07373	Outright International	United States	New York	https://outrightinternational.org/	1	100000	2022-11	2022-11
+G07382	The University of Arkansas	United States	Fayetteville	https://www.uark.edu/	1	100000	2022-10	2022-10
+G07394	La Salle International Foundation, Inc.	United States	Washington	https://www.lasalleinternational.org/	1	100000	2021-07	2021-07
+G07415	3rd Stone Design, Inc.	United States	San Rafael	http://3rdstonedesign.com	1	100000	2020-05	2020-05
+G07437	Christian Aid	United Kingdom	London	https://www.christianaid.org.uk/	1	100000	2019-05	2019-05
+G07439	Ausvet Pty Ltd	Australia	Bruce	https://www.ausvet.com.au/	1	100000	2019-05	2019-05
+G07442	OneKeyCare Ventures Private Limited	India	New Delhi	http://onekeycare.com/	1	100000	2019-05	2019-05
+G07448	Knowledge Platform (Private) Limited	Pakistan	Islamabad	http://www.knowledgeplatform.com/about/	1	100000	2018-11	2018-11
+G07458	Violet Health, Inc.	United States	New York	http://www.violethealth.com	1	100000	2018-11	2018-11
+G07471	Manipal Academy of Higher Education	India	Manipal	https://manipal.edu/mu.html	1	100000	2018-05	2018-05
+G07476	HIAS Inc.	United States	Silver Spring	https://www.hias.org/	1	100000	2018-04	2018-04
+G07488	Vayu, Inc.	United States	Ypsilanti	https://www.vayu.us/	1	100000	2017-10	2017-10
+G07491	Cemicamp - Centro de Pesquisas em Saúde Reprodutiva de Campinas	Brazil	Campinas	http://www.cemicamp.org.br	1	100000	2017-10	2017-10
+G07496	Stichting Akvo	Netherlands	Amsterdam	http://www.akvo.org	1	100000	2017-04	2017-04
+G07500	Athena Infonomics India Private Limited	India	Chennai	https://www.athenainfonomics.in/	1	100000	2016-11	2016-11
+G07522	Human Network International	United States	Washington	http://hni.org/	1	100000	2016-04	2016-04
+G07532	Awaaz De Infosystems Pvt Ltd	India	Ahmedabad	http://Awaaz.De	1	100000	2015-10	2015-10
+G07541	Premise Data Corporation	United States	San Francisco	http://www.premise.com	1	100000	2015-06	2015-06
+G07546	Wajir County Government	Kenya	Wajir	http://www.wajir.go.ke	1	100000	2015-05	2015-05
+G07556	Hadassah Medical Organization	Israel	Jerusalem	http://www.hadassah-med.com/	1	100000	2014-10	2014-10
+G07565	INMED Partnerships for Children	United States	Ashburn	http://www.inmed.org/	1	100000	2014-10	2014-10
+G07624	Environics Trust	India	New Delhi	http://www.environicsindia.in	1	100000	2013-04	2013-04
+G07627	Vita	Ireland	Dublin 7		1	100000	2013-04	2013-04
+G07628	Muni University	Uganda	Arua	http://www.muni.ac.ug	1	100000	2013-04	2013-04
+G07637	Logistics Management Institute	United States	McLean	http://www.lmi.org	1	100000	2012-10	2012-10
+G07669	Solar Electric Light Fund	United States	Washington	http://www.self.org	1	100000	2012-04	2012-04
+G07718	Water, Agroforestry, Nutrition and Development Foundation, Incorporated	Philippines	Cagayan de Oro	http://wandphilsorg.com/about/about_us.htm	1	100000	2011-03	2011-03
+G07721	The Catholic University of America	United States	Washington		1	100000	2010-11	2010-11
+G07723	Convergent Engineering	United States	Newberry		1	100000	2010-11	2010-11
+G07739	University of Texas Health Science Center at San Antonio	United States	San Antonio		1	100000	2010-05	2010-05
+G07756	University of Mississippi	United States	University		1	100000	2009-05	2009-05
+G07875	Louisiana State University	United States	Baton Rouge		2	99902	1998-06	2000-01
+G07899	EFL Global Ltd.	Bermuda	Hamilton	http://www.eflglobal.com	1	99306	2016-04	2016-04
+G07915	Mississippi State University	United States	Mississippi State		1	98576	2012-05	2012-05
+G08005	SystemOne, LLC	United States	Springfield	http://www.systemone.id/	1	90245	2017-10	2017-10
+G08007	Save the Children Japan (SCJ)	Japan	Chiyoda City	https://www.savechildren.or.jp/form/contact/	1	90063	2025-06	2025-06
+G08324	Eastern Virginia Medical School	United States	Norfolk		1	65769	2021-06	2021-06
+G08349	ASEAN Foundation	Indonesia	Jakarta	http://www.aseanfoundation.org	1	63217	2012-07	2012-07
+G08392	Organization for Public Health Interventions and Development	Zimbabwe	Belgravia	https://www.ophid.org/	1	60024	2025-03	2025-03
+G08501	American College of Obstetricians and Gynecologists	United States	Washington	http://www.acog.org	2	54332	2006-04	2015-04
+G08540	International Non-governmental Organisation Training and Research Centre	United Kingdom	Oxford	http://www.intrac.org	1	51559	2011-05	2011-05
+G08555	Wilderness Technology Alliance	United States	Seattle	http://www.wildtech.org	5	50624	2000-08	2002-08
+G08587	COPPER ROSE ZAMBIA	Zambia	Lusaka	http://www.copperrosezambia.org	1	50000	2021-03	2021-03
+G08694	Stichting Choice for Youth and Sexuality	Netherlands	Amsterdam	https://www.choiceforyouth.org/	1	49967	2021-03	2021-03
+G08703	Grassroot Soccer Inc	United States	Hanover	https://grassrootsoccer.org/	1	49678	2022-09	2022-09
+G08713	Dushtha Shasthya Kendra (DSK)	Bangladesh	Dhaka	http://www.dskbangladesh.org	1	49341	2014-01	2014-01
+G08930	University of California, Santa Cruz	United States	Santa Cruz	https://www.ucsc.edu/	1	38087	2025-01	2025-01
+G09321	University of San Diego	United States	San Diego	http://www.sandiego.edu	1	25000	2024-02	2024-02
+G09340	Global Alliance for Children	United States	Washington	http://www.globalallianceforchildren.org	1	25000	2017-03	2017-03
+G09368	International Fertilizer Development Center	United States	Muscle Shoals	http://www.ifdc.org/	1	25000	2008-04	2008-04
+G09686	Florida International University	United States	Miami	https://www.fiu.edu/	1	20000	2025-10	2025-10
+G09699	Florida State University	United States	Tallahassee	https://www.fsu.edu/	1	20000	2017-11	2017-11
+G09844	Doctors of the World	United States	New York		2	18910	2002-09	2006-06
+G10856	The Peregrine Fund	United States	Boise	http://www.peregrinefund.org	1	15000	1998-12	1998-12
+G11031	Agency for Technical Cooperation and Development (ACTED)	France	Paris	http://www.acted.org	1	13400	2013-09	2013-09
+G11554	The University of Texas at El Paso	United States	El Paso	https://www.utep.edu/	1	10000	2025-01	2025-01
+G11716	South Africa Partners	United States	Boston		1	8800	2009-02	2009-02
+G13203	Doctors of the World-USA, Inc.	United States	New York		1	5000	2008-04	2008-04
+G13460	African American AIDS Policy & Training Institute	United States	Los Angeles		1	4500	2008-12	2008-12
+G13678	Environmental Defense Fund Incorporated	United States	Washington	https://www.edf.org/	1	1500	2021-08	2021-08

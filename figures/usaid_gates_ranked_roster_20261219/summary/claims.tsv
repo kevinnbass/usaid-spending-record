@@ -1,0 +1,8 @@
+id	statement	elements	groups	reader_lines	sources
+group	Within 847 ranked organizations, the same 40 with the largest net USAID prime assistance obligations form both numerators.	headline selection.1 selection.2	top ranked	L9 L17 N13 N3 L11 N5	U1 U2 U3 G1
+usa	Fiscal years 2001–2025. The first 40 account for $160.27 billion of $177.30 billion in net USAID prime assistance obligations (90.4%).	usa.label usa.dates usa.amounts usa.share usa.bar usa.track	top ranked	L11 N5 N13 N15 L17	U1 U2 U3 G1
+gates	Grants dated 1994–2026. The first 40 account for $26.85 billion of $54.17 billion in listed Gates grant commitments (49.6%).	gates.label gates.dates gates.amounts gates.share gates.bar gates.track	top ranked	L13 N7 N13 N15 L17	U1 U2 U3 G1
+sub	339 matched only as subrecipients. Their listed commitments enter the Gates total. Their prime obligations add $0. The USAID total excludes subaward amounts.	sub.1 sub.2 sub.3	subrecipient_only ranked	L5 L26 N133 N13 N135 L17 L11	U1 U2 U3 G1
+scope	The evidence supports at least 848 matches. Both sums exclude the International Finance Corporation because its government entry includes other funds.	match excluded.1 excluded.2	all excluded ranked	L5 L7 N9 L9 N11	U1 U2 U3 G1
+limits	Neither total shows who was paid, whether one funder paid the other or how a recipient used the money.	limit.1 limit.2	ranked	N17 L13 L111	U1 U2 U3 G1
+records	USAspending.gov  ·  Gates Foundation grant list, Dec. 1, 2026	kicker source	ranked all	N5 N7 N15	U1 U2 U3 G1

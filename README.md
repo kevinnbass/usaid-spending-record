@@ -7,7 +7,7 @@ factual sentences placed with it, what was compared with what, and its limits.
 ## What the dollars are
 Every USAID dollar here is an obligation (money committed in USAID's books, not money paid), from the government's own
 files as each folder's `sources.tsv` names them: ForeignAssistance.gov's complete file as the site built it on
-September 2, 2026 (all five figures), and USAspending.gov's award files (the two figures with the Gates Foundation). The
+September 2, 2026 (all six figures), and USAspending.gov's award files (the three figures with the Gates Foundation). The
 Gates Foundation's amounts are commitments, from its Committed Grants Database as saved Dec. 6, 2026.
 
 No dollar here is tied to an activity that a document of the USAID Files describes. Those documents, their catalogue and
@@ -32,6 +32,18 @@ Status: placed, not yet posted
 The 40 organisations on both lists with the most USAID obligations hold 90.4% of the $177.30 billion; for 23 of them the government's largest category is Health, for 13 Humanitarian Assistance. The other 807 are one row.
 
 Folder: [figures/usaid_gates_ranked_roster/](figures/usaid_gates_ranked_roster/) (`REPRODUCE.md`, `AUDIT.md`, `LIMITS.md`).
+
+### Organizations in the USAID and Gates Foundation records
+Status: not yet posted
+
+![summary](figures/usaid_gates_ranked_roster_20261219/summary/summary.png)
+![image 1](figures/usaid_gates_ranked_roster_20261219/ranked_roster_1_of_4.png)
+![image 2](figures/usaid_gates_ranked_roster_20261219/ranked_roster_2_of_4.png)
+![image 3](figures/usaid_gates_ranked_roster_20261219/ranked_roster_3_of_4.png)
+![image 4](figures/usaid_gates_ranked_roster_20261219/ranked_roster_4_of_4.png)
+Of 847 ranked organizations, the first 40 by net USAID prime assistance obligations account for 90.4% of those obligations and 49.6% of the Gates Foundation's listed commitments to the group. Both totals exclude the International Finance Corporation; the two lists have at least 848 matches.
+
+Folder: [figures/usaid_gates_ranked_roster_20261219/](figures/usaid_gates_ranked_roster_20261219/) (`REPRODUCE.md`, `AUDIT.md`, `LIMITS.md`, `FIGURE_NOTES.txt`); its one-picture summary has its own folder, [figures/usaid_gates_ranked_roster_20261219/summary/](figures/usaid_gates_ranked_roster_20261219/summary/) (`REPRODUCE.md`, `AUDIT.md`, `LIMITS.md`). Its factual sentences are in three tables: [claims.tsv](figures/usaid_gates_ranked_roster_20261219/claims.tsv) (the four roster pictures), [summary/claims.tsv](figures/usaid_gates_ranked_roster_20261219/summary/claims.tsv) (the summary) and [TEXT_CLAIMS.tsv](figures/usaid_gates_ranked_roster_20261219/TEXT_CLAIMS.tsv) (additional sentences). It is a new folder; the earlier roster above stays as it is.
 
 ### USAID's money under the government's media label, fiscal years 2001 to 2025
 Status: placed, not yet posted

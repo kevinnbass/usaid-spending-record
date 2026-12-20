@@ -5,11 +5,16 @@
   record rows it rests on), `claims.tsv` (the factual sentences placed with the figure, with the rows behind each),
   `record/` (the rows behind every mark and the input tables they are computed from), `sources.tsv`, `build/` (the
   scripts), `REPRODUCE.md`, `AUDIT.md`, `LIMITS.md`, `MANIFEST.sha256`.
-- Figures: `usaid_gates_trace_map`, `usaid_gates_ranked_roster`, `usaid_media_label`, `usaid_largest_partners`, `usaid_by_category`.
+- `figures/usaid_gates_ranked_roster_20261219/` also holds `FIGURE_NOTES.txt`, `TEXT_CLAIMS.tsv` (additional factual sentences, with the rows behind
+  each), `fonts/` (Inter and Newsreader, with their SIL Open Font License 1.1 texts) and `summary/`, the one-picture summary,
+  complete in itself (`summary.png`, `ALT.txt`, `elements.tsv`, `claims.tsv`, `groups.tsv`, `organizations.tsv`, `data/`,
+  `build/`, `fonts/`, `REPRODUCE.md`, `AUDIT.md`, `LIMITS.md`, `MANIFEST.sha256`).
+- Figures: `usaid_gates_trace_map`, `usaid_gates_ranked_roster`, `usaid_media_label`, `usaid_largest_partners`, `usaid_by_category`, `usaid_gates_ranked_roster_20261219`.
 
 ## Commands
 Each figure's `REPRODUCE.md` gives its commands and the lines they print; run them from the figure's folder. Every
-folder has `build/check_claims.py` and `build/self_test.py`.
+folder has `build/check_claims.py` and `build/self_test.py`; the summary of
+`usaid_gates_ranked_roster_20261219` has its own `build/self_test.py`, run from `summary/`.
 
 ## Trace a number to its source
 1. Find the drawn text in `elements.tsv`; its last column names the record rows.

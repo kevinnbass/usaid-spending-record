@@ -1,0 +1,849 @@
+row_id	rank	group	grantee	gates_ids	n_grants	relationship	subrecipient_only	net_usaid_usd	gates_commitments_usd	identity_sources	dollar_sources
+R0001	1	top	International Bank for Reconstruction and Development	G00008	257	prime	0	43167884857.15	1827856781	U1 U2 G1	U1 U2 G1
+R0002	2	top	World Food Programme	G00080	42	prime sub	0	34216335664.78	183554962	U1 U2 U3 G1	U1 U2 G1
+R0003	3	top	The Global Fund to Fight AIDS, Tuberculosis and Malaria	G00002	50	prime	0	14666543530.00	4871233624	U1 U2 G1	U1 U2 G1
+R0004	4	top	GAVI Alliance	G00001	12	prime	0	7212978655.00	6455053084	U1 U2 G1	U1 U2 G1
+R0005	5	top	Family Health International	G00024	67	prime sub	0	5507576133.33	455936598	U1 U2 U3 G1	U1 U2 G1
+R0006	6	top	Catholic Relief Services, Inc.	G00200	51	prime sub	0	5114248026.00	73074409	U1 U2 U3 G1	U1 U2 G1
+R0007	7	top	UNICEF Headquarters	G00046	2	prime	0	4790012654.00	319176587	U1 U2 G1	U1 U2 G1
+R0008	8	top	International Organization for Migration	G00736	4	prime sub	0	3849468722.00	18150901	U1 U2 U3 G1	U1 U2 G1
+R0009	9	top	World Health Organization	G00003	580	prime sub	0	2735329390.00	4637576406	U1 U2 U3 G1	U1 U2 G1
+R0010	10	top	Jhpiego Corporation	G00059	71	prime sub	0	2669868765.30	254843284	U1 U2 U3 G1	U1 U2 G1
+R0011	11	top	Save the Children Federation, Inc.	G00053	90	prime sub	0	2657619269.00	286005258	U1 U2 U3 G1	U1 U2 G1
+R0012	12	top	Prosper Global	G00174	52	prime sub	0	2439140231.00	83053355	U1 U2 U3 G1	U1 U2 G1
+R0013	13	top	JSI Research & Training Institute, Inc.	G00039	69	prime sub	0	2121120622.00	351650341	U1 U2 U3 G1	U1 U2 G1
+R0014	14	top	RTI International	G00126	50	prime sub	0	2087806567.00	114175369	U1 U2 U3 G1	U1 U2 G1
+R0015	15	top	World Vision	G00179	66	prime sub	0	1969524089.00	80253615	U1 U2 U3 G1	U1 U2 G1
+R0016	16	top	CARE	G00022	140	prime sub	0	1773083956.38	470836753	U1 U2 U3 G1	U1 U2 G1
+R0017	17	top	Population Services International	G00023	73	prime sub	0	1704762140.00	458733399	U1 U2 U3 G1	U1 U2 G1
+R0018	18	top	Johns Hopkins University	G00014	205	prime sub	0	1632174703.00	866071696	U1 U2 U3 G1	U1 U2 G1
+R0019	19	top	Food and Agriculture Organization of the United Nations	G00091	45	prime sub	0	1622017058.00	159625379	U1 U2 U3 G1	U1 U2 G1
+R0020	20	top	Management Sciences for Health	G00181	19	prime sub	0	1537459512.87	79235413	U1 U2 U3 G1	U1 U2 G1
+R0022	21	top	Global Communities, Inc. | Global Communities	G00733 G00766	8	prime sub	0	1395030476.12	35838662	U1 U2 U3 G1	U1 U2 G1
+R0023	22	top	International Rescue Committee	G00465	58	prime sub	0	1335424350.00	31593893	U1 U2 U3 G1	U1 U2 G1
+R0024	23	top	Abt Global LLC	G00943	3	prime sub	0	1234106016.00	13195754	U1 U2 U3 G1	U1 U2 G1
+R0025	24	top	Academy for Educational Development	G04935	3	prime	0	1192385647.00	620402	U1 U2 G1	U1 U2 G1
+R0026	25	top	Palladium International LLC	G05784	1	prime sub	0	1104733406.00	349980	U1 U2 U3 G1	U1 U2 G1
+R0027	26	top	Joint United Nations Programme on HIV/AIDS	G00448	25	prime	0	1035682776.00	32552341	U1 U2 G1	U1 U2 G1
+R0028	27	top	Pathfinder International	G00094	34	prime sub	0	945812873.00	150797273	U1 U2 U3 G1	U1 U2 G1
+R0029	28	top	International Medical Corps	G00343	46	prime sub	0	867107281.80	43966819	U1 U2 U3 G1	U1 U2 G1
+R0030	29	top	IntraHealth International Inc.	G00247	14	prime sub	0	826641090.00	59735617	U1 U2 U3 G1	U1 U2 G1
+R0031	30	top	Winrock International	G06170	1	prime sub	0	750208486.00	250785	U1 U2 U3 G1	U1 U2 G1
+R0032	31	top	KNCV Tuberculosis Foundation	G01467	5	prime sub	0	693843798.00	7114362	U1 U2 U3 G1	U1 U2 G1
+R0033	32	top	PATH	G00004	464	prime sub	0	686922837.14	3303363724	U1 U2 U3 G1	U1 U2 G1
+R0034	33	top	Education Development Center, Inc.	G01901	5	prime sub	0	683265369.74	4921775	U1 U2 U3 G1	U1 U2 G1
+R0035	34	top	University of North Carolina at Chapel Hill	G00074	76	prime sub	0	635531914.00	202311986	U1 U2 U3 G1	U1 U2 G1
+R0036	35	top	The Asia Foundation	G05190	1	prime sub	0	614010930.00	508823	U1 U2 U3 G1	U1 U2 G1
+R0037	36	top	Anova Health Institute	G03160	1	prime sub	0	596743652.00	1999344	U1 U2 U3 G1	U1 U2 G1
+R0038	37	top	Elizabeth Glaser Pediatric AIDS Foundation	G00379	11	prime sub	0	579504877.00	39519525	U1 U2 U3 G1	U1 U2 G1
+R0039	38	top	Agency for Technical Cooperation and Development (ACTED)	G11031	1	prime sub	0	559864199.00	13400	U1 U2 U3 G1	U1 U2 G1
+R0040	39	top	Wits Health Consortium (Pty) Ltd	G00042	174	prime sub	0	539634775.00	334320931	U1 U2 U3 G1	U1 U2 G1
+R0041	40	top	International AIDS Vaccine Initiative	G00018	55	prime sub	0	519881737.00	537870766	U1 U2 U3 G1	U1 U2 G1
+R0042	41	rest	Public Health Institute	G00630	11	prime sub	0	477882271.00	22168319	U1 U2 U3 G1	U1 U2 G1
+R0043	42	rest	CNFA	G02593	1	prime sub	0	465159084.00	2913700	U1 U2 U3 G1	U1 U2 G1
+R0044	43	rest	United Nations Development Programme	G00103	45	prime sub	0	452044658.00	142206039	U1 U2 U3 G1	U1 U2 G1
+R0045	44	rest	Action Contre La Faim	G00538	8	prime sub	0	424920730.00	27216789	U1 U2 U3 G1	U1 U2 G1
+R0046	45	rest	International Federation of Red Cross and Red Crescent Societies	G00192	26	prime	0	421922188.00	75350867	U1 U2 G1	U1 U2 G1
+R0047	46	rest	Internews Network	G04356	3	prime sub	0	410079436.00	985126	U1 U2 U3 G1	U1 U2 G1
+R0048	47	rest	Concern Worldwide U S INC	G00414	1	prime sub	0	403110740.00	35739465	U1 U2 U3 G1	U1 U2 G1
+R0049	48	rest	EngenderHealth, Inc.	G00188	19	prime sub	0	402067641.00	76518065	U1 U2 U3 G1	U1 U2 G1
+R0050	49	rest	International Fertilizer Development Center (IFDC) | International Fertilizer Development Center	G01493 G09368	5	prime sub	0	399634038.00	6931192	U1 U2 U3 G1	U1 U2 G1
+R0051	50	rest	University of California, Davis	G00211	46	prime sub	0	396667495.00	69121754	U1 U2 U3 G1	U1 U2 G1
+R0052	51	rest	The International Research & Exchanges Board	G00173	13	prime sub	0	377938678.23	83426227	U1 U2 U3 G1	U1 U2 G1
+R0053	52	rest	Population Council, Inc.	G00108	52	prime sub	0	377291233.00	132877073	U1 U2 U3 G1	U1 U2 G1
+R0054	53	rest	Chemonics International	G05681	1	prime sub	0	364301389.00	386680	U1 U2 U3 G1	U1 U2 G1
+R0055	54	rest	IMA World Health	G03096	3	prime sub	0	346919066.00	2044547	U1 U2 U3 G1	U1 U2 G1
+R0056	55	rest	United Nations Population Fund	G00073	38	prime	0	334456959.00	214025963	U1 U2 G1	U1 U2 G1
+R0057	56	rest	WWF	G02654	2	prime sub	0	321876421.00	2790445	U1 U2 U3 G1	U1 U2 G1
+R0058	57	rest	Michigan State University	G00243	25	prime sub	0	280329543.64	60280840	U1 U2 U3 G1	U1 U2 G1
+R0059	58	rest	GOAL	G03432	4	prime sub	0	256348506.00	1674498	U1 U2 U3 G1	U1 U2 G1
+R0060	59	rest	National Democratic Institute for International Affairs (NDI)	G06099	5	prime sub	0	247622510.00	271426	U1 U2 U3 G1	U1 U2 G1
+R0061	60	rest	The United States Pharmacopeial Convention, Inc.	G02905	2	prime sub	0	245250263.00	2323272	U1 U2 U3 G1	U1 U2 G1
+R0062	61	rest	Helen Keller International	G00262	17	prime sub	0	235561178.00	57243142	U1 U2 U3 G1	U1 U2 G1
+R0063	62	rest	Pan American Health Organization	G00915	18	prime	0	223243527.00	13788528	U1 U2 G1	U1 U2 G1
+R0064	63	rest	Project Concern International	G00309	14	prime sub	0	203167624.00	47821539	U1 U2 U3 G1	U1 U2 G1
+R0065	64	rest	The Nature Conservancy	G03184	4	prime sub	0	185212791.00	1976188	U1 U2 U3 G1	U1 U2 G1
+R0066	65	rest	Premiere Urgence Internationale	G04444	1	prime sub	0	177189320.00	908423	U1 U2 U3 G1	U1 U2 G1
+R0067	66	rest	International Food Policy Research Institute	G00050	79	prime sub	0	175227510.00	306685223	U1 U2 U3 G1	U1 U2 G1
+R0069	67	rest	Old Dominion University | Eastern Virginia Medical School	G01421 G08324	3	prime sub	0	174136416.00	7574729	U1 U2 U3 G1	U1 U2 G1
+R0068	68	rest	Relief International	G02126	1	prime sub	0	172902167.00	4183733	U1 U2 U3 G1	U1 U2 G1
+R0070	69	rest	Organization for Public Health Interventions and Development	G08392	1	prime sub	0	155049718.00	60024	U1 U2 U3 G1	U1 U2 G1
+R0071	70	rest	Georgetown University	G00115	75	prime sub	0	151641974.00	123624232	U1 U2 U3 G1	U1 U2 G1
+R0072	71	rest	National Academy of Sciences	G00438	40	prime sub	0	150840211.00	33328344	U1 U2 U3 G1	U1 U2 G1
+R0073	72	rest	International Development Association	G00070	5	prime sub	0	150000000.00	216744358	U1 U2 U3 G1	U1 U2 G1
+R0074	73	rest	Arizona State University	G00575	13	prime sub	0	139424401.00	24480178	U1 U2 U3 G1	U1 U2 G1
+R0075	74	rest	Health Alliance International	G04303	1	prime sub	0	138804084.00	999976	U1 U2 U3 G1	U1 U2 G1
+R0076	75	rest	Africare	G01297	13	prime sub	0	136658628.00	8440165	U1 U2 U3 G1	U1 U2 G1
+R0077	76	rest	TechnoServe, Inc.	G00102	23	prime sub	0	135333178.00	142447245	U1 U2 U3 G1	U1 U2 G1
+R0078	77	rest	Rainforest Alliance, Inc.	G01758	1	prime sub	0	129201934.00	5343025	U1 U2 U3 G1	U1 U2 G1
+R0081	78	rest	Kansas State University	G01713	3	prime sub	0	119506868.00	5546584	U1 U2 U3 G1	U1 U2 G1
+R0080	79	rest	Society for Family Health	G00264	6	prime sub	0	116909094.00	56774023	U1 U2 U3 G1	U1 U2 G1
+R0079	80	rest	Partners in Hope	G01890	2	prime sub	0	115819855.00	4960548	U1 U2 U3 G1	U1 U2 G1
+R0082	81	rest	MSI Reproductive Choices	G00076	20	prime sub	0	112737876.00	190903370	U1 U2 U3 G1	U1 U2 G1
+R0083	82	rest	American Council on Education	G01602	14	prime	0	110281055.63	6141539	U1 U2 G1	U1 U2 G1
+R0084	83	rest	State of Rhode Island	G04074	2	prime	0	109373882.00	1100000	U1 U2 G1	U1 U2 G1
+R0085	84	rest	International Partnership for Microbicides	G00095	3	prime sub	0	106832511.00	150730065	U1 U2 U3 G1	U1 U2 G1
+R0086	85	rest	AMREF Health Africa	G00148	32	prime sub	0	106490038.00	99732843	U1 U2 U3 G1	U1 U2 G1
+R0087	86	rest	Tearfund	G03759	1	prime sub	0	106091853.00	1392250	U1 U2 U3 G1	U1 U2 G1
+R0088	87	rest	BroadReach Group LLC	G01238	3	prime sub	0	103502447.00	9177088	U1 U2 U3 G1	U1 U2 G1
+R0089	88	rest	Aga Khan Foundation USA	G01116	3	prime sub	0	98471464.00	10506902	U1 U2 U3 G1	U1 U2 G1
+R0090	89	rest	Vital Strategies, Inc.	G00770	14	prime sub	0	93281733.00	17496601	U1 U2 U3 G1	U1 U2 G1
+R0091	90	rest	TradeMark Africa Limited	G02667	2	prime	0	91498395.00	2772634	U1 U2 G1	U1 U2 G1
+R0092	91	rest	Institute of International Education | Institute of International Education, Inc.	G01845 G05097	2	prime sub	0	90930998.00	5550000	U1 U2 U3 G1	U1 U2 G1
+R0093	92	rest	IPE Global Limited	G01889	2	prime sub	0	86454053.00	4965567	U1 U2 U3 G1	U1 U2 G1
+R0094	93	rest	Global Environment & Technology Foundation	G03404	3	prime	0	84099830.00	1699651	U1 U2 G1	U1 U2 G1
+R0095	94	rest	Results for Development Institute, Inc.	G00105	68	prime sub	0	83224327.00	137411172	U1 U2 U3 G1	U1 U2 G1
+R0096	95	rest	Florida International University	G09686	1	prime sub	0	80924407.00	20000	U1 U2 U3 G1	U1 U2 G1
+R0097	96	rest	Population Reference Bureau	G00689	7	prime sub	0	79118271.00	19699412	U1 U2 U3 G1	U1 U2 G1
+R0098	97	rest	Cornell University	G00054	85	prime sub	0	77740846.00	281546889	U1 U2 U3 G1	U1 U2 G1
+R0099	98	rest	Purdue University	G00316	24	prime sub	0	77563770.00	46417637	U1 U2 U3 G1	U1 U2 G1
+R0100	99	rest	The Trustees of Columbia University in the City of New York	G02499	3	prime sub	0	76883255.00	3082602	U1 U2 U3 G1	U1 U2 G1
+R0101	100	rest	University of Florida	G00420	39	prime sub	0	74471160.00	35253700	U1 U2 U3 G1	U1 U2 G1
+R0102	101	rest	The Carter Center	G00049	20	prime sub	0	73821592.00	309385456	U1 U2 U3 G1	U1 U2 G1
+R0103	102	rest	World Resources Institute	G01460	9	prime sub	0	72728814.00	7167322	U1 U2 U3 G1	U1 U2 G1
+R0104	103	rest	World Council of Credit Unions, Inc.	G00693	3	prime sub	0	70179657.00	19612703	U1 U2 U3 G1	U1 U2 G1
+R0105	104	rest	International Centre for Diarrhoeal Disease Research, Bangladesh	G00120	82	prime sub	0	69361858.00	118483189	U1 U2 U3 G1	U1 U2 G1
+R0106	105	rest	Trustees of Indiana University	G00792	33	prime sub	0	68580160.00	16643498	U1 U2 U3 G1	U1 U2 G1
+R0107	106	rest	World Economic Forum	G01315	8	prime	0	68077562.00	8297168	U1 U2 G1	U1 U2 G1
+R0108	107	rest	Magee-Women's Research Institute and Foundation	G00706	12	prime sub	0	66500000.00	19234556	U1 U2 U3 G1	U1 U2 G1
+R0109	108	rest	Land O'Lakes Venture37	G00740	1	prime sub	0	66128422.00	18101476	U1 U2 U3 G1	U1 U2 G1
+R0110	109	rest	Texas A&M AgriLife Research	G06008	3	prime sub	0	59831553.00	296097	U1 U2 U3 G1	U1 U2 G1
+R0111	110	rest	Doctors of the World-USA, Inc.	G13203	1	prime sub	0	58321457.00	5000	U1 U2 U3 G1	U1 U2 G1
+R0112	111	rest	Search for Common Ground	G04355	1	prime sub	0	57816909.00	985555	U1 U2 U3 G1	U1 U2 G1
+R0113	112	rest	University of Georgia Research Foundation, Inc.	G00370	19	prime sub	0	56357976.00	40762907	U1 U2 U3 G1	U1 U2 G1
+R0114	113	rest	The Task Force for Global Health, Inc.	G00040	37	prime sub	0	56056299.00	345002629	U1 U2 U3 G1	U1 U2 G1
+R0115	114	rest	International Center for Living Aquatic Resources Management	G00771	2	prime sub	0	52379175.00	17452942	U1 U2 U3 G1	U1 U2 G1
+R0116	115	rest	Rockefeller Philanthropy Advisors, Inc.	G00081	66	prime	0	51786311.00	179849867	U1 U2 G1	U1 U2 G1
+R0117	116	rest	UN Women	G00275	19	prime	0	51362388.00	54292462	U1 U2 G1	U1 U2 G1
+R0118	117	rest	Conservation International Foundation	G00924	4	prime sub	0	51132359.00	13534721	U1 U2 U3 G1	U1 U2 G1
+R0119	118	rest	Sesame Workshop	G02570	3	prime	0	50930256.00	2957807	U1 U2 G1	U1 U2 G1
+R0120	119	rest	Global Alliance for Improved Nutrition	G00056	26	prime sub	0	50665633.00	272321770	U1 U2 U3 G1	U1 U2 G1
+R0121	120	rest	Massachusetts Institute of Technology	G00067	110	prime sub	0	50512322.01	227661884	U1 U2 U3 G1	U1 U2 G1
+R0122	121	rest	LVCT Health	G03525	1	prime sub	0	46825331.00	1571731	U1 U2 U3 G1	U1 U2 G1
+R0123	122	rest	American Association for the Advancement of Science	G06432	3	prime sub	0	46691939.00	217500	U1 U2 U3 G1	U1 U2 G1
+R0124	123	rest	Shell Foundation	G03618	1	prime	0	46328833.00	1499616	U1 U2 G1	U1 U2 G1
+R0125	124	rest	International Development Enterprises	G00303	5	prime sub	0	44399192.00	49377501	U1 U2 U3 G1	U1 U2 G1
+R0126	125	rest	United Nations Office on Drugs and Crime	G03664	1	prime sub	0	43744525.00	1470921	U1 U2 U3 G1	U1 U2 G1
+R0127	126	rest	Vanderbilt University | Vanderbilt University Medical Center	G00614 G02790	36	prime sub	0	42412349.00	25300440	U1 U2 U3 G1	U1 U2 G1
+R0128	127	rest	African Agricultural Technology Foundation	G00072	24	prime sub	0	40598818.00	215525033	U1 U2 U3 G1	U1 U2 G1
+R0129	128	rest	Financial Services Volunteer Corps	G05924	1	prime sub	0	40468321.00	300000	U1 U2 U3 G1	U1 U2 G1
+R0130	129	rest	THINK Tuberculosis and HIV Investigative Network (RF) NPC	G06939	1	prime sub	0	40186210.00	150000	U1 U2 U3 G1	U1 U2 G1
+R0131	130	rest	Rural Support Programmes Network	G03291	1	prime sub	0	39989707.00	1840818	U1 U2 U3 G1	U1 U2 G1
+R0132	131	rest	Frontline AIDS	G03631	1	prime sub	0	39713465.00	1497466	U1 U2 U3 G1	U1 U2 G1
+R0133	132	rest	Research Foundation for the State University of New York	G01246	23	prime sub	0	39125945.00	9057605	U1 U2 U3 G1	U1 U2 G1
+R0134	133	rest	University of Nairobi	G00475	22	prime sub	0	38610416.00	30883209	U1 U2 U3 G1	U1 U2 G1
+R0135	134	rest	Asian Vegetable Research and Development Center	G00990	2	prime sub	0	38215039.00	12333990	U1 U2 U3 G1	U1 U2 G1
+R0136	135	rest	The Benjamin William Mkapa Foundation	G04207	1	prime sub	0	38075292.00	1000000	U1 U2 U3 G1	U1 U2 G1
+R0137	136	rest	The MENTOR Initiative	G03606	1	prime sub	0	37794930.00	1499998	U1 U2 U3 G1	U1 U2 G1
+R0138	137	rest	Fulbright University Vietnam	G07043	1	prime sub	0	36850000.00	143156	U1 U2 U3 G1	U1 U2 G1
+R0139	138	rest	AIDS Vaccine Advocacy Coalition Inc.	G00127	24	prime sub	0	35706710.00	112891791	U1 U2 U3 G1	U1 U2 G1
+R0140	139	rest	Oregon State University	G02655	6	prime sub	0	33549291.00	2789580	U1 U2 U3 G1	U1 U2 G1
+R0141	140	rest	BRAC	G00404	5	prime sub	0	33505223.00	36761472	U1 U2 U3 G1	U1 U2 G1
+R0142	141	rest	Invisible Children	G04697	1	prime	0	33460905.00	750000	U1 U2 G1	U1 U2 G1
+R0143	142	rest	Christian Aid	G07437	1	prime sub	0	33001052.00	100000	U1 U2 U3 G1	U1 U2 G1
+R0144	143	rest	Asian Disaster Preparedness Center	G00506	22	prime sub	0	32542170.00	29050319	U1 U2 U3 G1	U1 U2 G1
+R0145	144	rest	The Infectious Diseases Institute Limited	G02671	6	prime sub	0	31784223.00	2765172	U1 U2 U3 G1	U1 U2 G1
+R0146	145	rest	International City County Management Association	G00788	6	prime sub	0	31508034.00	16733964	U1 U2 U3 G1	U1 U2 G1
+R0147	146	rest	International Center for Not for Profit Law Inc.	G02149	7	prime sub	0	30365246.00	4100000	U1 U2 U3 G1	U1 U2 G1
+R0148	147	rest	International Planned Parenthood Federation	G04529	2	prime sub	0	30259484.00	850163	U1 U2 U3 G1	U1 U2 G1
+R0149	148	rest	University of California, Berkeley | University of California, Berkeley (DNU)	G00156 G04910	66	prime	0	29897032.00	95841537	U1 U2 G1	U1 U2 G1
+R0150	149	rest	Partners In Health A Nonprofit Corporation	G00197	11	prime sub	0	29814701.00	73501917	U1 U2 U3 G1	U1 U2 G1
+R0151	150	rest	University of Utah	G01565	11	prime sub	0	29065683.00	6403302	U1 U2 U3 G1	U1 U2 G1
+R0152	151	rest	International Potato Center	G00114	17	prime sub	0	28722674.00	124713148	U1 U2 U3 G1	U1 U2 G1
+R0153	152	rest	Kenya Red Cross Society	G05611	1	prime sub	0	28290082.00	400000	U1 U2 U3 G1	U1 U2 G1
+R0154	153	rest	Association for Reproductive and Family Health	G01103	3	prime sub	0	28025669.00	10749998	U1 U2 U3 G1	U1 U2 G1
+R0155	154	rest	MMV Medicines for Malaria Venture	G00012	34	prime	0	28000000.00	949879272	U1 U2 G1	U1 U2 G1
+R0156	155	rest	Washington State University	G00556	8	prime sub	0	27796597.00	26093491	U1 U2 U3 G1	U1 U2 G1
+R0157	156	rest	The Regents of The University of Colorado	G03174	1	prime sub	0	27771749.00	1988151	U1 U2 U3 G1	U1 U2 G1
+R0158	157	rest	Florida State University	G09699	1	prime sub	0	27464133.00	20000	U1 U2 U3 G1	U1 U2 G1
+R0159	158	rest	Tides Center	G00432	34	prime sub	0	27045750.00	34319103	U1 U2 U3 G1	U1 U2 G1
+R0160	159	rest	Makerere University School of Public Health	G00757	14	prime sub	0	26503499.00	17786164	U1 U2 U3 G1	U1 U2 G1
+R0161	160	rest	United Nations Foundation	G00026	98	prime	0	26351258.00	433215374	U1 U2 G1	U1 U2 G1
+R0162	161	rest	Baylor College of Medicine	G00748	15	prime sub	0	26211976.00	18002980	U1 U2 U3 G1	U1 U2 G1
+R0163	162	rest	University of California San Diego	G00141	70	prime sub	0	25787105.00	103253155	U1 U2 U3 G1	U1 U2 G1
+R0165	163	rest	Lutheran World Relief	G00797	24	prime sub	0	25236803.00	16563847	U1 U2 U3 G1	U1 U2 G1
+R0164	164	rest	Moi University College of Health Sciences	G05856	1	prime sub	0	24861220.00	324343	U1 U2 U3 G1	U1 U2 G1
+R0166	165	rest	Georgetown Global Health Nigeria LTD/GTE	G02202	3	prime	0	24817844.00	3949620	U1 U2 G1	U1 U2 G1
+R0167	166	rest	Ohio State University Research Foundation	G01894	3	prime sub	0	24759316.00	4953705	U1 U2 U3 G1	U1 U2 G1
+R0168	167	rest	Edesia	G06927	1	prime	0	24372448.00	150000	U1 U2 G1	U1 U2 G1
+R0169	168	rest	Public Health Foundation of India	G00163	28	prime sub	0	23971677.00	89362672	U1 U2 U3 G1	U1 U2 G1
+R0170	169	rest	International Center for Tropical Agriculture	G00134	36	prime sub	0	23860357.00	107021561	U1 U2 U3 G1	U1 U2 G1
+R0171	170	rest	University of Arizona	G00909	18	prime sub	0	22462236.00	14039369	U1 U2 U3 G1	U1 U2 G1
+R0172	171	rest	International Committee of the Red Cross	G05237	1	prime	0	22448787.00	500000	U1 U2 G1	U1 U2 G1
+R0173	172	rest	VillageReach	G00122	43	prime sub	0	22447643.00	116006057	U1 U2 U3 G1	U1 U2 G1
+R0175	173	rest	ICF Incorporated, L.L.C.	G00354	3	prime sub	0	22242037.00	42714230	U1 U2 U3 G1	U1 U2 G1
+R0176	174	rest	Water for People	G01687	2	prime sub	0	22077000.00	5679264	U1 U2 U3 G1	U1 U2 G1
+R0177	175	rest	Population Solutions for Health	G02919	1	prime sub	0	22057018.00	2302102	U1 U2 U3 G1	U1 U2 G1
+R0178	176	rest	Equity Group Foundation	G04038	1	prime	0	21464552.00	1120548	U1 U2 G1	U1 U2 G1
+R0179	177	rest	The Aspen Institute Inc	G00109	105	prime sub	0	21195792.00	131511919	U1 U2 U3 G1	U1 U2 G1
+R0180	178	rest	Centro Internacional de Mejoramiento de Maiz y Trigo	G00019	50	prime sub	0	20958748.00	517826592	U1 U2 U3 G1	U1 U2 G1
+R0181	179	rest	The Corporate Council on Africa (CCA)	G04443	2	prime	0	20674599.00	910000	U1 U2 G1	U1 U2 G1
+R0182	180	rest	World Cocoa Foundation	G00469	2	prime sub	0	20379741.00	31329066	U1 U2 U3 G1	U1 U2 G1
+R0183	181	rest	Karnataka Health Promotion Trust	G03997	2	prime sub	0	20304678.00	1164628	U1 U2 U3 G1	U1 U2 G1
+R0184	182	rest	Kenyatta University	G01379	4	prime sub	0	20299310.00	7842033	U1 U2 U3 G1	U1 U2 G1
+R0185	183	rest	International Center for Journalists, Inc.	G00627	14	prime sub	0	20085698.00	22265170	U1 U2 U3 G1	U1 U2 G1
+R0186	184	rest	Pennsylvania State University (DFID)	G04728	2	prime sub	0	20081247.00	740899	U1 U2 U3 G1	U1 U2 G1
+R0174	185	rest	Christian Health Association of Kenya	G02559	1	prime sub	0	19938618.00	2978756	U1 U2 U3 G1	U1 U2 G1
+R0187	186	rest	Global Development Incubator	G03993	5	prime sub	0	19913784.00	1168294	U1 U2 U3 G1	U1 U2 G1
+R0188	187	rest	Mississippi State University	G07915	1	prime sub	0	19811931.00	98576	U1 U2 U3 G1	U1 U2 G1
+R0189	188	rest	University of Washington	G00052	88	prime sub	0	19346357.00	293001617	U1 U2 U3 G1	U1 U2 G1
+R0190	189	rest	NetHope	G05117	2	prime sub	0	18784065.00	542144	U1 U2 U3 G1	U1 U2 G1
+R0191	190	rest	Pacific Community	G07230	1	prime sub	0	18671939.00	112755	U1 U2 U3 G1	U1 U2 G1
+R0192	191	rest	Sanru Asbl	G01394	6	prime sub	0	18486586.00	7738123	U1 U2 U3 G1	U1 U2 G1
+R0193	192	rest	Stellenbosch University	G00446	33	prime sub	0	18151801.00	32862190	U1 U2 U3 G1	U1 U2 G1
+R0194	193	rest	Grand Challenges Canada	G02755	2	prime	0	17473606.00	2606978	U1 U2 G1	U1 U2 G1
+R0195	194	rest	United Nations Human Settlements Programme (UN-Habitat)	G02004	1	prime sub	0	17236287.00	4592820	U1 U2 U3 G1	U1 U2 G1
+R0196	195	rest	The Howard University	G02364	7	prime sub	0	16984967.00	3447783	U1 U2 U3 G1	U1 U2 G1
+R0197	196	rest	University of Texas at Austin | University of Texas at San Antonio | University of Texas System | The University of Texas at El Paso	G00232 G03832 G05003 G11554	54	prime sub	0	16913314.00	64648232	U1 U2 U3 G1	U1 U2 G1
+R0198	197	rest	Health Systems Consult Limited	G01343	3	prime	0	16903951.00	8073974	U1 U2 G1	U1 U2 G1
+R0199	198	rest	GSMA Mobile for Development Foundation Inc.	G00320	12	prime sub	0	16552105.00	46142386	U1 U2 U3 G1	U1 U2 G1
+R0200	199	rest	International Institute of Tropical Agriculture	G00065	40	prime sub	0	15903562.00	232743703	U1 U2 U3 G1	U1 U2 G1
+R0201	200	rest	Brigham and Women's Hospital, Inc.	G00271	37	prime sub	0	15782817.00	55571607	U1 U2 U3 G1	U1 U2 G1
+R0202	201	rest	Colorado State University	G00336	29	prime sub	0	15729050.00	44927988	U1 U2 U3 G1	U1 U2 G1
+R0203	202	rest	Deutsche Gesellschaft für Internationale Zusammenarbeit (GIZ) GmbH	G00078	38	prime	0	15724621.00	186718757	U1 U2 G1	U1 U2 G1
+R0204	203	rest	EcoHealth Alliance Inc	G03621	1	prime sub	0	15689147.00	1499414	U1 U2 U3 G1	U1 U2 G1
+R0205	204	rest	World Neighbors	G01846	2	prime sub	0	15515399.00	5000000	U1 U2 U3 G1	U1 U2 G1
+R0206	205	rest	Medical Teams International	G02741	7	prime sub	0	15280259.00	2645732	U1 U2 U3 G1	U1 U2 G1
+R0207	206	rest	Wadhwani Institute for Artificial Intelligence Foundation	G01133	5	prime	0	15189514.00	10315329	U1 U2 G1	U1 U2 G1
+R0208	207	rest	American National Standards Institute	G00948	7	prime	0	14850000.00	13075930	U1 U2 G1	U1 U2 G1
+R0209	208	rest	Duke University	G00033	98	prime sub	0	14782577.00	388398807	U1 U2 U3 G1	U1 U2 G1
+R0212	209	rest	Inter-American Development Bank	G00154	2	prime	0	14731568.00	96706173	U1 U2 G1	U1 U2 G1
+R0210	210	rest	International Water Management Institute	G01067	5	prime sub	0	14719156.00	11231610	U1 U2 U3 G1	U1 U2 G1
+R0211	211	rest	Genesis Analytics	G00251	24	prime sub	0	14641912.00	59342996	U1 U2 U3 G1	U1 U2 G1
+R0213	212	rest	Federación Red NicaSalud	G04505	1	prime	0	13885729.00	875236	U1 U2 G1	U1 U2 G1
+R0214	213	rest	University of Manitoba	G00028	61	prime sub	0	13874375.00	415511426	U1 U2 U3 G1	U1 U2 G1
+R0215	214	rest	The Aurum Institute NPC	G00297	15	prime sub	0	13798670.00	50294632	U1 U2 U3 G1	U1 U2 G1
+R0216	215	rest	Centre for Development and Population Activities	G01358	6	prime sub	0	13757045.00	7969059	U1 U2 U3 G1	U1 U2 G1
+R0217	216	rest	Donald Danforth Plant Science Center	G00233	11	prime sub	0	13594438.00	62504054	U1 U2 U3 G1	U1 U2 G1
+R0218	217	rest	Organisation for Economic Co-operation and Development (OECD)	G00600	11	prime	0	12874951.00	23314610	U1 U2 G1	U1 U2 G1
+R0219	218	rest	Asian Development Bank	G00523	2	prime	0	12801129.00	28023741	U1 U2 G1	U1 U2 G1
+R0220	219	rest	One Acre Fund	G00676	4	prime sub	0	12711245.00	20148179	U1 U2 U3 G1	U1 U2 G1
+R0221	220	rest	Root Capital Inc.	G01422	1	prime	0	12638620.00	7500000	U1 U2 G1	U1 U2 G1
+R0222	221	rest	Natural Resource Governance Institute	G00812	5	prime	0	12281749.00	16140790	U1 U2 G1	U1 U2 G1
+R0223	222	rest	BBC Media Action	G00227	20	prime sub	0	12238448.00	64067645	U1 U2 U3 G1	U1 U2 G1
+R0224	223	rest	University Research Corporation International	G01560	2	prime	0	12018761.00	6469535	U1 U2 G1	U1 U2 G1
+R0225	224	rest	Monash University	G00276	22	prime sub	0	11848791.00	54232480	U1 U2 U3 G1	U1 U2 G1
+R0226	225	rest	International Fund for Agricultural Development	G00415	8	prime	0	11425000.00	35615279	U1 U2 G1	U1 U2 G1
+R0227	226	rest	AMREF Health Africa, Inc.	G01993	2	prime sub	0	11144940.00	4620642	U1 U2 U3 G1	U1 U2 G1
+R0228	227	rest	Solidaridad North America	G03508	2	prime sub	0	11131860.00	1590000	U1 U2 U3 G1	U1 U2 G1
+R0229	228	rest	American International Health Alliance	G00781	6	prime sub	0	10958098.00	17004186	U1 U2 U3 G1	U1 U2 G1
+R0230	229	rest	UNIVERSITY OF CHICAGO	G00205	45	prime sub	0	10707407.00	71437486	U1 U2 U3 G1	U1 U2 G1
+R0231	230	rest	Council on Energy, Environment and Water	G04833	2	prime	0	10650916.00	684695	U1 U2 G1	U1 U2 G1
+R0232	231	rest	Regional Centre for Mapping of Resources for Development	G03186	1	prime sub	0	10529924.00	1972261	U1 U2 U3 G1	U1 U2 G1
+R0233	232	rest	CrossBoundary LLC	G04898	1	prime sub	0	10479720.00	649893	U1 U2 U3 G1	U1 U2 G1
+R0234	233	rest	World Relief	G05570	2	prime	0	10435920.00	410000	U1 U2 G1	U1 U2 G1
+R0235	234	rest	Population Foundation of India	G01075	6	prime sub	0	10428721.00	11143014	U1 U2 U3 G1	U1 U2 G1
+R0236	235	rest	Youth Development Labs Inc.	G05431	3	prime sub	0	10137000.00	469805	U1 U2 U3 G1	U1 U2 G1
+R0237	236	rest	University of California, Santa Barbara	G00360	19	prime sub	0	9957755.00	41997670	U1 U2 U3 G1	U1 U2 G1
+R0238	237	rest	African Union Commission	G00858	7	prime sub	0	9953226.00	15079551	U1 U2 U3 G1	U1 U2 G1
+R0239	238	rest	National Center for State Courts	G06731	8	prime	0	9918044.00	187500	U1 U2 G1	U1 U2 G1
+R0240	239	rest	SRI International	G03701	6	prime	0	9699918.00	1440620	U1 U2 G1	U1 U2 G1
+R0241	240	rest	Practical Action	G01563	5	prime	0	9537702.00	6432085	U1 U2 G1	U1 U2 G1
+R0242	241	rest	West African Health Organisation	G01730	2	prime sub	0	9504724.00	5484204	U1 U2 U3 G1	U1 U2 G1
+R0243	242	rest	South African Medical Research Council	G00430	22	prime sub	0	9374925.00	34477379	U1 U2 U3 G1	U1 U2 G1
+R0244	243	rest	Columbia University	G00048	105	prime	0	9357576.00	312996494	U1 U2 G1	U1 U2 G1
+R0245	244	rest	African Institute for Development Policy	G00844	7	prime sub	0	9197902.00	15292059	U1 U2 U3 G1	U1 U2 G1
+R0246	245	rest	Teach For All	G04441	2	prime	0	8779330.00	911514	U1 U2 G1	U1 U2 G1
+R0247	246	rest	University of Cape Town	G00100	94	prime sub	0	8643932.48	143187636	U1 U2 U3 G1	U1 U2 G1
+R0248	247	rest	Strathmore University	G00363	15	prime sub	0	8485873.00	41932424	U1 U2 U3 G1	U1 U2 G1
+R0249	248	rest	Emory University	G00030	96	prime sub	0	7916433.00	402422698	U1 U2 U3 G1	U1 U2 G1
+R0250	249	rest	Generation - You Employed, Inc.	G03615	1	prime	0	7913103.00	1499918	U1 U2 G1	U1 U2 G1
+R0251	250	rest	Salvation Army World Service Office	G06959	1	prime sub	0	7872035.00	150000	U1 U2 U3 G1	U1 U2 G1
+R0252	251	rest	Opportunity International Inc.	G00794	4	prime sub	0	7726619.00	16582743	U1 U2 U3 G1	U1 U2 G1
+R0253	252	rest	Federation of Indian Chambers of Commerce and Industry	G03039	2	prime	0	7700000.00	2125467	U1 U2 G1	U1 U2 G1
+R0254	253	rest	The George Washington University	G00286	36	prime sub	0	7698266.00	52142832	U1 U2 U3 G1	U1 U2 G1
+R0255	254	rest	Aga Khan University	G00075	93	prime sub	0	7686885.00	201592927	U1 U2 U3 G1	U1 U2 G1
+R0256	255	rest	Egerton University	G06592	2	prime sub	0	7630822.00	200000	U1 U2 U3 G1	U1 U2 G1
+R0257	256	rest	Ghana Center for Democratic Development	G05478	1	prime sub	0	7565521.00	450000	U1 U2 U3 G1	U1 U2 G1
+R0258	257	rest	Clinton Health Access Initiative Inc	G00015	211	prime sub	0	7490000.00	855004055	U1 U2 U3 G1	U1 U2 G1
+R0259	258	rest	Stichting PharmAccess International	G04324	1	prime sub	0	7460178.00	997435	U1 U2 U3 G1	U1 U2 G1
+R0260	259	rest	Bard College	G03156	2	prime	0	7385919.00	1999900	U1 U2 G1	U1 U2 G1
+R0261	260	rest	Independent Television Service, Inc.	G05948	2	prime	0	7100000.00	300000	U1 U2 G1	U1 U2 G1
+R0262	261	rest	Center for Strategic & International Studies, Inc.	G00302	20	prime sub	0	6961045.00	49433747	U1 U2 U3 G1	U1 U2 G1
+R0263	262	rest	Africa Resource Centre NPC	G00514	9	prime sub	0	6926355.00	28607732	U1 U2 U3 G1	U1 U2 G1
+R0264	263	rest	International Crops Research Institute for the Semi-Arid Tropics	G00106	15	prime sub	0	6782929.00	136277369	U1 U2 U3 G1	U1 U2 G1
+R0265	264	rest	Acumen Fund, Inc.	G00701	8	prime	0	6627381.00	19378002	U1 U2 G1	U1 U2 G1
+R0266	265	rest	Woodrow Wilson International Center for Scholars	G05508	4	prime sub	0	6522375.00	440000	U1 U2 U3 G1	U1 U2 G1
+R0267	266	rest	The Rotary Foundation of Rotary International	G00007	10	prime	0	6500000.00	1898746700	U1 U2 G1	U1 U2 G1
+R0268	267	rest	The Vellore Christian Medical College Foundation, Inc.	G02968	5	prime	0	6475845.00	2230533	U1 U2 G1	U1 U2 G1
+R0269	268	rest	Outright International	G07373	1	prime	0	6470257.00	100000	U1 U2 G1	U1 U2 G1
+R0270	269	rest	University of Tennessee	G03027	5	prime sub	0	6402632.00	2146226	U1 U2 U3 G1	U1 U2 G1
+R0271	270	rest	Stichting BRAC International	G02817	1	prime	0	6401914.00	2500000	U1 U2 G1	U1 U2 G1
+R0272	271	rest	Impact Foundation (India)	G01124	4	prime sub	0	6285019.00	10395082	U1 U2 U3 G1	U1 U2 G1
+R0273	272	rest	Emergency Nutrition Network	G04190	1	prime	0	6271421.00	1009120	U1 U2 G1	U1 U2 G1
+R0274	273	rest	Social Empowerment and Building Accessibility Centre Nepal (SEBAC-Nepal)	G06383	1	prime sub	0	6261414.00	228000	U1 U2 U3 G1	U1 U2 G1
+R0275	274	rest	Catholic Medical Mission Board	G05647	1	prime sub	0	6051478.00	399646	U1 U2 U3 G1	U1 U2 G1
+R0276	275	rest	SEWA BHARAT	G02049	1	prime	0	6000000.00	4488527	U1 U2 G1	U1 U2 G1
+R0277	276	rest	International Center for Research on Women	G00431	28	prime sub	0	5958272.00	34342791	U1 U2 U3 G1	U1 U2 G1
+R0278	277	rest	Hanns R. Neumann Stiftung	G02013	2	prime sub	0	5824461.00	4564895	U1 U2 U3 G1	U1 U2 G1
+R0279	278	rest	Asociación Benéfica PRISMA	G02898	5	prime	0	5755380.00	2345248	U1 U2 G1	U1 U2 G1
+R0280	279	rest	DOPASI Foundation	G04460	1	prime	0	5500000.00	900000	U1 U2 G1	U1 U2 G1
+R0281	280	rest	Voluntary Health Services	G00594	3	prime	0	5497940.00	23601557	U1 U2 G1	U1 U2 G1
+R0282	281	rest	Institute for Financial Management and Research	G00258	29	prime sub	0	5366939.00	58181254	U1 U2 U3 G1	U1 U2 G1
+R0283	282	rest	Indus Tree Crafts Foundation	G04735	1	prime	0	5300000.00	736439	U1 U2 G1	U1 U2 G1
+R0284	283	rest	Association of Public and Land-Grant Universities	G00521	27	prime	0	5266590.00	28201849	U1 U2 G1	U1 U2 G1
+R0285	284	rest	Synergos Institute, Inc	G00298	12	prime sub	0	5256836.00	50293436	U1 U2 U3 G1	U1 U2 G1
+R0286	285	rest	Water and Sanitation for the Urban Poor	G00825	3	prime sub	0	5194533.00	15845490	U1 U2 U3 G1	U1 U2 G1
+R0287	286	rest	Transparency International	G01512	1	prime	0	5165065.00	6741536	U1 U2 G1	U1 U2 G1
+R0288	287	rest	South Africa Partners	G11716	1	prime	0	5034116.00	8800	U1 U2 G1	U1 U2 G1
+R0289	288	rest	The Global Fund for Women, Inc.	G01452	5	prime	0	5000000.00	7245782	U1 U2 G1	U1 U2 G1
+R0290	289	rest	Urban Management Centre	G01470	2	prime	0	4915974.00	7073778	U1 U2 G1	U1 U2 G1
+R0291	290	rest	Fundação Manhiça	G00934	4	prime sub	0	4913778.00	13343162	U1 U2 U3 G1	U1 U2 G1
+R0292	291	rest	Lixil	G03653	1	prime	0	4912000.00	1487500	U1 U2 G1	U1 U2 G1
+R0293	292	rest	Dimagi Inc.	G00278	18	prime sub	0	4893180.00	54079632	U1 U2 U3 G1	U1 U2 G1
+R0294	293	rest	Living Goods	G01689	3	prime sub	0	4850000.00	5676857	U1 U2 U3 G1	U1 U2 G1
+R0295	294	rest	Infectious Diseases Research Collaboration	G00891	11	prime	0	4834566.00	14481732	U1 U2 G1	U1 U2 G1
+R0296	295	rest	Université catholique de Louvain	G05671	1	prime	0	4686199.00	390781	U1 U2 G1	U1 U2 G1
+R0297	296	rest	Jacaranda Health	G01095	5	prime sub	0	4617513.00	10877564	U1 U2 U3 G1	U1 U2 G1
+R0298	297	rest	Loyola University of Chicago	G01650	6	prime	0	4584079.00	5921020	U1 U2 G1	U1 U2 G1
+R0299	298	rest	Grassroot Soccer, Inc. | Grassroot Soccer Inc	G03415 G08703	5	prime sub	0	4489586.00	1744678	U1 U2 U3 G1	U1 U2 G1
+R0300	299	rest	Pratham Education Foundation	G03685	5	prime	0	4488099.00	1451767	U1 U2 G1	U1 U2 G1
+R0301	300	rest	Research Foundation of the City University of New York	G00699	18	prime sub	0	4292231.00	19510075	U1 U2 U3 G1	U1 U2 G1
+R0302	301	rest	The University of the West Indies	G05572	1	prime sub	0	4264373.00	409708	U1 U2 U3 G1	U1 U2 G1
+R0303	302	rest	International Crisis Group	G05896	2	prime	0	4200000.00	305000	U1 U2 G1	U1 U2 G1
+R0304	303	rest	University of Iowa	G02029	10	prime sub	0	4192991.00	4538861	U1 U2 U3 G1	U1 U2 G1
+R0305	304	rest	Collective Good Foundation	G01753	5	prime sub	0	3900000.00	5359319	U1 U2 U3 G1	U1 U2 G1
+R0306	305	rest	Jembi Health Systems	G02037	1	prime sub	0	3858423.00	4501980	U1 U2 U3 G1	U1 U2 G1
+R0307	306	rest	Institute of Economic Affairs Limited	G04106	1	prime sub	0	3817682.00	1083333	U1 U2 U3 G1	U1 U2 G1
+R0308	307	rest	International Service for the Acquisition of Agri-Biotech Applications	G05137	1	prime	0	3774781.00	532157	U1 U2 G1	U1 U2 G1
+R0309	308	rest	Georgia State University Research Foundation Inc.	G01214	11	prime sub	0	3601698.00	9547431	U1 U2 U3 G1	U1 U2 G1
+R0310	309	rest	Muso Inc.	G03201	2	prime	0	3550000.00	1949998	U1 U2 G1	U1 U2 G1
+R0311	310	rest	University of KwaZulu-Natal	G01190	10	prime sub	0	3533869.00	9872729	U1 U2 U3 G1	U1 U2 G1
+R0312	311	rest	Cepheid	G02598	2	prime	0	3500000.00	2903263	U1 U2 G1	U1 U2 G1
+R0313	312	rest	International Institute of Rural Reconstruction	G04654	1	prime	0	3500000.00	765724	U1 U2 G1	U1 U2 G1
+R0314	313	rest	Enclude, Ltd.	G00509	6	prime sub	0	3498718.00	28864983	U1 U2 U3 G1	U1 U2 G1
+R0315	314	rest	Tuskegee University	G02794	2	prime sub	0	3415617.00	2535000	U1 U2 U3 G1	U1 U2 G1
+R0316	315	rest	Meridian Institute	G00534	8	prime sub	0	3362238.82	27458524	U1 U2 U3 G1	U1 U2 G1
+R0317	316	rest	Hivos	G01482	1	prime	0	3337412.00	7000000	U1 U2 G1	U1 U2 G1
+R0318	317	rest	Grameen Foundation USA	G00356	14	prime sub	0	3308477.00	42510724	U1 U2 U3 G1	U1 U2 G1
+R0319	318	rest	International Monetary Fund	G00853	9	prime	0	3275000.00	15155751	U1 U2 G1	U1 U2 G1
+R0320	319	rest	Mennonite Economic Development Associates	G00690	4	prime	0	3252329.00	19661287	U1 U2 G1	U1 U2 G1
+R0321	320	rest	The Grant Foundation	G02628	2	prime sub	0	3156623.00	2850000	U1 U2 U3 G1	U1 U2 G1
+R0322	321	rest	JET Education Services	G02222	1	prime	0	3145198.00	3900197	U1 U2 G1	U1 U2 G1
+R0323	322	rest	Lilongwe Medical Relief Fund Trust	G07111	1	prime	0	3093893.00	130000	U1 U2 G1	U1 U2 G1
+R0324	323	rest	International Livestock Research Institute	G00107	25	prime sub	0	3062451.00	134716720	U1 U2 U3 G1	U1 U2 G1
+R0325	324	rest	United Nations Department of Economic and Social Affairs	G01060	5	prime	0	3007076.00	11400141	U1 U2 G1	U1 U2 G1
+R0326	325	rest	Future Generations	G06038	1	prime	0	2950400.00	288000	U1 U2 G1	U1 U2 G1
+R0327	326	rest	Alliance to End Hunger	G01653	4	prime	0	2944728.00	5876303	U1 U2 G1	U1 U2 G1
+R0328	327	rest	University of Nebraska-Lincoln	G00906	10	prime	0	2900000.00	14102401	U1 U2 G1	U1 U2 G1
+R0329	328	rest	University of California, Los Angeles	G00291	52	prime sub	0	2834291.00	51310652	U1 U2 U3 G1	U1 U2 G1
+R0330	329	rest	INMED Partnerships for Children	G07565	1	prime	0	2815851.00	100000	U1 U2 G1	U1 U2 G1
+R0331	330	rest	AKADEMIYA2063	G01053	4	prime sub	0	2805000.00	11494502	U1 U2 U3 G1	U1 U2 G1
+R0332	331	rest	Liverpool School of Tropical Medicine	G00063	79	prime sub	0	2781958.00	237922587	U1 U2 U3 G1	U1 U2 G1
+R0333	332	rest	World University Service of Canada	G01004	5	prime sub	0	2746728.00	12127622	U1 U2 U3 G1	U1 U2 G1
+R0334	333	rest	Tulane University	G00195	37	prime sub	0	2664852.00	74250246	U1 U2 U3 G1	U1 U2 G1
+R0335	334	rest	New Venture Fund	G00032	109	prime	0	2589112.00	392767249	U1 U2 G1	U1 U2 G1
+R0336	335	rest	CARE India Solutions For Sustainable Development	G01722	5	prime sub	0	2584322.00	5511691	U1 U2 U3 G1	U1 U2 G1
+R0337	336	rest	Precise Consult International	G01574	7	prime	0	2573336.00	6341710	U1 U2 G1	U1 U2 G1
+R0338	337	rest	FINCA International, Inc.	G01102	6	prime sub	0	2549354.00	10751735	U1 U2 U3 G1	U1 U2 G1
+R0339	338	rest	Nathan Associates Inc.	G03461	1	prime	0	2500000.00	1626403	U1 U2 G1	U1 U2 G1
+R0340	339	rest	Human Sciences Research Council	G01385	8	prime sub	0	2498734.00	7812023	U1 U2 U3 G1	U1 U2 G1
+R0341	340	rest	Global AIDS Interfaith Alliance	G04282	1	prime sub	0	2496164.00	1000000	U1 U2 U3 G1	U1 U2 G1
+R0342	341	rest	Thrive Networks Global	G00970	2	prime sub	0	2420790.00	12804355	U1 U2 U3 G1	U1 U2 G1
+R0343	342	rest	World Wide Web Foundation	G04798	1	prime	0	2343233.00	700000	U1 U2 G1	U1 U2 G1
+R0344	343	rest	Global Rights	G03490	1	prime sub	0	2330144.00	1600000	U1 U2 U3 G1	U1 U2 G1
+R0345	344	rest	Women's Refugee Commission	G02054	3	prime sub	0	2298433.00	4470691	U1 U2 U3 G1	U1 U2 G1
+R0346	345	rest	Lords Education And Health Society	G00836	8	prime sub	0	2250553.00	15529048	U1 U2 U3 G1	U1 U2 G1
+R0347	346	rest	D-tree International	G03778	5	prime sub	0	2249768.00	1362420	U1 U2 U3 G1	U1 U2 G1
+R0348	347	rest	Urban Institute	G00152	60	prime sub	0	2220929.00	98493014	U1 U2 U3 G1	U1 U2 G1
+R0349	348	rest	University of Massachusetts	G02099	9	prime sub	0	2217675.00	4295251	U1 U2 U3 G1	U1 U2 G1
+R0350	349	rest	The Vishnevskaya-Rostropovich Foundation	G04286	1	prime	0	2194950.00	1000000	U1 U2 G1	U1 U2 G1
+R0351	350	rest	American University	G01647	7	prime sub	0	2165829.00	5924972	U1 U2 U3 G1	U1 U2 G1
+R0352	351	rest	HIAS Inc.	G07476	1	prime sub	0	2100000.00	100000	U1 U2 U3 G1	U1 U2 G1
+R0353	352	rest	National Institute of Urban Affairs	G01462	3	prime	0	2020091.00	7158858	U1 U2 G1	U1 U2 G1
+R0354	353	rest	University of the Western Cape	G01374	11	prime sub	0	2006768.00	7866181	U1 U2 U3 G1	U1 U2 G1
+R0355	354	rest	Pratham USA	G06844	9	prime	0	2002126.00	160000	U1 U2 G1	U1 U2 G1
+R0356	355	rest	North Carolina State University	G00485	25	prime sub	0	2000000.00	30333844	U1 U2 U3 G1	U1 U2 G1
+R0357	356	rest	African Ministers' Council on Water	G01247	5	prime	0	2000000.00	9045744	U1 U2 G1	U1 U2 G1
+R0358	357	rest	Action for Enterprise	G06306	1	prime sub	0	1991998.00	249435	U1 U2 U3 G1	U1 U2 G1
+R0359	358	rest	Tostan	G02129	3	prime	0	1979866.00	4176925	U1 U2 G1	U1 U2 G1
+R0360	359	rest	Marquette University	G02852	4	prime	0	1976024.00	2450000	U1 U2 G1	U1 U2 G1
+R0361	360	rest	The Research Institute at Nationwide Childrens Hospital	G05112	1	prime	0	1961648.00	544303	U1 U2 G1	U1 U2 G1
+R0362	361	rest	Brookings Institution	G00338	37	prime sub	0	1948433.00	44488506	U1 U2 U3 G1	U1 U2 G1
+R0363	362	rest	National University of Singapore	G00582	23	prime	0	1799922.00	24188332	U1 U2 G1	U1 U2 G1
+R0364	363	rest	Texas A&M Research Foundation	G00660	9	prime	0	1773970.00	20801465	U1 U2 G1	U1 U2 G1
+R0365	364	rest	Old Dominion University Research Foundation	G03304	1	prime sub	0	1765000.00	1813788	U1 U2 U3 G1	U1 U2 G1
+R0366	365	rest	Global Green Growth Institute	G01231	3	prime	0	1749964.00	9294070	U1 U2 G1	U1 U2 G1
+R0367	366	rest	Premise Data Corporation	G07541	1	prime sub	0	1724274.00	100000	U1 U2 U3 G1	U1 U2 G1
+R0368	367	rest	Northeastern University	G01156	13	prime sub	0	1672529.00	10041589	U1 U2 U3 G1	U1 U2 G1
+R0369	368	rest	Transatlantic Partners Against AIDS	G03272	1	prime	0	1650000.00	1864146	U1 U2 G1	U1 U2 G1
+R0370	369	rest	British Broadcasting Corporation	G02285	3	prime	0	1619416.00	3668657	U1 U2 G1	U1 U2 G1
+R0371	370	rest	Maisha Meds, Inc. | Maisha Meds	G00780 G03620	8	prime	0	1607821.00	18553149	U1 U2 G1	U1 U2 G1
+R0372	371	rest	World Affairs Council of Northern California	G02299	3	prime	0	1600000.00	3623309	U1 U2 G1	U1 U2 G1
+R0373	372	rest	Sanergy	G01964	2	prime sub	0	1599824.00	4747480	U1 U2 U3 G1	U1 U2 G1
+R0374	373	rest	Health Strategy & Delivery Foundation	G00330	11	prime sub	0	1590000.00	45173582	U1 U2 U3 G1	U1 U2 G1
+R0375	374	rest	Ohio State University	G01912	11	prime sub	0	1528634.00	4897617	U1 U2 U3 G1	U1 U2 G1
+R0376	375	rest	Viamo PBC	G06767	1	prime sub	0	1500000.00	178375	U1 U2 U3 G1	U1 U2 G1
+R0377	376	rest	African Economic Research Consortium	G00512	15	prime	0	1500000.00	28644700	U1 U2 G1	U1 U2 G1
+R0378	377	rest	Vayu Global Health Innovations, Public Benefit Corporation	G02121	2	prime	0	1500000.00	4213165	U1 U2 G1	U1 U2 G1
+R0379	378	rest	PULA Advisors Ag	G02592	1	prime sub	0	1500000.00	2914964	U1 U2 U3 G1	U1 U2 G1
+R0380	379	rest	Global Impact Investing Network, Inc.	G05758	1	prime	0	1500000.00	350000	U1 U2 G1	U1 U2 G1
+R0381	380	rest	Fondation Mérieux USA, Inc.	G06314	2	prime sub	0	1500000.00	248900	U1 U2 U3 G1	U1 U2 G1
+R0382	381	rest	Auburn University	G05859	2	prime sub	0	1500000.00	321418	U1 U2 U3 G1	U1 U2 G1
+R0383	382	rest	EFL Global Ltd.	G07899	1	prime	0	1489000.00	99306	U1 U2 G1	U1 U2 G1
+R0384	383	rest	University of the Philippines Los Baños Foundation	G06530	1	prime sub	0	1461921.00	200000	U1 U2 U3 G1	U1 U2 G1
+R0385	384	rest	ALIMA USA, Inc.	G00597	19	prime	0	1460866.00	23417687	U1 U2 G1	U1 U2 G1
+R0386	385	rest	Heifer Project International	G00187	4	prime sub	0	1448731.00	76704623	U1 U2 U3 G1	U1 U2 G1
+R0387	386	rest	Haramaya University	G04902	2	prime sub	0	1409975.00	649028	U1 U2 U3 G1	U1 U2 G1
+R0388	387	rest	Fred Hutchinson Cancer Research Center	G00140	30	prime	0	1400000.00	104325374	U1 U2 G1	U1 U2 G1
+R0389	388	rest	Well Told Story Limited	G00837	4	prime	0	1389667.00	15519892	U1 U2 G1	U1 U2 G1
+R0390	389	rest	The Small Enterprise Education and Promotion Network	G01388	5	prime sub	0	1361555.00	7798480	U1 U2 U3 G1	U1 U2 G1
+R0391	390	rest	Doctors of the World	G09844	2	prime	0	1350000.00	18910	U1 U2 G1	U1 U2 G1
+R0392	391	rest	African Field Epidemiology Network	G00253	28	prime sub	0	1254336.00	59145648	U1 U2 U3 G1	U1 U2 G1
+R0393	392	rest	Educational Initiatives	G05663	1	prime	0	1250000.00	394152	U1 U2 G1	U1 U2 G1
+R0394	393	rest	Intellecap Advisory Services Private Limited	G05443	1	prime sub	0	1230000.00	463643	U1 U2 U3 G1	U1 U2 G1
+R0395	394	rest	Myriad USA	G01610	5	prime	0	1207267.00	6093078	U1 U2 G1	U1 U2 G1
+R0396	395	rest	George Mason University	G02656	7	prime sub	0	1201776.00	2788270	U1 U2 U3 G1	U1 U2 G1
+R0397	396	rest	Children's AIDS Fund International	G04400	3	prime	0	1182931.00	949998	U1 U2 G1	U1 U2 G1
+R0398	397	rest	Kaivalya Education Foundation	G01513	3	prime	0	1115918.00	6735404	U1 U2 G1	U1 U2 G1
+R0399	398	rest	Washington University	G00096	61	prime sub	0	1100000.00	149700538	U1 U2 U3 G1	U1 U2 G1
+R0400	399	rest	International Centre of Insect Physiology and Ecology	G01947	4	prime sub	0	1097010.00	4799871	U1 U2 U3 G1	U1 U2 G1
+R0401	400	rest	Malaria Consortium	G00216	20	prime sub	0	1070733.00	67569778	U1 U2 U3 G1	U1 U2 G1
+R0402	401	rest	Duquesne University of the Holy Spirit	G05725	2	prime	0	1058800.00	367907	U1 U2 G1	U1 U2 G1
+R0403	402	rest	Viamo	G01742	2	prime sub	0	1021300.00	5417013	U1 U2 U3 G1	U1 U2 G1
+R0404	403	rest	Global Health Strategies LLC	G00231	41	prime	0	1000000.00	63308401	U1 U2 G1	U1 U2 G1
+R0405	404	rest	ACCION International	G00559	14	prime sub	0	1000000.00	25920177	U1 U2 U3 G1	U1 U2 G1
+R0406	405	rest	Brink Foundation CIC	G01564	2	prime	0	1000000.00	6417551	U1 U2 G1	U1 U2 G1
+R0407	406	rest	Millennium Promise Alliance	G05277	1	prime sub	0	1000000.00	500000	U1 U2 U3 G1	U1 U2 G1
+R0408	407	rest	ASEAN Foundation	G08349	1	prime sub	0	1000000.00	63217	U1 U2 U3 G1	U1 U2 G1
+R0409	408	rest	London School of Economics and Political Science	G00762	11	prime sub	0	985896.00	17610867	U1 U2 U3 G1	U1 U2 G1
+R0410	409	rest	National Bureau of Economic Research Inc.	G01488	4	prime sub	0	975275.00	6948405	U1 U2 U3 G1	U1 U2 G1
+R0411	410	rest	University of Central Asia	G04221	1	prime sub	0	968859.00	1000000	U1 U2 U3 G1	U1 U2 G1
+R0412	411	rest	Safe Water & AIDS Project	G04669	1	prime sub	0	950000.00	754308	U1 U2 U3 G1	U1 U2 G1
+R0413	412	rest	ThinkMD, Pbc.	G02647	2	prime sub	0	925000.00	2800000	U1 U2 U3 G1	U1 U2 G1
+R0414	413	rest	University of Queensland	G00329	25	prime sub	0	922411.00	45306621	U1 U2 U3 G1	U1 U2 G1
+R0415	414	rest	La Salle International Foundation, Inc.	G07394	1	prime	0	839261.00	100000	U1 U2 G1	U1 U2 G1
+R0416	415	rest	Ethiopian Economics Association	G02317	3	prime	0	820371.00	3569214	U1 U2 G1	U1 U2 G1
+R0417	416	rest	International Justice Mission	G01826	2	prime sub	0	800000.00	5005000	U1 U2 U3 G1	U1 U2 G1
+R0418	417	rest	University of Southern California	G00540	38	prime sub	0	776684.00	26945609	U1 U2 U3 G1	U1 U2 G1
+R0419	418	rest	Vayu, Inc.	G07488	1	prime	0	762000.00	100000	U1 U2 G1	U1 U2 G1
+R0420	419	rest	Worcester Polytechnic Institute	G05829	2	prime	0	750000.00	336105	U1 U2 G1	U1 U2 G1
+R0421	420	rest	Luminos Fund	G03878	1	prime	0	747500.00	1271154	U1 U2 G1	U1 U2 G1
+R0422	421	rest	Asian Institute of Technology	G00519	9	prime sub	0	726321.00	28325653	U1 U2 U3 G1	U1 U2 G1
+R0423	422	rest	Nelson Mandela Children's Fund USA Inc	G01062	3	prime	0	700000.00	11325492	U1 U2 G1	U1 U2 G1
+R0424	423	rest	Ben-Gurion University of the Negev	G02621	4	prime	0	674022.00	2871886	U1 U2 G1	U1 U2 G1
+R0425	424	rest	International Initiative for Impact Evaluation Inc.	G00142	20	prime	0	642110.00	102621724	U1 U2 G1	U1 U2 G1
+R0426	425	rest	Jimma University	G05325	1	prime sub	0	640750.00	499950	U1 U2 U3 G1	U1 U2 G1
+R0427	426	rest	University of California, Santa Cruz	G08930	1	prime sub	0	639859.00	38087	U1 U2 U3 G1	U1 U2 G1
+R0428	427	rest	Confederation of Indian Industry	G00672	9	prime	0	634104.00	20358996	U1 U2 G1	U1 U2 G1
+R0429	428	rest	SystemOne, LLC	G08005	1	prime	0	623311.00	90245	U1 U2 G1	U1 U2 G1
+R0430	429	rest	WaterSHED Cambodia	G04857	1	prime	0	612138.00	669905	U1 U2 G1	U1 U2 G1
+R0431	430	rest	Louisiana State University	G07875	2	prime	0	601613.00	99902	U1 U2 G1	U1 U2 G1
+R0432	431	rest	The Africa-America Institute	G07229	6	prime	0	600000.00	113000	U1 U2 G1	U1 U2 G1
+R0433	432	rest	Perkins School for the Blind	G06310	1	prime sub	0	597200.00	249113	U1 U2 U3 G1	U1 U2 G1
+R0434	433	rest	North-West University	G03523	4	prime sub	0	595000.00	1576486	U1 U2 U3 G1	U1 U2 G1
+R0435	434	rest	University of Melbourne	G00451	18	prime	0	593751.00	32390271	U1 U2 G1	U1 U2 G1
+R0436	435	rest	Stichting IDH Sustainable Trade Initiative	G00866	1	prime	0	570961.00	15000000	U1 U2 G1	U1 U2 G1
+R0437	436	rest	University of Malawi	G03784	3	prime	0	561819.00	1359624	U1 U2 G1	U1 U2 G1
+R0438	437	rest	Massachusetts Eye and Ear Infirmary	G03516	1	prime	0	515831.00	1582691	U1 U2 G1	U1 U2 G1
+R0439	438	rest	International Society for Infectious Diseases Inc	G02836	9	prime sub	0	514141.00	2485473	U1 U2 U3 G1	U1 U2 G1
+R0440	439	rest	Hadassah Medical Organization	G07556	1	prime	0	507000.00	100000	U1 U2 G1	U1 U2 G1
+R0441	440	rest	Special Olympics, Inc.	G04232	1	prime	0	506995.00	1000000	U1 U2 G1	U1 U2 G1
+R0442	441	rest	Broad Institute, Inc.	G00146	30	prime sub	0	500000.00	100757402	U1 U2 U3 G1	U1 U2 G1
+R0443	442	rest	Manusher Jonno Foundation	G05331	1	prime sub	0	500000.00	499920	U1 U2 U3 G1	U1 U2 G1
+R0444	443	rest	The Health Foundation of South Africa NPC	G01172	5	prime sub	0	499637.00	9998163	U1 U2 U3 G1	U1 U2 G1
+R0445	444	rest	Vital Voices Global Partnership	G01447	9	prime	0	459374.00	7282035	U1 U2 G1	U1 U2 G1
+R0446	445	rest	The University of Sydney	G02392	9	prime	0	448072.00	3358707	U1 U2 G1	U1 U2 G1
+R0447	446	rest	Diagnostics for All	G01521	6	prime	0	401237.00	6686121	U1 U2 G1	U1 U2 G1
+R0448	447	rest	Hindustan Latex Family Planning Promotion Trust	G00568	5	prime sub	0	400000.00	25094797	U1 U2 U3 G1	U1 U2 G1
+R0449	448	rest	Tufts University	G00339	37	prime	0	400000.00	44342271	U1 U2 G1	U1 U2 G1
+R0450	449	rest	Milken Institute	G01816	15	prime	0	400000.00	5045627	U1 U2 G1	U1 U2 G1
+R0451	450	rest	Centre for Economic Research in Pakistan	G01936	5	prime	0	399251.00	4822431	U1 U2 G1	U1 U2 G1
+R0452	451	rest	Council for Scientific and Industrial Research (South Africa) | Council for Scientific and Industrial Research	G01969 G06580	5	prime	0	394465.00	4939730	U1 U2 G1	U1 U2 G1
+R0453	452	rest	J. Craig Venter Institute	G02339	1	prime	0	375558.00	3500051	U1 U2 G1	U1 U2 G1
+R0454	453	rest	University of Kentucky Research Foundation	G00831	8	prime sub	0	368320.00	15717555	U1 U2 U3 G1	U1 U2 G1
+R0455	454	rest	BRAC University	G01270	2	prime sub	0	368000.00	8749997	U1 U2 U3 G1	U1 U2 G1
+R0456	455	rest	Cherie Blair Foundation for Women	G07267	1	prime	0	365303.00	109161	U1 U2 G1	U1 U2 G1
+R0457	456	rest	RAND Corporation	G00220	32	prime	0	358190.00	65804067	U1 U2 G1	U1 U2 G1
+R0458	457	rest	Center for Human Services	G03880	1	prime	0	350000.00	1267366	U1 U2 G1	U1 U2 G1
+R0459	458	rest	New York University	G00408	39	prime sub	0	323719.00	36256795	U1 U2 U3 G1	U1 U2 G1
+R0460	459	rest	Hands Along the Nile Development Services, Inc.	G04266	1	prime	0	300000.00	1000000	U1 U2 G1	U1 U2 G1
+R0461	460	rest	The Peregrine Fund	G10856	1	prime	0	300000.00	15000	U1 U2 G1	U1 U2 G1
+R0462	461	rest	Human Network International	G07522	1	prime sub	0	299004.00	100000	U1 U2 U3 G1	U1 U2 G1
+R0463	462	rest	Environment and Public Health Organization (ENPHO)	G04381	3	prime sub	0	274629.00	965814	U1 U2 U3 G1	U1 U2 G1
+R0464	463	rest	Makerere University College of Health Sciences	G02238	6	prime sub	0	264974.00	3816844	U1 U2 U3 G1	U1 U2 G1
+R0465	464	rest	American Academy of Pediatrics	G02147	5	prime sub	0	264926.00	4109168	U1 U2 U3 G1	U1 U2 G1
+R0466	465	rest	Endeavor Global, Inc.	G05021	1	prime	0	250000.00	587610	U1 U2 G1	U1 U2 G1
+R0467	466	rest	The Global Fund for Children	G05482	1	prime	0	246171.00	450000	U1 U2 G1	U1 U2 G1
+R0468	467	rest	University College London	G00165	50	prime sub	0	244140.00	86936949	U1 U2 U3 G1	U1 U2 G1
+R0469	468	rest	The Energy and Resources Institute	G07218	1	prime sub	0	240509.00	114008	U1 U2 U3 G1	U1 U2 G1
+R0470	469	rest	University of Oxford	G00029	205	prime sub	0	227660.00	414583679	U1 U2 U3 G1	U1 U2 G1
+R0471	470	rest	IRD Global	G02927	7	prime sub	0	200000.00	2294606	U1 U2 U3 G1	U1 U2 G1
+R0472	471	rest	International Water Association	G01129	6	prime sub	0	200000.00	10360562	U1 U2 U3 G1	U1 U2 G1
+R0473	472	rest	Amira Learning	G02307	2	prime	0	200000.00	3595971	U1 U2 G1	U1 U2 G1
+R0474	473	rest	Pendulum Systems, Inc.	G01673	7	prime sub	0	195000.00	5758379	U1 U2 U3 G1	U1 U2 G1
+R0475	474	rest	Research ICT Africa	G02542	1	prime	0	195000.00	2999490	U1 U2 G1	U1 U2 G1
+R0476	475	rest	Babson College	G05806	1	prime	0	192866.00	345866	U1 U2 G1	U1 U2 G1
+R0477	476	rest	Development Gateway, Inc.	G00322	14	prime sub	0	150000.00	45790400	U1 U2 U3 G1	U1 U2 G1
+R0478	477	rest	Hello Tractor, Inc.	G03591	1	prime sub	0	150000.00	1500000	U1 U2 U3 G1	U1 U2 G1
+R0479	478	rest	The Henry L. Stimson Center	G04525	1	prime	0	150000.00	856291	U1 U2 G1	U1 U2 G1
+R0480	479	rest	Solar Electric Light Fund	G07669	1	prime	0	149960.00	100000	U1 U2 G1	U1 U2 G1
+R0481	480	rest	Addis Ababa University	G00703	13	prime sub	0	140617.00	19321338	U1 U2 U3 G1	U1 U2 G1
+R0482	481	rest	University of Greenwich	G00180	15	prime	0	134862.00	79580221	U1 U2 G1	U1 U2 G1
+R0483	482	rest	Sister Cities International	G01228	2	prime	0	116651.00	9350761	U1 U2 G1	U1 U2 G1
+R0484	483	rest	Knowledge Platform (Private) Limited	G07448	1	prime	0	102025.00	100000	U1 U2 G1	U1 U2 G1
+R0485	484	rest	IDEO.org	G01090	7	prime sub	0	100000.00	10901778	U1 U2 U3 G1	U1 U2 G1
+R0486	485	rest	Violet Health, Inc.	G07458	1	prime	0	98233.00	100000	U1 U2 G1	U1 U2 G1
+R0487	486	rest	Carnegie Endowment for International Peace	G03088	3	prime	0	53680.00	2050000	U1 U2 G1	U1 U2 G1
+R0488	487	rest	African Evaluation Association	G03739	3	prime	0	50000.00	1401925	U1 U2 G1	U1 U2 G1
+R0489	488	rest	Room to Read	G02176	3	prime sub	0	49038.00	4007133	U1 U2 U3 G1	U1 U2 G1
+R0490	489	rest	Medical College of Wisconsin	G04465	1	prime	0	43730.00	900000	U1 U2 G1	U1 U2 G1
+R0491	490	rest	Flinders University	G03069	2	prime	0	39247.00	2082892	U1 U2 G1	U1 U2 G1
+R0492	491	rest	Harvard University	G00034	187	prime	0	20000.00	371479677	U1 U2 G1	U1 U2 G1
+R0493	492	rest	Nigerian Institute of Medical Research	G00698	5	sub	1	0.00	19519510	U1 U2 U3 G1	U1 U2 G1
+R0494	493	rest	Avenir Health, Inc.	G00218	24	sub	1	0.00	67043099	U1 U2 U3 G1	U1 U2 G1
+R0495	494	rest	Kano State Government	G00983	6	sub	1	0.00	12552255	U1 U2 U3 G1	U1 U2 G1
+R0496	495	rest	London School of Hygiene and Tropical Medicine	G00036	177	sub	1	0.00	369348471	U1 U2 U3 G1	U1 U2 G1
+R0497	496	rest	White Ribbon Alliance	G00491	6	sub	1	0.00	29756652	U1 U2 U3 G1	U1 U2 G1
+R0498	497	rest	WaterAid America Inc.	G00645	7	sub	1	0.00	21411452	U1 U2 U3 G1	U1 U2 G1
+R0499	498	rest	African Population & Health Research Center	G00213	37	sub	1	0.00	68703512	U1 U2 U3 G1	U1 U2 G1
+R0500	499	rest	Ethiopian Midwives Association	G05424	1	sub	1	0.00	472179	U1 U2 U3 G1	U1 U2 G1
+R0501	500	rest	University of Pretoria	G00873	13	sub	1	0.00	14827722	U1 U2 U3 G1	U1 U2 G1
+R0502	501	rest	Ghana Health Service	G02214	2	sub	1	0.00	3913072	U1 U2 U3 G1	U1 U2 G1
+R0503	502	rest	Ausvet Pty Ltd	G07439	1	sub	1	0.00	100000	U1 U2 U3 G1	U1 U2 G1
+R0504	503	rest	Caritas Congo Asbl	G03008	1	sub	1	0.00	2171753	U1 U2 U3 G1	U1 U2 G1
+R0505	504	rest	The BOMA Project, Inc.	G04884	1	sub	1	0.00	653393	U1 U2 U3 G1	U1 U2 G1
+R0506	505	rest	Worldwide Foundation for Credit Unions	G02757	2	sub	1	0.00	2604192	U1 U2 U3 G1	U1 U2 G1
+R0507	506	rest	Beth Israel Deaconess Medical Center Inc.	G00129	18	sub	1	0.00	110787320	U1 U2 U3 G1	U1 U2 G1
+R0508	507	rest	Institute for Healthcare Improvement	G00246	15	sub	1	0.00	59804606	U1 U2 U3 G1	U1 U2 G1
+R0509	508	rest	National Institute for Medical Research	G01396	3	sub	1	0.00	7717993	U1 U2 U3 G1	U1 U2 G1
+R0510	509	rest	Kwame Nkrumah University of Science and Technology	G03052	3	sub	1	0.00	2104198	U1 U2 U3 G1	U1 U2 G1
+R0511	510	rest	Centre for Communication and Social Impact	G01535	5	sub	1	0.00	6600000	U1 U2 U3 G1	U1 U2 G1
+R0512	511	rest	Temple University - Of The Commonwealth System of Higher Education	G02087	7	sub	1	0.00	4330223	U1 U2 U3 G1	U1 U2 G1
+R0513	512	rest	Georgia Tech Research Corporation	G00301	22	sub	1	0.00	49461740	U1 U2 U3 G1	U1 U2 G1
+R0514	513	rest	National Entrepreneurship Network	G03844	1	sub	1	0.00	1301233	U1 U2 U3 G1	U1 U2 G1
+R0515	514	rest	National Agricultural Research Laboratories	G01526	2	sub	1	0.00	6648864	U1 U2 U3 G1	U1 U2 G1
+R0516	515	rest	Particip GmbH	G03373	3	sub	1	0.00	1727637	U1 U2 U3 G1	U1 U2 G1
+R0517	516	rest	Dushtha Shasthya Kendra (DSK)	G08713	1	sub	1	0.00	49341	U1 U2 U3 G1	U1 U2 G1
+R0518	517	rest	Busara Center for Behavioral Economics	G01201	8	sub	1	0.00	9724402	U1 U2 U3 G1	U1 U2 G1
+R0519	518	rest	Mahidol University	G02200	7	sub	1	0.00	3953487	U1 U2 U3 G1	U1 U2 G1
+R0520	519	rest	Teachers College, Columbia University	G00305	39	sub	1	0.00	48884514	U1 U2 U3 G1	U1 U2 G1
+R0521	520	rest	Northwestern University	G00265	36	sub	1	0.00	56541838	U1 U2 U3 G1	U1 U2 G1
+R0522	521	rest	Camber Collective LLC	G00750	11	sub	1	0.00	17946369	U1 U2 U3 G1	U1 U2 G1
+R0523	522	rest	Syracuse University	G06125	4	sub	1	0.00	263059	U1 U2 U3 G1	U1 U2 G1
+R0524	523	rest	Virginia Commonwealth University	G00196	14	sub	1	0.00	73584798	U1 U2 U3 G1	U1 U2 G1
+R0525	524	rest	North Dakota State University	G02208	1	sub	1	0.00	3933054	U1 U2 U3 G1	U1 U2 G1
+R0526	525	rest	The University of Indonesia	G00935	1	sub	1	0.00	13333333	U1 U2 U3 G1	U1 U2 G1
+R0527	526	rest	Digital Green Trust	G03200	1	sub	1	0.00	1950000	U1 U2 U3 G1	U1 U2 G1
+R0528	527	rest	University of Connecticut	G01272	9	sub	1	0.00	8721222	U1 U2 U3 G1	U1 U2 G1
+R0529	528	rest	Samasha Medical Foundation	G03744	1	sub	1	0.00	1400000	U1 U2 U3 G1	U1 U2 G1
+R0530	529	rest	Rutgers, The State University of New Jersey	G00849	22	sub	1	0.00	15198889	U1 U2 U3 G1	U1 U2 G1
+R0531	530	rest	Pangaea Zimbabwe	G01144	3	sub	1	0.00	10198495	U1 U2 U3 G1	U1 U2 G1
+R0532	531	rest	Kenya Medical Research Institute	G00741	24	sub	1	0.00	18077214	U1 U2 U3 G1	U1 U2 G1
+R0533	532	rest	Desmond Tutu Health Foundation NPC	G00641	6	sub	1	0.00	21646050	U1 U2 U3 G1	U1 U2 G1
+R0534	533	rest	Smithsonian Institution	G00190	13	sub	1	0.00	76069483	U1 U2 U3 G1	U1 U2 G1
+R0535	534	rest	Clemson University	G03220	6	sub	1	0.00	1927869	U1 U2 U3 G1	U1 U2 G1
+R0536	535	rest	Brigham Young University	G04334	2	sub	1	0.00	994964	U1 U2 U3 G1	U1 U2 G1
+R0537	536	rest	Deakin University	G07137	2	sub	1	0.00	125000	U1 U2 U3 G1	U1 U2 G1
+R0538	537	rest	The International Centre for Evaluation and Development	G03529	1	sub	1	0.00	1567175	U1 U2 U3 G1	U1 U2 G1
+R0539	538	rest	Associação Progresso	G03430	1	sub	1	0.00	1675000	U1 U2 U3 G1	U1 U2 G1
+R0540	539	rest	Foundation for Innovative New Diagnostics (FIND)	G00069	45	sub	1	0.00	219293361	U1 U2 U3 G1	U1 U2 G1
+R0541	540	rest	Nossal Institute Limited	G01005	6	sub	1	0.00	12125208	U1 U2 U3 G1	U1 U2 G1
+R0542	541	rest	Voluntary Service Overseas	G01503	2	sub	1	0.00	6785755	U1 U2 U3 G1	U1 U2 G1
+R0543	542	rest	ACCESS Health International, Inc.	G00352	19	sub	1	0.00	43357140	U1 U2 U3 G1	U1 U2 G1
+R0544	543	rest	Sokoine University of Agriculture	G04906	2	sub	1	0.00	647550	U1 U2 U3 G1	U1 U2 G1
+R0545	544	rest	Imbuto Foundation	G03592	1	sub	1	0.00	1500000	U1 U2 U3 G1	U1 U2 G1
+R0546	545	rest	Kilimo Trust	G06962	1	sub	1	0.00	150000	U1 U2 U3 G1	U1 U2 G1
+R0547	546	rest	Aceli Africa Inc.	G01269	2	sub	1	0.00	8750644	U1 U2 U3 G1	U1 U2 G1
+R0548	547	rest	North Carolina Agricultural and Technical State University	G02003	1	sub	1	0.00	4593643	U1 U2 U3 G1	U1 U2 G1
+R0549	548	rest	International Rice Research Institute	G00068	23	sub	1	0.00	224446863	U1 U2 U3 G1	U1 U2 G1
+R0550	549	rest	Global Health Corps	G03884	3	sub	1	0.00	1261123	U1 U2 U3 G1	U1 U2 G1
+R0551	550	rest	Sydani Initiative for International Development	G01453	6	sub	1	0.00	7243562	U1 U2 U3 G1	U1 U2 G1
+R0552	551	rest	Christian Connections for International Health	G02284	4	sub	1	0.00	3674828	U1 U2 U3 G1	U1 U2 G1
+R0553	552	rest	Swaziland Action Group Against Abuse (SWAGAA)	G03295	1	sub	1	0.00	1832169	U1 U2 U3 G1	U1 U2 G1
+R0554	553	rest	Nutrition International	G00433	15	sub	1	0.00	34269159	U1 U2 U3 G1	U1 U2 G1
+R0555	554	rest	TCI Foundation	G00995	1	sub	1	0.00	12267588	U1 U2 U3 G1	U1 U2 G1
+R0556	555	rest	Kintampo Health Research Centre	G00815	7	sub	1	0.00	16090385	U1 U2 U3 G1	U1 U2 G1
+R0557	556	rest	Centre for Catalyzing Change	G01010	6	sub	1	0.00	12087038	U1 U2 U3 G1	U1 U2 G1
+R0558	557	rest	Help the Afghan Children, Inc.	G03493	1	sub	1	0.00	1600000	U1 U2 U3 G1	U1 U2 G1
+R0559	558	rest	National Opinion Research Center	G01909	5	sub	1	0.00	4900691	U1 U2 U3 G1	U1 U2 G1
+R0560	559	rest	Ethiopian Institute of Agricultural Research	G00715	4	sub	1	0.00	18849677	U1 U2 U3 G1	U1 U2 G1
+R0561	560	rest	The William Davidson Institute at the University of Michigan	G01474	11	sub	1	0.00	7039809	U1 U2 U3 G1	U1 U2 G1
+R0562	561	rest	University of Rwanda	G01248	5	sub	1	0.00	9036753	U1 U2 U3 G1	U1 U2 G1
+R0563	562	rest	MU-JHU Care Limited	G04879	2	sub	1	0.00	658779	U1 U2 U3 G1	U1 U2 G1
+R0564	563	rest	Albert Einstein College of Medicine	G02190	3	sub	1	0.00	3996815	U1 U2 U3 G1	U1 U2 G1
+R0565	564	rest	Intergovernmental Authority on Development	G04711	1	sub	1	0.00	749864	U1 U2 U3 G1	U1 U2 G1
+R0566	565	rest	University of California San Francisco	G00035	130	sub	1	0.00	370171334	U1 U2 U3 G1	U1 U2 G1
+R0567	566	rest	American Society for Microbiology	G04871	6	sub	1	0.00	661976	U1 U2 U3 G1	U1 U2 G1
+R0568	567	rest	King's College London	G00457	16	sub	1	0.00	31988367	U1 U2 U3 G1	U1 U2 G1
+R0569	568	rest	International Non-governmental Organisation Training and Research Centre	G08540	1	sub	1	0.00	51559	U1 U2 U3 G1	U1 U2 G1
+R0570	569	rest	Everwell Health Solutions	G04310	1	sub	1	0.00	999405	U1 U2 U3 G1	U1 U2 G1
+R0571	570	rest	Instituto Chileno de Medicina Reproductiva	G02645	1	sub	1	0.00	2805157	U1 U2 U3 G1	U1 U2 G1
+R0572	571	rest	Oregon Health & Science University	G00112	42	prime sub	0	0.00	126066688	U1 U2 U3 G1	U1 U2 G1
+R0573	572	rest	University of Massachusetts Medical School	G00804	11	sub	1	0.00	16387804	U1 U2 U3 G1	U1 U2 G1
+R0574	573	rest	Beneficent Technology Inc.	G06244	1	sub	1	0.00	250000	U1 U2 U3 G1	U1 U2 G1
+R0575	574	rest	Agriculture & Food Systems Institute	G02841	3	sub	1	0.00	2470651	U1 U2 U3 G1	U1 U2 G1
+R0576	575	rest	Pontificia Universidad Javeriana	G05025	1	sub	1	0.00	586000	U1 U2 U3 G1	U1 U2 G1
+R0577	576	rest	Mann Global Health LLC	G03609	1	sub	1	0.00	1499962	U1 U2 U3 G1	U1 U2 G1
+R0578	577	rest	Sambodhi Research & Communications	G00714	14	sub	1	0.00	18864259	U1 U2 U3 G1	U1 U2 G1
+R0579	578	rest	Greenstar Social Marketing Pakistan (Guarantee) Limited	G03969	1	sub	1	0.00	1197053	U1 U2 U3 G1	U1 U2 G1
+R0580	579	rest	COPPER ROSE ZAMBIA	G08587	1	sub	1	0.00	50000	U1 U2 U3 G1	U1 U2 G1
+R0581	580	rest	University of Texas Medical Branch at Galveston	G01194	3	sub	1	0.00	9798598	U1 U2 U3 G1	U1 U2 G1
+R0582	581	rest	MAMTA HEALTH INSTITUTE FOR MOTHER AND CHILD	G02930	3	sub	1	0.00	2289561	U1 U2 U3 G1	U1 U2 G1
+R0583	582	rest	Texas A&M Engineering Experiment Station	G04087	2	sub	1	0.00	1097591	U1 U2 U3 G1	U1 U2 G1
+R0584	583	rest	Translational Health Science and Technology Institute	G01153	8	sub	1	0.00	10076871	U1 U2 U3 G1	U1 U2 G1
+R0585	584	rest	Alliance Technique d’Assistance au Développement	G06500	1	sub	1	0.00	201241	U1 U2 U3 G1	U1 U2 G1
+R0586	585	rest	William J. Clinton Foundation	G00747	21	sub	1	0.00	18004640	U1 U2 U3 G1	U1 U2 G1
+R0587	586	rest	Universitas Padjadjaran	G01661	3	sub	1	0.00	5831470	U1 U2 U3 G1	U1 U2 G1
+R0588	587	rest	Rensselaer Polytechnic Institute	G01807	4	sub	1	0.00	5073243	U1 U2 U3 G1	U1 U2 G1
+R0589	588	rest	Child In Need Institute	G05136	1	sub	1	0.00	532255	U1 U2 U3 G1	U1 U2 G1
+R0590	589	rest	Indian Institute of Public Health Gandhinagar (IIPHG)	G05517	2	sub	1	0.00	433028	U1 U2 U3 G1	U1 U2 G1
+R0591	590	rest	Iris Group, Inc.	G03191	1	sub	1	0.00	1966042	U1 U2 U3 G1	U1 U2 G1
+R0592	591	rest	Bangladesh Rice Research Institute	G01171	3	sub	1	0.00	9999717	U1 U2 U3 G1	U1 U2 G1
+R0593	592	rest	Global Impact	G00116	31	sub	1	0.00	121144836	U1 U2 U3 G1	U1 U2 G1
+R0594	593	rest	Stichting Choice for Youth and Sexuality	G08694	1	sub	1	0.00	49967	U1 U2 U3 G1	U1 U2 G1
+R0595	594	rest	Oklahoma State University	G06097	2	sub	1	0.00	272177	U1 U2 U3 G1	U1 U2 G1
+R0596	595	rest	Central Square Foundation	G00372	6	sub	1	0.00	40439498	U1 U2 U3 G1	U1 U2 G1
+R0597	596	rest	Brown University	G00531	24	sub	1	0.00	27788282	U1 U2 U3 G1	U1 U2 G1
+R0598	597	rest	University of Gondar	G01536	3	sub	1	0.00	6599755	U1 U2 U3 G1	U1 U2 G1
+R0599	598	rest	BRAC USA	G00346	24	sub	1	0.00	43760303	U1 U2 U3 G1	U1 U2 G1
+R0600	599	rest	India HIV/AIDS Alliance	G01021	1	sub	1	0.00	11989169	U1 U2 U3 G1	U1 U2 G1
+R0601	600	rest	Save the Children Australia	G05096	6	prime sub	0	0.00	550000	U1 U2 U3 G1	U1 U2 G1
+R0602	601	rest	University of Denver	G03418	6	sub	1	0.00	1689513	U1 U2 U3 G1	U1 U2 G1
+R0603	602	rest	New York Academy of Sciences	G02109	8	sub	1	0.00	4256564	U1 U2 U3 G1	U1 U2 G1
+R0604	603	rest	University of Mississippi	G07756	1	sub	1	0.00	100000	U1 U2 U3 G1	U1 U2 G1
+R0605	604	rest	Cooper Smith Global, LLC	G00593	7	sub	1	0.00	23651807	U1 U2 U3 G1	U1 U2 G1
+R0606	605	rest	Evidence Action Inc.	G03629	1	sub	1	0.00	1498019	U1 U2 U3 G1	U1 U2 G1
+R0607	606	rest	Uganda Virus Research Institute	G01311	7	sub	1	0.00	8311510	U1 U2 U3 G1	U1 U2 G1
+R0608	607	rest	Pangaea Global AIDS Foundation	G01138	5	sub	1	0.00	10241041	U1 U2 U3 G1	U1 U2 G1
+R0609	608	rest	Mzuzu University	G04307	1	sub	1	0.00	999599	U1 U2 U3 G1	U1 U2 G1
+R0610	609	rest	Texas State University	G05635	1	sub	1	0.00	399998	U1 U2 U3 G1	U1 U2 G1
+R0611	610	rest	Athena Infonomics LLC	G02994	1	sub	1	0.00	2199694	U1 U2 U3 G1	U1 U2 G1
+R0612	611	rest	The Scripps Research Institute	G00138	31	sub	1	0.00	104784034	U1 U2 U3 G1	U1 U2 G1
+R0613	612	rest	The University of Alabama at Birmingham	G02637	4	prime sub	0	0.00	2826071	U1 U2 U3 G1	U1 U2 G1
+R0614	613	rest	Instituto Nacional de Saúde	G01041	11	sub	1	0.00	11671521	U1 U2 U3 G1	U1 U2 G1
+R0615	614	rest	FSG, Inc.	G01643	13	sub	1	0.00	5937426	U1 U2 U3 G1	U1 U2 G1
+R0616	615	rest	mClinica Pte. Ltd.	G04071	1	sub	1	0.00	1100000	U1 U2 U3 G1	U1 U2 G1
+R0617	616	rest	Indian Council of Medical Research	G00977	12	sub	1	0.00	12618320	U1 U2 U3 G1	U1 U2 G1
+R0618	617	rest	University of Ibadan	G05016	2	sub	1	0.00	592478	U1 U2 U3 G1	U1 U2 G1
+R0619	618	rest	Rwanda Agriculture Board	G02861	2	sub	1	0.00	2414677	U1 U2 U3 G1	U1 U2 G1
+R0620	619	rest	Riders for Health	G00963	1	sub	1	0.00	12884506	U1 U2 U3 G1	U1 U2 G1
+R0621	620	rest	University of Dodoma	G03029	1	sub	1	0.00	2143504	U1 U2 U3 G1	U1 U2 G1
+R0622	621	rest	The University of Southampton	G00716	16	sub	1	0.00	18797870	U1 U2 U3 G1	U1 U2 G1
+R0623	622	rest	National Institute for Research in Tuberculosis	G03945	2	sub	1	0.00	1201143	U1 U2 U3 G1	U1 U2 G1
+R0624	623	rest	PPHI Sindh	G01916	1	sub	1	0.00	4894199	U1 U2 U3 G1	U1 U2 G1
+R0625	624	rest	Zenysis Technologies Inc.	G01545	4	sub	1	0.00	6561668	U1 U2 U3 G1	U1 U2 G1
+R0626	625	rest	Muhimbili University of Health and Allied Sciences	G01229	5	sub	1	0.00	9311661	U1 U2 U3 G1	U1 U2 G1
+R0627	626	rest	BRAC Bank PLC	G03683	1	sub	1	0.00	1452228	U1 U2 U3 G1	U1 U2 G1
+R0628	627	rest	The Foundation for Medical Research	G03475	1	sub	1	0.00	1610000	U1 U2 U3 G1	U1 U2 G1
+R0629	628	rest	Cemicamp - Centro de Pesquisas em Saúde Reprodutiva de Campinas	G07491	1	sub	1	0.00	100000	U1 U2 U3 G1	U1 U2 G1
+R0630	629	rest	Freedom from Hunger	G01645	1	sub	1	0.00	5931291	U1 U2 U3 G1	U1 U2 G1
+R0631	630	rest	Medic Mobile Inc.	G03964	1	sub	1	0.00	1199561	U1 U2 U3 G1	U1 U2 G1
+R0632	631	rest	Consortium of Universities for Global Health	G04382	3	sub	1	0.00	965763	U1 U2 U3 G1	U1 U2 G1
+R0633	632	rest	Chapman University	G01509	5	sub	1	0.00	6766129	U1 U2 U3 G1	U1 U2 G1
+R0634	633	rest	Affordable Housing Institute	G02820	1	sub	1	0.00	2500000	U1 U2 U3 G1	U1 U2 G1
+R0635	634	rest	Society of Gynaecology and Obstetrics of Nigeria	G06102	1	sub	1	0.00	270189	U1 U2 U3 G1	U1 U2 G1
+R0636	635	rest	Pwani University	G05329	1	sub	1	0.00	499928	U1 U2 U3 G1	U1 U2 G1
+R0637	636	rest	National TB Control Program	G04864	1	sub	1	0.00	665188	U1 U2 U3 G1	U1 U2 G1
+R0638	637	rest	Bu Ali Rehabilitation & Aid Network	G01110	2	sub	1	0.00	10573989	U1 U2 U3 G1	U1 U2 G1
+R0639	638	rest	Environmental Defense Fund Incorporated	G13678	1	sub	1	0.00	1500	U1 U2 U3 G1	U1 U2 G1
+R0640	639	rest	ACCESS Development Services	G01219	19	sub	1	0.00	9414420	U1 U2 U3 G1	U1 U2 G1
+R0641	640	rest	University of Global Health Equity	G00543	13	sub	1	0.00	26839078	U1 U2 U3 G1	U1 U2 G1
+R0642	641	rest	Centre de Recherche Entomologique de Cotonou	G03947	1	sub	1	0.00	1200352	U1 U2 U3 G1	U1 U2 G1
+R0643	642	rest	National Crops Resources Research Institute	G02123	3	sub	1	0.00	4206468	U1 U2 U3 G1	U1 U2 G1
+R0644	643	rest	San Diego State University Foundation	G00907	2	sub	1	0.00	14100000	U1 U2 U3 G1	U1 U2 G1
+R0645	644	rest	Indian Institute of Technology Kanpur	G03940	2	sub	1	0.00	1210361	U1 U2 U3 G1	U1 U2 G1
+R0646	645	rest	Indian Institute of Technology Roorkee	G04028	2	sub	1	0.00	1130481	U1 U2 U3 G1	U1 U2 G1
+R0647	646	rest	University of Montana	G04389	1	sub	1	0.00	959989	U1 U2 U3 G1	U1 U2 G1
+R0648	647	rest	Trustees of Dartmouth College	G03279	7	sub	1	0.00	1850034	U1 U2 U3 G1	U1 U2 G1
+R0649	648	rest	3rd Stone Design, Inc.	G07415	1	sub	1	0.00	100000	U1 U2 U3 G1	U1 U2 G1
+R0650	649	rest	Makerere University College of Computing and Information Sciences	G05651	2	sub	1	0.00	399400	U1 U2 U3 G1	U1 U2 G1
+R0651	650	rest	National Conference of State Legislatures	G02162	10	prime sub	0	0.00	4063874	U1 U2 U3 G1	U1 U2 G1
+R0652	651	rest	International Centre for Reproductive Health Kenya	G01410	5	sub	1	0.00	7580107	U1 U2 U3 G1	U1 U2 G1
+R0653	652	rest	TechSoup Global	G01561	9	sub	1	0.00	6466700	U1 U2 U3 G1	U1 U2 G1
+R0654	653	rest	Drugs and Diagnostics for Tropical Diseases	G03715	4	sub	1	0.00	1429109	U1 U2 U3 G1	U1 U2 G1
+R0655	654	rest	H3D Foundation	G03990	3	sub	1	0.00	1171977	U1 U2 U3 G1	U1 U2 G1
+R0656	655	rest	University of Oregon	G06234	3	sub	1	0.00	250000	U1 U2 U3 G1	U1 U2 G1
+R0657	656	rest	Foundation for the National Institutes of Health (FNIH)	G00017	40	sub	1	0.00	541780579	U1 U2 U3 G1	U1 U2 G1
+R0658	657	rest	SAVE the Children Canada	G06327	1	sub	1	0.00	245177	U1 U2 U3 G1	U1 U2 G1
+R0659	658	rest	Data Research and Mapping Consult Ltd	G04175	1	sub	1	0.00	1025837	U1 U2 U3 G1	U1 U2 G1
+R0660	659	rest	Valid International	G05017	1	sub	1	0.00	589160	U1 U2 U3 G1	U1 U2 G1
+R0661	660	rest	Rochester Institute of Technology	G04673	2	sub	1	0.00	752929	U1 U2 U3 G1	U1 U2 G1
+R0662	661	rest	University of Technology Sydney	G03652	2	sub	1	0.00	1488731	U1 U2 U3 G1	U1 U2 G1
+R0663	662	rest	Co-Creation Hub	G00872	10	sub	1	0.00	14856666	U1 U2 U3 G1	U1 U2 G1
+R0664	663	rest	Carnegie Mellon University	G00255	23	sub	1	0.00	58969179	U1 U2 U3 G1	U1 U2 G1
+R0665	664	rest	Stichting Akvo	G07496	1	sub	1	0.00	100000	U1 U2 U3 G1	U1 U2 G1
+R0666	665	rest	Portland State University	G05418	4	sub	1	0.00	475000	U1 U2 U3 G1	U1 U2 G1
+R0667	666	rest	Economic Policy Research Centre	G05759	1	sub	1	0.00	350000	U1 U2 U3 G1	U1 U2 G1
+R0668	667	rest	Fund for the City of New York | Fund for the City of New York, Inc.	G02636 G05174	4	sub	1	0.00	3339588	U1 U2 U3 G1	U1 U2 G1
+R0669	668	rest	The Institute of Development Studies	G00655	13	sub	1	0.00	20937263	U1 U2 U3 G1	U1 U2 G1
+R0670	669	rest	Sarhad Rural Support Programme (Guarantee) Limited	G02439	2	sub	1	0.00	3246499	U1 U2 U3 G1	U1 U2 G1
+R0671	670	rest	West Virginia University Research Corporation	G06594	2	sub	1	0.00	200000	U1 U2 U3 G1	U1 U2 G1
+R0672	671	rest	The Catholic University of America	G07721	1	sub	1	0.00	100000	U1 U2 U3 G1	U1 U2 G1
+R0673	672	rest	The Royal United Services Institute for Defence and Security Studies	G02754	6	sub	1	0.00	2609082	U1 U2 U3 G1	U1 U2 G1
+R0674	673	rest	Makerere University	G00813	12	sub	1	0.00	16110324	U1 U2 U3 G1	U1 U2 G1
+R0675	674	rest	Henry Ford Health System	G05939	1	sub	1	0.00	300000	U1 U2 U3 G1	U1 U2 G1
+R0676	675	rest	Children's Hospital of Philadelphia	G02349	3	sub	1	0.00	3488270	U1 U2 U3 G1	U1 U2 G1
+R0677	676	rest	Research and Development Solutions (Private) Limited	G02892	5	sub	1	0.00	2356808	U1 U2 U3 G1	U1 U2 G1
+R0678	677	rest	Gobee Group LLC	G05421	1	sub	1	0.00	473436	U1 U2 U3 G1	U1 U2 G1
+R0679	678	rest	Build Health International Inc.	G03748	1	sub	1	0.00	1399886	U1 U2 U3 G1	U1 U2 G1
+R0680	679	rest	Neil Butcher and Associates	G07189	1	sub	1	0.00	119169	U1 U2 U3 G1	U1 U2 G1
+R0681	680	rest	Institut de recherche pour le développement	G02243	3	sub	1	0.00	3804060	U1 U2 U3 G1	U1 U2 G1
+R0682	681	rest	African Diaspora Network	G02848	8	sub	1	0.00	2454880	U1 U2 U3 G1	U1 U2 G1
+R0683	682	rest	Curtin University	G00800	4	sub	1	0.00	16482596	U1 U2 U3 G1	U1 U2 G1
+R0684	683	rest	Rakai Health Sciences Program	G05795	2	sub	1	0.00	348999	U1 U2 U3 G1	U1 U2 G1
+R0685	684	rest	Equimundo Center for Masculinities and Social Justice	G02877	4	sub	1	0.00	2384284	U1 U2 U3 G1	U1 U2 G1
+R0686	685	rest	Universitas Gadjah Mada	G04846	1	sub	1	0.00	675948	U1 U2 U3 G1	U1 U2 G1
+R0687	686	rest	Seattle Children's Hospital	G00635	14	sub	1	0.00	21985726	U1 U2 U3 G1	U1 U2 G1
+R0688	687	rest	The Nelson Mandela African Institution of Science and Technology	G01880	2	sub	1	0.00	4979668	U1 U2 U3 G1	U1 U2 G1
+R0689	688	rest	OnionDev Technologies Private Limited	G03235	3	sub	1	0.00	1904101	U1 U2 U3 G1	U1 U2 G1
+R0690	689	rest	East Carolina University	G06727	1	sub	1	0.00	188507	U1 U2 U3 G1	U1 U2 G1
+R0691	690	rest	Urgent Action Fund - Africa	G02279	2	sub	1	0.00	3700000	U1 U2 U3 G1	U1 U2 G1
+R0692	691	rest	Rhodes University	G04144	4	sub	1	0.00	1049497	U1 U2 U3 G1	U1 U2 G1
+R0693	692	rest	Food, Agriculture and Natural Resources Policy Analysis Network	G01070	2	sub	1	0.00	11198490	U1 U2 U3 G1	U1 U2 G1
+R0694	693	rest	Montclair State University	G06133	2	sub	1	0.00	260460	U1 U2 U3 G1	U1 U2 G1
+R0695	694	rest	Fraym, Inc.	G00852	4	sub	1	0.00	15176263	U1 U2 U3 G1	U1 U2 G1
+R0696	695	rest	University of South Florida	G00601	22	sub	1	0.00	23287981	U1 U2 U3 G1	U1 U2 G1
+R0697	696	rest	Massachusetts General Hospital	G00045	96	sub	1	0.00	327200280	U1 U2 U3 G1	U1 U2 G1
+R0698	697	rest	What Works Association, Inc.	G05547	2	sub	1	0.00	417474	U1 U2 U3 G1	U1 U2 G1
+R0699	698	rest	Obafemi Awolowo University	G01557	2	sub	1	0.00	6494666	U1 U2 U3 G1	U1 U2 G1
+R0700	699	rest	Faculty of Medicine and Health Sciences University of Zimbabwe	G03178	2	sub	1	0.00	1986643	U1 U2 U3 G1	U1 U2 G1
+R0701	700	rest	Save the Children Japan (SCJ)	G08007	1	sub	1	0.00	90063	U1 U2 U3 G1	U1 U2 G1
+R0702	701	rest	Development Initiatives Poverty Research Ltd	G00595	12	sub	1	0.00	23542916	U1 U2 U3 G1	U1 U2 G1
+R0703	702	rest	Institut de Recherche en Sciences de la Sante	G01218	10	sub	1	0.00	9430071	U1 U2 U3 G1	U1 U2 G1
+R0704	703	rest	Mount Kenya University	G02576	3	sub	1	0.00	2949633	U1 U2 U3 G1	U1 U2 G1
+R0705	704	rest	Muni University	G07628	1	sub	1	0.00	100000	U1 U2 U3 G1	U1 U2 G1
+R0706	705	rest	Clear Global Inc.	G04438	1	sub	1	0.00	914989	U1 U2 U3 G1	U1 U2 G1
+R0707	706	rest	Fred Hutchinson Cancer Center	G00079	30	sub	1	0.00	185977728	U1 U2 U3 G1	U1 U2 G1
+R0708	707	rest	University of Buea	G03506	4	sub	1	0.00	1591427	U1 U2 U3 G1	U1 U2 G1
+R0709	708	rest	One Economy Corporation	G06692	3	sub	1	0.00	196275	U1 U2 U3 G1	U1 U2 G1
+R0710	709	rest	Microfinance Information Exchange, Inc.	G02730	4	sub	1	0.00	2663152	U1 U2 U3 G1	U1 U2 G1
+R0711	710	rest	Logistics Management Institute	G07637	1	sub	1	0.00	100000	U1 U2 U3 G1	U1 U2 G1
+R0712	711	rest	Particle Sciences, Inc.	G05186	2	sub	1	0.00	509581	U1 U2 U3 G1	U1 U2 G1
+R0713	712	rest	American College of Obstetricians and Gynecologists	G08501	2	sub	1	0.00	54332	U1 U2 U3 G1	U1 U2 G1
+R0714	713	rest	Policy Innovation Centre LTD/GTE	G02021	4	sub	1	0.00	4551505	U1 U2 U3 G1	U1 U2 G1
+R0715	714	rest	Thamini Uhai	G01832	1	sub	1	0.00	5000000	U1 U2 U3 G1	U1 U2 G1
+R0716	715	rest	National Institutes of Health	G01605	10	sub	1	0.00	6132256	U1 U2 U3 G1	U1 U2 G1
+R0717	716	rest	CCX Inclusive Business Sarl	G05427	1	sub	1	0.00	470396	U1 U2 U3 G1	U1 U2 G1
+R0718	717	rest	African Seed Trade Association (AFSTA)	G06412	1	sub	1	0.00	221130	U1 U2 U3 G1	U1 U2 G1
+R0719	718	rest	Institut Supérieur de Recherche Scientifique et Médicale	G03830	2	sub	1	0.00	1318279	U1 U2 U3 G1	U1 U2 G1
+R0720	719	rest	Université Gaston Berger	G01755	2	sub	1	0.00	5349999	U1 U2 U3 G1	U1 U2 G1
+R0721	720	rest	Athena Infonomics India Private Limited	G07500	1	sub	1	0.00	100000	U1 U2 U3 G1	U1 U2 G1
+R0722	721	rest	Palindrome Data	G05739	1	sub	1	0.00	359190	U1 U2 U3 G1	U1 U2 G1
+R0723	722	rest	Social and Environmental Entrepreneurs	G05593	1	sub	1	0.00	401100	U1 U2 U3 G1	U1 U2 G1
+R0724	723	rest	Water Research Commission	G00898	6	sub	1	0.00	14243489	U1 U2 U3 G1	U1 U2 G1
+R0725	724	rest	International Foundation for Research and Education	G00467	19	sub	1	0.00	31458425	U1 U2 U3 G1	U1 U2 G1
+R0726	725	rest	Centers for Disease Control and Prevention	G00421	16	sub	1	0.00	35245650	U1 U2 U3 G1	U1 U2 G1
+R0727	726	rest	University of Eldoret	G06645	1	sub	1	0.00	199993	U1 U2 U3 G1	U1 U2 G1
+R0728	727	rest	University of Bristol	G00765	6	sub	1	0.00	17540703	U1 U2 U3 G1	U1 U2 G1
+R0729	728	rest	DKT International, Inc.	G00125	24	sub	1	0.00	114406144	U1 U2 U3 G1	U1 U2 G1
+R0730	729	rest	Kenya Private Sector Alliance	G04194	1	sub	1	0.00	1003068	U1 U2 U3 G1	U1 U2 G1
+R0731	730	rest	Digital Empowerment Foundation	G06116	2	sub	1	0.00	267350	U1 U2 U3 G1	U1 U2 G1
+R0732	731	rest	Global HIV Vaccine Enterprise	G00598	7	sub	1	0.00	23412041	U1 U2 U3 G1	U1 U2 G1
+R0733	732	rest	St. Stephen's AIDS Trust	G02906	1	sub	1	0.00	2323153	U1 U2 U3 G1	U1 U2 G1
+R0734	733	rest	TechChange, Inc.	G06850	1	sub	1	0.00	159831	U1 U2 U3 G1	U1 U2 G1
+R0735	734	rest	Sidai Africa (Kenya) Limited	G02050	1	sub	1	0.00	4485000	U1 U2 U3 G1	U1 U2 G1
+R0736	735	rest	University of California, Irvine	G00658	21	sub	1	0.00	20850212	U1 U2 U3 G1	U1 U2 G1
+R0737	736	rest	Wajir County Government	G07546	1	sub	1	0.00	100000	U1 U2 U3 G1	U1 U2 G1
+R0738	737	rest	Griffith University	G03503	5	sub	1	0.00	1592560	U1 U2 U3 G1	U1 U2 G1
+R0739	738	rest	Health Research Inc	G03240	2	sub	1	0.00	1902789	U1 U2 U3 G1	U1 U2 G1
+R0740	739	rest	Partners for Health and Development in Africa (PHDA)	G03193	5	sub	1	0.00	1961747	U1 U2 U3 G1	U1 U2 G1
+R0741	740	rest	InSight Health Consulting Ltd	G02348	1	sub	1	0.00	3490636	U1 U2 U3 G1	U1 U2 G1
+R0742	741	rest	Karolinska Institutet	G00916	19	sub	1	0.00	13784922	U1 U2 U3 G1	U1 U2 G1
+R0743	742	rest	The University of Arkansas	G07382	1	sub	1	0.00	100000	U1 U2 U3 G1	U1 U2 G1
+R0744	743	rest	Bangladesh University of Engineering & Technology	G01534	3	sub	1	0.00	6600028	U1 U2 U3 G1	U1 U2 G1
+R0745	744	rest	WGBH Educational Foundation	G01484	2	sub	1	0.00	6999999	U1 U2 U3 G1	U1 U2 G1
+R0746	745	rest	International Community of Women Living with HIV Eastern Africa	G06772	1	sub	1	0.00	177554	U1 U2 U3 G1	U1 U2 G1
+R0747	746	rest	University of Alabama	G02131	4	sub	1	0.00	4173711	U1 U2 U3 G1	U1 U2 G1
+R0748	747	rest	Awaaz De Infosystems Pvt Ltd	G07532	1	sub	1	0.00	100000	U1 U2 U3 G1	U1 U2 G1
+R0749	748	rest	The Center for Water Security and Cooperation	G04063	1	sub	1	0.00	1100382	U1 U2 U3 G1	U1 U2 G1
+R0750	749	rest	University of Dar es Salaam	G03541	4	sub	1	0.00	1550421	U1 U2 U3 G1	U1 U2 G1
+R0751	750	rest	InSupply Health Limited	G00705	5	sub	1	0.00	19279023	U1 U2 U3 G1	U1 U2 G1
+R0752	751	rest	Recherche pour la Sante et le Developpement	G03642	1	sub	1	0.00	1492140	U1 U2 U3 G1	U1 U2 G1
+R0753	752	rest	ThinkPlace Kenya Ltd.	G01952	1	sub	1	0.00	4783333	U1 U2 U3 G1	U1 U2 G1
+R0754	753	rest	Water, Agroforestry, Nutrition and Development Foundation, Incorporated	G07718	1	sub	1	0.00	100000	U1 U2 U3 G1	U1 U2 G1
+R0755	754	rest	BK TecHouse Limited	G02824	1	sub	1	0.00	2498432	U1 U2 U3 G1	U1 U2 G1
+R0756	755	rest	Florida State College at Jacksonville	G06833	1	sub	1	0.00	163963	U1 U2 U3 G1	U1 U2 G1
+R0757	756	rest	E & Co	G06353	1	sub	1	0.00	235600	U1 U2 U3 G1	U1 U2 G1
+R0758	757	rest	Bibliotheques Sans Frontieres	G04784	1	sub	1	0.00	706391	U1 U2 U3 G1	U1 U2 G1
+R0759	758	rest	Maseno University	G04761	1	sub	1	0.00	719785	U1 U2 U3 G1	U1 U2 G1
+R0760	759	rest	Voxelgrids Innovations Private Limited	G02966	2	sub	1	0.00	2231512	U1 U2 U3 G1	U1 U2 G1
+R0761	760	rest	University of Maryland, Baltimore	G00051	60	sub	1	0.00	295086427	U1 U2 U3 G1	U1 U2 G1
+R0762	761	rest	The INCLEN Trust International	G01217	6	sub	1	0.00	9436294	U1 U2 U3 G1	U1 U2 G1
+R0763	762	rest	Institut Supérieur des Sciences de la Population	G01997	4	sub	1	0.00	4615993	U1 U2 U3 G1	U1 U2 G1
+R0764	763	rest	Makerere University Walter Reed Program Limited	G06989	1	sub	1	0.00	149989	U1 U2 U3 G1	U1 U2 G1
+R0765	764	rest	Candid	G00428	22	sub	1	0.00	34595131	U1 U2 U3 G1	U1 U2 G1
+R0766	765	rest	GHP Solutions LLC	G00552	2	sub	1	0.00	26597451	U1 U2 U3 G1	U1 U2 G1
+R0767	766	rest	INDEPTH Network	G00300	6	sub	1	0.00	49606848	U1 U2 U3 G1	U1 U2 G1
+R0768	767	rest	Tanzania Food and Nutrition Centre	G03117	2	sub	1	0.00	2014742	U1 U2 U3 G1	U1 U2 G1
+R0769	768	rest	Mali Health Organizing Project	G06565	2	sub	1	0.00	200000	U1 U2 U3 G1	U1 U2 G1
+R0770	769	rest	Aminu Kano Teaching Hospital	G04347	1	sub	1	0.00	988713	U1 U2 U3 G1	U1 U2 G1
+R0771	770	rest	University of Chicago Trust	G02498	7	sub	1	0.00	3088320	U1 U2 U3 G1	U1 U2 G1
+R0772	771	rest	The CBCI Society for Medical Education	G02315	8	sub	1	0.00	3574503	U1 U2 U3 G1	U1 U2 G1
+R0773	772	rest	Vita	G07627	1	sub	1	0.00	100000	U1 U2 U3 G1	U1 U2 G1
+R0774	773	rest	The New School	G03108	1	sub	1	0.00	2033455	U1 U2 U3 G1	U1 U2 G1
+R0775	774	rest	King Faisal Hospital Rwanda Foundation (KFHRF)	G05365	1	sub	1	0.00	497556	U1 U2 U3 G1	U1 U2 G1
+R0776	775	rest	IPE Global Centre for Knowledge and Development	G03007	3	sub	1	0.00	2172259	U1 U2 U3 G1	U1 U2 G1
+R0777	776	rest	Metrics for Management	G03350	3	sub	1	0.00	1764761	U1 U2 U3 G1	U1 U2 G1
+R0778	777	rest	Impact Research and Development Organization	G06951	1	sub	1	0.00	150000	U1 U2 U3 G1	U1 U2 G1
+R0779	778	rest	University of Calabar	G05327	1	sub	1	0.00	499936	U1 U2 U3 G1	U1 U2 G1
+R0780	779	rest	Gulu University	G05330	1	sub	1	0.00	499928	U1 U2 U3 G1	U1 U2 G1
+R0781	780	rest	Child Trends Incorporated	G02228	3	sub	1	0.00	3866448	U1 U2 U3 G1	U1 U2 G1
+R0782	781	rest	Association of Voluntary Actions for Society (AVAS)	G06651	1	sub	1	0.00	199931	U1 U2 U3 G1	U1 U2 G1
+R0783	782	rest	New Mexico State University	G06573	2	sub	1	0.00	200000	U1 U2 U3 G1	U1 U2 G1
+R0784	783	rest	University of Liverpool	G01815	15	sub	1	0.00	5048644	U1 U2 U3 G1	U1 U2 G1
+R0785	784	rest	NSF International	G07270	1	sub	1	0.00	108819	U1 U2 U3 G1	U1 U2 G1
+R0786	785	rest	University of York	G00333	10	sub	1	0.00	45009743	U1 U2 U3 G1	U1 U2 G1
+R0787	786	rest	George Institute for Global Health	G03103	6	sub	1	0.00	2037323	U1 U2 U3 G1	U1 U2 G1
+R0788	787	rest	Durban University of Technology	G05685	1	sub	1	0.00	385363	U1 U2 U3 G1	U1 U2 G1
+R0789	788	rest	Forum for Family Planning & Development	G02842	2	sub	1	0.00	2468538	U1 U2 U3 G1	U1 U2 G1
+R0790	789	rest	University of Surrey	G03498	2	sub	1	0.00	1595720	U1 U2 U3 G1	U1 U2 G1
+R0791	790	rest	Media 365 Limited	G04619	1	sub	1	0.00	799099	U1 U2 U3 G1	U1 U2 G1
+R0792	791	rest	Institut Pasteur de Tunis	G03445	3	sub	1	0.00	1651398	U1 U2 U3 G1	U1 U2 G1
+R0793	792	rest	Center for Public Health Kinetics	G02503	3	sub	1	0.00	3081006	U1 U2 U3 G1	U1 U2 G1
+R0794	793	rest	Tegemeo Institute of Agricultural Policy & Development	G02467	2	sub	1	0.00	3153790	U1 U2 U3 G1	U1 U2 G1
+R0795	794	rest	Civil Society Legislative Advocacy Centre	G04477	2	sub	1	0.00	899901	U1 U2 U3 G1	U1 U2 G1
+R0796	795	rest	Tamil Nadu Agricultural University	G04153	1	sub	1	0.00	1043100	U1 U2 U3 G1	U1 U2 G1
+R0797	796	rest	The University of Edinburgh	G00175	16	sub	1	0.00	82440458	U1 U2 U3 G1	U1 U2 G1
+R0798	797	rest	Wright State University	G06739	1	sub	1	0.00	184916	U1 U2 U3 G1	U1 U2 G1
+R0799	798	rest	Thomas Jefferson University	G02746	3	sub	1	0.00	2633708	U1 U2 U3 G1	U1 U2 G1
+R0800	799	rest	Institut Bouisson Bertrand	G01748	1	sub	1	0.00	5373700	U1 U2 U3 G1	U1 U2 G1
+R0801	800	rest	Fundação Getulio Vargas	G04511	3	prime sub	0	0.00	871821	U1 U2 U3 G1	U1 U2 G1
+R0802	801	rest	IntelliSOFT Consulting Limited	G03028	2	sub	1	0.00	2144712	U1 U2 U3 G1	U1 U2 G1
+R0803	802	rest	Ethiopian Pediatrics Society	G04836	1	sub	1	0.00	681458	U1 U2 U3 G1	U1 U2 G1
+R0804	803	rest	HJF Medical Research International Inc.	G01415	5	sub	1	0.00	7555751	U1 U2 U3 G1	U1 U2 G1
+R0805	804	rest	Global Integrity	G04865	1	sub	1	0.00	665043	U1 U2 U3 G1	U1 U2 G1
+R0806	805	rest	College of Medicine, University of Ibadan	G01419	15	sub	1	0.00	7532124	U1 U2 U3 G1	U1 U2 G1
+R0807	806	rest	OneKeyCare Ventures Private Limited	G07442	1	sub	1	0.00	100000	U1 U2 U3 G1	U1 U2 G1
+R0808	807	rest	African Academy of Sciences	G00632	18	sub	1	0.00	22129453	U1 U2 U3 G1	U1 U2 G1
+R0809	808	rest	University of East Anglia	G03213	2	sub	1	0.00	1934202	U1 U2 U3 G1	U1 U2 G1
+R0810	809	rest	African American AIDS Policy & Training Institute	G13460	1	sub	1	0.00	4500	U1 U2 U3 G1	U1 U2 G1
+R0811	810	rest	Vital Wave Consulting, Inc.	G02344	2	sub	1	0.00	3497006	U1 U2 U3 G1	U1 U2 G1
+R0812	811	rest	Lightful Ltd	G04157	3	sub	1	0.00	1039548	U1 U2 U3 G1	U1 U2 G1
+R0813	812	rest	Development Consortium	G05251	2	sub	1	0.00	500000	U1 U2 U3 G1	U1 U2 G1
+R0814	813	rest	University of Calcutta	G03552	1	sub	1	0.00	1538032	U1 U2 U3 G1	U1 U2 G1
+R0815	814	rest	Lahore University of Management Sciences	G00971	4	sub	1	0.00	12779819	U1 U2 U3 G1	U1 U2 G1
+R0816	815	rest	Search Institute	G01965	5	sub	1	0.00	4745751	U1 U2 U3 G1	U1 U2 G1
+R0817	816	rest	NABG ASSOCIATES UNLIMITED	G03169	1	sub	1	0.00	1994503	U1 U2 U3 G1	U1 U2 G1
+R0818	817	rest	Manipal Academy of Higher Education	G07471	1	sub	1	0.00	100000	U1 U2 U3 G1	U1 U2 G1
+R0819	818	rest	University of Texas Health Science Center at San Antonio	G07739	1	sub	1	0.00	100000	U1 U2 U3 G1	U1 U2 G1
+R0820	819	rest	Reos US Inc	G02296	1	sub	1	0.00	3636289	U1 U2 U3 G1	U1 U2 G1
+R0821	820	rest	Centre for Research in Infectious Diseases (CRID)	G00960	3	sub	1	0.00	12911261	U1 U2 U3 G1	U1 U2 G1
+R0822	821	rest	University of Nottingham	G00887	9	sub	1	0.00	14549394	U1 U2 U3 G1	U1 U2 G1
+R0823	822	rest	Restless Development	G02330	2	sub	1	0.00	3523311	U1 U2 U3 G1	U1 U2 G1
+R0824	823	rest	Ecumenical Pharmaceutical Network	G01999	1	sub	1	0.00	4603952	U1 U2 U3 G1	U1 U2 G1
+R0825	824	rest	Northern Arizona University	G02714	1	sub	1	0.00	2700000	U1 U2 U3 G1	U1 U2 G1
+R0826	825	rest	Seeking Modern Applications for Real Transformation (SMART)	G03584	3	sub	1	0.00	1502858	U1 U2 U3 G1	U1 U2 G1
+R0827	826	rest	Environics Trust	G07624	1	sub	1	0.00	100000	U1 U2 U3 G1	U1 U2 G1
+R0828	827	rest	Bank Asia Limited	G04062	1	sub	1	0.00	1101377	U1 U2 U3 G1	U1 U2 G1
+R0829	828	rest	American Indian Higher Education Consortium	G00610	11	sub	1	0.00	22945507	U1 U2 U3 G1	U1 U2 G1
+R0830	829	rest	International Institute for Environment and Development	G00439	8	sub	1	0.00	33187100	U1 U2 U3 G1	U1 U2 G1
+R0831	830	rest	National Agricultural Research Organization	G01069	4	sub	1	0.00	11204101	U1 U2 U3 G1	U1 U2 G1
+R0832	831	rest	National Peace Corps Association	G03938	2	sub	1	0.00	1213748	U1 U2 U3 G1	U1 U2 G1
+R0833	832	rest	University of Maryland, Baltimore County	G02393	3	sub	1	0.00	3356556	U1 U2 U3 G1	U1 U2 G1
+R0834	833	rest	BRAC Afghanistan	G03247	1	sub	1	0.00	1899645	U1 U2 U3 G1	U1 U2 G1
+R0835	834	rest	University of Maryland	G00663	20	prime	0	0.00	20630176	U1 U2 G1	U1 U2 G1
+R0836	835	rest	University of Minnesota Foundation	G00987	3	prime	0	0.00	12483333	U1 U2 G1	U1 U2 G1
+R0837	836	rest	AIDS Project Los Angeles, Inc.	G03564	2	sub	1	0.00	1525003	U1 U2 U3 G1	U1 U2 G1
+R0838	837	rest	Calvert Social Investment Foundation	G04275	1	prime	0	0.00	1000000	U1 U2 G1	U1 U2 G1
+R0839	838	rest	Convergent Engineering	G07723	1	prime	0	0.00	100000	U1 U2 G1	U1 U2 G1
+R0840	839	rest	Wilderness Technology Alliance	G08555	5	prime	0	0.00	50624	U1 U2 G1	U1 U2 G1
+R0841	840	rest	Global Alliance for Children	G09340	1	prime	0	0.00	25000	U1 U2 G1	U1 U2 G1
+R0842	841	rest	Youth Venture Inc	G06741	2	sub	1	0.00	184550	U1 U2 U3 G1	U1 U2 G1
+R0843	842	rest	University of Miami	G02210	4	prime sub	0	-12084.00	3921733	U1 U2 U3 G1	U1 U2 G1
+R0844	843	rest	United States Fund for UNICEF	G00006	294	prime	0	-30334.00	2142825783	U1 U2 G1	U1 U2 G1
+R0845	844	rest	Jackson State University	G03410	2	prime	0	-34450.00	1698729	U1 U2 G1	U1 U2 G1
+R0846	845	rest	University of San Diego	G09321	1	prime	0	-46933.00	25000	U1 U2 G1	U1 U2 G1
+R0847	846	rest	United Nations Educational, Scientific, and Cultural Organization	G01362	7	prime	0	-72772.00	7918517	U1 U2 G1	U1 U2 G1
+R0848	847	rest	DePaul University	G02474	4	prime	0	-236736.00	3143922	U1 U2 G1	U1 U2 G1
+R0021		excluded	International Finance Corporation	G00279	16	prime	0	1418333970.00	53831584	U1 U2 G1	U1 U2 G1

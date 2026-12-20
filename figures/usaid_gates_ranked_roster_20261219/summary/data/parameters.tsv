@@ -1,0 +1,8 @@
+id	value	field	entry_line
+CUT:top	40	Largest by net USAID prime obligations in the overlap	2
+CUT:gates_share	49.6	Share of listed commitments for the top forty	3
+SIGN:sub	339	Of the zero group, matched to a subrecipient only	61
+SOURCE:USAID	USAspending.gov	Source and vintage	63
+SOURCE:Gates	Gates Foundation Committed Grants Database, updated December 1, 2026	Source and vintage	64
+DATES:USAID	FY2001–2025	Fiscal years of net obligations	66
+DATES:Gates	1994–2026	Calendar years covered by the full committed grants file	67

@@ -1,0 +1,162 @@
+Notes for the four pictures
+
+The ranking covers the organizations that appear in both records.
+
+USAspending reports net prime assistance obligations awarded by USAID in fiscal years 2001 to 2025.
+
+The Gates Foundation's list of committed grants covers grants dated 1994 to 2026 in the edition updated December 1, 2026.
+
+The records support at least 848 matches, including organizations identified through subawards.
+
+Both totals exclude the International Finance Corporation because its USAspending entry includes money for other funds.
+
+That leaves 847 organizations ranked by net USAID obligations, with subaward amounts excluded.
+
+The two columns cover different periods and cannot be added together.
+
+Neither establishes payment, a transfer between funders or what a recipient did with the money.
+
+
+Picture 1 · Ranks 1 to 10
+
+Rank and short label  |  Name on the foundation's list
+3. Global Fund (direct award)  |  The Global Fund to Fight AIDS, Tuberculosis and Malaria
+6. Catholic Relief Services  |  Catholic Relief Services, Inc.
+
+Rank 1 · The foundation lists $1,827,856,781 committed to the International Bank for Reconstruction and Development (IBRD) across 257 grants.
+
+That amount applies to the bank as a whole.
+
+The five components on the USAID side count once within the bank's total.
+
+Three awards for Ukraine account for $30,213,754,863.
+
+The $1.89 billion under "Research and CGAP awards" includes five research awards and two awards for the Consultative Group to Assist the Poor.
+
+One research award also covers natural resource management.
+
+The International Development Association has its own entry at rank 72 with $216,744,358 in listed commitments.
+
+Rank 3 · The direct USAID award of $14,666,543,530 is separate from the bank's $9,248,939,178 share as trustee for the Global Fund at rank 1.
+
+Rank 4 · The foundation lists $1,137,924,662 committed to The GAVI Campaign, a separate body from GAVI Alliance.
+
+Rank 5 · The list shows $155,181,446 committed to FHI Solutions LLC separately from Family Health International.
+
+Rank 7 · The foundation committed $319,176,587 to UNICEF Headquarters in two grants dated 2008.
+
+The separate United States Fund for UNICEF has $2,142,825,783 in commitments and counts once at rank 843.
+
+
+Pictures 1 and 2 · World Health Organization
+
+Rank 9 uses the Geneva entry for World Health Organization, with $4,637,576,406 committed across 580 grants.
+
+The additional $1.41 billion on picture 2 is $1,413,880,646 by my count across 150 grants to the 13 separately listed offices below.
+
+Those commitments stay outside rank 9.
+
+Name on the foundation's list  |  Grants  |  Amount committed
+World Health Organization Afghanistan Country Office  |  6 grants  |  $104,482,399
+World Health Organization Central African Republic Country Office  |  1 grant  |  $515,346
+World Health Organization Democratic Republic of Congo  |  1 grant  |  $813,012
+World Health Organization India Country Office  |  16 grants  |  $37,606,513
+World Health Organization Nigeria Country Office  |  13 grants  |  $365,668,767
+World Health Organization Pakistan Country Office  |  17 grants  |  $501,847,647
+World Health Organization Regional Office for Africa  |  76 grants  |  $364,905,552
+World Health Organization Regional Office for Europe  |  2 grants  |  $2,497,522
+World Health Organization Regional Office for South East Asia (SEARO)  |  6 grants  |  $8,063,758
+World Health Organization Regional Office for the Eastern Mediterranean  |  7 grants  |  $18,752,229
+World Health Organization Somalia Country Office  |  2 grants  |  $7,228,270
+World Health Organization Turkey Country Office  |  1 grant  |  $399,955
+World Health Organization Western Pacific Regional Office  |  2 grants  |  $1,099,676
+
+
+Picture 2 · Ranks 11 to 25
+
+Rank and short label  |  Name on the foundation's list
+11. Save the Children Federation  |  Save the Children Federation, Inc.
+13. JSI Research & Training Institute  |  JSI Research & Training Institute, Inc.
+19. UN Food and Agriculture Organization  |  Food and Agriculture Organization of the United Nations
+
+Rank 12 · The foundation lists Mercy Corps under the name Prosper Global.
+
+Rank 18 · The foundation lists $866,071,696 committed to Johns Hopkins University alone.
+
+The two schools below account for another $248,298,299 by my count across 111 grants.
+
+Johns Hopkins University Bloomberg School of Public Health  |  106 grants  |  $246,682,218
+Johns Hopkins University School of Medicine  |  5 grants  |  $1,616,081
+
+The list also shows $43,991,555 committed to Johns Hopkins Center for Communication Programs.
+
+The schools and the center stay outside rank 18.
+
+The list alone cannot establish the center's legal relationship to the university.
+
+Rank 21 · The foundation committed $35,838,662 by my count across eight grants under two names.
+
+Global Communities, Inc.  |  5 grants  |  $18,300,763
+Global Communities  |  3 grants  |  $17,537,899
+
+Both entries list the United States and the same website host.
+
+The only difference in the names is the corporate suffix.
+
+The ranking counts one organization and each grant once.
+
+The date comparison on picture 2 uses all 848 matches before the exclusion.
+
+By my count, 139 grants totaling $851,403,951 predate October 2000.
+
+
+Picture 3 · Ranks 26 to 40 and the remaining matches
+
+Rank and short label  |  Name on the foundation's list
+26. UNAIDS  |  Joint United Nations Programme on HIV/AIDS
+29. IntraHealth International  |  IntraHealth International Inc.
+33. Education Development Center  |  Education Development Center, Inc.
+38. ACTED  |  Agency for Technical Cooperation and Development (ACTED)
+39. Wits Health Consortium  |  Wits Health Consortium (Pty) Ltd
+
+Rank 32 · The foundation lists $3,303,363,724 committed to PATH alone.
+
+The following names stay outside rank 32.
+
+PATH Drug Solutions  |  17 grants  |  $174,744,084
+PATH Vaccine Solutions  |  27 grants  |  $342,816,548
+
+The grant list alone cannot establish how either is legally related to PATH.
+
+The 807 organizations after rank 40 include 451 positive, 350 zero and six negative net USAID balances.
+
+Of the 350 with a zero balance, 339 matched only as subrecipients.
+
+A zero balance cannot rule out other aid.
+
+Separate names and offices can leave amounts outside a ranked entry.
+
+The search for related names covered the first 40.
+
+
+Picture 4 · Categories on linked awards
+
+Award numbers link $153,570,681,135.04 of $177,296,189,988.42 in net USAspending obligations, or 86.6%.
+
+This comparison assigns no category to the 13.4% of net USAspending obligations that could not be linked by award number.
+
+The unlinked balance is $23,725,508,853.38.
+
+The government withholds the partner's name for $25,413,704,138.02, or 15.6% of the $163,021,673,398.27 in linked ForeignAssistance.gov obligations.
+
+The comparison with all activities uses $483,174,832,399 in USAID-managed obligations for the same fiscal years.
+
+The largest category for each of the first 40 refers only to that organization's linked awards.
+
+The government lists Macroeconomic Foundation for Growth as a sector within Economic Development.
+
+The category describes how the government filed an activity and cannot establish what the recipient did.
+
+The two records differ even under the same award numbers.
+
+ForeignAssistance.gov includes Title II food aid on some award numbers where USAspending omits those lines.

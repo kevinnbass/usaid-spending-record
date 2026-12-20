@@ -1,0 +1,90 @@
+id	value	what	source_file	source_row	source_column	source_words
+CUT:top	40	Largest by net USAID prime obligations in the overlap	record/inputs/ORG_CATEGORY_checked.tsv	ranks 1 through 40	rank_fy_span	
+CUT:gates_share	49.6	Share of listed commitments for the top forty	record/inputs/ORG_CATEGORY_checked.tsv	rank 1–40 / rank 1–847	gates_committed_reader	
+CUT:larger	3	Number among the top forty with larger Gates commitments	record/inputs/ORG_CATEGORY_checked.tsv	R0009,R0033,R0041	gates_committed_reader > usas_prime_span	
+ORG:R0001:print	World Bank (IBRD)	Display name	record/matched_organisations.tsv	R0001	name_on_gates_list, names_in_usaspending	International Bank for Reconstruction and Development
+ORG:R0002:print	World Food Programme	Display name	record/matched_organisations.tsv	R0002	name_on_gates_list, names_in_usaspending	World Food Programme
+ORG:R0003:print	Global Fund (direct award)	Display name	record/matched_organisations.tsv	R0003	name_on_gates_list, names_in_usaspending	The Global Fund to Fight AIDS, Tuberculosis and Malaria
+ORG:R0004:print	GAVI Alliance	Display name	record/matched_organisations.tsv	R0004	name_on_gates_list, names_in_usaspending	GAVI Alliance
+ORG:R0005:print	Family Health International	Display name	record/matched_organisations.tsv	R0005	name_on_gates_list, names_in_usaspending	Family Health International
+ORG:R0006:print	Catholic Relief Services	Display name	record/matched_organisations.tsv	R0006	name_on_gates_list, names_in_usaspending	Catholic Relief Services, Inc.
+ORG:R0007:print	UNICEF Headquarters	Display name	record/matched_organisations.tsv	R0007	name_on_gates_list, names_in_usaspending	UNICEF Headquarters
+ORG:R0008:print	International Organization for Migration	Display name	record/matched_organisations.tsv	R0008	name_on_gates_list, names_in_usaspending	International Organization for Migration
+ORG:R0009:print	World Health Organization	Display name	record/matched_organisations.tsv	R0009	name_on_gates_list, names_in_usaspending	World Health Organization
+ORG:R0010:print	Jhpiego Corporation	Display name	record/matched_organisations.tsv	R0010	name_on_gates_list, names_in_usaspending	Jhpiego Corporation
+ORG:R0011:print	Save the Children Federation	Display name	record/matched_organisations.tsv	R0011	name_on_gates_list, names_in_usaspending	Save the Children Federation, Inc.
+ORG:R0012:print	Mercy Corps (Prosper Global since September 2026)	Display name	record/matched_organisations.tsv	R0012	name_on_gates_list, names_in_usaspending	Prosper Global
+ORG:R0013:print	JSI Research & Training Institute	Display name	record/matched_organisations.tsv	R0013	name_on_gates_list, names_in_usaspending	JSI Research & Training Institute, Inc.
+ORG:R0014:print	RTI International	Display name	record/matched_organisations.tsv	R0014	name_on_gates_list, names_in_usaspending	RTI International
+ORG:R0015:print	World Vision	Display name	record/matched_organisations.tsv	R0015	name_on_gates_list, names_in_usaspending	World Vision
+ORG:R0016:print	CARE	Display name	record/matched_organisations.tsv	R0016	name_on_gates_list, names_in_usaspending	CARE
+ORG:R0017:print	Population Services International	Display name	record/matched_organisations.tsv	R0017	name_on_gates_list, names_in_usaspending	Population Services International
+ORG:R0018:print	Johns Hopkins University	Display name	record/matched_organisations.tsv	R0018	name_on_gates_list, names_in_usaspending	Johns Hopkins University
+ORG:R0019:print	UN Food and Agriculture Organization	Display name	record/matched_organisations.tsv	R0019	name_on_gates_list, names_in_usaspending	Food and Agriculture Organization of the United Nations
+ORG:R0020:print	Management Sciences for Health	Display name	record/matched_organisations.tsv	R0020	name_on_gates_list, names_in_usaspending	Management Sciences for Health
+ORG:R0022:print	Global Communities, Inc. / Global Communities	Display name	record/matched_organisations.tsv	R0022	name_on_gates_list, names_in_usaspending	Global Communities, Inc. | Global Communities
+ORG:R0023:print	International Rescue Committee	Display name	record/matched_organisations.tsv	R0023	name_on_gates_list, names_in_usaspending	International Rescue Committee
+ORG:R0024:print	Abt Global LLC	Display name	record/matched_organisations.tsv	R0024	name_on_gates_list, names_in_usaspending	Abt Global LLC
+ORG:R0025:print	Academy for Educational Development	Display name	record/matched_organisations.tsv	R0025	name_on_gates_list, names_in_usaspending	Academy for Educational Development
+ORG:R0026:print	Palladium International LLC	Display name	record/matched_organisations.tsv	R0026	name_on_gates_list, names_in_usaspending	Palladium International LLC
+ORG:R0027:print	UNAIDS	Display name	record/matched_organisations.tsv	R0027	name_on_gates_list, names_in_usaspending	Joint United Nations Programme on HIV/AIDS
+ORG:R0028:print	Pathfinder International	Display name	record/matched_organisations.tsv	R0028	name_on_gates_list, names_in_usaspending	Pathfinder International
+ORG:R0029:print	International Medical Corps	Display name	record/matched_organisations.tsv	R0029	name_on_gates_list, names_in_usaspending	International Medical Corps
+ORG:R0030:print	IntraHealth International	Display name	record/matched_organisations.tsv	R0030	name_on_gates_list, names_in_usaspending	IntraHealth International Inc.
+ORG:R0031:print	Winrock International	Display name	record/matched_organisations.tsv	R0031	name_on_gates_list, names_in_usaspending	Winrock International
+ORG:R0032:print	KNCV Tuberculosis Foundation	Display name	record/matched_organisations.tsv	R0032	name_on_gates_list, names_in_usaspending	KNCV Tuberculosis Foundation
+ORG:R0033:print	PATH	Display name	record/matched_organisations.tsv	R0033	name_on_gates_list, names_in_usaspending	PATH
+ORG:R0034:print	Education Development Center	Display name	record/matched_organisations.tsv	R0034	name_on_gates_list, names_in_usaspending	Education Development Center, Inc.
+ORG:R0035:print	University of North Carolina at Chapel Hill	Display name	record/matched_organisations.tsv	R0035	name_on_gates_list, names_in_usaspending	University of North Carolina at Chapel Hill
+ORG:R0036:print	The Asia Foundation	Display name	record/matched_organisations.tsv	R0036	name_on_gates_list, names_in_usaspending	The Asia Foundation
+ORG:R0037:print	Anova Health Institute	Display name	record/matched_organisations.tsv	R0037	name_on_gates_list, names_in_usaspending	Anova Health Institute
+ORG:R0038:print	Elizabeth Glaser Pediatric AIDS Foundation	Display name	record/matched_organisations.tsv	R0038	name_on_gates_list, names_in_usaspending	Elizabeth Glaser Pediatric AIDS Foundation
+ORG:R0039:print	ACTED	Display name	record/matched_organisations.tsv	R0039	name_on_gates_list, names_in_usaspending	Agency for Technical Cooperation and Development (ACTED)
+ORG:R0040:print	Wits Health Consortium	Display name	record/matched_organisations.tsv	R0040	name_on_gates_list, names_in_usaspending	Wits Health Consortium (Pty) Ltd
+ORG:R0041:print	International AIDS Vaccine Initiative	Display name	record/matched_organisations.tsv	R0041	name_on_gates_list, names_in_usaspending	International AIDS Vaccine Initiative
+CH:R0001-C1:print	Three awards for Ukraine	Bank component, never added to the parent total	record/inputs/ORG_CATEGORY_checked.tsv	R0001-C1	row_kind, name_on_gates_list	International Bank for Reconstruction and Development (channel: Ukraine government budget and programmes (3 awards))
+CH:R0001-C2:print	Bank as trustee for the Global Fund	Bank component, never added to the parent total	record/inputs/ORG_CATEGORY_checked.tsv	R0001-C2	row_kind, name_on_gates_list	International Bank for Reconstruction and Development (channel: Global Fund contribution (World Bank as trustee))
+CH:R0001-C3:print	Research and CGAP awards	Bank component, never added to the parent total	record/inputs/BANK_ALL_YEARS_AWARDS.tsv	all seven	subject	CGAP and research awards
+CH:R0001-C4:print	Global Partnership for Education	Bank component, never added to the parent total	record/inputs/ORG_CATEGORY_checked.tsv	R0001-C4	row_kind, name_on_gates_list	International Bank for Reconstruction and Development (channel: Global Partnership for Education fund)
+CH:R0001-C5:print	Other World Bank awards	Bank component, never added to the parent total	record/inputs/ORG_CATEGORY_checked.tsv	R0001-C5	row_kind, name_on_gates_list	International Bank for Reconstruction and Development (channel: other World Bank awards)
+BANK:Research	1882199305.00	Net obligations within the seven-award subtotal	record/inputs/BANK_ALL_YEARS_AWARDS.tsv	Research	ibrd_obligations_usd	
+BANK:CGAP	5280000.00	Net obligations within the seven-award subtotal	record/inputs/BANK_ALL_YEARS_AWARDS.tsv	CGAP	ibrd_obligations_usd	
+SIGN:positive:count	451	count for organizations with positive net obligations beyond rank 40	record/inputs/ORG_CATEGORY_checked.tsv	rank_fy_span > 40, positive usas_prime_span	rank_fy_span	
+SIGN:positive:usaid	17025332260.81	usaid for organizations with positive net obligations beyond rank 40	record/inputs/ORG_CATEGORY_checked.tsv	rank_fy_span > 40, positive usas_prime_span	usas_prime_span	
+SIGN:positive:gates	19459185319	gates for organizations with positive net obligations beyond rank 40	record/inputs/ORG_CATEGORY_checked.tsv	rank_fy_span > 40, positive usas_prime_span	gates_committed_reader	
+SIGN:zero:count	350	count for organizations with zero net obligations beyond rank 40	record/inputs/ORG_CATEGORY_checked.tsv	rank_fy_span > 40, zero usas_prime_span	rank_fy_span	
+SIGN:zero:usaid	0.00	usaid for organizations with zero net obligations beyond rank 40	record/inputs/ORG_CATEGORY_checked.tsv	rank_fy_span > 40, zero usas_prime_span	usas_prime_span	
+SIGN:zero:gates	5705437968	gates for organizations with zero net obligations beyond rank 40	record/inputs/ORG_CATEGORY_checked.tsv	rank_fy_span > 40, zero usas_prime_span	gates_committed_reader	
+SIGN:negative:count	6	count for organizations with negative net obligations beyond rank 40	record/inputs/ORG_CATEGORY_checked.tsv	rank_fy_span > 40, negative usas_prime_span	rank_fy_span	
+SIGN:negative:usaid	-433309.00	usaid for organizations with negative net obligations beyond rank 40	record/inputs/ORG_CATEGORY_checked.tsv	rank_fy_span > 40, negative usas_prime_span	usas_prime_span	
+SIGN:negative:gates	2159533684	gates for organizations with negative net obligations beyond rank 40	record/inputs/ORG_CATEGORY_checked.tsv	rank_fy_span > 40, negative usas_prime_span	gates_committed_reader	
+SIGN:sub	339	Of the zero group, matched to a subrecipient only	record/inputs/USASPENDING_UNITS.tsv	relationship set equals sub	row_id, relationship	
+SIGN:prime_zero	11	Zero net amount with a matched prime unit	record/inputs/USASPENDING_UNITS.tsv	remaining zero balances	row_id, relationship	
+SOURCE:USAID	USAspending.gov	Source and vintage	sources.tsv	U1.FY2007 through U1.FY2026, U2.FY2001 through U2.FY2006 and U3	what, public_address	
+SOURCE:Gates	Gates Foundation Committed Grants Database, updated December 1, 2026	Source and vintage	sources.tsv	G1	what, public_address	
+SOURCE:FA	ForeignAssistance.gov, September 2, 2026	Source and vintage	sources.tsv	F1	what, public_address	
+DATES:USAID	FY2001–2025	Fiscal years of net obligations	record/inputs/TOTALS_checked.tsv	shared_848	fy_first, fy_last	
+DATES:Gates	1994–2026	Calendar years covered by the full committed grants file	sources.tsv	G1	DATE COMMITTED in original	
+LABEL:IFC	International Finance Corporation	held (reader cut 8): never drawn, never summed.	record/inputs/ORG_CHECKS.tsv	R0021	recount_note	
+CUT:reach	86.6	Percentage with an award number join	record/inputs/ORG_CATEGORY_checked.tsv	ranked organizations	usas_span_awards_found_in_fa / usas_prime_span	
+CUT:withheld	15.6	Share of linked obligations with a withheld partner name	record/inputs/TOTALS_checked.tsv	shared_848	fa_reached_partner_name_withheld_pct	
+DATES:legacy	October 2000	First month of the USAID fiscal-year span	record/inputs/TOTALS_checked.tsv	shared_848	fy_first minus one calendar year in October	
+CUT:unlinked	13.4	Share without a category-file join	record/inputs/ORG_CATEGORY_checked.tsv	ranked organizations	(usas_prime_span - usas_span_awards_found_in_fa) / usas_prime_span	
+OTHER:IDA:name	International Development Association	A separate grantee in the remaining group	record/matched_organisations.tsv	R0073	name_on_gates_list	
+OTHER:IDA:rank	72	A separate grantee in the remaining group	record/matched_organisations.tsv	R0073	rank_by_usaid_fy2001_2025	
+OTHER:IDA:grants	216744358	A separate grantee in the remaining group	record/matched_organisations.tsv	R0073	gates_committed_usd	
+OTHER:USfund:name	United States Fund for UNICEF	A separate grantee in the remaining group	record/matched_organisations.tsv	R0844	name_on_gates_list	
+OTHER:USfund:rank	843	A separate grantee in the remaining group	record/matched_organisations.tsv	R0844	rank_by_usaid_fy2001_2025	
+OTHER:USfund:grants	2142825783	A separate grantee in the remaining group	record/matched_organisations.tsv	R0844	gates_committed_usd	
+GRANTS:WHO	1413880646	Listed commitments for the named group	record/inputs/SEPARATE_NAMES.tsv	WHO offices	AMOUNT COMMITTED	
+GRANTS:Gavi	1137924662	Listed commitments for the named group	record/inputs/SEPARATE_NAMES.tsv	GAVI campaign	AMOUNT COMMITTED	
+GRANTS:FHI	155181446	Listed commitments for the named group	record/inputs/SEPARATE_NAMES.tsv	FHI Solutions	AMOUNT COMMITTED	
+GRANTS:PATH	517560632	Listed commitments for the named group	record/inputs/SEPARATE_NAMES.tsv	PATH related	AMOUNT COMMITTED	
+GRANTS:Hopkins	248298299	Listed commitments for the named group	record/inputs/SEPARATE_NAMES.tsv	Hopkins schools	AMOUNT COMMITTED	
+GRANTS:Center	43991555	Listed commitments for the named group	record/inputs/SEPARATE_NAMES.tsv	Hopkins center	AMOUNT COMMITTED	
+GRANTS:UNICEF	319176587	Listed commitments for the named group	record/inputs/SEPARATE_NAMES.tsv	UNICEF	AMOUNT COMMITTED	
+GRANTS:USfund	2142825783	Listed commitments for the named group	record/inputs/SEPARATE_NAMES.tsv	US fund	AMOUNT COMMITTED	
+GRANTS:IDA	216744358	Listed commitments for the named group	record/inputs/SEPARATE_NAMES.tsv	IDA	AMOUNT COMMITTED	
+GRANTS:WHO_offices	13	Separately named WHO offices	record/inputs/SEPARATE_NAMES.tsv	WHO offices	distinct GRANTEE	
+GRANTS:earlier_count	139	Earlier matched grants	record/inputs/SEPARATE_NAMES.tsv	in_match yes and DATE COMMITTED < 2000-10	count GRANT ID	
+GRANTS:earlier_total	851403951	Earlier matched commitments	record/inputs/SEPARATE_NAMES.tsv	in_match yes and DATE COMMITTED < 2000-10	AMOUNT COMMITTED	

@@ -15,3 +15,5 @@
 - [figures/usaid_media_label/REPRODUCE.md](figures/usaid_media_label/REPRODUCE.md): USAID's money under the government's media label, fiscal years 2001 to 2025
 - [figures/usaid_largest_partners/REPRODUCE.md](figures/usaid_largest_partners/REPRODUCE.md): USAID's largest implementing partners, fiscal years 2001 to 2025
 - [figures/usaid_by_category/REPRODUCE.md](figures/usaid_by_category/REPRODUCE.md): USAID's money by the government's own categories, fiscal years 2001 to 2025
+- [figures/usaid_gates_ranked_roster_20261219/REPRODUCE.md](figures/usaid_gates_ranked_roster_20261219/REPRODUCE.md): Organizations in the USAID and Gates Foundation records (four roster pictures; claims in [claims.tsv](figures/usaid_gates_ranked_roster_20261219/claims.tsv) and [TEXT_CLAIMS.tsv](figures/usaid_gates_ranked_roster_20261219/TEXT_CLAIMS.tsv))
+- [figures/usaid_gates_ranked_roster_20261219/summary/REPRODUCE.md](figures/usaid_gates_ranked_roster_20261219/summary/REPRODUCE.md): the same 40 organizations, the one-picture summary (claims in [summary/claims.tsv](figures/usaid_gates_ranked_roster_20261219/summary/claims.tsv))

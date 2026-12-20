@@ -13,9 +13,11 @@ order, the lines they print, the tolerance for another machine, the dialect of e
 - `figures/usaid_media_label/REPRODUCE.md`
 - `figures/usaid_largest_partners/REPRODUCE.md`
 - `figures/usaid_by_category/REPRODUCE.md`
+- `figures/usaid_gates_ranked_roster_20261219/REPRODUCE.md` (its one-picture summary: `figures/usaid_gates_ranked_roster_20261219/summary/REPRODUCE.md`)
 
 Three of them (the media label, the largest partners, the categories) also rebuild their tables from ForeignAssistance.gov's
-complete file (3.75 GB, not included): their step "From the government's file" says how.
+complete file (3.75 GB, not included): their step "From the government's file" says how. The roster of
+`usaid_gates_ranked_roster_20261219` gives an optional recount from the original files under its step "Original data".
 
 ## Every file at the top
 | file | what it is |
