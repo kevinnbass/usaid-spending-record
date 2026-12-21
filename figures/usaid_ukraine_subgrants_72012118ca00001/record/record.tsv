@@ -1,0 +1,186 @@
+id	value	what	source_file	source_row	source_column	source_words
+award	72012118CA00001	Agreement number	record/inputs/award.json	PRIME	fain	72012118CA00001
+agency	USAID	Awarding agency	record/inputs/award.json	PRIME	awarding_agency.toptier_agency.abbreviation	USAID
+instrument	COOPERATIVE AGREEMENT (B)	Assistance type	record/inputs/award.json	PRIME	type_description	COOPERATIVE AGREEMENT (B)
+prime_name	MISCELLANEOUS FOREIGN AWARDEES	Recipient field in the award detail	record/inputs/award.json	PRIME	recipient.recipient_name	MISCELLANEOUS FOREIGN AWARDEES
+prime_address	1275 FIRST ST NE, WASHINGTON, DC	Address on that listing	record/inputs/award.json	PRIME	recipient.location.{address_line1,city_name,state_code}	1275 FIRST ST NE, WASHINGTON, DC
+prime_country	UKRAINE	Prime place of performance	record/inputs/award.json	PRIME	place_of_performance.country_name	UKRAINE
+prime_code	UKR	Prime performance country code	record/inputs/award.json	PRIME	place_of_performance.location_country_code	UKR
+prime_count	129	Subaward count in the same reporting system	record/inputs/award.json	PRIME	subaward_count	129
+prime_subamount	31145780.54	Subaward total in the same reporting system	record/inputs/award.json	PRIME	total_subaward_amount	31145780.54
+sheet_award	72012118CA00001	Award Number	record/inputs/publication-022.pdf	PDF p. 97	Award Number	72012118CA00001
+program	Media Program in Ukraine	Activity Name	record/inputs/publication-022.pdf	PDF p. 97	Activity Name	Media Program in Ukraine
+partner_label	Implementing Partner(s) / POC:	field	record/inputs/publication-022.pdf	PDF p. 96	field	Implementing Partner(s) / POC:
+partner	Internews,	Implementing Partner(s) / POC	record/inputs/publication-022.pdf	PDF p. 97	Implementing Partner(s) / POC	Internews,
+NORC.date	AUGUST 2023	Cover	record/inputs/publication-018.pdf	PDF p. 2	Cover	AUGUST 2023
+NORC.author	Contractor: NORC at the University of Chicago	Submitted by	record/inputs/publication-018.pdf	PDF p. 2	Submitted by	Contractor: NORC at the University of Chicago
+NORC.program	Name: Media Program in Ukraine (MPU)	Annex A1	record/inputs/publication-018.pdf	PDF p. 70	Annex A1	Name: Media Program in Ukraine (MPU)
+NORC.implementer	Implementer: Internews Network	Annex A1	record/inputs/publication-018.pdf	PDF p. 70	Annex A1	Implementer: Internews Network
+NORC.count	49	Program activities	record/inputs/publication-018.pdf	PDF p. 72	Program activities	In 2022, 49 sub-grants were awarded.
+NORC.annual	o) MPU Annual Report October 2021-September 2022	Annex G, item 3(o)	record/inputs/publication-018.pdf	PDF p. 137	Annex G, item 3(o)	o) MPU Annual Report October 2021-September 2022
+NORC.list	q) Attachment 2 List of Subgrants October 2021-September 2022	Annex G, item 3(q)	record/inputs/publication-018.pdf	PDF p. 137	Annex G, item 3(q)	q) Attachment 2 List of Subgrants October 2021-September 2022
+S001	SG-R-UA1854-4 IMI	One reported subgrant, square 1	record/inputs/reports.jsonl	1	fields.Sub-Award ID	U3.FY2019.p0005 result 8
+S002	SG-R-UA1854-5 KPCMR	One reported subgrant, square 2	record/inputs/reports.jsonl	2	fields.Sub-Award ID	U3.FY2019.p0019 result 21
+S003	SG-F-UA1854-18 CEDEM	One reported subgrant, square 3	record/inputs/reports.jsonl	3	fields.Sub-Award ID	U3.FY2019.p0019 result 31
+S004	SG-F-UA1854-6 HR	One reported subgrant, square 4	record/inputs/reports.jsonl	4	fields.Sub-Award ID	U3.FY2019.p0020 result 5
+S005	SG-R-UA1854-10 SF	One reported subgrant, square 5	record/inputs/reports.jsonl	5	fields.Sub-Award ID	U3.FY2019.p0006 result 21
+S006	SG-R-UA1854-11 DM	One reported subgrant, square 6	record/inputs/reports.jsonl	6	fields.Sub-Award ID	U3.FY2019.p0004 result 100
+S007	SG-R-UA1854-12 IUA	One reported subgrant, square 7	record/inputs/reports.jsonl	7	fields.Sub-Award ID	U3.FY2019.p0004 result 30
+S008	SG-R-UA1854-13 AUP	One reported subgrant, square 8	record/inputs/reports.jsonl	8	fields.Sub-Award ID	U3.FY2019.p0006 result 60
+S009	SG-R-UA1854-15 IAB/NAM	One reported subgrant, square 9	record/inputs/reports.jsonl	9	fields.Sub-Award ID	U3.FY2019.p0013 result 75
+S010	SG-R-UA1854-16 POID	One reported subgrant, square 10	record/inputs/reports.jsonl	10	fields.Sub-Award ID	U3.FY2019.p0017 result 92
+S011	SG-R-UA1854-17 TPC	One reported subgrant, square 11	record/inputs/reports.jsonl	11	fields.Sub-Award ID	U3.FY2019.p0017 result 14
+S012	SG-R-UA1854-8 DII	One reported subgrant, square 12	record/inputs/reports.jsonl	12	fields.Sub-Award ID	U3.FY2019.p0022 result 20
+S013	SG-R-UA1854-14 ZNUA	One reported subgrant, square 13	record/inputs/reports.jsonl	13	fields.Sub-Award ID	U3.FY2019.p0020 result 9
+S014	SG-F-UA1854-19 IPC	One reported subgrant, square 14	record/inputs/reports.jsonl	14	fields.Sub-Award ID	U3.FY2019.p0017 result 100
+S015	SG-F-UA1854-7 IPI	One reported subgrant, square 15	record/inputs/reports.jsonl	15	fields.Sub-Award ID	U3.FY2019.p0024 result 90
+S016	SG-R-UA1854-20 RPDI	One reported subgrant, square 16	record/inputs/reports.jsonl	16	fields.Sub-Award ID	U3.FY2019.p0020 result 47
+S017	SG-R-UA1854-22 VPC	One reported subgrant, square 17	record/inputs/reports.jsonl	17	fields.Sub-Award ID	U3.FY2019.p0026 result 70
+S018	SG-R-UA1854-24 UA:PBC	One reported subgrant, square 18	record/inputs/reports.jsonl	18	fields.Sub-Award ID	U3.FY2019.p0004 result 49
+S019	SG-R-UA1854-21 TOM14	One reported subgrant, square 19	record/inputs/reports.jsonl	19	fields.Sub-Award ID	U3.FY2019.p0014 result 90
+S020	SG-R-UA1854-27 IAB/NAM	One reported subgrant, square 20	record/inputs/reports.jsonl	20	fields.Sub-Award ID	U3.FY2019.p0024 result 54
+S021	SG-F-UA1854-29 MDF	One reported subgrant, square 21	record/inputs/reports.jsonl	21	fields.Sub-Award ID	U3.FY2019.p0031 result 25
+S022	SG-R-UA1854-32 IUA	One reported subgrant, square 22	record/inputs/reports.jsonl	22	fields.Sub-Award ID	U3.FY2019.p0031 result 16
+S023	SG-F-UA1854-33 LIGA	One reported subgrant, square 23	record/inputs/reports.jsonl	23	fields.Sub-Award ID	U3.FY2019.p0031 result 23
+S024	SG-F-UA1854-36 VL	One reported subgrant, square 24	record/inputs/reports.jsonl	24	fields.Sub-Award ID	U3.FY2019.p0031 result 56
+S025	SG-F-UA1854-37 IR	One reported subgrant, square 25	record/inputs/reports.jsonl	25	fields.Sub-Award ID	U3.FY2019.p0029 result 72
+S026	SG-R-UA1854-34 IAB/NAM	One reported subgrant, square 26	record/inputs/reports.jsonl	26	fields.Sub-Award ID	U3.FY2019.p0033 result 38
+S027	SG-F-UA1854-39 MDC	One reported subgrant, square 27	record/inputs/reports.jsonl	27	fields.Sub-Award ID	U3.FY2019.p0030 result 68
+S028	SG-F-UA1854-40 DRGBL	One reported subgrant, square 28	record/inputs/reports.jsonl	28	fields.Sub-Award ID	U3.FY2019.p0031 result 98
+S029	SG-F-UA1854-41 LIGA	One reported subgrant, square 29	record/inputs/reports.jsonl	29	fields.Sub-Award ID	U3.FY2019.p0030 result 97
+S030	SG-R-UA1854-35 K&K	One reported subgrant, square 30	record/inputs/reports.jsonl	30	fields.Sub-Award ID	U3.FY2019.p0031 result 26
+S031	SG-F-UA1854-38 FE	One reported subgrant, square 31	record/inputs/reports.jsonl	31	fields.Sub-Award ID	U3.FY2019.p0022 result 50
+S032	SG-F-UA1854-42 KEI	One reported subgrant, square 32	record/inputs/reports.jsonl	32	fields.Sub-Award ID	U3.FY2019.p0031 result 13
+S033	SG-F-UA1854-43 OCVU	One reported subgrant, square 33	record/inputs/reports.jsonl	33	fields.Sub-Award ID	U3.FY2019.p0033 result 21
+S034	SG-R-UA1854-44 UCMC	One reported subgrant, square 34	record/inputs/reports.jsonl	34	fields.Sub-Award ID	U3.FY2019.p0032 result 53
+S035	SG-R-UA1854-45 UTT	One reported subgrant, square 35	record/inputs/reports.jsonl	35	fields.Sub-Award ID	U3.FY2019.p0031 result 88
+S036	SG-F-UA1854-46 YCL	One reported subgrant, square 36	record/inputs/reports.jsonl	36	fields.Sub-Award ID	U3.FY2019.p0032 result 22
+S037	SG-F-UA1854-47 UP	One reported subgrant, square 37	record/inputs/reports.jsonl	37	fields.Sub-Award ID	U3.FY2019.p0030 result 23
+S038	SG-F-UA1854-48 AFJ	One reported subgrant, square 38	record/inputs/reports.jsonl	38	fields.Sub-Award ID	U3.FY2020.p0033 result 25
+S039	SG-F-UA1854-49 HRP	One reported subgrant, square 39	record/inputs/reports.jsonl	39	fields.Sub-Award ID	U3.FY2020.p0028 result 75
+S040	SG-F-UA1854-50 CC	One reported subgrant, square 40	record/inputs/reports.jsonl	40	fields.Sub-Award ID	U3.FY2020.p0032 result 35
+S041	SG-R-UA1854-53 DII (FAA)	One reported subgrant, square 41	record/inputs/reports.jsonl	41	fields.Sub-Award ID	U3.FY2020.p0026 result 47
+S042	SG-F-UA1854-62 CEDEM	One reported subgrant, square 42	record/inputs/reports.jsonl	42	fields.Sub-Award ID	U3.FY2020.p0017 result 80
+S043	SG-R-UA1854-52 IAB/NAM	One reported subgrant, square 43	record/inputs/reports.jsonl	43	fields.Sub-Award ID	U3.FY2020.p0012 result 12
+S044	SG-R-UA1854-61 POID	One reported subgrant, square 44	record/inputs/reports.jsonl	44	fields.Sub-Award ID	U3.FY2020.p0018 result 14
+S045	SG-F-UA1854-60 IPI	One reported subgrant, square 45	record/inputs/reports.jsonl	45	fields.Sub-Award ID	U3.FY2020.p0024 result 46
+S046	SG-F-UA1854-63 IPC	One reported subgrant, square 46	record/inputs/reports.jsonl	46	fields.Sub-Award ID	U3.FY2020.p0017 result 18
+S047	SG-R-UA1854-54 KPCMR	One reported subgrant, square 47	record/inputs/reports.jsonl	47	fields.Sub-Award ID	U3.FY2020.p0017 result 54
+S048	SG-R-UA1854-55 TPC	One reported subgrant, square 48	record/inputs/reports.jsonl	48	fields.Sub-Award ID	U3.FY2020.p0016 result 59
+S049	SG-R-UA1854-57 VPC	One reported subgrant, square 49	record/inputs/reports.jsonl	49	fields.Sub-Award ID	U3.FY2020.p0023 result 55
+S050	SG-R-UA1854-58 TOM14	One reported subgrant, square 50	record/inputs/reports.jsonl	50	fields.Sub-Award ID	U3.FY2020.p0016 result 33
+S051	SG-R-UA1854-59 RPDI	One reported subgrant, square 51	record/inputs/reports.jsonl	51	fields.Sub-Award ID	U3.FY2020.p0011 result 4
+S052	SG-R-UA1854-60 MCIR	One reported subgrant, square 52	record/inputs/reports.jsonl	52	fields.Sub-Award ID	U3.FY2020.p0033 result 45
+S053	SG-F-UA1854-66 SI	One reported subgrant, square 53	record/inputs/reports.jsonl	53	fields.Sub-Award ID	U3.FY2020.p0029 result 91
+S054	SG-F-UA1854-69 AFJ	One reported subgrant, square 54	record/inputs/reports.jsonl	54	fields.Sub-Award ID	U3.FY2020.p0018 result 92
+S055	SG-R-UA1854-70 ZNUA	One reported subgrant, square 55	record/inputs/reports.jsonl	55	fields.Sub-Award ID	U3.FY2020.p0007 result 82
+S056	SG-F-UA1854-74 VOX	One reported subgrant, square 56	record/inputs/reports.jsonl	56	fields.Sub-Award ID	U3.FY2020.p0034 result 20
+S057	SG-R-UA1854-71 LIGA	One reported subgrant, square 57	record/inputs/reports.jsonl	57	fields.Sub-Award ID	U3.FY2020.p0033 result 67
+S058	SG-R-UA1854-72 UTT	One reported subgrant, square 58	record/inputs/reports.jsonl	58	fields.Sub-Award ID	U3.FY2020.p0025 result 63
+S059	SG-R-UA1854-84 SLK LE	One reported subgrant, square 59	record/inputs/reports.jsonl	59	fields.Sub-Award ID	U3.FY2020.p0032 result 94
+S060	SG-F-UA1854-76 MDC	One reported subgrant, square 60	record/inputs/reports.jsonl	60	fields.Sub-Award ID	U3.FY2020.p0033 result 80
+S061	SG-R-UA1854-67 RPR	One reported subgrant, square 61	record/inputs/reports.jsonl	61	fields.Sub-Award ID	U3.FY2020.p0036 result 7
+S062	SG-R-UA1854-75 AUFD	One reported subgrant, square 62	record/inputs/reports.jsonl	62	fields.Sub-Award ID	U3.FY2020.p0035 result 3
+S063	SG-F-UA1854-68 LMF	One reported subgrant, square 63	record/inputs/reports.jsonl	63	fields.Sub-Award ID	U3.FY2020.p0031 result 61
+S064	SG-F-UA1854-80 HR	One reported subgrant, square 64	record/inputs/reports.jsonl	64	fields.Sub-Award ID	U3.FY2020.p0032 result 59
+S065	SG-R-UA1854-79 CHNT	One reported subgrant, square 65	record/inputs/reports.jsonl	65	fields.Sub-Award ID	U3.FY2020.p0034 result 51
+S066	SGR-UA1854-FD-102	One reported subgrant, square 66	record/inputs/reports.jsonl	66	fields.Sub-Award ID	U3.FY2020.p0023 result 71
+S067	SG-R-UA1854-81 HR	One reported subgrant, square 67	record/inputs/reports.jsonl	67	fields.Sub-Award ID	U3.FY2020.p0034 result 61
+S068	SG-F-UA1854-82 VL	One reported subgrant, square 68	record/inputs/reports.jsonl	68	fields.Sub-Award ID	U3.FY2020.p0033 result 32
+S069	SG-R-UA1854-77 UTT	One reported subgrant, square 69	record/inputs/reports.jsonl	69	fields.Sub-Award ID	U3.FY2020.p0034 result 36
+S070	SG-R-UA1854-83 SLK FS	One reported subgrant, square 70	record/inputs/reports.jsonl	70	fields.Sub-Award ID	U3.FY2020.p0032 result 77
+S071	SG-R-UA1854-85 LIGA	One reported subgrant, square 71	record/inputs/reports.jsonl	71	fields.Sub-Award ID	U3.FY2021.p0033 result 1
+S072	SG-F-UA1854-86 CJE	One reported subgrant, square 72	record/inputs/reports.jsonl	72	fields.Sub-Award ID	U3.FY2021.p0017 result 73
+S073	SG-F-UA1854-90 IPI	One reported subgrant, square 73	record/inputs/reports.jsonl	73	fields.Sub-Award ID	U3.FY2021.p0013 result 67
+S074	SG-F-UA1854-92 DII	One reported subgrant, square 74	record/inputs/reports.jsonl	74	fields.Sub-Award ID	U3.FY2021.p0032 result 34
+S075	SG-F-UA1854-95 CEDEM	One reported subgrant, square 75	record/inputs/reports.jsonl	75	fields.Sub-Award ID	U3.FY2021.p0018 result 91
+S076	SG-R-UA1854-88 KPCMR	One reported subgrant, square 76	record/inputs/reports.jsonl	76	fields.Sub-Award ID	U3.FY2021.p0009 result 37
+S077	SG-R-UA1854-91 IAB/NAM	One reported subgrant, square 77	record/inputs/reports.jsonl	77	fields.Sub-Award ID	U3.FY2021.p0004 result 54
+S078	SG-R-UA1854-93 VPC	One reported subgrant, square 78	record/inputs/reports.jsonl	78	fields.Sub-Award ID	U3.FY2021.p0014 result 35
+S079	SG-R-UA1854-94 POID	One reported subgrant, square 79	record/inputs/reports.jsonl	79	fields.Sub-Award ID	U3.FY2021.p0009 result 100
+S080	SG-F-UA1854-97 IPC	One reported subgrant, square 80	record/inputs/reports.jsonl	80	fields.Sub-Award ID	U3.FY2021.p0018 result 66
+S081	SG-F-UA1854-98 ABO	One reported subgrant, square 81	record/inputs/reports.jsonl	81	fields.Sub-Award ID	U3.FY2021.p0034 result 67
+S082	SG-R-UA1854-89 TOM14	One reported subgrant, square 82	record/inputs/reports.jsonl	82	fields.Sub-Award ID	U3.FY2021.p0011 result 75
+S083	SGR-UA1854-FD-101 TPC	One reported subgrant, square 83	record/inputs/reports.jsonl	83	fields.Sub-Award ID	U3.FY2021.p0009 result 35
+S084	SGF-UA1854-FD-103 AFJ	One reported subgrant, square 84	record/inputs/reports.jsonl	84	fields.Sub-Award ID	U3.FY2021.p0018 result 59
+S085	SGR-UA1854-FD-105	One reported subgrant, square 85	record/inputs/reports.jsonl	85	fields.Sub-Award ID	U3.FY2021.p0031 result 48
+S086	SGR-UA1854-FD-106	One reported subgrant, square 86	record/inputs/reports.jsonl	86	fields.Sub-Award ID	U3.FY2021.p0031 result 89
+S087	SGF-IN-UA1854-FD-100	One reported subgrant, square 87	record/inputs/reports.jsonl	87	fields.Sub-Award ID	U3.FY2022.p0034 result 46
+S088	SGF-IN-UA1854-FD-104	One reported subgrant, square 88	record/inputs/reports.jsonl	88	fields.Sub-Award ID	U3.FY2022.p0033 result 38
+S089	SGF-UA1854-FD-107	One reported subgrant, square 89	record/inputs/reports.jsonl	89	fields.Sub-Award ID	U3.FY2022.p0028 result 63
+S090	SGF-UA1854-FD-108	One reported subgrant, square 90	record/inputs/reports.jsonl	90	fields.Sub-Award ID	U3.FY2022.p0032 result 60
+S091	SGF-IN-UA1854-FD-109	One reported subgrant, square 91	record/inputs/reports.jsonl	91	fields.Sub-Award ID	U3.FY2022.p0019 result 4
+S092	SGF-IN-UA1854-FD-111	One reported subgrant, square 92	record/inputs/reports.jsonl	92	fields.Sub-Award ID	U3.FY2022.p0018 result 57
+S093	SGF-IN-UA1854-FD-110	One reported subgrant, square 93	record/inputs/reports.jsonl	93	fields.Sub-Award ID	U3.FY2022.p0026 result 15
+S094	SGF-IN-UA1854-FD-112	One reported subgrant, square 94	record/inputs/reports.jsonl	94	fields.Sub-Award ID	U3.FY2022.p0026 result 55
+S095	SGF-IN-UA1854-FD-125	One reported subgrant, square 95	record/inputs/reports.jsonl	95	fields.Sub-Award ID	U3.FY2022.p0032 result 36
+S096	SGR-IN-UA1854-FD-118	One reported subgrant, square 96	record/inputs/reports.jsonl	96	fields.Sub-Award ID	U3.FY2022.p0028 result 33
+S097	SGF-IN-UA1854-FD-122, IPC	One reported subgrant, square 97	record/inputs/reports.jsonl	97	fields.Sub-Award ID	U3.FY2023.p0012 result 82
+S098	SGF-IN-UA1854-FD-124	One reported subgrant, square 98	record/inputs/reports.jsonl	98	fields.Sub-Award ID	U3.FY2023.p0012 result 72
+S099	SGF-IN-UA1854-FD-126	One reported subgrant, square 99	record/inputs/reports.jsonl	99	fields.Sub-Award ID	U3.FY2023.p0013 result 63
+S100	SGR-IN-UA1854-FD-132	One reported subgrant, square 100	record/inputs/reports.jsonl	100	fields.Sub-Award ID	U3.FY2023.p0005 result 97
+S101	SGF-IN-UA1854-FD-129	One reported subgrant, square 101	record/inputs/reports.jsonl	101	fields.Sub-Award ID	U3.FY2023.p0012 result 54
+S102	SGR-IN-UA1854-FD-130	One reported subgrant, square 102	record/inputs/reports.jsonl	102	fields.Sub-Award ID	U3.FY2023.p0009 result 9
+S103	SGR-IN-UA1854-FD-133	One reported subgrant, square 103	record/inputs/reports.jsonl	103	fields.Sub-Award ID	U3.FY2023.p0013 result 81
+S104	SGR-IN-UA1854-FD-128	One reported subgrant, square 104	record/inputs/reports.jsonl	104	fields.Sub-Award ID	U3.FY2023.p0017 result 73
+S105	SGR-IN-UA1854-FD-131	One reported subgrant, square 105	record/inputs/reports.jsonl	105	fields.Sub-Award ID	U3.FY2023.p0023 result 69
+S106	SGR-IN-UA1854-FD-139	One reported subgrant, square 106	record/inputs/reports.jsonl	106	fields.Sub-Award ID	U3.FY2023.p0004 result 73
+S107	SGF-IN-UA1854-FD-140	One reported subgrant, square 107	record/inputs/reports.jsonl	107	fields.Sub-Award ID	U3.FY2023.p0012 result 80
+S108	SGR-IN-UA1854-FD-137	One reported subgrant, square 108	record/inputs/reports.jsonl	108	fields.Sub-Award ID	U3.FY2023.p0019 result 96
+S109	SGF-IN-UA1854-FD-142	One reported subgrant, square 109	record/inputs/reports.jsonl	109	fields.Sub-Award ID	U3.FY2023.p0028 result 92
+S110	SGF-IN-UA1854-FD-143	One reported subgrant, square 110	record/inputs/reports.jsonl	110	fields.Sub-Award ID	U3.FY2023.p0014 result 12
+S111	SGF-IN-UA1854-FD-146	One reported subgrant, square 111	record/inputs/reports.jsonl	111	fields.Sub-Award ID	U3.FY2023.p0030 result 11
+S112	SGF-IN-UA1854-FD-148	One reported subgrant, square 112	record/inputs/reports.jsonl	112	fields.Sub-Award ID	U3.FY2023.p0028 result 69
+S113	SGF-IN-UA1854-FD-150, CJE	One reported subgrant, square 113	record/inputs/reports.jsonl	113	fields.Sub-Award ID	U3.FY2023.p0023 result 27
+S114	SGR-IN-UA1854-FD-149	One reported subgrant, square 114	record/inputs/reports.jsonl	114	fields.Sub-Award ID	U3.FY2023.p0002 result 48
+S115	515763	One reported subgrant, square 115	record/inputs/reports.jsonl	115	fields.Sub-Award ID	U3.FY2023.p0012 result 71
+S116	SGR-IN-UA1854-FD-156	One reported subgrant, square 116	record/inputs/reports.jsonl	116	fields.Sub-Award ID	U3.FY2023.p0005 result 20
+S117	SGF-IN-UA1854-FD-164, IPI	One reported subgrant, square 117	record/inputs/reports.jsonl	117	fields.Sub-Award ID	U3.FY2023.p0013 result 15
+S118	SGF-IN-UA1854-FD-161	One reported subgrant, square 118	record/inputs/reports.jsonl	118	fields.Sub-Award ID	U3.FY2023.p0023 result 87
+S119	SGR-IN-UA1854-FD-163	One reported subgrant, square 119	record/inputs/reports.jsonl	119	fields.Sub-Award ID	U3.FY2023.p0002 result 60
+S120	SGF-IN-UA1854-FD-165	One reported subgrant, square 120	record/inputs/reports.jsonl	120	fields.Sub-Award ID	U3.FY2023.p0022 result 73
+S121	SGF-IN-UA1854-FD-166, WR	One reported subgrant, square 121	record/inputs/reports.jsonl	121	fields.Sub-Award ID	U3.FY2023.p0033 result 4
+S122	SGR-IN-UA1854-FD-167	One reported subgrant, square 122	record/inputs/reports.jsonl	122	fields.Sub-Award ID	U3.FY2023.p0026 result 7
+S123	SGF-IN-UA1854-FD-168	One reported subgrant, square 123	record/inputs/reports.jsonl	123	fields.Sub-Award ID	U3.FY2023.p0028 result 19
+S124	SGR-IN-UA1854-FD-171	One reported subgrant, square 124	record/inputs/reports.jsonl	124	fields.Sub-Award ID	U3.FY2023.p0008 result 3
+S125	SGF-IN-UA1854-FD-169	One reported subgrant, square 125	record/inputs/reports.jsonl	125	fields.Sub-Award ID	U3.FY2023.p0031 result 66
+S126	SGR-IN-UA1854-FD-191	One reported subgrant, square 126	record/inputs/reports.jsonl	126	fields.Sub-Award ID	U3.FY2023.p0005 result 64
+S127	SGR-IN-UA1854-FD-193	One reported subgrant, square 127	record/inputs/reports.jsonl	127	fields.Sub-Award ID	U3.FY2023.p0017 result 53
+S128	SGF-IN-UA1854-FD-194	One reported subgrant, square 128	record/inputs/reports.jsonl	128	fields.Sub-Award ID	U3.FY2023.p0027 result 61
+S129	SGF-IN-UA1854-FD-192	One reported subgrant, square 129	record/inputs/reports.jsonl	129	fields.Sub-Award ID	U3.FY2023.p0016 result 28
+report_prime	MISCELLANEOUS FOREIGN CONTRACTORS	Prime label on every subgrant report	record/inputs/reports.jsonl	all	fields.Prime Recipient Name	
+report_date_start	2018-12-15	First Sub-Award Date	record/subgrants.tsv	1	date	
+report_date_end	2023-09-11	Last Sub-Award Date	record/subgrants.tsv	129	date	
+FY2022_only.distinct_subgrant_ids	7	Distinct IDs	record/windows.tsv	FY2022_only	distinct_subgrant_ids	2021-10-01 to 2021-12-31
+FY2022_only.distinct_date_values	3	Distinct dates	record/windows.tsv	FY2022_only	distinct_date_values	2021-10-01 to 2021-12-31
+FY2022_only.reported_amount_usd	518083.37	Sum of reported amounts in USD	record/windows.tsv	FY2022_only	reported_amount_usd	2021-10-01 to 2021-12-31
+FY2022_only.UA_in_both	7	UA in both fields	record/windows.tsv	FY2022_only	UA_in_both	2021-10-01 to 2021-12-31
+both.distinct_subgrant_ids	3	Distinct IDs	record/windows.tsv	both	distinct_subgrant_ids	2022-01-01 to 2022-09-30
+both.distinct_date_values	3	Distinct dates	record/windows.tsv	both	distinct_date_values	2022-01-01 to 2022-09-30
+both.reported_amount_usd	165360.61	Sum of reported amounts in USD	record/windows.tsv	both	reported_amount_usd	2022-01-01 to 2022-09-30
+both.UA_in_both	3	UA in both fields	record/windows.tsv	both	UA_in_both	2022-01-01 to 2022-09-30
+CY2022_only.distinct_subgrant_ids	2	Distinct IDs	record/windows.tsv	CY2022_only	distinct_subgrant_ids	2022-10-01 to 2022-12-31
+CY2022_only.distinct_date_values	2	Distinct dates	record/windows.tsv	CY2022_only	distinct_date_values	2022-10-01 to 2022-12-31
+CY2022_only.reported_amount_usd	498786.01	Sum of reported amounts in USD	record/windows.tsv	CY2022_only	reported_amount_usd	2022-10-01 to 2022-12-31
+CY2022_only.UA_in_both	2	UA in both fields	record/windows.tsv	CY2022_only	UA_in_both	2022-10-01 to 2022-12-31
+FY2022.distinct_subgrant_ids	10	Distinct IDs	record/windows.tsv	FY2022	distinct_subgrant_ids	2021-10-01 to 2022-09-30
+FY2022.distinct_date_values	6	Distinct dates	record/windows.tsv	FY2022	distinct_date_values	2021-10-01 to 2022-09-30
+FY2022.reported_amount_usd	683443.98	Sum of reported amounts in USD	record/windows.tsv	FY2022	reported_amount_usd	2021-10-01 to 2022-09-30
+FY2022.UA_in_both	10	UA in both fields	record/windows.tsv	FY2022	UA_in_both	2021-10-01 to 2022-09-30
+CY2022.distinct_subgrant_ids	5	Distinct IDs	record/windows.tsv	CY2022	distinct_subgrant_ids	2022-01-01 to 2022-12-31
+CY2022.distinct_date_values	5	Distinct dates	record/windows.tsv	CY2022	distinct_date_values	2022-01-01 to 2022-12-31
+CY2022.reported_amount_usd	664146.62	Sum of reported amounts in USD	record/windows.tsv	CY2022	reported_amount_usd	2022-01-01 to 2022-12-31
+CY2022.UA_in_both	5	UA in both fields	record/windows.tsv	CY2022	UA_in_both	2022-01-01 to 2022-12-31
+either_window.distinct_subgrant_ids	12	Distinct IDs	record/windows.tsv	either_window	distinct_subgrant_ids	2021-10-01 to 2022-12-31
+either_window.distinct_date_values	8	Distinct dates	record/windows.tsv	either_window	distinct_date_values	2021-10-01 to 2022-12-31
+either_window.reported_amount_usd	1182229.99	Sum of reported amounts in USD	record/windows.tsv	either_window	reported_amount_usd	2021-10-01 to 2022-12-31
+either_window.UA_in_both	12	UA in both fields	record/windows.tsv	either_window	UA_in_both	2021-10-01 to 2022-12-31
+all_saved.distinct_subgrant_ids	129	Distinct IDs	record/windows.tsv	all_saved	distinct_subgrant_ids	2018-12-15 to 2023-09-11
+all_saved.distinct_date_values	63	Distinct dates	record/windows.tsv	all_saved	distinct_date_values	2018-12-15 to 2023-09-11
+all_saved.reported_amount_usd	31145780.54	Sum of reported amounts in USD	record/windows.tsv	all_saved	reported_amount_usd	2018-12-15 to 2023-09-11
+all_saved.UA_in_both	129	UA in both fields	record/windows.tsv	all_saved	UA_in_both	2018-12-15 to 2023-09-11
+address_code	UA	Country code on every subrecipient address	record/subgrants.tsv	all	recipient_code	
+performance_code	UA	Country code on every subaward performance location	record/subgrants.tsv	all	performance_code	
+country_names	null	Both country_name fields on every subgrant report	record/inputs/reports.jsonl	all	fields.{Sub-Recipient Location,Sub-Award Primary Place of Performance}.country_name	
+payment_scope	Reported amounts only	No payment measure in these reports	record/inputs/reports.jsonl	all	fields.Sub-Award Amount	
+coverage_scope	Program coverage unknown	No common ID list links the two counts	record/inputs/publication-018.pdf	PDF pp. 72 and 137	Program activities and Annex G, item 3	

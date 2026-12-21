@@ -1,19 +1,13 @@
 # usaid-spending-record
 
-Figures drawn from the U.S. government's spending files. Each folder under `figures/` holds the figure, the record behind
-every mark, its sources (address, date saved, sha256), the scripts that rebuild it, a table of every element drawn, the
-factual sentences placed with it, what was compared with what, and its limits.
+Figures drawn from U.S. government spending records. Each folder under `figures/` includes its source addresses, dates and hashes, the record behind each mark, scripts, factual statements, checks and limits.
 
 ## What the dollars are
-Every USAID dollar here is an obligation (money committed in USAID's books, not money paid), from the government's own
-files as each folder's `sources.tsv` names them: ForeignAssistance.gov's complete file as the site built it on
-September 2, 2026 (all six figures), and USAspending.gov's award files (the three figures with the Gates Foundation). The
-Gates Foundation's amounts are commitments, from its Committed Grants Database as saved Dec. 6, 2026.
+The six figures using the ForeignAssistance.gov file report USAID obligations, or money committed in the agency’s books. The government built that file on September 2, 2026. The three Gates Foundation comparisons also use USAspending.gov award files. Foundation amounts are commitments in the Committed Grants Database saved December 6, 2026.
 
-No dollar here is tied to an activity that a document of the USAID Files describes. Those documents, their catalogue and
-their analysis have their own home, the repository github.com/kevinnbass/usaid-files-analysis. Where a figure here tags
-an award number that such a document prints (the media label, two awards; the trace map, one), the amount beside it is
-that award's obligations in the government's records, by number only, not the cost of what the document describes.
+The Ukraine agreement figure uses a different measure. It sums the Sub-Award Amount reported to USAspending once per distinct subgrant ID on one cooperative agreement. Keep that sum separate from prime obligations, outlays and payments.
+
+No amount here establishes the cost of an activity described in the USAID Files. Where the media label and trace map figures use an award number printed in those documents, the amount is the award’s obligations linked by that number alone. In the Ukraine figure, an activity sheet identifies the agreement and implementing partner. A program review supplies context about coverage. Neither document supplies the reported subgrant total. The document analysis is in [usaid-files-analysis](https://github.com/kevinnbass/usaid-files-analysis).
 
 ## Figures
 ### USAID and the Gates Foundation: the 848 organisations on both lists, traced
@@ -72,11 +66,17 @@ USAID's obligations of fiscal years 2001 to 2025, $483.2 billion, by the governm
 
 Folder: [figures/usaid_by_category/](figures/usaid_by_category/) (`REPRODUCE.md`, `AUDIT.md`, `LIMITS.md`).
 
+### Reported subgrants under USAID agreement 72012118CA00001
+Status: not yet posted
+
+![All 129 saved subgrant IDs carry Ukraine’s code in both location fields.](figures/usaid_ukraine_subgrants_72012118ca00001/card.png)
+
+USAspending lists a Washington, DC address for the generic prime recipient and Ukraine as the place of performance. All 129 distinct subgrant IDs in the saved reports carry UA for both the subrecipient’s address and the place of performance. The reported amounts total $31,145,780.54. The reports do not establish payments or coverage of every program subgrant.
+
+[Records and open questions](figures/usaid_ukraine_subgrants_72012118ca00001/) · [Reproduce](figures/usaid_ukraine_subgrants_72012118ca00001/REPRODUCE.md) · [Checks](figures/usaid_ukraine_subgrants_72012118ca00001/AUDIT.md) · [Limits](figures/usaid_ukraine_subgrants_72012118ca00001/LIMITS.md)
+
 ## What the figures do not say
-Obligations are commitments in USAID's books and the foundation's amounts are commitments: neither is money paid. Two
-funders giving to the same organisation does not mean either paid the other. None of these records shows what any
-organisation did with the money. Categories are the government's own labels of how an activity was filed, not what was
-done. Each figure's `LIMITS.md` gives every limit the figure prints, word for word.
+USAID obligations, foundation commitments and reported subgrant amounts are separate measures. None establishes how much a recipient was paid or retained. A shared recipient does not show that one funder paid the other. Categories describe how an activity was filed. Each figure’s `LIMITS.md` explains its scope and open questions.
 
 ## More
 [REPRODUCE.md](REPRODUCE.md) to check the tree and rebuild each figure; [AGENTS.md](AGENTS.md) for the layout and how to

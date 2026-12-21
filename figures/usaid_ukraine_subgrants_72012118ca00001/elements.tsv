@@ -1,0 +1,161 @@
+image	element	kind	text	record_ids	left	top	right	bottom	colour	font	px	weight	derivation
+card.png	E001	background			0	0	3000	3640	#faf9f5				
+card.png	E002	text	USAID   ·   MEDIA PROGRAM IN UKRAINE	agency | program | sheet_award	135	96	2032	156	#77736a	inter.woff2	79	640	record/labels.tsv row 1
+card.png	E003	rule			135	222	2865	226	#e1dcd0				
+card.png	E004	accent			135	312	156	834	#c96442				
+card.png	E005	text	129 of 129	all_saved.UA_in_both | prime_count	224	324	2568	667	#141413	newsreader.woff2	455	650	record/labels.tsv row 2
+card.png	E006	text	reported subgrant IDs carry Ukraine’s code twice.	address_code | performance_code | prime_country	224	740	2829	847	#141413	inter.woff2	108	650	record/labels.tsv row 3
+card.png	E007	text	$31,145,780.54 reported under one USAID agreement.	award | agency | all_saved.reported_amount_usd | prime_subamount	135	951	2790	1060	#9a3e20	inter.woff2	102	590	record/labels.tsv row 4
+card.png	E008	square		S001	135	1150	181	1196	#c96442				marks.tsv square 1
+card.png	E009	square		S002	199	1150	245	1196	#c96442				marks.tsv square 2
+card.png	E010	square		S003	263	1150	309	1196	#c96442				marks.tsv square 3
+card.png	E011	square		S004	327	1150	373	1196	#c96442				marks.tsv square 4
+card.png	E012	square		S005	391	1150	437	1196	#c96442				marks.tsv square 5
+card.png	E013	square		S006	455	1150	501	1196	#c96442				marks.tsv square 6
+card.png	E014	square		S007	518	1150	564	1196	#c96442				marks.tsv square 7
+card.png	E015	square		S008	582	1150	628	1196	#c96442				marks.tsv square 8
+card.png	E016	square		S009	646	1150	692	1196	#c96442				marks.tsv square 9
+card.png	E017	square		S010	710	1150	756	1196	#c96442				marks.tsv square 10
+card.png	E018	square		S011	774	1150	820	1196	#c96442				marks.tsv square 11
+card.png	E019	square		S012	838	1150	884	1196	#c96442				marks.tsv square 12
+card.png	E020	square		S013	902	1150	948	1196	#c96442				marks.tsv square 13
+card.png	E021	square		S014	966	1150	1012	1196	#c96442				marks.tsv square 14
+card.png	E022	square		S015	1030	1150	1076	1196	#c96442				marks.tsv square 15
+card.png	E023	square		S016	1094	1150	1140	1196	#c96442				marks.tsv square 16
+card.png	E024	square		S017	1157	1150	1203	1196	#c96442				marks.tsv square 17
+card.png	E025	square		S018	1221	1150	1267	1196	#c96442				marks.tsv square 18
+card.png	E026	square		S019	1285	1150	1331	1196	#c96442				marks.tsv square 19
+card.png	E027	square		S020	1349	1150	1395	1196	#c96442				marks.tsv square 20
+card.png	E028	square		S021	1413	1150	1459	1196	#c96442				marks.tsv square 21
+card.png	E029	square		S022	1477	1150	1523	1196	#c96442				marks.tsv square 22
+card.png	E030	square		S023	1541	1150	1587	1196	#c96442				marks.tsv square 23
+card.png	E031	square		S024	1605	1150	1651	1196	#c96442				marks.tsv square 24
+card.png	E032	square		S025	1669	1150	1715	1196	#c96442				marks.tsv square 25
+card.png	E033	square		S026	1733	1150	1779	1196	#c96442				marks.tsv square 26
+card.png	E034	square		S027	1797	1150	1843	1196	#c96442				marks.tsv square 27
+card.png	E035	square		S028	1860	1150	1906	1196	#c96442				marks.tsv square 28
+card.png	E036	square		S029	1924	1150	1970	1196	#c96442				marks.tsv square 29
+card.png	E037	square		S030	1988	1150	2034	1196	#c96442				marks.tsv square 30
+card.png	E038	square		S031	2052	1150	2098	1196	#c96442				marks.tsv square 31
+card.png	E039	square		S032	2116	1150	2162	1196	#c96442				marks.tsv square 32
+card.png	E040	square		S033	2180	1150	2226	1196	#c96442				marks.tsv square 33
+card.png	E041	square		S034	2244	1150	2290	1196	#c96442				marks.tsv square 34
+card.png	E042	square		S035	2308	1150	2354	1196	#c96442				marks.tsv square 35
+card.png	E043	square		S036	2372	1150	2418	1196	#c96442				marks.tsv square 36
+card.png	E044	square		S037	2436	1150	2482	1196	#c96442				marks.tsv square 37
+card.png	E045	square		S038	2499	1150	2545	1196	#c96442				marks.tsv square 38
+card.png	E046	square		S039	2563	1150	2609	1196	#c96442				marks.tsv square 39
+card.png	E047	square		S040	2627	1150	2673	1196	#c96442				marks.tsv square 40
+card.png	E048	square		S041	2691	1150	2737	1196	#c96442				marks.tsv square 41
+card.png	E049	square		S042	2755	1150	2801	1196	#c96442				marks.tsv square 42
+card.png	E050	square		S043	2819	1150	2865	1196	#c96442				marks.tsv square 43
+card.png	E051	square		S044	135	1215	181	1261	#c96442				marks.tsv square 44
+card.png	E052	square		S045	199	1215	245	1261	#c96442				marks.tsv square 45
+card.png	E053	square		S046	263	1215	309	1261	#c96442				marks.tsv square 46
+card.png	E054	square		S047	327	1215	373	1261	#c96442				marks.tsv square 47
+card.png	E055	square		S048	391	1215	437	1261	#c96442				marks.tsv square 48
+card.png	E056	square		S049	455	1215	501	1261	#c96442				marks.tsv square 49
+card.png	E057	square		S050	518	1215	564	1261	#c96442				marks.tsv square 50
+card.png	E058	square		S051	582	1215	628	1261	#c96442				marks.tsv square 51
+card.png	E059	square		S052	646	1215	692	1261	#c96442				marks.tsv square 52
+card.png	E060	square		S053	710	1215	756	1261	#c96442				marks.tsv square 53
+card.png	E061	square		S054	774	1215	820	1261	#c96442				marks.tsv square 54
+card.png	E062	square		S055	838	1215	884	1261	#c96442				marks.tsv square 55
+card.png	E063	square		S056	902	1215	948	1261	#c96442				marks.tsv square 56
+card.png	E064	square		S057	966	1215	1012	1261	#c96442				marks.tsv square 57
+card.png	E065	square		S058	1030	1215	1076	1261	#c96442				marks.tsv square 58
+card.png	E066	square		S059	1094	1215	1140	1261	#c96442				marks.tsv square 59
+card.png	E067	square		S060	1157	1215	1203	1261	#c96442				marks.tsv square 60
+card.png	E068	square		S061	1221	1215	1267	1261	#c96442				marks.tsv square 61
+card.png	E069	square		S062	1285	1215	1331	1261	#c96442				marks.tsv square 62
+card.png	E070	square		S063	1349	1215	1395	1261	#c96442				marks.tsv square 63
+card.png	E071	square		S064	1413	1215	1459	1261	#c96442				marks.tsv square 64
+card.png	E072	square		S065	1477	1215	1523	1261	#c96442				marks.tsv square 65
+card.png	E073	square		S066	1541	1215	1587	1261	#c96442				marks.tsv square 66
+card.png	E074	square		S067	1605	1215	1651	1261	#c96442				marks.tsv square 67
+card.png	E075	square		S068	1669	1215	1715	1261	#c96442				marks.tsv square 68
+card.png	E076	square		S069	1733	1215	1779	1261	#c96442				marks.tsv square 69
+card.png	E077	square		S070	1797	1215	1843	1261	#c96442				marks.tsv square 70
+card.png	E078	square		S071	1860	1215	1906	1261	#c96442				marks.tsv square 71
+card.png	E079	square		S072	1924	1215	1970	1261	#c96442				marks.tsv square 72
+card.png	E080	square		S073	1988	1215	2034	1261	#c96442				marks.tsv square 73
+card.png	E081	square		S074	2052	1215	2098	1261	#c96442				marks.tsv square 74
+card.png	E082	square		S075	2116	1215	2162	1261	#c96442				marks.tsv square 75
+card.png	E083	square		S076	2180	1215	2226	1261	#c96442				marks.tsv square 76
+card.png	E084	square		S077	2244	1215	2290	1261	#c96442				marks.tsv square 77
+card.png	E085	square		S078	2308	1215	2354	1261	#c96442				marks.tsv square 78
+card.png	E086	square		S079	2372	1215	2418	1261	#c96442				marks.tsv square 79
+card.png	E087	square		S080	2436	1215	2482	1261	#c96442				marks.tsv square 80
+card.png	E088	square		S081	2499	1215	2545	1261	#c96442				marks.tsv square 81
+card.png	E089	square		S082	2563	1215	2609	1261	#c96442				marks.tsv square 82
+card.png	E090	square		S083	2627	1215	2673	1261	#c96442				marks.tsv square 83
+card.png	E091	square		S084	2691	1215	2737	1261	#c96442				marks.tsv square 84
+card.png	E092	square		S085	2755	1215	2801	1261	#c96442				marks.tsv square 85
+card.png	E093	square		S086	2819	1215	2865	1261	#c96442				marks.tsv square 86
+card.png	E094	square		S087	135	1280	181	1326	#c96442				marks.tsv square 87
+card.png	E095	square		S088	199	1280	245	1326	#c96442				marks.tsv square 88
+card.png	E096	square		S089	263	1280	309	1326	#c96442				marks.tsv square 89
+card.png	E097	square		S090	327	1280	373	1326	#c96442				marks.tsv square 90
+card.png	E098	square		S091	391	1280	437	1326	#c96442				marks.tsv square 91
+card.png	E099	square		S092	455	1280	501	1326	#c96442				marks.tsv square 92
+card.png	E100	square		S093	518	1280	564	1326	#c96442				marks.tsv square 93
+card.png	E101	square		S094	582	1280	628	1326	#c96442				marks.tsv square 94
+card.png	E102	square		S095	646	1280	692	1326	#c96442				marks.tsv square 95
+card.png	E103	square		S096	710	1280	756	1326	#c96442				marks.tsv square 96
+card.png	E104	square		S097	774	1280	820	1326	#c96442				marks.tsv square 97
+card.png	E105	square		S098	838	1280	884	1326	#c96442				marks.tsv square 98
+card.png	E106	square		S099	902	1280	948	1326	#c96442				marks.tsv square 99
+card.png	E107	square		S100	966	1280	1012	1326	#c96442				marks.tsv square 100
+card.png	E108	square		S101	1030	1280	1076	1326	#c96442				marks.tsv square 101
+card.png	E109	square		S102	1094	1280	1140	1326	#c96442				marks.tsv square 102
+card.png	E110	square		S103	1157	1280	1203	1326	#c96442				marks.tsv square 103
+card.png	E111	square		S104	1221	1280	1267	1326	#c96442				marks.tsv square 104
+card.png	E112	square		S105	1285	1280	1331	1326	#c96442				marks.tsv square 105
+card.png	E113	square		S106	1349	1280	1395	1326	#c96442				marks.tsv square 106
+card.png	E114	square		S107	1413	1280	1459	1326	#c96442				marks.tsv square 107
+card.png	E115	square		S108	1477	1280	1523	1326	#c96442				marks.tsv square 108
+card.png	E116	square		S109	1541	1280	1587	1326	#c96442				marks.tsv square 109
+card.png	E117	square		S110	1605	1280	1651	1326	#c96442				marks.tsv square 110
+card.png	E118	square		S111	1669	1280	1715	1326	#c96442				marks.tsv square 111
+card.png	E119	square		S112	1733	1280	1779	1326	#c96442				marks.tsv square 112
+card.png	E120	square		S113	1797	1280	1843	1326	#c96442				marks.tsv square 113
+card.png	E121	square		S114	1860	1280	1906	1326	#c96442				marks.tsv square 114
+card.png	E122	square		S115	1924	1280	1970	1326	#c96442				marks.tsv square 115
+card.png	E123	square		S116	1988	1280	2034	1326	#c96442				marks.tsv square 116
+card.png	E124	square		S117	2052	1280	2098	1326	#c96442				marks.tsv square 117
+card.png	E125	square		S118	2116	1280	2162	1326	#c96442				marks.tsv square 118
+card.png	E126	square		S119	2180	1280	2226	1326	#c96442				marks.tsv square 119
+card.png	E127	square		S120	2244	1280	2290	1326	#c96442				marks.tsv square 120
+card.png	E128	square		S121	2308	1280	2354	1326	#c96442				marks.tsv square 121
+card.png	E129	square		S122	2372	1280	2418	1326	#c96442				marks.tsv square 122
+card.png	E130	square		S123	2436	1280	2482	1326	#c96442				marks.tsv square 123
+card.png	E131	square		S124	2499	1280	2545	1326	#c96442				marks.tsv square 124
+card.png	E132	square		S125	2563	1280	2609	1326	#c96442				marks.tsv square 125
+card.png	E133	square		S126	2627	1280	2673	1326	#c96442				marks.tsv square 126
+card.png	E134	square		S127	2691	1280	2737	1326	#c96442				marks.tsv square 127
+card.png	E135	square		S128	2755	1280	2801	1326	#c96442				marks.tsv square 128
+card.png	E136	square		S129	2819	1280	2865	1326	#c96442				marks.tsv square 129
+card.png	E137	text	Each square is one ID with Ukraine (UA) for both the	address_code | performance_code | all_saved.UA_in_both	135	1415	2608	1517	#4a4843	inter.woff2	100	460	record/labels.tsv row 5
+card.png	E138	text	subrecipient’s address and the place of performance.	address_code | performance_code	135	1547	2675	1642	#4a4843	inter.woff2	100	460	record/labels.tsv row 6
+card.png	E139	rule			135	1725	2865	1729	#e1dcd0				
+card.png	E140	text	The prime award lists a D.C. address	prime_address	135	1825	2513	1968	#141413	newsreader.woff2	147	635	record/labels.tsv row 7
+card.png	E141	text	Prime recipient	prime_name	135	2045	801	2135	#4a4843	inter.woff2	93	450	record/labels.tsv row 8
+card.png	E142	text	MISCELLANEOUS FOREIGN AWARDEES	prime_name	1034	2045	2865	2117	#141413	inter.woff2	96	620	record/labels.tsv row 9
+card.png	E143	rule			135	2173	2865	2177	#e1dcd0				
+card.png	E144	text	Address	prime_address	135	2213	502	2284	#4a4843	inter.woff2	93	450	record/labels.tsv row 10
+card.png	E145	text	1275 First St NE, Washington, DC	prime_address	1344	2213	2865	2307	#141413	inter.woff2	96	620	record/labels.tsv row 11
+card.png	E146	rule			135	2341	2865	2345	#e1dcd0				
+card.png	E147	text	Place of performance	prime_country	135	2381	1091	2471	#4a4843	inter.woff2	93	450	record/labels.tsv row 12
+card.png	E148	text	Ukraine	prime_country	2506	2381	2865	2457	#9a3e20	inter.woff2	96	620	record/labels.tsv row 13
+card.png	E149	rule			135	2509	2865	2513	#e1dcd0				
+card.png	E150	text	USAID names Internews as the implementing partner.	partner_label | partner | sheet_award	135	2610	2706	2708	#141413	inter.woff2	100	580	record/labels.tsv row 14
+card.png	E151	text	USAID activity sheet, p. 96	partner_label	135	2775	1176	2854	#4a4843	inter.woff2	81	570	record/labels.tsv row 15
+card.png	E152	text	p. 97	partner	2265	2775	2457	2852	#4a4843	inter.woff2	81	570	record/labels.tsv row 16
+card.png	E153	crop	Implementing Partner(s) / POC:	partner_label	135	2885	2104	3039	#141413				record/labels.tsv row 17, monochrome from SHEET p. 96
+card.png	E154	underline		partner_label	135	3046	2104	3055	#c96442				record/labels.tsv row 17
+card.png	E155	crop	Internews,	partner	2265	2885	2865	3039	#141413				record/labels.tsv row 18, monochrome from SHEET p. 97
+card.png	E156	underline		partner	2265	3046	2865	3055	#c96442				record/labels.tsv row 18
+card.png	E157	rule			135	3150	2865	3154	#e1dcd0				
+card.png	E158	text	These reports don’t show how much was paid or	payment_scope	135	3225	2291	3314	#4a4843	inter.woff2	92	610	record/labels.tsv row 19
+card.png	E159	text	whether they cover all the program’s subgrants.	coverage_scope | NORC.count	135	3345	2260	3433	#4a4843	inter.woff2	92	610	record/labels.tsv row 20
+card.png	E160	text	USAspending · 72012118CA00001 · Subgrant dates 2018–2023	award | report_date_start | report_date_end	135	3488	2427	3564	#77736a	inter.woff2	77	490	record/labels.tsv row 21

@@ -1,18 +1,10 @@
 NOTICE
 
-The data in this repository are public records compiled from the sources each figure's sources.tsv names: USAspending.gov's
-award files and subaward search results (USAID), ForeignAssistance.gov's complete file, the Gates Foundation's Committed Grants Database, the catalogue
-of the USAID Files and one of its documents (a USAID data sheet), and a public post on X. Names, places, websites, award
-numbers and amounts are given as the sources print them.
+The public records in this repository come from USAspending.gov award files and subaward search results, ForeignAssistance.gov, the Gates Foundation’s Committed Grants Database, a public post on X and the USAID Files. Sources from the USAID Files include the catalog, USAID’s Disinformation Activity Data Sheet and NORC’s August 2023 Program Review of USAID Information Integrity and Resilience Activities. Each figure’s sources.tsv identifies its materials. Public records and third-party materials remain under their own terms.
 
-Files too large to include are named in each sources.tsv by public address, date saved and the sha256 of the copy read;
-the six small USAspending files of fiscal years 2001 to 2006 are included whole under the three Gates figures' sources/.
+Large external files are identified by public address, date and SHA-256. The three Gates figures include the six small USAspending files for fiscal years 2001 through 2006. The Ukraine folder includes the saved award detail, the two cited PDFs and a ZIP with the three prime keys from every saved result and the complete response pages containing matches. For pages represented by keys alone, the listed sizes and hashes refer to the original full saved pages.
 
 The code, the records and the figures are by the repository's author. Their licence is in LICENSE.md: Creative Commons
 Attribution 4.0 International (CC BY 4.0) for the tables, text and figures, and the MIT License for the scripts.
 
-Font files are included only in figures/usaid_gates_ranked_roster_20261219/fonts/ and figures/usaid_gates_ranked_roster_20261219/summary/fonts/:
-Inter (inter.woff2) and Newsreader (newsreader.woff2), each under the SIL Open Font License 1.1, whose complete texts
-are inter-license.txt and newsreader-license.txt in the same two folders. The fonts stay under their own licence; they are
-not covered by the CC BY 4.0 or MIT terms of LICENSE.md. The older figures include no font and use Inter (Rasmus Andersson;
-SIL Open Font License 1.1), installed on the system.
+Inter and Newsreader appear in the fonts/ folders under figures/usaid_gates_ranked_roster_20261219/, its summary/ subfolder and figures/usaid_ukraine_subgrants_72012118ca00001/. The files inter.woff2 and newsreader.woff2 remain under the SIL Open Font License 1.1, reproduced in inter-license.txt and newsreader-license.txt beside the fonts. The repository’s CC BY 4.0 and MIT terms exclude the fonts. The older figures rely on a system installation of Inter by Rasmus Andersson under the SIL Open Font License 1.1.

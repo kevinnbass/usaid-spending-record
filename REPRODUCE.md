@@ -14,6 +14,7 @@ order, the lines they print, the tolerance for another machine, the dialect of e
 - `figures/usaid_largest_partners/REPRODUCE.md`
 - `figures/usaid_by_category/REPRODUCE.md`
 - `figures/usaid_gates_ranked_roster_20261219/REPRODUCE.md` (its one-picture summary: `figures/usaid_gates_ranked_roster_20261219/summary/REPRODUCE.md`)
+- [Ukraine agreement 72012118CA00001](figures/usaid_ukraine_subgrants_72012118ca00001/REPRODUCE.md) uses the bundled search archive, saved award detail and two PDFs. From that figure’s directory, run `python3 -I -B build/reproduce.py`. It compares 17 files byte for byte. The optional `--pages` check accepts a complete set of the original saved response pages.
 
 Three of them (the media label, the largest partners, the categories) also rebuild their tables from ForeignAssistance.gov's
 complete file (3.75 GB, not included): their step "From the government's file" says how. The roster of

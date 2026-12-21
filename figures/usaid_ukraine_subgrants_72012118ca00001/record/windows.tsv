@@ -1,0 +1,8 @@
+window	first_date_inclusive	last_date_inclusive	distinct_subgrant_ids	distinct_date_values	reported_amount_usd	UA_in_both
+FY2022_only	2021-10-01	2021-12-31	7	3	518083.37	7
+both	2022-01-01	2022-09-30	3	3	165360.61	3
+CY2022_only	2022-10-01	2022-12-31	2	2	498786.01	2
+FY2022	2021-10-01	2022-09-30	10	6	683443.98	10
+CY2022	2022-01-01	2022-12-31	5	5	664146.62	5
+either_window	2021-10-01	2022-12-31	12	8	1182229.99	12
+all_saved	2018-12-15	2023-09-11	129	63	31145780.54	129

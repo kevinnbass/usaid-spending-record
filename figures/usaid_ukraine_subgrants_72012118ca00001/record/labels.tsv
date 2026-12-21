@@ -1,0 +1,22 @@
+role	left	top	right	bottom	text	source
+kicker	135	96	2032	156	USAID   ·   MEDIA PROGRAM IN UKRAINE	PRIME, SHEET p. 97
+number	224	324	2568	667	129 of 129	marks.tsv all IDs, PRIME
+finding	224	740	2829	847	reported subgrant IDs carry Ukraine’s code twice.	marks.tsv all IDs
+total	135	951	2790	1060	$31,145,780.54 reported under one USAID agreement.	marks.tsv all IDs, PRIME
+body	135	1415	2608	1517	Each square is one ID with Ukraine (UA) for both the	marks.tsv all IDs
+body	135	1547	2675	1642	subrecipient’s address and the place of performance.	marks.tsv all IDs
+heading	135	1825	2513	1968	The prime award lists a D.C. address	PRIME
+label	135	2045	801	2135	Prime recipient	PRIME
+value	1034	2045	2865	2117	MISCELLANEOUS FOREIGN AWARDEES	PRIME
+label	135	2213	502	2284	Address	PRIME
+value	1344	2213	2865	2307	1275 First St NE, Washington, DC	PRIME
+label	135	2381	1091	2471	Place of performance	PRIME
+value	2506	2381	2865	2457	Ukraine	PRIME
+partner	135	2610	2706	2708	USAID names Internews as the implementing partner.	SHEET pp. 96–97
+small	135	2775	1176	2854	USAID activity sheet, p. 96	SHEET p. 96
+small	2265	2775	2457	2852	p. 97	SHEET p. 97
+crop	135	2885	2104	3055	Implementing Partner(s) / POC:	SHEET p. 96
+crop	2265	2885	2865	3055	Internews,	SHEET p. 97
+foot	135	3225	2291	3314	These reports don’t show how much was paid or	marks.tsv all IDs
+foot	135	3345	2260	3433	whether they cover all the program’s subgrants.	marks.tsv all IDs, REVIEW p. 72
+source	135	3488	2427	3564	USAspending · 72012118CA00001 · Subgrant dates 2018–2023	marks.tsv all IDs, PRIME

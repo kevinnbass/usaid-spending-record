@@ -1,7 +1,6 @@
 # usaid-spending-record
 
-> Figures drawn from the U.S. government's spending files (ForeignAssistance.gov, USAspending.gov), each with its record,
-> sources (address, date saved, sha256), build scripts, elements, claims, checks and limits. Amounts are obligations.
+> Figures drawn from ForeignAssistance.gov and USAspending.gov, each with records, sources, scripts, elements, claims, checks and limits. The measures are USAID obligations, Gates Foundation commitments and, for the Ukraine agreement, reported subgrant amounts. Keep them separate. None measures payments.
 
 ## Start here
 - [README.md](README.md): the figures and what they do not say
@@ -17,3 +16,4 @@
 - [figures/usaid_by_category/REPRODUCE.md](figures/usaid_by_category/REPRODUCE.md): USAID's money by the government's own categories, fiscal years 2001 to 2025
 - [figures/usaid_gates_ranked_roster_20261219/REPRODUCE.md](figures/usaid_gates_ranked_roster_20261219/REPRODUCE.md): Organizations in the USAID and Gates Foundation records (four roster pictures; claims in [claims.tsv](figures/usaid_gates_ranked_roster_20261219/claims.tsv) and [TEXT_CLAIMS.tsv](figures/usaid_gates_ranked_roster_20261219/TEXT_CLAIMS.tsv))
 - [figures/usaid_gates_ranked_roster_20261219/summary/REPRODUCE.md](figures/usaid_gates_ranked_roster_20261219/summary/REPRODUCE.md): the same 40 organizations, the one-picture summary (claims in [summary/claims.tsv](figures/usaid_gates_ranked_roster_20261219/summary/claims.tsv))
+- [Ukraine agreement 72012118CA00001](figures/usaid_ukraine_subgrants_72012118ca00001/REPRODUCE.md) covers reported subgrants, coded locations and [limits on the 2022 comparison](figures/usaid_ukraine_subgrants_72012118ca00001/LIMITS.md).

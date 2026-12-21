@@ -1,0 +1,15 @@
+claim_id	claim	numbers_and_names	rests_on
+F01	USAID’s activity sheet associates 72012118CA00001 with the Media Program in Ukraine.	USAID | 72012118CA00001 | Media Program in Ukraine	agency | award | sheet_award | program
+F02	On PDF pages 96 and 97 the sheet names Internews as implementing partner.	96 | 97 | Internews	partner_label | partner | sheet_award
+F03	The USAspending award detail lists MISCELLANEOUS FOREIGN AWARDEES at 1275 FIRST ST NE, WASHINGTON, DC.	MISCELLANEOUS FOREIGN AWARDEES | 1275 FIRST ST NE, WASHINGTON, DC	award | prime_name | prime_address
+F04	The same cooperative agreement lists Ukraine as its place of performance.	Ukraine	award | instrument | prime_country | prime_code
+F05	The subgrant reports use MISCELLANEOUS FOREIGN CONTRACTORS for the prime recipient.	MISCELLANEOUS FOREIGN CONTRACTORS	award | report_prime
+F06	Each square represents one of 129 distinct Sub-Award IDs in the saved reports for this agreement.	129	award | all_saved.distinct_subgrant_ids | prime_count
+F07	All 129 reports carry UA for both the subrecipient’s address and the place of performance.	129 | UA	all_saved.UA_in_both | address_code | performance_code | country_names
+F08	The reported subgrant amounts total $31,145,780.54.	$31,145,780.54	all_saved.reported_amount_usd | prime_subamount
+F09	Sub-Award Dates range from 2018-12-15 through 2023-09-11.	2018-12-15 | 2023-09-11	report_date_start | report_date_end
+F10	NORC’s August 2023 review for USAID says of the program, “In 2022, 49 sub-grants were awarded.”	NORC | 2023 | USAID | 2022 | 49	NORC.author | NORC.date | NORC.program | NORC.implementer | NORC.count
+F11	Annex G lists an annual report and a list of subgrants covering October 2021 through September 2022.	2021 | 2022	NORC.annual | NORC.list
+F12	Sub-Award Dates place 5 IDs in calendar 2022 and 10 in federal fiscal 2022, with 3 in both.	5 | 2022 | 10 | 3	CY2022.distinct_subgrant_ids | FY2022.distinct_subgrant_ids | both.distinct_subgrant_ids
+F13	The review supplies no list linking its count to the reported IDs.		NORC.count | NORC.list | coverage_scope
+F14	These reports don’t show how much was paid or whether they cover all the program’s subgrants.		payment_scope | coverage_scope | NORC.count
