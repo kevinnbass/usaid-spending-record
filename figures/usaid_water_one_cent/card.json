@@ -1,0 +1,809 @@
+{
+ "labels": {
+  "apart": {
+   "label": "“Macroeconomic Support” for Ukraine",
+   "note": "One activity in fiscal 2023 alone, inside label 4.",
+   "usd": 14400000000,
+   "value": "$14.4 billion"
+  },
+  "heading": "The 17 largest of 40 labels, in cents of a dollar",
+  "inside": "Of the water money, 38% is for Jordan and the West Bank and Gaza, and 20% is filed under “Water sector policy and administrative management”.",
+  "measure": "Every USAID dollar by its label, fiscal 2001 to 2025",
+  "pair": [
+   {
+    "label": "“Water Supply\nand Sanitation”",
+    "note": "$6.1 billion, 1.26%",
+    "usd": 6111099515,
+    "value": "1 cent"
+   },
+   {
+    "label": "Everything\nelse",
+    "note": "$477.1 billion, 98.74%",
+    "usd": 477063732884,
+    "value": "99 cents"
+   }
+  ],
+  "principle": "This counts one label. Water in refugee camps is filed under humanitarian relief. Counting every activity named after water, about 2 cents.",
+  "rest": "The other 23: 12.2",
+  "rows": [
+   {
+    "label": "Protection, Assistance and Solutions",
+    "mark": false,
+    "place": "1",
+    "plain": "humanitarian relief",
+    "usd": 102811093917,
+    "value": "21.3"
+   },
+   {
+    "label": "HIV/AIDS",
+    "mark": false,
+    "place": "2",
+    "plain": "",
+    "usd": 72947264502,
+    "value": "15.1"
+   },
+   {
+    "label": "Direct Administrative Costs",
+    "mark": false,
+    "place": "3",
+    "plain": "",
+    "usd": 51653141883,
+    "value": "10.7"
+   },
+   {
+    "label": "Macroeconomic Foundation for Growth",
+    "mark": false,
+    "place": "4",
+    "plain": "",
+    "usd": 45539683689,
+    "value": "9.4"
+   },
+   {
+    "label": "Good Governance",
+    "mark": false,
+    "place": "5",
+    "plain": "",
+    "usd": 19753151618,
+    "value": "4.1"
+   },
+   {
+    "label": "Agriculture",
+    "mark": false,
+    "place": "6",
+    "plain": "",
+    "usd": 19100321471,
+    "value": "4.0"
+   },
+   {
+    "label": "Maternal and Child Health",
+    "mark": false,
+    "place": "7",
+    "plain": "",
+    "usd": 17643840049,
+    "value": "3.7"
+   },
+   {
+    "label": "Basic Education",
+    "mark": false,
+    "place": "8",
+    "plain": "",
+    "usd": 13978536130,
+    "value": "2.9"
+   },
+   {
+    "label": "Infrastructure",
+    "mark": false,
+    "place": "9",
+    "plain": "",
+    "usd": 13322262310,
+    "value": "2.8"
+   },
+   {
+    "label": "Family Planning and Reproductive Health",
+    "mark": false,
+    "place": "10",
+    "plain": "",
+    "usd": 11185774655,
+    "value": "2.3"
+   },
+   {
+    "label": "Malaria",
+    "mark": false,
+    "place": "11",
+    "plain": "",
+    "usd": 11041711866,
+    "value": "2.3"
+   },
+   {
+    "label": "Private Sector Competitiveness",
+    "mark": false,
+    "place": "12",
+    "plain": "",
+    "usd": 10017419899,
+    "value": "2.1"
+   },
+   {
+    "label": "Conflict Mitigation and Reconciliation",
+    "mark": false,
+    "place": "13",
+    "plain": "",
+    "usd": 8531447108,
+    "value": "1.8"
+   },
+   {
+    "label": "Pandemic Influenza and Other Emerging Threats",
+    "mark": false,
+    "place": "14",
+    "plain": "",
+    "usd": 7287859734,
+    "value": "1.5"
+   },
+   {
+    "label": "Civil Society",
+    "mark": false,
+    "place": "15",
+    "plain": "",
+    "usd": 6931405314,
+    "value": "1.4"
+   },
+   {
+    "label": "Other Public Health Threats",
+    "mark": false,
+    "place": "16",
+    "plain": "",
+    "usd": 6367055071,
+    "value": "1.3"
+   },
+   {
+    "label": "Water Supply and Sanitation",
+    "mark": true,
+    "place": "17",
+    "plain": "",
+    "usd": 6111099515,
+    "value": "1.3"
+   }
+  ],
+  "source": "Committed, not all paid. ForeignAssistance.gov, build of Sept. 2, 2026."
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    120,
+    2398,
+    218
+   ],
+   "text": "Every USAID dollar by its label, fiscal 2001 to 2025"
+  },
+  {
+   "box": [
+    130,
+    288,
+    904,
+    398
+   ],
+   "text": "“Water Supply"
+  },
+  {
+   "box": [
+    130,
+    436,
+    953,
+    523
+   ],
+   "text": "and Sanitation”"
+  },
+  {
+   "box": [
+    130,
+    575,
+    1079,
+    811
+   ],
+   "text": "1 cent"
+  },
+  {
+   "box": [
+    1565,
+    288,
+    2150,
+    397
+   ],
+   "text": "Everything"
+  },
+  {
+   "box": [
+    1565,
+    437,
+    1784,
+    522
+   ],
+   "text": "else"
+  },
+  {
+   "box": [
+    1565,
+    573,
+    2866,
+    815
+   ],
+   "text": "99 cents"
+  },
+  {
+   "box": [
+    130,
+    1006,
+    845,
+    1087
+   ],
+   "text": "$6.1 billion, 1.26%"
+  },
+  {
+   "box": [
+    1565,
+    1006,
+    2442,
+    1087
+   ],
+   "text": "$477.1 billion, 98.74%"
+  },
+  {
+   "box": [
+    130,
+    1191,
+    1877,
+    1271
+   ],
+   "text": "The 17 largest of 40 labels, in cents of a dollar"
+  },
+  {
+   "box": [
+    2256,
+    1200,
+    2870,
+    1254
+   ],
+   "text": "The other 23: 12.2"
+  },
+  {
+   "box": [
+    177,
+    1311,
+    222,
+    1362
+   ],
+   "text": "1"
+  },
+  {
+   "box": [
+    250,
+    1310,
+    1355,
+    1372
+   ],
+   "text": "Protection, Assistance and Solutions"
+  },
+  {
+   "box": [
+    1791,
+    1322,
+    2255,
+    1366
+   ],
+   "text": "humanitarian relief"
+  },
+  {
+   "box": [
+    2716,
+    1310,
+    2870,
+    1363
+   ],
+   "text": "21.3"
+  },
+  {
+   "box": [
+    177,
+    1396,
+    222,
+    1448
+   ],
+   "text": "2"
+  },
+  {
+   "box": [
+    250,
+    1395,
+    533,
+    1456
+   ],
+   "text": "HIV/AIDS"
+  },
+  {
+   "box": [
+    2716,
+    1397,
+    2870,
+    1449
+   ],
+   "text": "15.1"
+  },
+  {
+   "box": [
+    177,
+    1482,
+    222,
+    1535
+   ],
+   "text": "3"
+  },
+  {
+   "box": [
+    250,
+    1482,
+    1074,
+    1535
+   ],
+   "text": "Direct Administrative Costs"
+  },
+  {
+   "box": [
+    2716,
+    1482,
+    2870,
+    1535
+   ],
+   "text": "10.7"
+  },
+  {
+   "box": [
+    177,
+    1569,
+    222,
+    1620
+   ],
+   "text": "4"
+  },
+  {
+   "box": [
+    250,
+    1568,
+    1441,
+    1621
+   ],
+   "text": "Macroeconomic Foundation for Growth"
+  },
+  {
+   "box": [
+    2761,
+    1568,
+    2870,
+    1621
+   ],
+   "text": "9.4"
+  },
+  {
+   "box": [
+    177,
+    1655,
+    222,
+    1707
+   ],
+   "text": "5"
+  },
+  {
+   "box": [
+    250,
+    1654,
+    805,
+    1707
+   ],
+   "text": "Good Governance"
+  },
+  {
+   "box": [
+    2761,
+    1655,
+    2870,
+    1707
+   ],
+   "text": "4.1"
+  },
+  {
+   "box": [
+    177,
+    1740,
+    222,
+    1793
+   ],
+   "text": "6"
+  },
+  {
+   "box": [
+    250,
+    1741,
+    580,
+    1806
+   ],
+   "text": "Agriculture"
+  },
+  {
+   "box": [
+    2761,
+    1740,
+    2870,
+    1793
+   ],
+   "text": "4.0"
+  },
+  {
+   "box": [
+    177,
+    1827,
+    222,
+    1878
+   ],
+   "text": "7"
+  },
+  {
+   "box": [
+    250,
+    1826,
+    1039,
+    1879
+   ],
+   "text": "Maternal and Child Health"
+  },
+  {
+   "box": [
+    2761,
+    1826,
+    2870,
+    1879
+   ],
+   "text": "3.7"
+  },
+  {
+   "box": [
+    177,
+    1912,
+    222,
+    1965
+   ],
+   "text": "8"
+  },
+  {
+   "box": [
+    250,
+    1913,
+    737,
+    1965
+   ],
+   "text": "Basic Education"
+  },
+  {
+   "box": [
+    2761,
+    1912,
+    2870,
+    1965
+   ],
+   "text": "2.9"
+  },
+  {
+   "box": [
+    177,
+    1998,
+    222,
+    2051
+   ],
+   "text": "9"
+  },
+  {
+   "box": [
+    250,
+    1999,
+    656,
+    2051
+   ],
+   "text": "Infrastructure"
+  },
+  {
+   "box": [
+    2761,
+    1998,
+    2870,
+    2051
+   ],
+   "text": "2.8"
+  },
+  {
+   "box": [
+    132,
+    2084,
+    222,
+    2137
+   ],
+   "text": "10"
+  },
+  {
+   "box": [
+    250,
+    2085,
+    1496,
+    2150
+   ],
+   "text": "Family Planning and Reproductive Health"
+  },
+  {
+   "box": [
+    2761,
+    2084,
+    2870,
+    2137
+   ],
+   "text": "2.3"
+  },
+  {
+   "box": [
+    132,
+    2171,
+    222,
+    2222
+   ],
+   "text": "11"
+  },
+  {
+   "box": [
+    250,
+    2171,
+    470,
+    2223
+   ],
+   "text": "Malaria"
+  },
+  {
+   "box": [
+    2761,
+    2170,
+    2870,
+    2223
+   ],
+   "text": "2.3"
+  },
+  {
+   "box": [
+    132,
+    2256,
+    222,
+    2308
+   ],
+   "text": "12"
+  },
+  {
+   "box": [
+    250,
+    2256,
+    1205,
+    2322
+   ],
+   "text": "Private Sector Competitiveness"
+  },
+  {
+   "box": [
+    2761,
+    2256,
+    2870,
+    2309
+   ],
+   "text": "2.1"
+  },
+  {
+   "box": [
+    132,
+    2342,
+    222,
+    2395
+   ],
+   "text": "13"
+  },
+  {
+   "box": [
+    250,
+    2342,
+    1375,
+    2408
+   ],
+   "text": "Conflict Mitigation and Reconciliation"
+  },
+  {
+   "box": [
+    2761,
+    2342,
+    2870,
+    2395
+   ],
+   "text": "1.8"
+  },
+  {
+   "box": [
+    132,
+    2429,
+    222,
+    2480
+   ],
+   "text": "14"
+  },
+  {
+   "box": [
+    250,
+    2428,
+    1723,
+    2494
+   ],
+   "text": "Pandemic Influenza and Other Emerging Threats"
+  },
+  {
+   "box": [
+    2761,
+    2429,
+    2870,
+    2481
+   ],
+   "text": "1.5"
+  },
+  {
+   "box": [
+    132,
+    2515,
+    222,
+    2567
+   ],
+   "text": "15"
+  },
+  {
+   "box": [
+    250,
+    2514,
+    627,
+    2580
+   ],
+   "text": "Civil Society"
+  },
+  {
+   "box": [
+    2761,
+    2515,
+    2870,
+    2567
+   ],
+   "text": "1.4"
+  },
+  {
+   "box": [
+    132,
+    2600,
+    222,
+    2653
+   ],
+   "text": "16"
+  },
+  {
+   "box": [
+    250,
+    2600,
+    1091,
+    2653
+   ],
+   "text": "Other Public Health Threats"
+  },
+  {
+   "box": [
+    2761,
+    2600,
+    2870,
+    2653
+   ],
+   "text": "1.3"
+  },
+  {
+   "box": [
+    132,
+    2687,
+    222,
+    2738
+   ],
+   "text": "17"
+  },
+  {
+   "box": [
+    250,
+    2687,
+    1171,
+    2752
+   ],
+   "text": "Water Supply and Sanitation"
+  },
+  {
+   "box": [
+    2761,
+    2687,
+    2870,
+    2740
+   ],
+   "text": "1.3"
+  },
+  {
+   "box": [
+    1942,
+    2855,
+    2870,
+    2995
+   ],
+   "text": "$14.4 billion"
+  },
+  {
+   "box": [
+    130,
+    2845,
+    1615,
+    2924
+   ],
+   "text": "“Macroeconomic Support” for Ukraine"
+  },
+  {
+   "box": [
+    130,
+    2950,
+    1668,
+    3021
+   ],
+   "text": "One activity in fiscal 2023 alone, inside label 4."
+  },
+  {
+   "box": [
+    130,
+    3109,
+    2530,
+    3180
+   ],
+   "text": "Of the water money, 38% is for Jordan and the West Bank and Gaza, and"
+  },
+  {
+   "box": [
+    130,
+    3206,
+    2514,
+    3278
+   ],
+   "text": "20% is filed under “Water sector policy and administrative management”."
+  },
+  {
+   "box": [
+    130,
+    3312,
+    2687,
+    3383
+   ],
+   "text": "This counts one label. Water in refugee camps is filed under humanitarian"
+  },
+  {
+   "box": [
+    130,
+    3409,
+    2338,
+    3480
+   ],
+   "text": "relief. Counting every activity named after water, about 2 cents."
+  },
+  {
+   "box": [
+    130,
+    3510,
+    2425,
+    3582
+   ],
+   "text": "Committed, not all paid. ForeignAssistance.gov, build of Sept. 2, 2026."
+  }
+ ]
+}

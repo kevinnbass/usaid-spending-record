@@ -105,6 +105,14 @@ USAID committed $51.65 billion under the U.S. sector "Direct Administrative Cost
 
 Folder: [figures/usaid_admin_costs_20261221/](figures/usaid_admin_costs_20261221/) (`REPRODUCE.md`, `LIMITS.md`).
 
+### One cent of every USAID dollar was filed under water and sanitation
+
+![USAID's money by label, fiscal 2001 to 2025: water and sanitation one cent of a dollar, everything else 99](figures/usaid_water_one_cent/CARD.png)
+
+USAID committed $6.11 billion of $483.17 billion in fiscal years 2001 to 2025 under the U.S. sector "Water Supply and Sanitation". That is 1.26%, 17th among 40 labels. This counts one label. Water in refugee camps is filed under humanitarian relief, and with every activity elsewhere that is named after water it is about two cents.
+
+Folder: [figures/usaid_water_one_cent/](figures/usaid_water_one_cent/) (`REPRODUCE.md`, `LIMITS.md`).
+
 ## What the figures do not say
 USAID obligations, foundation commitments and reported subgrant amounts are separate measures. None establishes how much a recipient was paid or retained. A shared recipient does not show that one funder paid the other. Categories describe how an activity was filed. Each figure’s `LIMITS.md` explains its scope and open questions.
 
