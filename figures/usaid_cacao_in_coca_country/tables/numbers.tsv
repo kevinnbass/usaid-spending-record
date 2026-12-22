@@ -1,0 +1,8 @@
+what	shown	exact	rule
+all	$115 million	114897865	sum of committed, 8 rows in tables/by_place.tsv
+out	$112 million	112325196	sum of paid_out, 8 rows in tables/by_place.tsv
+pe	$68.8 million	68788092	sum of committed, 1 row in tables/by_place.tsv, where place is "Peru"
+sv	$14.9 million	14885258	sum of committed, 1 row in tables/by_place.tsv, where place is "El Salvador"
+co	$14.6 million	14628607	sum of committed, 1 row in tables/by_place.tsv, where place is "Colombia"
+part	60%	59.8689	pe as a part of all
+paris	$243,000	243000	sum of committed, 1 row in tables/activities.tsv, where activity is "Appcacao Institutional Strengthening"

@@ -1,0 +1,183 @@
+{
+ "bars": [
+  {
+   "box": [
+    130,
+    1560,
+    2023,
+    1763
+   ],
+   "color": "#c96442",
+   "name": "Peru, in old coca country"
+  },
+  {
+   "box": [
+    130,
+    1956,
+    539,
+    2159
+   ],
+   "color": "#141413",
+   "name": "El Salvador"
+  },
+  {
+   "box": [
+    130,
+    2352,
+    532,
+    2555
+   ],
+   "color": "#141413",
+   "name": "Colombia"
+  }
+ ],
+ "card": {
+  "bars": [
+   {
+    "name": "Peru, in old coca country",
+    "sum": "68788092",
+    "tone": "accent",
+    "value": "$68.8 million"
+   },
+   {
+    "name": "El Salvador",
+    "sum": "14885258",
+    "tone": "ink",
+    "value": "$14.9 million"
+   },
+   {
+    "name": "Colombia",
+    "sum": "14628607",
+    "tone": "ink",
+    "value": "$14.6 million"
+   }
+  ],
+  "big": [
+   {
+    "name": "",
+    "tone": "accent",
+    "under": "committed, fiscal years 2001 to 2025",
+    "value": "$115 million"
+   }
+  ],
+  "columns": [],
+  "cut": null,
+  "foot": "Committed, not all paid. ForeignAssistance.gov, build of Sept. 2, 2026.",
+  "line": "",
+  "note": "",
+  "stack": null,
+  "title": "USAID’s money for cacao, the bean in your hot chocolate"
+ },
+ "columns": [],
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2569,
+    295
+   ],
+   "text": "USAID’s money for cacao, the"
+  },
+  {
+   "box": [
+    130,
+    356,
+    2323,
+    525
+   ],
+   "text": "bean in your hot chocolate"
+  },
+  {
+   "box": [
+    130,
+    648,
+    2853,
+    1051
+   ],
+   "text": "$115 million"
+  },
+  {
+   "box": [
+    130,
+    1119,
+    2228,
+    1243
+   ],
+   "text": "committed, fiscal years 2001 to 2025"
+  },
+  {
+   "box": [
+    130,
+    1407,
+    1545,
+    1525
+   ],
+   "text": "Peru, in old coca country"
+  },
+  {
+   "box": [
+    2064,
+    1600,
+    2870,
+    1724
+   ],
+   "text": "$68.8 million"
+  },
+  {
+   "box": [
+    130,
+    1827,
+    776,
+    1921
+   ],
+   "text": "El Salvador"
+  },
+  {
+   "box": [
+    580,
+    1996,
+    1386,
+    2120
+   ],
+   "text": "$14.9 million"
+  },
+  {
+   "box": [
+    130,
+    2223,
+    682,
+    2317
+   ],
+   "text": "Colombia"
+  },
+  {
+   "box": [
+    573,
+    2392,
+    1379,
+    2516
+   ],
+   "text": "$14.6 million"
+  },
+  {
+   "box": [
+    130,
+    2666,
+    1071,
+    2754
+   ],
+   "text": "Committed, not all paid."
+  },
+  {
+   "box": [
+    130,
+    2784,
+    1944,
+    2873
+   ],
+   "text": "ForeignAssistance.gov, build of Sept. 2, 2026."
+  }
+ ],
+ "size": 1.36
+}

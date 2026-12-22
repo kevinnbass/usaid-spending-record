@@ -1,0 +1,144 @@
+{
+ "folder": "figures/usaid_sesame_street",
+ "subject": "usaid",
+ "finding": "USAID committed {all} to Sesame Workshop, the maker of Sesame Street",
+ "numbers": {
+  "all": {
+   "table": "by_place",
+   "add": "committed",
+   "show": "$ million"
+  },
+  "out": {
+   "table": "by_place",
+   "add": "paid_out",
+   "show": "$ million"
+  },
+  "bd": {
+   "table": "by_place",
+   "add": "committed",
+   "show": "$0.0 million",
+   "where": {
+    "place": "Bangladesh"
+   }
+  },
+  "iq": {
+   "table": "by_place",
+   "add": "committed",
+   "show": "$0.0 million",
+   "where": {
+    "place": "Iraq"
+   }
+  },
+  "eg": {
+   "table": "by_place",
+   "add": "committed",
+   "show": "$0.0 million",
+   "where": {
+    "place": "Egypt"
+   }
+  },
+  "n": {
+   "table": "by_place",
+   "count": "rows",
+   "show": "0",
+   "where": {
+    "kind": "country or territory"
+   }
+  },
+  "a": {
+   "table": "by_place",
+   "first": "first_year",
+   "show": "year"
+  },
+  "b": {
+   "table": "by_place",
+   "last": "last_year",
+   "show": "year"
+  }
+ },
+ "holds": [
+  [
+   "bd",
+   ">",
+   "iq"
+  ],
+  [
+   "iq",
+   ">",
+   "eg"
+  ],
+  [
+   "n",
+   ">",
+   10
+  ]
+ ],
+ "card": {
+  "title": "USAID's money for the maker of Sesame Street",
+  "big": [
+   {
+    "number": "all",
+    "under": "committed to Sesame Workshop"
+   }
+  ],
+  "bars": [
+   {
+    "name": "Bangladesh",
+    "number": "bd"
+   },
+   {
+    "name": "Iraq",
+    "number": "iq"
+   },
+   {
+    "name": "Egypt",
+    "number": "eg"
+   }
+  ],
+  "foot": "Committed, fiscal years 2001 to 2025. ForeignAssistance.gov, build of Sept. 2, 2026."
+ },
+ "page": {
+  "picture": "One large number, {all}, over three bars for Bangladesh, Iraq and Egypt",
+  "text": [
+   "In fiscal years {a} to {b} USAID committed {all:exact} to Sesame Workshop, the nonprofit that makes Sesame Street. The ledger shows {out:exact} as disbursed.",
+   "The ledger names {n} countries and territories and three regions. In Bangladesh the show is called \"Sisimpur\"."
+  ],
+  "table": {
+   "from": "by_place",
+   "columns": [
+    "place",
+    "committed",
+    "paid_out"
+   ],
+   "heads": [
+    "Place on the ledger",
+    "Committed",
+    "Paid out"
+   ],
+   "dollars": [
+    "committed",
+    "paid_out"
+   ]
+  },
+  "tables": {
+   "by_place": "the sums by place",
+   "activities": "every activity with its name on the ledger"
+  },
+  "not_shown": "what the children learned, or whether it could have been done for less.",
+  "limits": [
+   "The money is for lessons in reading, health and hygiene for small children, on television and in classrooms. It is a very small part of USAID's money.",
+   "Counted by the name of the partner. Money that reached Sesame Workshop through another organization is not in it.",
+   "Not every activity is a television show. Some are lessons, books and training, and a small part is for studies.",
+   "The ledger shows more disbursed than committed, probably because some disbursements belong to commitments from before fiscal 2001.",
+   "\"Committed\" is what the ledger calls obligations. \"Paid out\" is what it calls disbursements.",
+   "Congress appropriated the money."
+  ],
+  "sources": [
+   {
+    "what": "ForeignAssistance.gov, the complete dataset, build of September 2, 2026",
+    "address": "https://s3.amazonaws.com/files.explorer.devtechlab.com/us_foreign_aid_complete.csv",
+    "sha256": "db909dd045e0cd4100a89bd0810d5b9aa4222c9d6a049c2261248ec56fd2ba11"
+   }
+  ]
+ }
+}

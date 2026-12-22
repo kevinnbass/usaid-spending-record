@@ -1,0 +1,183 @@
+{
+ "bars": [
+  {
+   "box": [
+    866,
+    1673,
+    2023,
+    1876
+   ],
+   "color": "#c96442",
+   "name": "Bangladesh"
+  },
+  {
+   "box": [
+    866,
+    1940,
+    1536,
+    2143
+   ],
+   "color": "#141413",
+   "name": "Iraq"
+  },
+  {
+   "box": [
+    866,
+    2207,
+    1316,
+    2410
+   ],
+   "color": "#141413",
+   "name": "Egypt"
+  }
+ ],
+ "card": {
+  "bars": [
+   {
+    "name": "Bangladesh",
+    "sum": "27650025",
+    "tone": "accent",
+    "value": "$27.7 million"
+   },
+   {
+    "name": "Iraq",
+    "sum": "16031739",
+    "tone": "ink",
+    "value": "$16.0 million"
+   },
+   {
+    "name": "Egypt",
+    "sum": "10766349",
+    "tone": "ink",
+    "value": "$10.8 million"
+   }
+  ],
+  "big": [
+   {
+    "name": "",
+    "tone": "accent",
+    "under": "committed to Sesame Workshop",
+    "value": "$80 million"
+   }
+  ],
+  "columns": [],
+  "cut": null,
+  "foot": "Committed, fiscal years 2001 to 2025. ForeignAssistance.gov, build of Sept. 2, 2026.",
+  "line": "",
+  "note": "",
+  "stack": null,
+  "title": "USAID’s money for the maker of Sesame Street"
+ },
+ "columns": [],
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    1986,
+    295
+   ],
+   "text": "USAID’s money for the"
+  },
+  {
+   "box": [
+    130,
+    355,
+    2129,
+    490
+   ],
+   "text": "maker of Sesame Street"
+  },
+  {
+   "box": [
+    130,
+    734,
+    2858,
+    1185
+   ],
+   "text": "$80 million"
+  },
+  {
+   "box": [
+    130,
+    1253,
+    1986,
+    1376
+   ],
+   "text": "committed to Sesame Workshop"
+  },
+  {
+   "box": [
+    130,
+    1716,
+    810,
+    1833
+   ],
+   "text": "Bangladesh"
+  },
+  {
+   "box": [
+    2064,
+    1713,
+    2870,
+    1837
+   ],
+   "text": "$27.7 million"
+  },
+  {
+   "box": [
+    130,
+    1983,
+    352,
+    2100
+   ],
+   "text": "Iraq"
+  },
+  {
+   "box": [
+    1577,
+    1980,
+    2383,
+    2104
+   ],
+   "text": "$16.0 million"
+  },
+  {
+   "box": [
+    130,
+    2250,
+    471,
+    2367
+   ],
+   "text": "Egypt"
+  },
+  {
+   "box": [
+    1357,
+    2247,
+    2163,
+    2371
+   ],
+   "text": "$10.8 million"
+  },
+  {
+   "box": [
+    130,
+    2629,
+    1639,
+    2717
+   ],
+   "text": "Committed, fiscal years 2001 to 2025."
+  },
+  {
+   "box": [
+    130,
+    2747,
+    1944,
+    2836
+   ],
+   "text": "ForeignAssistance.gov, build of Sept. 2, 2026."
+  }
+ ],
+ "size": 1.36
+}

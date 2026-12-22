@@ -1,0 +1,148 @@
+{
+ "folder": "figures/usaid_tourism_in_jordan",
+ "subject": "usaid",
+ "finding": "USAID committed {all} to tourism in Jordan",
+ "numbers": {
+  "all": {
+   "table": "activities",
+   "add": "committed",
+   "show": "$ million"
+  },
+  "out": {
+   "table": "activities",
+   "add": "paid_out",
+   "show": "$ million"
+  },
+  "n": {
+   "table": "activities",
+   "count": "rows",
+   "show": "0"
+  },
+  "a": {
+   "table": "activities",
+   "first": "first_year",
+   "show": "year"
+  },
+  "b": {
+   "table": "activities",
+   "last": "last_year",
+   "show": "year"
+  },
+  "ch": {
+   "table": "activities",
+   "add": "committed",
+   "show": "$0.0 million",
+   "where": {
+    "partner": "Chemonics International, Inc."
+   }
+  },
+  "ot": {
+   "less": [
+    "all",
+    "ch"
+   ],
+   "show": "$0.0 million"
+  },
+  "sh": {
+   "share": [
+    "ch",
+    "all"
+   ],
+   "show": "0%"
+  },
+  "gg": {
+   "table": "activities",
+   "add": "committed",
+   "show": "$0.0 million",
+   "where": {
+    "activity": "Green Growth Tourism Agreement"
+   }
+  }
+ },
+ "holds": [
+  [
+   "n",
+   "=",
+   8
+  ],
+  [
+   "ch",
+   ">",
+   "ot"
+  ]
+ ],
+ "card": {
+  "title": "USAID's money for tourism in Jordan",
+  "big": [
+   {
+    "number": "all",
+    "under": "committed in {n} activities, fiscal years {a} to {b}"
+   }
+  ],
+  "bars": [
+   {
+    "name": "Chemonics, an American company",
+    "number": "ch"
+   },
+   {
+    "name": "All others",
+    "number": "ot"
+   }
+  ],
+  "foot": "Committed, not all paid. ForeignAssistance.gov, build of Sept. 2, 2026."
+ },
+ "page": {
+  "picture": "One large number, {all}, over two bars, Chemonics and all others",
+  "text": [
+   "In fiscal years {a} to {b} USAID committed {all:exact} in {n} activities named for tourism in Jordan. The ledger shows {out:exact} as disbursed.",
+   "{ch:exact} of it, {sh}, was committed to one American company, Chemonics.",
+   "USAID says in a case study of 2004 that it \"helped create a strategy\" for Jordan with one goal: \"double Jordan's tourism economy by 2010\"."
+  ],
+  "table": {
+   "from": "activities",
+   "columns": [
+    "activity",
+    "partner",
+    "committed",
+    "paid_out"
+   ],
+   "heads": [
+    "Activity",
+    "Partner",
+    "Committed",
+    "Paid out"
+   ],
+   "dollars": [
+    "committed",
+    "paid_out"
+   ]
+  },
+  "tables": {
+   "activities": "the activities named for tourism in Jordan",
+   "other_places": "the same count for every other place on the ledger",
+   "words": "the words quoted here and where they stand"
+  },
+  "not_shown": "how many visitors came because of it.",
+  "limits": [
+   "The money was meant for jobs. The ledger calls tourism the \"largest employer in Jordan\", USAID's case study \"Jordan's second largest private-sector employer\".",
+   "Counted by the name of the activity. Programs that name tourism only in their descriptions are not in it, so this is a low number.",
+   "The plan to double the tourism economy was unveiled by Jordan's king in May 2004, before the first of these activities stands on the ledger. USAID helped create it, and two of the activities supported it.",
+   "One agreement of July 2024, {gg}, shows no payment.",
+   "Awards with a redacted partner are not counted in the table of the other places.",
+   "\"Committed\" is what the ledger calls obligations. \"Paid out\" is what it calls disbursements.",
+   "Congress appropriated the money."
+  ],
+  "sources": [
+   {
+    "what": "ForeignAssistance.gov, the complete dataset, build of September 2, 2026",
+    "address": "https://s3.amazonaws.com/files.explorer.devtechlab.com/us_foreign_aid_complete.csv",
+    "sha256": "db909dd045e0cd4100a89bd0810d5b9aa4222c9d6a049c2261248ec56fd2ba11"
+   },
+   {
+    "what": "USAID, case study, \"Jordan's Treasures Become Tourist Destinations\", as kept by the University of North Texas",
+    "address": "https://webarchive.library.unt.edu/eot2008/20080924124257/http://www.usaid.gov/stories/jordan/cs_jordan_petra.pdf",
+    "sha256": "e42fb2911f5501887e2bcaad117ef4f372ad10fd18598bd8b3682390b522345f"
+   }
+  ]
+ }
+}

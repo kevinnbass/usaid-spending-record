@@ -1,0 +1,9 @@
+what	shown	exact	rule
+all	$80 million	79554316	sum of committed, 14 rows in tables/by_place.tsv
+out	$80 million	80483420	sum of paid_out, 14 rows in tables/by_place.tsv
+bd	$27.7 million	27650025	sum of committed, 1 row in tables/by_place.tsv, where place is "Bangladesh"
+iq	$16.0 million	16031739	sum of committed, 1 row in tables/by_place.tsv, where place is "Iraq"
+eg	$10.8 million	10766349	sum of committed, 1 row in tables/by_place.tsv, where place is "Egypt"
+n	11	11	rows in tables/by_place.tsv, where kind is "country or territory"
+a	2001	2001	the first year of first_year in tables/by_place.tsv
+b	2025	2025	the last year of last_year in tables/by_place.tsv

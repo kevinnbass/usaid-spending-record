@@ -145,6 +145,30 @@ USAID committed $23,997.4 million under the label "Enterprise - United States Re
 
 Folder: [figures/usaid_biggest_american_company_is_redacted/](figures/usaid_biggest_american_company_is_redacted/) (`LIMITS.md`).
 
+### USAID committed $80 million to Sesame Workshop, the maker of Sesame Street
+
+![USAID committed $80 million to Sesame Workshop, the maker of Sesame Street](figures/usaid_sesame_street/CARD.png)
+
+USAID committed $79,554,316 in fiscal years 2001 to 2025 to Sesame Workshop, the nonprofit that makes Sesame Street, for Bangladesh, Iraq, Egypt and at least eight other places.
+
+Folder: [figures/usaid_sesame_street/](figures/usaid_sesame_street/) (`LIMITS.md`).
+
+### USAID committed $115 million to cacao, most of it for Peru
+
+![USAID committed $115 million to cacao, most of it for Peru](figures/usaid_cacao_in_coca_country/CARD.png)
+
+USAID committed $114,897,865 in fiscal years 2001 to 2025 in activities named for cacao or cocoa, $68.8 million of it for Peru, where the aim was to keep farmers from returning to coca. Awards with a redacted partner are not counted.
+
+Folder: [figures/usaid_cacao_in_coca_country/](figures/usaid_cacao_in_coca_country/) (`LIMITS.md`).
+
+### USAID committed $113 million to tourism in Jordan
+
+![USAID committed $113 million to tourism in Jordan](figures/usaid_tourism_in_jordan/CARD.png)
+
+USAID committed $112,663,932 in eight activities named for tourism in Jordan, fiscal years 2005 to 2025, $99.7 million of it to one American company, Chemonics.
+
+Folder: [figures/usaid_tourism_in_jordan/](figures/usaid_tourism_in_jordan/) (`LIMITS.md`).
+
 ## What the figures do not say
 USAID obligations, foundation commitments and reported subgrant amounts are separate measures. None establishes how much a recipient was paid or retained. A shared recipient does not show that one funder paid the other. Categories describe how an activity was filed. Each figure’s `LIMITS.md` explains its scope and open questions.
 

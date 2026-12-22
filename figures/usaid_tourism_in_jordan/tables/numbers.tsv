@@ -1,0 +1,10 @@
+what	shown	exact	rule
+all	$113 million	112663932	sum of committed, 8 rows in tables/activities.tsv
+out	$102 million	101912805	sum of paid_out, 8 rows in tables/activities.tsv
+n	8	8	rows in tables/activities.tsv
+a	2005	2005	the first year of first_year in tables/activities.tsv
+b	2025	2025	the last year of last_year in tables/activities.tsv
+ch	$99.7 million	99663932	sum of committed, 6 rows in tables/activities.tsv, where partner is "Chemonics International, Inc."
+ot	$13.0 million	13000000	all less ch
+sh	88%	88.4613	ch as a part of all
+gg	$9.0 million	9000000	sum of committed, 1 row in tables/activities.tsv, where activity is "Green Growth Tourism Agreement"

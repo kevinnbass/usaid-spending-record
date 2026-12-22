@@ -1,0 +1,158 @@
+{
+ "bars": [
+  {
+   "box": [
+    130,
+    1858,
+    1918,
+    2088
+   ],
+   "color": "#c96442",
+   "name": "Chemonics, an American company"
+  },
+  {
+   "box": [
+    130,
+    2306,
+    362,
+    2536
+   ],
+   "color": "#141413",
+   "name": "All others"
+  }
+ ],
+ "card": {
+  "bars": [
+   {
+    "name": "Chemonics, an American company",
+    "sum": "99663932",
+    "tone": "accent",
+    "value": "$99.7 million"
+   },
+   {
+    "name": "All others",
+    "sum": "13000000",
+    "tone": "ink",
+    "value": "$13.0 million"
+   }
+  ],
+  "big": [
+   {
+    "name": "",
+    "tone": "accent",
+    "under": "committed in 8 activities, fiscal years 2005 to 2025",
+    "value": "$113 million"
+   }
+  ],
+  "columns": [],
+  "cut": null,
+  "foot": "Committed, not all paid. ForeignAssistance.gov, build of Sept. 2, 2026.",
+  "line": "",
+  "note": "",
+  "stack": null,
+  "title": "USAID’s money for tourism in Jordan"
+ },
+ "columns": [],
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    1872,
+    316
+   ],
+   "text": "USAID’s money for"
+  },
+  {
+   "box": [
+    130,
+    386,
+    1767,
+    538
+   ],
+   "text": "tourism in Jordan"
+  },
+  {
+   "box": [
+    130,
+    684,
+    2853,
+    1087
+   ],
+   "text": "$113 million"
+  },
+  {
+   "box": [
+    130,
+    1164,
+    1723,
+    1293
+   ],
+   "text": "committed in 8 activities,"
+  },
+  {
+   "box": [
+    130,
+    1352,
+    1775,
+    1492
+   ],
+   "text": "fiscal years 2005 to 2025"
+  },
+  {
+   "box": [
+    130,
+    1684,
+    2404,
+    1818
+   ],
+   "text": "Chemonics, an American company"
+  },
+  {
+   "box": [
+    1959,
+    1904,
+    2870,
+    2043
+   ],
+   "text": "$99.7 million"
+  },
+  {
+   "box": [
+    130,
+    2160,
+    756,
+    2266
+   ],
+   "text": "All others"
+  },
+  {
+   "box": [
+    403,
+    2352,
+    1314,
+    2491
+   ],
+   "text": "$13.0 million"
+  },
+  {
+   "box": [
+    130,
+    2667,
+    1071,
+    2755
+   ],
+   "text": "Committed, not all paid."
+  },
+  {
+   "box": [
+    130,
+    2785,
+    1944,
+    2874
+   ],
+   "text": "ForeignAssistance.gov, build of Sept. 2, 2026."
+  }
+ ],
+ "size": 1.54
+}

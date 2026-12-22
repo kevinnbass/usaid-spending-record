@@ -1,0 +1,151 @@
+{
+ "folder": "figures/usaid_cacao_in_coca_country",
+ "subject": "usaid",
+ "finding": "USAID committed {all} to cacao, most of it for Peru in old coca country",
+ "numbers": {
+  "all": {
+   "table": "by_place",
+   "add": "committed",
+   "show": "$ million"
+  },
+  "out": {
+   "table": "by_place",
+   "add": "paid_out",
+   "show": "$ million"
+  },
+  "pe": {
+   "table": "by_place",
+   "add": "committed",
+   "show": "$0.0 million",
+   "where": {
+    "place": "Peru"
+   }
+  },
+  "sv": {
+   "table": "by_place",
+   "add": "committed",
+   "show": "$0.0 million",
+   "where": {
+    "place": "El Salvador"
+   }
+  },
+  "co": {
+   "table": "by_place",
+   "add": "committed",
+   "show": "$0.0 million",
+   "where": {
+    "place": "Colombia"
+   }
+  },
+  "part": {
+   "share": [
+    "pe",
+    "all"
+   ],
+   "show": "0%"
+  },
+  "paris": {
+   "table": "activities",
+   "add": "committed",
+   "show": "$",
+   "where": {
+    "activity": "Appcacao Institutional Strengthening"
+   }
+  }
+ },
+ "holds": [
+  [
+   "pe",
+   ">",
+   "sv"
+  ],
+  [
+   "sv",
+   ">",
+   "co"
+  ],
+  [
+   "part",
+   ">",
+   0.5
+  ]
+ ],
+ "card": {
+  "title": "USAID's money for cacao, the bean in your hot chocolate",
+  "big": [
+   {
+    "number": "all",
+    "under": "committed, fiscal years 2001 to 2025"
+   }
+  ],
+  "bars": [
+   {
+    "name": "Peru, in old coca country",
+    "number": "pe"
+   },
+   {
+    "name": "El Salvador",
+    "number": "sv"
+   },
+   {
+    "name": "Colombia",
+    "number": "co"
+   }
+  ],
+  "foot": "Committed, not all paid. ForeignAssistance.gov, build of Sept. 2, 2026."
+ },
+ "page": {
+  "picture": "One large number, {all}, over three bars for Peru, El Salvador and Colombia",
+  "text": [
+   "In fiscal years 2001 to 2025 USAID committed {all:exact} to activities with cacao, cocoa or chocolate in their names. {part} of it is for Peru.",
+   "The Peru Cacao Alliance is to \"Increase licit economic opportunities for farmers and producers in former illegal coca producing areas\". One small award to Peru's cacao growers, {paris}, is to help with the \"International Salon del Cacao y Chocolate in Peru\", to \"contribute to the 2024 membership of the Salon du Chocolat in Paris, France\" and to organize roundtables."
+  ],
+  "table": {
+   "from": "by_place",
+   "columns": [
+    "place",
+    "committed",
+    "paid_out"
+   ],
+   "heads": [
+    "Place on the ledger",
+    "Committed",
+    "Paid out"
+   ],
+   "dollars": [
+    "committed",
+    "paid_out"
+   ]
+  },
+  "tables": {
+   "by_place": "the sums by place",
+   "activities": "every activity counted here with its partner",
+   "words": "the words quoted here and where they stand"
+  },
+  "not_shown": "how many farmers left coca.",
+  "limits": [
+   "Cacao gives farmers in old coca country a legal crop. USAID's own evaluation of 2016 gives the aim: \"to prevent a return to coca growing\".",
+   "Counted by the name of the activity. Farm programs that grow cacao beside other things have it only in their descriptions and are not in it, so this is a low number.",
+   "Awards with a redacted partner are not counted.",
+   "\"Committed\" is what the ledger calls obligations. \"Paid out\" is what it calls disbursements.",
+   "Congress appropriated the money."
+  ],
+  "sources": [
+   {
+    "what": "ForeignAssistance.gov, the complete dataset, build of September 2, 2026",
+    "address": "https://s3.amazonaws.com/files.explorer.devtechlab.com/us_foreign_aid_complete.csv",
+    "sha256": "db909dd045e0cd4100a89bd0810d5b9aa4222c9d6a049c2261248ec56fd2ba11"
+   },
+   {
+    "what": "USAID, Rapid Evaluation of the Peru Cocoa Alliance, January 2016",
+    "address": "https://docs.aiddata.org/ad4/pdfs/usaid-archive/txt/PA00M1N4.txt",
+    "sha256": "8e07ab4f9e34b67036b2edd5f3f8c4363c46c22589b825e1e15a89834e5e0c10"
+   },
+   {
+    "what": "USAID, Final Performance Evaluation of Three Global Development Alliances, March 2023",
+    "address": "https://docs.aiddata.org/ad4/pdfs/usaid-archive/txt/PA0214GP.txt",
+    "sha256": "f4f08d98322e5211e8d3eca9aee2a44e31ca444df53d4b189e8d3089f47e5e4c"
+   }
+  ]
+ }
+}
