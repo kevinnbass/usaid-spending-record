@@ -23,3 +23,7 @@ python3 -IB build/count.py --check
 ```
 
 The last line is `count: PASS`. To start from the government's own file, follow step 2 of `../usaid_largest_partners/REPRODUCE.md`.
+
+## What this does not show
+
+Where the money was spent. A partner's label says where its home is, not where it worked, and an American charity can spend a grant abroad. The amounts are commitments, not payments. The rest is in [LIMITS.md](LIMITS.md).

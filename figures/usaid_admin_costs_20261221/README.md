@@ -36,3 +36,7 @@ python3 -IB build/count.py --check
 ```
 
 `tables/source_file.tsv` then shows the file's sha256 and row count. The site can put a newer build at the same address, and the numbers can then differ.
+
+## What this does not show
+
+That the money was wasted, or that it was only office work. The label also covers staff who oversee projects, and part of it went to other U.S. agencies. Water and classes in refugee camps can stand under humanitarian relief. The amounts are commitments, not payments. The rest is in [LIMITS.md](LIMITS.md).
