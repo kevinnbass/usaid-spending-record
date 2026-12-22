@@ -1,0 +1,196 @@
+{
+ "card": {
+  "bars": [
+   {
+    "black": 26010830,
+    "number": "$282 million",
+    "said": "9%: partner’s name redacted",
+    "usd": 282456164,
+    "year": "fiscal 2023"
+   },
+   {
+    "black": 652667542,
+    "number": "$918 million",
+    "said": "71%: partner’s name redacted",
+    "usd": 917600838,
+    "year": "fiscal 2024"
+   }
+  ],
+  "cut": {
+   "caption": "USAID’s inspector general, on terrorism vetting there, May 14, 2026",
+   "marks": [
+    [
+     49,
+     40,
+     3170,
+     193
+    ]
+   ],
+   "reads": "UN agencies were not required to submit their staff for vetting.",
+   "rows": []
+  },
+  "foot": [
+   "Committed. Fiscal 2024 began on October 1, 2023. Most of it was emergency relief.",
+   "ForeignAssistance.gov, build of September 2, 2026. Audit 8-294-26-003-P, page 7."
+  ],
+  "high": 2800,
+  "kind": "blacked",
+  "title": [
+   "USAID’s money",
+   "for the West Bank and Gaza"
+  ],
+  "under": "The budget year before October 7, and the next one"
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    1118,
+    257
+   ],
+   "text": "USAID’s money"
+  },
+  {
+   "box": [
+    130,
+    291,
+    1913,
+    397
+   ],
+   "text": "for the West Bank and Gaza"
+  },
+  {
+   "box": [
+    130,
+    445,
+    2460,
+    545
+   ],
+   "text": "The budget year before October 7, and the next one"
+  },
+  {
+   "box": [
+    130,
+    2617,
+    2732,
+    2685
+   ],
+   "text": "ForeignAssistance.gov, build of September 2, 2026. Audit 8-294-26-003-P, page 7."
+  },
+  {
+   "box": [
+    130,
+    2523,
+    2729,
+    2591
+   ],
+   "text": "Committed. Fiscal 2024 began on October 1, 2023. Most of it was emergency relief."
+  },
+  {
+   "box": [
+    130,
+    2119,
+    2585,
+    2195
+   ],
+   "text": "USAID’s inspector general, on terrorism vetting there, May 14, 2026"
+  },
+  {
+   "box": [
+    130,
+    655,
+    2003,
+    932
+   ],
+   "text": "$282 million"
+  },
+  {
+   "box": [
+    2073,
+    816,
+    2653,
+    902
+   ],
+   "text": "fiscal 2023"
+  },
+  {
+   "box": [
+    1023,
+    1059,
+    2168,
+    1147
+   ],
+   "text": "9%: partner’s name redacted"
+  },
+  {
+   "box": [
+    130,
+    1358,
+    2003,
+    1635
+   ],
+   "text": "$918 million"
+  },
+  {
+   "box": [
+    2073,
+    1520,
+    2656,
+    1605
+   ],
+   "text": "fiscal 2024"
+  },
+  {
+   "box": [
+    210,
+    1757,
+    1628,
+    1855
+   ],
+   "text": "71%: partner’s name redacted"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    2235,
+    2869,
+    2437
+   ],
+   "name": "the cut"
+  },
+  {
+   "black": [
+    130,
+    978,
+    208,
+    1228
+   ],
+   "box": [
+    130,
+    978,
+    973,
+    1228
+   ],
+   "name": "a bar"
+  },
+  {
+   "black": [
+    130,
+    1681,
+    2079,
+    1931
+   ],
+   "box": [
+    130,
+    1681,
+    2870,
+    1931
+   ],
+   "name": "a bar"
+  }
+ ],
+ "size": 1
+}

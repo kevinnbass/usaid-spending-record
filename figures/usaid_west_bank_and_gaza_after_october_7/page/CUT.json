@@ -1,0 +1,25 @@
+{
+ "sha256": "3abf50c574d1e94cc20f86157a2da754d76e7a7e5605d61245589ebfe075e676",
+ "document": "Audit 8-294-26-003-P by USAID's Office of Inspector General, May 14, 2026, page 7",
+ "box": [
+  2326,
+  7012,
+  5545,
+  7156
+ ],
+ "pad": 43,
+ "page": 10,
+ "words": "UN agencies were not required to submit their staff for vetting.",
+ "marked_words": "UN agencies were not required to submit their staff for vetting.",
+ "marks": [
+  [
+   49,
+   40,
+   3170,
+   193
+  ]
+ ],
+ "address": "https://oig.usaid.gov/sites/default/files/2026-05/Final%20Audit%20Report%20-%20West%20Bank%20and%20Gaza%20Partner%20Vetting%20Audit%20%288-294-26-003-P%29.pdf",
+ "page_sha256": "709012c786f07afa9b32c95551c1ae68b45d2b2395d4c7f94120d742182ee5d1",
+ "how": "Whole words of page 10, rendered from the PDF at 864 dots an inch, with blank paper above and below, nothing set anew."
+}

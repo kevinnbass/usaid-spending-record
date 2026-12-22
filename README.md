@@ -217,6 +217,14 @@ USAID committed $1,847.8 million to Deloitte in fiscal years 2001 to 2025. HIV a
 
 Folder: [figures/usaid_1_8_billion_to_deloitte/](figures/usaid_1_8_billion_to_deloitte/) (`LIMITS.md`).
 
+### USAID more than tripled what it committed for the West Bank and Gaza in the budget year of October 7
+
+![Two bars, $282 million in fiscal 2023 and $918 million in fiscal 2024, with the part whose partner is redacted in black](figures/usaid_west_bank_and_gaza_after_october_7/CARD.png)
+
+USAID committed $282.5 million for the West Bank and Gaza in fiscal 2023 and $917.6 million in fiscal 2024, which began six days before October 7. In fiscal 2024 the ledger redacts the partner's name for 71.1% of the money. Most of it was emergency relief in a war. By an audit of USAID's inspector general the staff of UN agencies were exempt from USAID's terrorism vetting. The page does not show that money reached anybody it should not have.
+
+Folder: [figures/usaid_west_bank_and_gaza_after_october_7/](figures/usaid_west_bank_and_gaza_after_october_7/) (`LIMITS.md`).
+
 ## What the figures do not say
 USAID obligations, foundation commitments and reported subgrant amounts are separate measures. None establishes how much a recipient was paid or retained. A shared recipient does not show that one funder paid the other. Categories describe how an activity was filed. Each figure’s `LIMITS.md` explains its scope and open questions.
 

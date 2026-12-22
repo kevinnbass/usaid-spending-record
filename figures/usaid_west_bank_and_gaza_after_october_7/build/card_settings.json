@@ -1,0 +1,36 @@
+{
+ "card": {
+  "title": [
+   "USAID's money",
+   "for the West Bank and Gaza"
+  ],
+  "under": "The budget year before October 7, and the next one",
+  "cut": "USAID's inspector general, on terrorism vetting there, May 14, 2026",
+  "reads": "UN agencies were not required to submit their staff for vetting.",
+  "foot": [
+   "Committed. Fiscal 2024 began on October 1, 2023. Most of it was emergency relief.",
+   "ForeignAssistance.gov, build of September 2, 2026. Audit 8-294-26-003-P, page 7."
+  ]
+ },
+ "picture": {
+  "kind": "blacked",
+  "table": "by_year",
+  "tables": [
+   "by_year"
+  ],
+  "high": 2800,
+  "by": "fiscal_year",
+  "sum": "committed",
+  "part": "of_it_partner_redacted",
+  "bars": [
+   {
+    "year": "2023",
+    "said": "{share}: partner's name redacted"
+   },
+   {
+    "year": "2024",
+    "said": "{share}: partner's name redacted"
+   }
+  ]
+ }
+}
