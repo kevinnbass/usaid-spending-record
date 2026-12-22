@@ -113,6 +113,14 @@ USAID committed $6.11 billion of $483.17 billion in fiscal years 2001 to 2025 un
 
 Folder: [figures/usaid_water_one_cent/](figures/usaid_water_one_cent/) (`REPRODUCE.md`, `LIMITS.md`).
 
+### In fiscal 2023 USAID committed more for Ukraine than for all of Africa
+
+![USAID money committed in fiscal 2023: Ukraine $16.4 billion, all of Africa $11.8 billion](figures/usaid_ukraine_more_than_africa_2023/CARD.png)
+
+USAID committed $16.43 billion for Ukraine and $11.77 billion for all the countries and regions of Africa in fiscal 2023, the only year from 2001 to 2025 in which Ukraine is ahead. $14.40 billion of the Ukraine money is one activity, "Macroeconomic Support". Another $5.46 billion is filed under "World" without a country, and with every dollar of it Africa would be just ahead.
+
+Folder: [figures/usaid_ukraine_more_than_africa_2023/](figures/usaid_ukraine_more_than_africa_2023/) (`REPRODUCE.md`, `LIMITS.md`).
+
 ## What the figures do not say
 USAID obligations, foundation commitments and reported subgrant amounts are separate measures. None establishes how much a recipient was paid or retained. A shared recipient does not show that one funder paid the other. Categories describe how an activity was filed. Each figure’s `LIMITS.md` explains its scope and open questions.
 

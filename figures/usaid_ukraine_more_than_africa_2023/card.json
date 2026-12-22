@@ -1,0 +1,439 @@
+{
+ "blocks": [
+  {
+   "after": 66,
+   "color": "body",
+   "face": "sans",
+   "kind": "text",
+   "lines": 1,
+   "sizes": [
+    104,
+    88
+   ],
+   "text": "USAID money committed in fiscal 2023",
+   "weight": "regular"
+  },
+  {
+   "after": 64,
+   "bars": true,
+   "kind": "pair",
+   "sides": [
+    {
+     "color": "emphasis",
+     "label": "Ukraine",
+     "note": "$14.4 billion of it is one activity, “Macroeconomic Support”, through the World Bank.",
+     "parts": [
+      {
+       "tone": "accent",
+       "usd": 14400000000
+      },
+      {
+       "tone": "accent 2",
+       "usd": 2027310503
+      }
+     ],
+     "value": "$16.4 billion"
+    },
+    {
+     "color": "ink",
+     "label": "All of Africa",
+     "note": "every country and region of the continent",
+     "parts": [
+      {
+       "tone": "ink",
+       "usd": 11768005961
+      }
+     ],
+     "value": "$11.8 billion"
+    }
+   ]
+  },
+  {
+   "after": 56,
+   "kind": "rule"
+  },
+  {
+   "after": 60,
+   "full": 16427310503,
+   "kind": "lone",
+   "label": "Filed under “World”, no country named",
+   "note": "With every dollar of it Africa would be just ahead.",
+   "tone": "grey",
+   "usd": 5459314247,
+   "value": "$5.5 billion"
+  },
+  {
+   "after": 50,
+   "kind": "rule"
+  },
+  {
+   "after": 44,
+   "color": "ink",
+   "face": "sans",
+   "kind": "text",
+   "lines": 1,
+   "sizes": [
+    84,
+    76
+   ],
+   "text": "2023 is the only year from 2001 to 2025 in which Ukraine is ahead.",
+   "weight": "bold"
+  },
+  {
+   "after": 60,
+   "height": 520,
+   "kind": "years",
+   "names": [
+    "Ukraine",
+    "All of Africa"
+   ],
+   "strong": "2023",
+   "years": {
+    "2001": [
+     95942145,
+     1998943739
+    ],
+    "2002": [
+     113451342,
+     2904209640
+    ],
+    "2003": [
+     63351882,
+     3157399643
+    ],
+    "2004": [
+     101518507,
+     3395277737
+    ],
+    "2005": [
+     103385406,
+     4108105127
+    ],
+    "2006": [
+     91414384,
+     3608356609
+    ],
+    "2007": [
+     75782758,
+     4579691711
+    ],
+    "2008": [
+     83955637,
+     4910769561
+    ],
+    "2009": [
+     97810037,
+     6156878100
+    ],
+    "2010": [
+     149432283,
+     5552399630
+    ],
+    "2011": [
+     68559195,
+     5971067274
+    ],
+    "2012": [
+     91198466,
+     6537172806
+    ],
+    "2013": [
+     75262574,
+     5893871858
+    ],
+    "2014": [
+     113630823,
+     6650687736
+    ],
+    "2015": [
+     114813413,
+     7854604799
+    ],
+    "2016": [
+     144872292,
+     7351498212
+    ],
+    "2017": [
+     194021513,
+     8504293852
+    ],
+    "2018": [
+     183188299,
+     8153808534
+    ],
+    "2019": [
+     184361731,
+     8573259916
+    ],
+    "2020": [
+     252107658,
+     10056759370
+    ],
+    "2021": [
+     246310069,
+     9955071332
+    ],
+    "2022": [
+     9955622731,
+     13589609604
+    ],
+    "2023": [
+     16427310503,
+     11768005961
+    ],
+    "2024": [
+     6052947055,
+     12648221027
+    ],
+    "2025": [
+     4645434843,
+     4647533226
+    ]
+   }
+  },
+  {
+   "after": 32,
+   "color": "body",
+   "face": "sans",
+   "kind": "text",
+   "lines": 1,
+   "sizes": [
+    80,
+    74
+   ],
+   "text": "Committed, not all paid. Paid out: $16.0 billion against $12.1 billion.",
+   "weight": "regular"
+  },
+  {
+   "after": 0,
+   "color": "body",
+   "face": "sans",
+   "kind": "text",
+   "lines": 1,
+   "sizes": [
+    80,
+    74
+   ],
+   "text": "ForeignAssistance.gov, build of Sept. 2, 2026.",
+   "weight": "regular"
+  }
+ ],
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    1906,
+    223
+   ],
+   "text": "USAID money committed in fiscal 2023"
+  },
+  {
+   "box": [
+    130,
+    313,
+    544,
+    399
+   ],
+   "text": "Ukraine"
+  },
+  {
+   "box": [
+    130,
+    474,
+    1429,
+    668
+   ],
+   "text": "$16.4 billion"
+  },
+  {
+   "box": [
+    130,
+    834,
+    1200,
+    917
+   ],
+   "text": "$14.4 billion of it is one activity,"
+  },
+  {
+   "box": [
+    130,
+    944,
+    1058,
+    1019
+   ],
+   "text": "“Macroeconomic Support”,"
+  },
+  {
+   "box": [
+    130,
+    1047,
+    969,
+    1122
+   ],
+   "text": "through the World Bank."
+  },
+  {
+   "box": [
+    1565,
+    313,
+    2190,
+    399
+   ],
+   "text": "All of Africa"
+  },
+  {
+   "box": [
+    1565,
+    474,
+    2864,
+    668
+   ],
+   "text": "$11.8 billion"
+  },
+  {
+   "box": [
+    1565,
+    834,
+    2192,
+    908
+   ],
+   "text": "every country and"
+  },
+  {
+   "box": [
+    1565,
+    936,
+    2348,
+    1011
+   ],
+   "text": "region of the continent"
+  },
+  {
+   "box": [
+    2040,
+    1294,
+    2870,
+    1434
+   ],
+   "text": "$5.5 billion"
+  },
+  {
+   "box": [
+    130,
+    1356,
+    1613,
+    1435
+   ],
+   "text": "Filed under “World”, no country named"
+  },
+  {
+   "box": [
+    614,
+    1485,
+    2302,
+    1559
+   ],
+   "text": "With every dollar of it Africa would be just ahead."
+  },
+  {
+   "box": [
+    130,
+    1732,
+    2690,
+    1811
+   ],
+   "text": "2023 is the only year from 2001 to 2025 in which Ukraine is ahead."
+  },
+  {
+   "box": [
+    208,
+    1887,
+    447,
+    1940
+   ],
+   "text": "Ukraine"
+  },
+  {
+   "box": [
+    615,
+    1887,
+    972,
+    1940
+   ],
+   "text": "All of Africa"
+  },
+  {
+   "box": [
+    130,
+    2521,
+    300,
+    2571
+   ],
+   "text": "2001"
+  },
+  {
+   "box": [
+    525,
+    2521,
+    695,
+    2571
+   ],
+   "text": "2005"
+  },
+  {
+   "box": [
+    1073,
+    2521,
+    1243,
+    2571
+   ],
+   "text": "2010"
+  },
+  {
+   "box": [
+    1621,
+    2521,
+    1791,
+    2571
+   ],
+   "text": "2015"
+  },
+  {
+   "box": [
+    2169,
+    2521,
+    2339,
+    2571
+   ],
+   "text": "2020"
+  },
+  {
+   "box": [
+    2498,
+    2521,
+    2668,
+    2571
+   ],
+   "text": "2023"
+  },
+  {
+   "box": [
+    130,
+    2654,
+    2385,
+    2738
+   ],
+   "text": "Committed, not all paid. Paid out: $16.0 billion against $12.1 billion."
+  },
+  {
+   "box": [
+    130,
+    2794,
+    1708,
+    2870
+   ],
+   "text": "ForeignAssistance.gov, build of Sept. 2, 2026."
+  }
+ ]
+}
