@@ -1,0 +1,7 @@
+what	shown	exact	rule
+redacted	$24.0 billion	23997359840	sum of committed, 1 row in tables/companies.tsv, where partner_as_the_ledger_prints_it is "Enterprise - United States Redacted"
+named	$10.4 billion	10389533197	sum of committed, 1 row in tables/companies.tsv, where partner_as_the_ledger_prints_it is "Chemonics International, Inc."
+times	2.3	2.3098	redacted divided by named
+redacted_out	$21.9 billion	21924823967	sum of paid_out, 1 row in tables/companies.tsv, where partner_as_the_ledger_prints_it is "Enterprise - United States Redacted"
+named_out	$10.0 billion	9999626710	sum of paid_out, 1 row in tables/companies.tsv, where partner_as_the_ledger_prints_it is "Chemonics International, Inc."
+largest	$24.0 billion	23997359840	largest of committed, 10 rows in tables/companies.tsv

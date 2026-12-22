@@ -1,0 +1,181 @@
+{
+ "bars": [
+  {
+   "box": [
+    130,
+    1586,
+    2020,
+    1771
+   ],
+   "color": "#c96442",
+   "name": "2008 to 2013, to the Authority’s account"
+  },
+  {
+   "box": [
+    130,
+    1970,
+    516,
+    2155
+   ],
+   "color": "#141413",
+   "name": "2015 to 2017, straight to its creditors"
+  },
+  {
+   "box": [
+    130,
+    2353,
+    274,
+    2538
+   ],
+   "color": "#141413",
+   "name": "Since 2021, hospital bills"
+  }
+ ],
+ "card": {
+  "bars": [
+   {
+    "name": "2008 to 2013, to the Authority’s account",
+    "sum": "1198000000",
+    "tone": "accent",
+    "value": "$1,198 million"
+   },
+   {
+    "name": "2015 to 2017, straight to its creditors",
+    "sum": "245000000",
+    "tone": "ink",
+    "value": "$245 million"
+   },
+   {
+    "name": "Since 2021, hospital bills",
+    "sum": "92000000",
+    "tone": "ink",
+    "value": "$92 million"
+   }
+  ],
+  "big": [
+   {
+    "name": "",
+    "tone": "accent",
+    "under": "committed as “Private Sector Debt Payments”",
+    "value": "$1.5 billion"
+   }
+  ],
+  "cut": null,
+  "foot": "Committed, not all paid. ForeignAssistance.gov, build of Sept. 2, 2026.",
+  "line": "",
+  "note": "",
+  "stack": null,
+  "title": "USAID’s money for the Palestinian Authority’s debts"
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    1821,
+    281
+   ],
+   "text": "USAID’s money for the"
+  },
+  {
+   "box": [
+    130,
+    336,
+    2306,
+    491
+   ],
+   "text": "Palestinian Authority’s debts"
+  },
+  {
+   "box": [
+    130,
+    633,
+    2868,
+    1091
+   ],
+   "text": "$1.5 billion"
+  },
+  {
+   "box": [
+    130,
+    1153,
+    2485,
+    1266
+   ],
+   "text": "committed as “Private Sector Debt Payments”"
+  },
+  {
+   "box": [
+    130,
+    1445,
+    2246,
+    1554
+   ],
+   "text": "2008 to 2013, to the Authority’s account"
+  },
+  {
+   "box": [
+    2061,
+    1620,
+    2870,
+    1738
+   ],
+   "text": "$1,198 million"
+  },
+  {
+   "box": [
+    130,
+    1829,
+    2023,
+    1938
+   ],
+   "text": "2015 to 2017, straight to its creditors"
+  },
+  {
+   "box": [
+    557,
+    2006,
+    1258,
+    2119
+   ],
+   "text": "$245 million"
+  },
+  {
+   "box": [
+    130,
+    2213,
+    1414,
+    2321
+   ],
+   "text": "Since 2021, hospital bills"
+  },
+  {
+   "box": [
+    315,
+    2389,
+    939,
+    2502
+   ],
+   "text": "$92 million"
+  },
+  {
+   "box": [
+    130,
+    2668,
+    1071,
+    2756
+   ],
+   "text": "Committed, not all paid."
+  },
+  {
+   "box": [
+    130,
+    2786,
+    1944,
+    2875
+   ],
+   "text": "ForeignAssistance.gov, build of Sept. 2, 2026."
+  }
+ ],
+ "size": 1.24
+}

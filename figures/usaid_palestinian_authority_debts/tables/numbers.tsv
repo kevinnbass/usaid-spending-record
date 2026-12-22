@@ -1,0 +1,8 @@
+what	shown	exact	rule
+all	$1.5 billion	1535000000	sum of committed, 13 rows in tables/by_year.tsv
+account	$1,198 million	1198000000	sum of committed, 5 rows in tables/by_year.tsv, where period is "to the Authority's account"
+creditors	$245 million	245000000	sum of committed, 3 rows in tables/by_year.tsv, where period is "straight to its creditors"
+hospitals	$92 million	92000000	sum of committed, 5 rows in tables/by_year.tsv, where period is "hospital bills"
+together	$1.5 billion	1535000000	account plus creditors plus hospitals
+from	2008	2008	the first year of fiscal_year in tables/by_year.tsv
+to	2025	2025	the last year of fiscal_year in tables/by_year.tsv

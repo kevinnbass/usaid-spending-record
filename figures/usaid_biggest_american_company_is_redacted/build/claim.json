@@ -1,0 +1,144 @@
+{
+ "folder": "figures/usaid_biggest_american_company_is_redacted",
+ "subject": "usaid",
+ "digits": [
+  "$1.15 billion",
+  "$24.00 billion",
+  "99%"
+ ],
+ "finding": "The biggest American company on USAID's ledger is called \"Redacted\"",
+ "numbers": {
+  "redacted": {
+   "table": "companies",
+   "add": "committed",
+   "where": {
+    "partner_as_the_ledger_prints_it": "Enterprise - United States Redacted"
+   },
+   "show": "$0.0 billion"
+  },
+  "named": {
+   "table": "companies",
+   "add": "committed",
+   "where": {
+    "partner_as_the_ledger_prints_it": "Chemonics International, Inc."
+   },
+   "show": "$0.0 billion"
+  },
+  "times": {
+   "times": [
+    "redacted",
+    "named"
+   ],
+   "show": "0.0"
+  },
+  "redacted_out": {
+   "table": "companies",
+   "add": "paid_out",
+   "where": {
+    "partner_as_the_ledger_prints_it": "Enterprise - United States Redacted"
+   },
+   "show": "$0.0 billion"
+  },
+  "named_out": {
+   "table": "companies",
+   "add": "paid_out",
+   "where": {
+    "partner_as_the_ledger_prints_it": "Chemonics International, Inc."
+   },
+   "show": "$0.0 billion"
+  },
+  "largest": {
+   "table": "companies",
+   "largest": "committed",
+   "show": "$0.0 billion"
+  }
+ },
+ "holds": [
+  [
+   "times",
+   ">",
+   2
+  ],
+  [
+   "redacted",
+   "=",
+   "largest"
+  ]
+ ],
+ "card": {
+  "title": "The biggest American companies on USAID's ledger",
+  "big": [
+   {
+    "name": "\"Redacted\"",
+    "number": "redacted",
+    "under": "many companies, no names printed",
+    "tone": "ink"
+   },
+   {
+    "name": "Chemonics, the biggest with a name",
+    "number": "named",
+    "tone": "accent"
+   }
+  ],
+  "bars": [
+   {
+    "name": "Redacted",
+    "number": "redacted"
+   },
+   {
+    "name": "Chemonics",
+    "number": "named"
+   }
+  ],
+  "foot": "Committed, not all paid. ForeignAssistance.gov, build of Sept. 2, 2026."
+ },
+ "page": {
+  "picture": "Two large numbers with bars, {redacted} under the label Redacted and {named} for Chemonics, the biggest company with a name",
+  "text": [
+   "From fiscal 2001 to 2025 USAID committed {redacted} to partners that its ledger prints only as \"Enterprise - United States Redacted\". The label stands for many companies.",
+   "The biggest American company with a name is \"Chemonics International, Inc.\", with {named}. Paid out were {redacted_out} and {named_out}."
+  ],
+  "table": {
+   "from": "companies",
+   "columns": [
+    "place",
+    "partner_as_the_ledger_prints_it",
+    "committed",
+    "paid_out"
+   ],
+   "heads": [
+    "Place",
+    "Partner as the ledger prints it",
+    "Committed",
+    "Paid out"
+   ],
+   "dollars": [
+    "committed",
+    "paid_out"
+   ]
+  },
+  "tables": {
+   "companies": "the ten largest partners that the ledger files as enterprises"
+  },
+  "not_shown": "who the companies are, or when and why each name was taken out.",
+  "limits": [
+   "The label is not one company. It is a label for many, and not all of the money is contracts. Some of it is grants.",
+   "At least $1.15 billion of the $24.00 billion has award numbers with the letters IO. Where the file prints the partner's name, 99% of the money under such numbers is with the World Bank, the UN or another multilateral body. So part of this label may not be American companies.",
+   "Some of the names are public elsewhere. This page does not look for them.",
+   "The government's site says that agencies can limit what they show where it would put the interests of the United States or the safety of a partner's people at risk.",
+   "The biggest among the partners filed as enterprises, that is. The World Food Program and the World Bank have more, they are not companies."
+  ],
+  "sources": [
+   {
+    "what": "ForeignAssistance.gov, the complete dataset, build of September 2, 2026",
+    "address": "https://s3.amazonaws.com/files.explorer.devtechlab.com/us_foreign_aid_complete.csv",
+    "sha256": "db909dd045e0cd4100a89bd0810d5b9aa4222c9d6a049c2261248ec56fd2ba11"
+   },
+   {
+    "what": "ForeignAssistance.gov, heading \"Data Redaction\", in the site script as captured on November 28, 2026 (hash of the file as served)",
+    "address": "https://web.archive.org/web/20261128134442id_/https://foreignassistance.gov/assets/main.1078002fe7d1ff131d3d.js",
+    "sha256": "35b1f96c41d096611af90160768d99b2a21fa9406a6bfbecee27d1ff777f23f3"
+   }
+  ]
+ }
+}

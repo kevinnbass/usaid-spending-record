@@ -1,0 +1,144 @@
+{
+ "bars": [
+  {
+   "box": [
+    130,
+    1257,
+    2869,
+    1425
+   ],
+   "color": "#141413",
+   "name": "Redacted"
+  },
+  {
+   "box": [
+    130,
+    2385,
+    1315,
+    2553
+   ],
+   "color": "#c96442",
+   "name": "Chemonics"
+  }
+ ],
+ "card": {
+  "bars": [
+   {
+    "name": "Redacted",
+    "sum": "23997359840",
+    "tone": "ink",
+    "value": ""
+   },
+   {
+    "name": "Chemonics",
+    "sum": "10389533197",
+    "tone": "accent",
+    "value": ""
+   }
+  ],
+  "big": [
+   {
+    "name": "“Redacted”",
+    "tone": "ink",
+    "under": "many companies, no names printed",
+    "value": "$24.0 billion"
+   },
+   {
+    "name": "Chemonics, the biggest with a name",
+    "tone": "accent",
+    "under": "",
+    "value": "$10.4 billion"
+   }
+  ],
+  "cut": null,
+  "foot": "Committed, not all paid. ForeignAssistance.gov, build of Sept. 2, 2026.",
+  "line": "",
+  "note": "",
+  "stack": null,
+  "title": "The biggest American companies on USAID’s ledger"
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    1883,
+    287
+   ],
+   "text": "The biggest American"
+  },
+  {
+   "box": [
+    130,
+    344,
+    2457,
+    507
+   ],
+   "text": "companies on USAID’s ledger"
+  },
+  {
+   "box": [
+    130,
+    634,
+    868,
+    739
+   ],
+   "text": "“Redacted”"
+  },
+  {
+   "box": [
+    130,
+    791,
+    2863,
+    1200
+   ],
+   "text": "$24.0 billion"
+  },
+  {
+   "box": [
+    130,
+    1478,
+    1811,
+    1580
+   ],
+   "text": "many companies, no names printed"
+  },
+  {
+   "box": [
+    130,
+    1733,
+    2469,
+    1867
+   ],
+   "text": "Chemonics, the biggest with a name"
+  },
+  {
+   "box": [
+    130,
+    1919,
+    2863,
+    2328
+   ],
+   "text": "$10.4 billion"
+  },
+  {
+   "box": [
+    130,
+    2668,
+    1071,
+    2756
+   ],
+   "text": "Committed, not all paid."
+  },
+  {
+   "box": [
+    130,
+    2786,
+    1944,
+    2875
+   ],
+   "text": "ForeignAssistance.gov, build of Sept. 2, 2026."
+  }
+ ],
+ "size": 1.3
+}

@@ -129,6 +129,22 @@ In fiscal years 2022 to 2025 USAID committed $2,490.2 million for Afghanistan, t
 
 Folder: [figures/usaid_afghanistan_after_the_taliban/](figures/usaid_afghanistan_after_the_taliban/) (`REPRODUCE.md`, `LIMITS.md`).
 
+### USAID committed $1.5 billion to pay the Palestinian Authority's debts
+
+![USAID committed $1.5 billion to pay the Palestinian Authority's debts](figures/usaid_palestinian_authority_debts/CARD.png)
+
+USAID committed $1,535.0 million in fiscal years 2008 to 2025 under the activity "Private Sector Debt Payments". Until 2013 the money went to the Authority's treasury account, from 2015 to 2017 straight to its creditors, among them two Israeli fuel companies and, for hospital bills, the Bank of Palestine and the Bank of Jordan, and since 2021 to hospitals in East Jerusalem.
+
+Folder: [figures/usaid_palestinian_authority_debts/](figures/usaid_palestinian_authority_debts/) (`LIMITS.md`).
+
+### The biggest American company on USAID's ledger is a label: "Redacted"
+
+![The biggest American company on USAID's ledger is a label: "Redacted"](figures/usaid_biggest_american_company_is_redacted/CARD.png)
+
+USAID committed $23,997.4 million under the label "Enterprise - United States Redacted" in fiscal years 2001 to 2025. The label stands for many companies whose names the ledger does not print. The largest company with a name, Chemonics, has $10,389.5 million.
+
+Folder: [figures/usaid_biggest_american_company_is_redacted/](figures/usaid_biggest_american_company_is_redacted/) (`LIMITS.md`).
+
 ## What the figures do not say
 USAID obligations, foundation commitments and reported subgrant amounts are separate measures. None establishes how much a recipient was paid or retained. A shared recipient does not show that one funder paid the other. Categories describe how an activity was filed. Each figure’s `LIMITS.md` explains its scope and open questions.
 

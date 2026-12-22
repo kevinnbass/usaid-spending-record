@@ -1,0 +1,160 @@
+{
+ "folder": "figures/usaid_palestinian_authority_debts",
+ "subject": "usaid",
+ "digits": [
+  "$341 million",
+  "$593 million",
+  "$167 million",
+  "$85 million"
+ ],
+ "finding": "USAID committed {all} to pay the Palestinian Authority's debts",
+ "numbers": {
+  "all": {
+   "table": "by_year",
+   "add": "committed",
+   "show": "$0.0 billion"
+  },
+  "account": {
+   "table": "by_year",
+   "add": "committed",
+   "where": {
+    "period": "to the Authority's account"
+   },
+   "show": "$ million"
+  },
+  "creditors": {
+   "table": "by_year",
+   "add": "committed",
+   "where": {
+    "period": "straight to its creditors"
+   },
+   "show": "$ million"
+  },
+  "hospitals": {
+   "table": "by_year",
+   "add": "committed",
+   "where": {
+    "period": "hospital bills"
+   },
+   "show": "$ million"
+  },
+  "together": {
+   "plus": [
+    "account",
+    "creditors",
+    "hospitals"
+   ],
+   "show": "$0.0 billion"
+  },
+  "from": {
+   "table": "by_year",
+   "first": "fiscal_year",
+   "show": "year"
+  },
+  "to": {
+   "table": "by_year",
+   "last": "fiscal_year",
+   "show": "year"
+  }
+ },
+ "holds": [
+  [
+   "together",
+   "=",
+   "all"
+  ]
+ ],
+ "card": {
+  "title": "USAID's money for the Palestinian Authority's debts",
+  "big": [
+   {
+    "number": "all",
+    "under": "committed as \"Private Sector Debt Payments\""
+   }
+  ],
+  "bars": [
+   {
+    "name": "2008 to 2013, to the Authority's account",
+    "number": "account"
+   },
+   {
+    "name": "2015 to 2017, straight to its creditors",
+    "number": "creditors"
+   },
+   {
+    "name": "Since 2021, hospital bills",
+    "number": "hospitals"
+   }
+  ],
+  "foot": "Committed, not all paid. ForeignAssistance.gov, build of Sept. 2, 2026."
+ },
+ "page": {
+  "picture": "One large number, {all}, over three bars for the three ways in which the money went",
+  "text": [
+   "In fiscal years {from} to {to} USAID committed {all:exact} under the activity \"Private Sector Debt Payments\", all of it for the West Bank and Gaza.",
+   "From 2008 to 2013 it was for the Authority's own treasury account, with American approval of every payment from it. From 2015 to 2017 it was for its creditors directly. Since 2021 it is for the bills of six hospitals in East Jerusalem."
+  ],
+  "table": {
+   "from": "by_year",
+   "columns": [
+    "fiscal_year",
+    "committed",
+    "paid_out",
+    "period"
+   ],
+   "heads": [
+    "Fiscal year",
+    "Committed",
+    "Paid out",
+    "How"
+   ],
+   "dollars": [
+    "committed",
+    "paid_out"
+   ]
+  },
+  "tables": {
+   "by_year": "the activity by fiscal year, committed and paid out, with the way it went",
+   "words": "the names on the government's ledger"
+  },
+  "not_shown": "every creditor by name. The ledger does not give them.",
+  "limits": [
+   "By the audits of the Government Accountability Office, $341 million of the $593 million of 2013 to 2017 ended with two Israeli fuel companies, and $167 million went to a line of credit at the Bank of Jordan for the Authority's fuel debt. The other $85 million was for hospital bills.",
+   "So it is not all money in the Authority's hands, and it is not true either that none of it went there.",
+   "It ran under four presidents, Bush, Obama, Trump and Biden.",
+   "\"Committed\" is what the ledger calls obligations. \"Paid out\" is what it calls disbursements."
+  ],
+  "sources": [
+   {
+    "what": "ForeignAssistance.gov, the complete dataset, build of September 2, 2026",
+    "address": "https://s3.amazonaws.com/files.explorer.devtechlab.com/us_foreign_aid_complete.csv",
+    "sha256": "db909dd045e0cd4100a89bd0810d5b9aa4222c9d6a049c2261248ec56fd2ba11"
+   },
+   {
+    "what": "Congressional Research Service, U.S. Foreign Aid to the Palestinians, RS22967, July 3, 2014",
+    "address": "https://www.everycrsreport.com/files/20140703_RS22967_b85493f25e67192545033f6d00f3a83f53062f44.pdf",
+    "sha256": "6bd9f74b04078bec484544c9fdfc0b6bfcc44ca124a5894b4d8f2c05665526ee"
+   },
+   {
+    "what": "GAO-18-612, U.S. Assistance for the West Bank and Gaza, Fiscal Years 2015 and 2016, August 2018, page 10",
+    "address": "https://www.gao.gov/assets/gao-18-612.pdf",
+    "sha256": "ac9b815d492e6ef48cde80a9a199184c2d4a60501edc030524087f4fd6d57488"
+   },
+   {
+    "what": "GAO-15-823, U.S. Assistance for the West Bank and Gaza for Fiscal Years 2012-2014, September 2015, page 7",
+    "address": "https://www.gao.gov/assets/gao-15-823.pdf",
+    "sha256": "f116b85690bd8c976be1d415557ca1755593201ff930f17683455b129c6c5dcc"
+   },
+   {
+    "what": "GAO-24-106243, West Bank and Gaza Aid: USAID Generally Ensured Compliance with Anti-terrorism Policies and Addressed Instances of Noncompliance, December 2023, pages 2 and 17",
+    "address": "https://www.gao.gov/assets/D24106243.pdf",
+    "sha256": "f3f6fc71588a20457b7650333352880d289c3488bfacce716a5782c3af4a3479"
+   },
+   {
+    "what": "GAO-26-107939, West Bank and Gaza: State Should Incorporate Leading Practices and Lessons Learned into Anti-terrorism Oversight, September 2026",
+    "address": "https://files.gao.gov/reports/GAO-26-107939/index.html",
+    "sha256": "e520afcbf77401e2e080f2faddd7793b546e167d091051459433711bde97dd78"
+   }
+  ]
+ }
+}

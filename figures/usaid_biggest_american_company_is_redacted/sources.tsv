@@ -1,0 +1,3 @@
+what	address	sha256
+ForeignAssistance.gov, the complete dataset, build of September 2, 2026	https://s3.amazonaws.com/files.explorer.devtechlab.com/us_foreign_aid_complete.csv	db909dd045e0cd4100a89bd0810d5b9aa4222c9d6a049c2261248ec56fd2ba11
+ForeignAssistance.gov, heading "Data Redaction", in the site script as captured on November 28, 2026 (hash of the file as served)	https://web.archive.org/web/20261128134442id_/https://foreignassistance.gov/assets/main.1078002fe7d1ff131d3d.js	35b1f96c41d096611af90160768d99b2a21fa9406a6bfbecee27d1ff777f23f3
