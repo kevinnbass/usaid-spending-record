@@ -1,0 +1,436 @@
+{
+ "card": {
+  "accent": 11,
+  "cut": {
+   "caption": "USAID’s inspector general, March 2, 2021, page 4",
+   "marks": [
+    [
+     2465,
+     227,
+     4116,
+     399
+    ]
+   ],
+   "reads": "However, historically much of the obligation activity occurred in the last quarter of the fiscal year, with 25-30 percent in September.",
+   "rows": [
+    [
+     1962,
+     52,
+     5650,
+     225
+    ],
+    [
+     50,
+     219,
+     4200,
+     392
+    ]
+   ]
+  },
+  "even": "an even share",
+  "foot": [
+   "Fiscal years 2001 to 2025, the lowest count. The full count is 25.5 percent."
+  ],
+  "high": 3250,
+  "kind": "columns",
+  "names": [
+   "Oct",
+   "Nov",
+   "Dec",
+   "Jan",
+   "Feb",
+   "Mar",
+   "Apr",
+   "May",
+   "Jun",
+   "Jul",
+   "Aug",
+   "Sep"
+  ],
+  "number": "20%",
+  "shares": [
+   "3.4",
+   "5.2",
+   "7.3",
+   "4.3",
+   "4.7",
+   "6.6",
+   "4.4",
+   "5.9",
+   "7.7",
+   "8.4",
+   "8.7",
+   "20.1"
+  ],
+  "title": [
+   "One of every five dollars USAID",
+   "committed was committed in September"
+  ],
+  "under": "In 18 of USAID’s last 20 years, no month had more."
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2138,
+    258
+   ],
+   "text": "One of every five dollars USAID"
+  },
+  {
+   "box": [
+    130,
+    292,
+    2752,
+    424
+   ],
+   "text": "committed was committed in September"
+  },
+  {
+   "box": [
+    130,
+    472,
+    2397,
+    570
+   ],
+   "text": "In 18 of USAID’s last 20 years, no month had more."
+  },
+  {
+   "box": [
+    130,
+    3067,
+    2437,
+    3135
+   ],
+   "text": "Fiscal years 2001 to 2025, the lowest count. The full count is 25.5 percent."
+  },
+  {
+   "box": [
+    130,
+    2522,
+    1926,
+    2598
+   ],
+   "text": "USAID’s inspector general, March 2, 2021, page 4"
+  },
+  {
+   "box": [
+    152,
+    2337,
+    279,
+    2397
+   ],
+   "text": "Oct"
+  },
+  {
+   "box": [
+    378,
+    2337,
+    518,
+    2396
+   ],
+   "text": "Nov"
+  },
+  {
+   "box": [
+    612,
+    2337,
+    752,
+    2396
+   ],
+   "text": "Dec"
+  },
+  {
+   "box": [
+    850,
+    2337,
+    978,
+    2396
+   ],
+   "text": "Jan"
+  },
+  {
+   "box": [
+    1082,
+    2337,
+    1214,
+    2396
+   ],
+   "text": "Feb"
+  },
+  {
+   "box": [
+    1312,
+    2337,
+    1448,
+    2396
+   ],
+   "text": "Mar"
+  },
+  {
+   "box": [
+    1552,
+    2337,
+    1675,
+    2411
+   ],
+   "text": "Apr"
+  },
+  {
+   "box": [
+    1772,
+    2337,
+    1921,
+    2411
+   ],
+   "text": "May"
+  },
+  {
+   "box": [
+    2014,
+    2337,
+    2144,
+    2396
+   ],
+   "text": "Jun"
+  },
+  {
+   "box": [
+    2261,
+    2337,
+    2364,
+    2396
+   ],
+   "text": "Jul"
+  },
+  {
+   "box": [
+    2475,
+    2337,
+    2616,
+    2412
+   ],
+   "text": "Aug"
+  },
+  {
+   "box": [
+    2706,
+    2337,
+    2851,
+    2412
+   ],
+   "text": "Sep"
+  },
+  {
+   "box": [
+    130,
+    1533,
+    614,
+    1592
+   ],
+   "text": "an even share"
+  },
+  {
+   "box": [
+    1529,
+    666,
+    2637,
+    1058
+   ],
+   "text": "20%"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    2638,
+    2572,
+    2796
+   ],
+   "name": "the cut"
+  },
+  {
+   "box": [
+    130,
+    2823,
+    2869,
+    2981
+   ],
+   "name": "the cut"
+  },
+  {
+   "box": [
+    130,
+    2027,
+    300,
+    2302
+   ],
+   "name": "the column Oct"
+  },
+  {
+   "box": [
+    363,
+    1881,
+    533,
+    2302
+   ],
+   "name": "the column Nov"
+  },
+  {
+   "box": [
+    596,
+    1710,
+    766,
+    2302
+   ],
+   "name": "the column Dec"
+  },
+  {
+   "box": [
+    829,
+    1954,
+    999,
+    2302
+   ],
+   "name": "the column Jan"
+  },
+  {
+   "box": [
+    1062,
+    1921,
+    1232,
+    2302
+   ],
+   "name": "the column Feb"
+  },
+  {
+   "box": [
+    1295,
+    1767,
+    1465,
+    2302
+   ],
+   "name": "the column Mar"
+  },
+  {
+   "box": [
+    1528,
+    1946,
+    1698,
+    2302
+   ],
+   "name": "the column Apr"
+  },
+  {
+   "box": [
+    1761,
+    1824,
+    1931,
+    2302
+   ],
+   "name": "the column May"
+  },
+  {
+   "box": [
+    1994,
+    1677,
+    2164,
+    2302
+   ],
+   "name": "the column Jun"
+  },
+  {
+   "box": [
+    2227,
+    1621,
+    2397,
+    2302
+   ],
+   "name": "the column Jul"
+  },
+  {
+   "box": [
+    2460,
+    1596,
+    2630,
+    2302
+   ],
+   "name": "the column Aug"
+  },
+  {
+   "box": [
+    2693,
+    670,
+    2863,
+    2302
+   ],
+   "name": "the column Sep"
+  },
+  {
+   "box": [
+    130,
+    1624,
+    2863,
+    1628
+   ],
+   "name": "the even share",
+   "points": [
+    [
+     130,
+     1626
+    ],
+    [
+     363,
+     1626
+    ],
+    [
+     596,
+     1626
+    ],
+    [
+     829,
+     1626
+    ],
+    [
+     1062,
+     1626
+    ],
+    [
+     1295,
+     1626
+    ],
+    [
+     1528,
+     1626
+    ],
+    [
+     1761,
+     1626
+    ],
+    [
+     1994,
+     1626
+    ],
+    [
+     2227,
+     1626
+    ],
+    [
+     2460,
+     1626
+    ],
+    [
+     2693,
+     1626
+    ],
+    [
+     2863,
+     1626
+    ]
+   ]
+  }
+ ],
+ "size": 1
+}

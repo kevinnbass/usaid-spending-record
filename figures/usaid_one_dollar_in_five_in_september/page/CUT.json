@@ -1,0 +1,43 @@
+{
+ "sha256": "81089be86a64ad979ac97147923d8e5cb2f71fb6c29e4c835c2fed3cb5c0affc",
+ "document": "USAID's inspector general, March 2, 2021",
+ "box": [
+  795,
+  1534,
+  6463,
+  1874
+ ],
+ "pad": 52,
+ "page": 4,
+ "words": "that less than $400,000 expired. However, historically much of the obligation activity occurred in the last quarter of the fiscal year, with 25-30 percent in September.",
+ "marked_words": "25-30 percent in September",
+ "marks": [
+  [
+   2465,
+   227,
+   4116,
+   399
+  ]
+ ],
+ "rows": [
+  [
+   1962,
+   52,
+   5650,
+   225
+  ],
+  [
+   50,
+   219,
+   4200,
+   392
+  ]
+ ],
+ "row_words": [
+  "However, historically much of the obligation activity occurred",
+  "in the last quarter of the fiscal year, with 25-30 percent in September."
+ ],
+ "address": "https://oig.usaid.gov/sites/default/files/2021-03/Lessons%20from%20USAIDs%20FY%202019%20Budget%20Process.pdf",
+ "page_sha256": "34df6d1190dc8141c335f4f21f40d0b407e683c3a15df632891b477468607491",
+ "how": "Whole words of page 4, rendered from the PDF at 864 dots an inch, with blank paper above and below, nothing set anew."
+}

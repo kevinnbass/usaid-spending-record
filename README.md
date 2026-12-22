@@ -185,6 +185,14 @@ In fiscal years 2001 to 2025 USAID committed $35,204.9 million under the ledger'
 
 Folder: [figures/usaid_35_billion_for_democracy_and_freedom_house/](figures/usaid_35_billion_for_democracy_and_freedom_house/) (`LIMITS.md`).
 
+### One of every five dollars USAID committed was committed in September, the last month of the government's budget year
+
+![Twelve columns in the order of the budget year, October to September, with September more than twice as high as any other](figures/usaid_one_dollar_in_five_in_september/CARD.png)
+
+In fiscal years 2001 to 2025 USAID committed 20.1% of its $483.2 billion in September in the lowest count and 25.5% in the full count. An even share is 8.3%. The page gives every month and every year from fiscal 2006, and the reasons that USAID's own inspector general gives. It does not say that the money of September was spent worse.
+
+Folder: [figures/usaid_one_dollar_in_five_in_september/](figures/usaid_one_dollar_in_five_in_september/) (`LIMITS.md`).
+
 ## What the figures do not say
 USAID obligations, foundation commitments and reported subgrant amounts are separate measures. None establishes how much a recipient was paid or retained. A shared recipient does not show that one funder paid the other. Categories describe how an activity was filed. Each figure’s `LIMITS.md` explains its scope and open questions.
 

@@ -1,0 +1,31 @@
+{
+ "card": {
+  "title": [
+   "One of every five dollars USAID",
+   "committed was committed in September"
+  ],
+  "under": "In 18 of USAID's last 20 years, no month had more.",
+  "cut": "USAID's inspector general, March 2, 2021, page 4",
+  "reads": "However, historically much of the obligation activity occurred in the last quarter of the fiscal year, with 25-30 percent in September.",
+  "foot": [
+   "Fiscal years 2001 to 2025, the lowest count. The full count is 25.5 percent."
+  ]
+ },
+ "picture": {
+  "kind": "columns",
+  "table": "by_month",
+  "tables": [
+   "by_month",
+   "by_year"
+  ],
+  "high": 3250,
+  "by": "month_in_the_order_of_the_budget_year",
+  "share": "lowest_count_share_of_all_25_years_pct",
+  "accent": "September",
+  "one_of": 5,
+  "years": "by_year",
+  "last": 20,
+  "most": "month_with_the_most",
+  "even": "an even share"
+ }
+}

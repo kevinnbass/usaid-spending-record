@@ -1,0 +1,5 @@
+source_id	what	address	sha256
+S1	ForeignAssistance.gov, the complete dataset, build of September 2, 2026	https://s3.amazonaws.com/files.explorer.devtechlab.com/us_foreign_aid_complete.csv	db909dd045e0cd4100a89bd0810d5b9aa4222c9d6a049c2261248ec56fd2ba11
+S2	USAID Office of Inspector General, memorandum of March 2, 2021, Lessons From USAID's FY 2019 Budget Process Highlight Interagency Constraints and Areas that Require Continued Attention	https://oig.usaid.gov/sites/default/files/2021-03/Lessons%20from%20USAIDs%20FY%202019%20Budget%20Process.pdf	34df6d1190dc8141c335f4f21f40d0b407e683c3a15df632891b477468607491
+S3	State Department, bulletin of July 1, 2025	https://content.govdelivery.com/accounts/USSTATEBPA/bulletins/3e7dfe0	290bdf87ae59cf170ecc0f812c51a7e904fd60d29d71b34d906ea3993f2f7955
+S4	Liebman and Mahoney, Do Expiring Budgets Lead to Wasteful Year-End Spending? Evidence from Federal Procurement, NBER working paper 19481, abstract	https://www.nber.org/papers/w19481	5021db8bab58a49bf3ba9c7be5d4a96c76b59133d8506244b1cf6f73eb3eeddd
