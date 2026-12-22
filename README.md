@@ -1,4 +1,4 @@
-# usaid-spending-record
+# Where USAID's money went, from the government's own spending files
 
 Figures drawn from U.S. government spending records. Every folder under `figures/` has its sources, tables, scripts and limits. Most folders also have a list of factual statements and an audit.
 
