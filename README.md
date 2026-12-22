@@ -105,6 +105,16 @@ Of $483,174,832,399 that USAID committed in fiscal years 2001 to 2025, $230,400,
 
 Folder: [figures/usaid_american_partners_20261221/](figures/usaid_american_partners_20261221/) (`REPRODUCE.md`, `LIMITS.md`).
 
+### USAID's administrative costs beside water, sanitation and schools
+
+Status: not yet posted
+
+![USAID money committed to Direct Administrative Costs and to water, sanitation and basic education, fiscal 2001 to 2025](figures/usaid_admin_costs_20261221/card.png)
+
+USAID committed $51.65 billion under the U.S. sector "Direct Administrative Costs" in fiscal years 2001 to 2025, 10.7% of all it committed, and $20.09 billion under "Water Supply and Sanitation" and "Basic Education" together. The labels are the government's own. No official page found defines the first one in those words.
+
+Folder: [figures/usaid_admin_costs_20261221/](figures/usaid_admin_costs_20261221/) (`REPRODUCE.md`, `LIMITS.md`).
+
 ## What the figures do not say
 USAID obligations, foundation commitments and reported subgrant amounts are separate measures. None establishes how much a recipient was paid or retained. A shared recipient does not show that one funder paid the other. Categories describe how an activity was filed. Each figure’s `LIMITS.md` explains its scope and open questions.
 

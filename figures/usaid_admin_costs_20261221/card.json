@@ -1,0 +1,469 @@
+{
+ "labels": {
+  "first_share": "10.7%",
+  "inside": [
+   {
+    "label": "Activity name redacted",
+    "note": "USAID itself is the listed partner on $13.8 billion of it.",
+    "usd": 16662116138,
+    "value": "$16.7 billion"
+   },
+   {
+    "label": "“USAID Travel and Transportation”",
+    "note": "",
+    "usd": 886311360,
+    "value": "$886 million"
+   },
+   {
+    "label": "USAID share, “new embassy compounds”",
+    "note": "",
+    "usd": 168848624,
+    "value": "$169 million"
+   }
+  ],
+  "limits": "The nearest published definition, “Administration and Oversight” (State Department), names salaries, housing, travel, rent, IT and vehicle fuel.",
+  "measure": "USAID money committed, fiscal 2001 to 2025",
+  "pair": [
+   {
+    "label": "“Direct\nAdministrative Costs”",
+    "note": "2.6 times as much,\nahead in all 25 years",
+    "usd": 51653141883,
+    "value": "$51.7 billion"
+   },
+   {
+    "label": "Water, sanitation\nand basic education",
+    "note": "put together",
+    "usd": 20089635645,
+    "value": "$20.1 billion"
+   }
+  ],
+  "parts": [
+   {
+    "label": "“Direct Administrative Costs”",
+    "share": "10.7%",
+    "tone": "first",
+    "usd": 51653141883,
+    "value": "$51.7 billion"
+   },
+   {
+    "label": "Basic education",
+    "share": "2.9%",
+    "tone": "second",
+    "usd": 13978536130,
+    "value": "$14.0 billion"
+   },
+   {
+    "label": "Water supply and sanitation",
+    "share": "1.3%",
+    "tone": "second 2",
+    "usd": 6111099515,
+    "value": "$6.1 billion"
+   },
+   {
+    "label": "Health, without water",
+    "share": "27.9%",
+    "tone": "rest",
+    "usd": 134652120162,
+    "value": "$134.7 billion"
+   },
+   {
+    "label": "Humanitarian aid",
+    "share": "22.2%",
+    "tone": "rest 2",
+    "usd": 107375104767,
+    "value": "$107.4 billion"
+   },
+   {
+    "label": "Everything else",
+    "share": "35.1%",
+    "tone": "rest 3",
+    "usd": 169404829942,
+    "value": "$169.4 billion"
+   }
+  ],
+  "principle": "The label is the government’s own.",
+  "second_share": "4.2%",
+  "source": "Committed, not all paid. ForeignAssistance.gov, build of Sept. 2, 2026.",
+  "whole": "All of it: $483.2 billion"
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    130,
+    2186,
+    228
+   ],
+   "text": "USAID money committed, fiscal 2001 to 2025"
+  },
+  {
+   "box": [
+    130,
+    312,
+    505,
+    398
+   ],
+   "text": "“Direct"
+  },
+  {
+   "box": [
+    130,
+    459,
+    1306,
+    546
+   ],
+   "text": "Administrative Costs”"
+  },
+  {
+   "box": [
+    130,
+    592,
+    1429,
+    786
+   ],
+   "text": "$51.7 billion"
+  },
+  {
+   "box": [
+    130,
+    948,
+    812,
+    1021
+   ],
+   "text": "2.6 times as much,"
+  },
+  {
+   "box": [
+    130,
+    1056,
+    874,
+    1135
+   ],
+   "text": "ahead in all 25 years"
+  },
+  {
+   "box": [
+    1565,
+    312,
+    2467,
+    415
+   ],
+   "text": "Water, sanitation"
+  },
+  {
+   "box": [
+    1565,
+    460,
+    2642,
+    546
+   ],
+   "text": "and basic education"
+  },
+  {
+   "box": [
+    1565,
+    592,
+    2864,
+    786
+   ],
+   "text": "$20.1 billion"
+  },
+  {
+   "box": [
+    1565,
+    948,
+    2014,
+    1027
+   ],
+   "text": "put together"
+  },
+  {
+   "box": [
+    130,
+    1251,
+    1250,
+    1357
+   ],
+   "text": "All of it: $483.2 billion"
+  },
+  {
+   "box": [
+    130,
+    1401,
+    381,
+    1471
+   ],
+   "text": "10.7%"
+  },
+  {
+   "box": [
+    423,
+    1401,
+    644,
+    1471
+   ],
+   "text": "4.2%"
+  },
+  {
+   "box": [
+    222,
+    1772,
+    1363,
+    1835
+   ],
+   "text": "“Direct Administrative Costs”"
+  },
+  {
+   "box": [
+    2051,
+    1763,
+    2544,
+    1843
+   ],
+   "text": "$51.7 billion"
+  },
+  {
+   "box": [
+    2614,
+    1772,
+    2870,
+    1835
+   ],
+   "text": "10.7%"
+  },
+  {
+   "box": [
+    262,
+    1880,
+    1066,
+    1954
+   ],
+   "text": "Activity name redacted"
+  },
+  {
+   "box": [
+    2098,
+    1871,
+    2544,
+    1947
+   ],
+   "text": "$16.7 billion"
+  },
+  {
+   "box": [
+    262,
+    1963,
+    1745,
+    2033
+   ],
+   "text": "USAID itself is the listed partner on $13.8 billion of it."
+  },
+  {
+   "box": [
+    262,
+    2061,
+    1441,
+    2136
+   ],
+   "text": "“USAID Travel and Transportation”"
+  },
+  {
+   "box": [
+    2098,
+    2053,
+    2544,
+    2129
+   ],
+   "text": "$886 million"
+  },
+  {
+   "box": [
+    262,
+    2157,
+    1707,
+    2232
+   ],
+   "text": "USAID share, “new embassy compounds”"
+  },
+  {
+   "box": [
+    2098,
+    2149,
+    2544,
+    2225
+   ],
+   "text": "$169 million"
+  },
+  {
+   "box": [
+    222,
+    2260,
+    841,
+    2323
+   ],
+   "text": "Basic education"
+  },
+  {
+   "box": [
+    2051,
+    2251,
+    2544,
+    2331
+   ],
+   "text": "$14.0 billion"
+  },
+  {
+   "box": [
+    2668,
+    2260,
+    2870,
+    2323
+   ],
+   "text": "2.9%"
+  },
+  {
+   "box": [
+    222,
+    2364,
+    1305,
+    2443
+   ],
+   "text": "Water supply and sanitation"
+  },
+  {
+   "box": [
+    2105,
+    2355,
+    2544,
+    2435
+   ],
+   "text": "$6.1 billion"
+  },
+  {
+   "box": [
+    2668,
+    2364,
+    2870,
+    2427
+   ],
+   "text": "1.3%"
+  },
+  {
+   "box": [
+    222,
+    2469,
+    996,
+    2541
+   ],
+   "text": "Health, without water"
+  },
+  {
+   "box": [
+    2022,
+    2460,
+    2544,
+    2539
+   ],
+   "text": "$134.7 billion"
+  },
+  {
+   "box": [
+    2614,
+    2468,
+    2870,
+    2531
+   ],
+   "text": "27.9%"
+  },
+  {
+   "box": [
+    222,
+    2573,
+    839,
+    2635
+   ],
+   "text": "Humanitarian aid"
+  },
+  {
+   "box": [
+    2022,
+    2564,
+    2544,
+    2643
+   ],
+   "text": "$107.4 billion"
+  },
+  {
+   "box": [
+    2614,
+    2572,
+    2870,
+    2635
+   ],
+   "text": "22.2%"
+  },
+  {
+   "box": [
+    222,
+    2677,
+    781,
+    2756
+   ],
+   "text": "Everything else"
+  },
+  {
+   "box": [
+    2022,
+    2668,
+    2544,
+    2747
+   ],
+   "text": "$169.4 billion"
+  },
+  {
+   "box": [
+    2614,
+    2676,
+    2870,
+    2739
+   ],
+   "text": "35.1%"
+  },
+  {
+   "box": [
+    130,
+    2823,
+    1464,
+    2903
+   ],
+   "text": "The label is the government’s own."
+  },
+  {
+   "box": [
+    130,
+    2939,
+    2561,
+    3022
+   ],
+   "text": "The nearest published definition, “Administration and Oversight” (State"
+  },
+  {
+   "box": [
+    130,
+    3045,
+    2517,
+    3124
+   ],
+   "text": "Department), names salaries, housing, travel, rent, IT and vehicle fuel."
+  },
+  {
+   "box": [
+    130,
+    3154,
+    2667,
+    3234
+   ],
+   "text": "Committed, not all paid. ForeignAssistance.gov, build of Sept. 2, 2026."
+  }
+ ]
+}
