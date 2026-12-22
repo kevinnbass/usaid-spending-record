@@ -121,6 +121,14 @@ USAID committed $16.43 billion for Ukraine and $11.77 billion for all the countr
 
 Folder: [figures/usaid_ukraine_more_than_africa_2023/](figures/usaid_ukraine_more_than_africa_2023/) (`REPRODUCE.md`, `LIMITS.md`).
 
+### USAID committed $2.5 billion for Afghanistan after the Taliban took Kabul
+
+![USAID's money for Afghanistan after the Taliban took Kabul: $2.5 billion, $1.65 billion with the name of the partner redacted, $0.84 billion with the partner named](figures/usaid_afghanistan_after_the_taliban/CARD.png)
+
+In fiscal years 2022 to 2025 USAID committed $2,490.2 million for Afghanistan, three quarters of it humanitarian assistance. For 66.2% of it the partner's name is redacted, about the same share as in the years 2008 to 2021. The page sets beside it what the Special Inspector General for Afghanistan Reconstruction told Congress about USAID's answers. It is money for Afghanistan, not money to the Taliban.
+
+Folder: [figures/usaid_afghanistan_after_the_taliban/](figures/usaid_afghanistan_after_the_taliban/) (`REPRODUCE.md`, `LIMITS.md`).
+
 ## What the figures do not say
 USAID obligations, foundation commitments and reported subgrant amounts are separate measures. None establishes how much a recipient was paid or retained. A shared recipient does not show that one funder paid the other. Categories describe how an activity was filed. Each figure’s `LIMITS.md` explains its scope and open questions.
 

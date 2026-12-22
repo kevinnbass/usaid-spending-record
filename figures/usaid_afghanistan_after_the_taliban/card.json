@@ -1,0 +1,206 @@
+{
+ "blocks": [
+  {
+   "after": 60,
+   "color": "ink",
+   "face": "sans",
+   "kind": "text",
+   "lines": 2,
+   "sizes": [
+    150,
+    130
+   ],
+   "text": "USAID's money for Afghanistan after the Taliban took Kabul",
+   "weight": "bold"
+  },
+  {
+   "after": 44,
+   "color": "emphasis",
+   "face": "serif",
+   "kind": "text",
+   "lines": 1,
+   "sizes": [
+    340,
+    280
+   ],
+   "text": "$2.5 billion",
+   "weight": "regular"
+  },
+  {
+   "after": 70,
+   "color": "body",
+   "face": "sans",
+   "kind": "text",
+   "lines": 1,
+   "sizes": [
+    100,
+    90
+   ],
+   "text": "committed in fiscal years 2022 to 2025",
+   "weight": "regular"
+  },
+  {
+   "after": 90,
+   "high": 430,
+   "kind": "parted",
+   "parts": [
+    {
+     "color": "ink",
+     "label": "name of the partner redacted",
+     "tone": "ink",
+     "usd": 1647746025,
+     "value": "$1.65 billion"
+    },
+    {
+     "color": "emphasis",
+     "label": "partner named",
+     "tone": "accent",
+     "usd": 842444855,
+     "value": "$0.84 billion"
+    }
+   ]
+  },
+  {
+   "after": 54,
+   "file": "CUT.png",
+   "kind": "picture",
+   "marks": [
+    [
+     744,
+     95,
+     2798,
+     176
+    ]
+   ],
+   "where": "The inspector general for Afghanistan, testimony to Congress, April 19, 2023",
+   "words": "State and USAID have instructed their employees not to talk to SIGAR"
+  },
+  {
+   "after": 24,
+   "color": "body",
+   "face": "sans",
+   "kind": "text",
+   "lines": 1,
+   "sizes": [
+    80,
+    70
+   ],
+   "text": "Three quarters of it is humanitarian assistance.",
+   "weight": "regular"
+  },
+  {
+   "after": 0,
+   "color": "body",
+   "face": "sans",
+   "kind": "text",
+   "lines": 1,
+   "sizes": [
+    80,
+    70
+   ],
+   "text": "Names were redacted before Kabul fell, too.",
+   "weight": "regular"
+  }
+ ],
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2313,
+    268
+   ],
+   "text": "USAID's money for Afghanistan"
+  },
+  {
+   "box": [
+    130,
+    318,
+    2021,
+    430
+   ],
+   "text": "after the Taliban took Kabul"
+  },
+  {
+   "box": [
+    130,
+    564,
+    2010,
+    877
+   ],
+   "text": "$2.5 billion"
+  },
+  {
+   "box": [
+    130,
+    995,
+    1824,
+    1091
+   ],
+   "text": "committed in fiscal years 2022 to 2025"
+  },
+  {
+   "box": [
+    130,
+    1235,
+    1027,
+    1370
+   ],
+   "text": "$1.65 billion"
+  },
+  {
+   "box": [
+    130,
+    1884,
+    1318,
+    1967
+   ],
+   "text": "name of the partner redacted"
+  },
+  {
+   "box": [
+    1943,
+    1235,
+    2840,
+    1370
+   ],
+   "text": "$0.84 billion"
+  },
+  {
+   "box": [
+    1943,
+    1884,
+    2544,
+    1967
+   ],
+   "text": "partner named"
+  },
+  {
+   "box": [
+    130,
+    2131,
+    2636,
+    2203
+   ],
+   "text": "The inspector general for Afghanistan, testimony to Congress, April 19, 2023"
+  },
+  {
+   "box": [
+    130,
+    2634,
+    1745,
+    2708
+   ],
+   "text": "Three quarters of it is humanitarian assistance."
+  },
+  {
+   "box": [
+    130,
+    2806,
+    1642,
+    2875
+   ],
+   "text": "Names were redacted before Kabul fell, too."
+  }
+ ]
+}

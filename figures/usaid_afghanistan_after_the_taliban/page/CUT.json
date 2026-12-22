@@ -1,0 +1,23 @@
+{
+ "sha256": "589abc2474a6182cceecd072dcb1a24f045eff7d0297f6a39f6ba1df73fcfb0d",
+ "document": "Testimony of the Special Inspector General for Afghanistan Reconstruction, SIGAR 23-22-TY",
+ "page": 4,
+ "pdf_sha256": "878c93f2fc2fa4b3a94e2190a673fe7d036a58804eb1ae3539e33ac30ae04951",
+ "box": [
+  384,
+  1344,
+  3276,
+  1620
+ ],
+ "words": "information that we or any other oversight body would need to ensure safe stewardship of tax dollars. More troubling, State and USAID have instructed their employees not to talk to SIGAR, and in one recent instance, State told one of its contractors not to participate in a SIGAR audit. I",
+ "marked_words": "State and USAID have instructed their employees not to talk to SIGAR",
+ "marks": [
+  [
+   744,
+   95,
+   2798,
+   176
+  ]
+ ],
+ "how": "Three whole lines, rendered from the PDF at 432 dots an inch, nothing set anew."
+}
