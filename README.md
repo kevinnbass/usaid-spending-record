@@ -85,6 +85,16 @@ USAID committed $378,020,666 in fiscal years 2022 to 2024 under International Pu
 
 Folder: [figures/usaid_media_three_years_20261221/](figures/usaid_media_three_years_20261221/) (`REPRODUCE.md`, `LIMITS.md`).
 
+### Two media awards in Ukraine whose recipients the spending site does not name
+
+Status: not yet posted
+
+![Two USAID awards in Ukraine: what USAspending.gov prints as the recipient, and the name](figures/usaid_spending_site_two_names_20261221/card.png)
+
+USAspending.gov gives the recipient of a $95,125,000 award as "MISCELLANEOUS FOREIGN AWARDEES" and of a $40,147,622.70 contract as "DOMESTIC AWARDEES (UNDISCLOSED)". USAID's own "Disinformation Activity Data Sheet" prints Internews and Chemonics beside the same award numbers, and both groups had printed their names in public before. The amounts are committed, not paid.
+
+Folder: [figures/usaid_spending_site_two_names_20261221/](figures/usaid_spending_site_two_names_20261221/) (`REPRODUCE.md`, `LIMITS.md`).
+
 ## What the figures do not say
 USAID obligations, foundation commitments and reported subgrant amounts are separate measures. None establishes how much a recipient was paid or retained. A shared recipient does not show that one funder paid the other. Categories describe how an activity was filed. Each figure’s `LIMITS.md` explains its scope and open questions.
 

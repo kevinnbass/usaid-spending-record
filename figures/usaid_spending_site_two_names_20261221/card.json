@@ -1,0 +1,270 @@
+{
+ "labels": {
+  "measure": "USAID money committed to media work in Ukraine, two awards",
+  "name": "Names left off the spending site",
+  "principle": "Committed, not all paid.",
+  "rows": [
+   {
+    "amount": "$95.1 million",
+    "amount_label": "committed",
+    "crops": [
+     {
+      "file": "a_number.png",
+      "mark": [
+       0.0342857142857143,
+       0.8495238095238095
+      ]
+     },
+     {
+      "file": "a_partner.png",
+      "mark": [
+       0.007619047619047592,
+       0.42095238095238097
+      ]
+     },
+     {
+      "file": "a_type.png",
+      "mark": null
+     }
+    ],
+    "name": "Internews",
+    "name_label": "The name",
+    "sheet": "USAID’s own “Disinformation Activity Data Sheet”, page 97",
+    "site_label": "USAspending.gov says",
+    "site_words": "MISCELLANEOUS FOREIGN AWARDEES",
+    "where": "in its grant notice, April 2019"
+   },
+   {
+    "amount": "$40.1 million",
+    "amount_label": "committed",
+    "crops": [
+     {
+      "file": "b_number.png",
+      "mark": [
+       0.013333333333333388,
+       0.7657142857142855
+      ]
+     },
+     {
+      "file": "b_partner.png",
+      "mark": [
+       0.013333333333333388,
+       0.49333333333333346
+      ]
+     },
+     {
+      "file": "b_type.png",
+      "mark": null
+     }
+    ],
+    "name": "Chemonics",
+    "name_label": "The name",
+    "sheet": "The same sheet, page 95",
+    "site_label": "USAspending.gov says",
+    "site_words": "DOMESTIC AWARDEES (UNDISCLOSED)",
+    "where": "in its tender, January 2021"
+   }
+  ],
+  "source": "USAspending.gov, read Dec. 7, 2026. USAID Files."
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    130,
+    2855,
+    310
+   ],
+   "text": "Names left off the spending site"
+  },
+  {
+   "box": [
+    130,
+    364,
+    2844,
+    457
+   ],
+   "text": "USAID money committed to media work in Ukraine, two awards"
+  },
+  {
+   "box": [
+    130,
+    569,
+    1404,
+    751
+   ],
+   "text": "$95.1 million"
+  },
+  {
+   "box": [
+    1438,
+    658,
+    1926,
+    732
+   ],
+   "text": "committed"
+  },
+  {
+   "box": [
+    180,
+    843,
+    1020,
+    923
+   ],
+   "text": "USAspending.gov says"
+  },
+  {
+   "box": [
+    180,
+    963,
+    1121,
+    1048
+   ],
+   "text": "MISCELLANEOUS"
+  },
+  {
+   "box": [
+    180,
+    1106,
+    1298,
+    1190
+   ],
+   "text": "FOREIGN AWARDEES"
+  },
+  {
+   "box": [
+    1720,
+    830,
+    2088,
+    892
+   ],
+   "text": "The name"
+  },
+  {
+   "box": [
+    1720,
+    926,
+    2775,
+    1084
+   ],
+   "text": "Internews"
+  },
+  {
+   "box": [
+    1720,
+    1118,
+    2794,
+    1203
+   ],
+   "text": "in its grant notice, April 2019"
+  },
+  {
+   "box": [
+    130,
+    1288,
+    2354,
+    1373
+   ],
+   "text": "USAID’s own “Disinformation Activity Data Sheet”, page 97"
+  },
+  {
+   "box": [
+    130,
+    1620,
+    1404,
+    1802
+   ],
+   "text": "$40.1 million"
+  },
+  {
+   "box": [
+    1438,
+    1709,
+    1926,
+    1783
+   ],
+   "text": "committed"
+  },
+  {
+   "box": [
+    180,
+    1894,
+    1020,
+    1974
+   ],
+   "text": "USAspending.gov says"
+  },
+  {
+   "box": [
+    180,
+    2014,
+    1400,
+    2098
+   ],
+   "text": "DOMESTIC AWARDEES"
+  },
+  {
+   "box": [
+    180,
+    2148,
+    1039,
+    2250
+   ],
+   "text": "(UNDISCLOSED)"
+  },
+  {
+   "box": [
+    1720,
+    1883,
+    2088,
+    1945
+   ],
+   "text": "The name"
+  },
+  {
+   "box": [
+    1720,
+    1979,
+    2868,
+    2143
+   ],
+   "text": "Chemonics"
+  },
+  {
+   "box": [
+    1720,
+    2177,
+    2716,
+    2261
+   ],
+   "text": "in its tender, January 2021"
+  },
+  {
+   "box": [
+    130,
+    2348,
+    1101,
+    2433
+   ],
+   "text": "The same sheet, page 95"
+  },
+  {
+   "box": [
+    130,
+    2681,
+    1042,
+    2760
+   ],
+   "text": "Committed, not all paid."
+  },
+  {
+   "box": [
+    130,
+    2790,
+    1943,
+    2870
+   ],
+   "text": "USAspending.gov, read Dec. 7, 2026. USAID Files."
+  }
+ ]
+}
