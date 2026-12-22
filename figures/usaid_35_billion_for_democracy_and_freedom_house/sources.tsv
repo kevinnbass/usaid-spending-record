@@ -1,0 +1,21 @@
+source_id	what	address	sha256
+S1	ForeignAssistance.gov, the complete dataset, build of September 2, 2026	https://s3.amazonaws.com/files.explorer.devtechlab.com/us_foreign_aid_complete.csv	db909dd045e0cd4100a89bd0810d5b9aa4222c9d6a049c2261248ec56fd2ba11
+S2	Freedom House, Freedom in the World 2026, The Growing Shadow of Autocracy	https://freedomhouse.org/report/freedom-world/2026/growing-shadow-autocracy	21f731970721ecd29eac388b5f4c392e39e3c086302c24a127f612eecb9c876a
+S3	Freedom House, press release on that report	https://freedomhouse.org/article/new-report-global-freedom-declined-20th-consecutive-year-2025	c32a3057cafde89a66759d6eaeb1b8f9ecc0a62fc44787fa99a7de7fb81649b9
+S4	Freedom House, audited financial statements, fiscal 2024, page 7 of the file	https://freedomhouse.org/sites/default/files/2024-12/FH_2024_Final_Financial_Statements_Audit.pdf	43e11b8bd1946000018616f0280fb396266ac262b8dabf8cbe347b0c946d2c92
+S5	National Endowment for Democracy, About	https://www.ned.org/about/	ba59145a7f1e379c66124409651aac7b84acd376e6eab882035f860903bfab9b
+S6	Freedom House, acknowledgements of Freedom in the World 2026	https://freedomhouse.org/report/report-sub-page/2026/acknowledgements	b7c3b06233ea9371eeeb4f9bf0b845de1eca52c8b02e5ca031945e66c49b7713
+S7	Freedom House, acknowledgements of Freedom in the World 2025	https://freedomhouse.org/report/report-sub-page/2025/acknowledgements	5b83615c7bb99c594b367d702c2ed5bc188a2470eea4c319ec31f0b7b961e777
+S8	Freedom House, acknowledgements of Freedom in the World 2024	https://freedomhouse.org/report/freedom-world/2024/mounting-damage-flawed-elections-and-armed-conflict/Acknowledgements	846338e28cebd36ac50b8465f6a955e9805782b6a203dc9ad90407e9c7f35b1a
+S9	Freedom House, acknowledgements of Freedom in the World 2023	https://freedomhouse.org/report/freedom-world/2023/marking-50-years/acknowledgements	1ecef47057b10f312bc928978d1a466ad14230d5092a8e6f460873c7ed32984c
+S10	Freedom House, acknowledgements of Freedom in the World 2021	https://freedomhouse.org/report/freedom-world/2021/democracy-under-siege/acknowledgements	92e697c2c2a82f20a9ab9d1680b3eb7713dbc98fce018d0c9a4e082d802be782
+S11	Freedom House, acknowledgements of Freedom in the World 2020	https://freedomhouse.org/fiw-2020-acknowledgements	9b7099cba402da807ab2761429e7813528739a20de416e226309efc5ca92f901
+S12	Freedom House, acknowledgements of Freedom in the World 2019	https://freedomhouse.org/fiw-2019-acknowledgements	0fa08faf390d1a3654d31adaef1ce638d9bfc39f389cac4c077d2f0a38e6f058
+S13	Freedom House, acknowledgements of Freedom in the World 2018	https://freedomhouse.org/fiw-2018-acknowledgements	d9ca118b9cfcff0e7c83728a950e05ebc500a24952577aadefbe3c10b7875def
+S14	Freedom House, acknowledgements of Freedom in the World 2017	https://freedomhouse.org/fiw-2017-acknowledgements	63c5a2c6a1437d734bb8ce5150d45590d8867df40fe88277a375c18290f8b49b
+S15	Freedom House, acknowledgements of Freedom in the World 2016	https://freedomhouse.org/fiw-2016-acknowledgements	e5addca9f1186e59cc58d4fd1493a33e6b4eb2ae6d147567a74c78c9059bcadc
+S16	Freedom House, acknowledgements of Nations in Transit 2020	https://freedomhouse.org/report/report-sub-page/2020/acknowledgements-nations-transit-2020	c55b5d77f389fd8a622541a846b379530ddac7091b211f98f76d3efe2a6ab5c8
+S17	Freedom House, acknowledgements of Freedom on the Net 2022	https://freedomhouse.org/report/freedom-net/2022/countering-authoritarian-overhaul-internet/acknowledgements	a19eef002c3229b997bc30d43bdb31a6cbb9a34a9361c9d6ab37baeb660fc17b
+S18	Freedom House, acknowledgements of Freedom on the Net 2023	https://freedomhouse.org/report/freedom-net/2023/repressive-power-artificial-intelligence/acknowledgements	faf7b299d8156a334f759187f7a602c1d6fc4db943bff753a59236b29d4a6b50
+S19	Freedom House, acknowledgements of Freedom on the Net 2024	https://freedomhouse.org/report/freedom-net/2024/struggle-trust-online/acknowledgements	fc2a023e12b1799ea5d56cc6b57173840ebca19eb1bc15d9e9c8992a43f0659e
+S20	Freedom House, the same page as S2, opened again on December 22, 2026 for the cut on the card	https://freedomhouse.org/report/freedom-world/2026/growing-shadow-autocracy	a52ff5a6146c369ad2f968201ebf55f6b9cb3884669836d54bb962028d74dccf

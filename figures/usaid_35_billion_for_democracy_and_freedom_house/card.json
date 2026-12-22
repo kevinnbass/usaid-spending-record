@@ -1,0 +1,125 @@
+{
+ "card": {
+  "cut": {
+   "caption": "Freedom House, Freedom in the World 2026",
+   "marks": [
+    [
+     2446,
+     106,
+     3098,
+     376
+    ],
+    [
+     116,
+     446,
+     2178,
+     716
+    ]
+   ],
+   "reads": "Global freedom declined for the 20th consecutive year in 2025.",
+   "rows": [],
+   "tall": 600
+  },
+  "foot": [
+   "The 2026 report took no government money. Nothing here shows a cause."
+  ],
+  "high": 3150,
+  "kind": "score",
+  "number": "$35 billion",
+  "part": "$532 million of it for projects of Freedom House",
+  "row": "20 years in a row",
+  "row_said": "freedom has gone down, by Freedom House’s own score",
+  "said": [
+   "committed by USAID to democracy, human rights and",
+   "governance in other countries, fiscal 2001 to 2025"
+  ],
+  "title": [],
+  "under": ""
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    2967,
+    2449,
+    3035
+   ],
+   "text": "The 2026 report took no government money. Nothing here shows a cause."
+  },
+  {
+   "box": [
+    130,
+    2163,
+    1751,
+    2234
+   ],
+   "text": "Freedom House, Freedom in the World 2026"
+  },
+  {
+   "box": [
+    130,
+    125,
+    2608,
+    560
+   ],
+   "text": "$35 billion"
+  },
+  {
+   "box": [
+    130,
+    614,
+    2682,
+    713
+   ],
+   "text": "committed by USAID to democracy, human rights and"
+  },
+  {
+   "box": [
+    130,
+    737,
+    2527,
+    837
+   ],
+   "text": "governance in other countries, fiscal 2001 to 2025"
+  },
+  {
+   "box": [
+    130,
+    889,
+    2280,
+    998
+   ],
+   "text": "$532 million of it for projects of Freedom House"
+  },
+  {
+   "box": [
+    130,
+    1346,
+    2816,
+    1667
+   ],
+   "text": "20 years in a row"
+  },
+  {
+   "box": [
+    130,
+    1717,
+    2818,
+    1815
+   ],
+   "text": "freedom has gone down, by Freedom House’s own score"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    2274,
+    2541,
+    2881
+   ],
+   "name": "the cut"
+  }
+ ],
+ "size": 1
+}

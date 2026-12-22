@@ -1,0 +1,31 @@
+{
+ "sha256": "2cb3f656a0df878472b552510c1d1d54e4ee302d7271e5a5354f58f6143922b9",
+ "document": "Freedom House, Freedom in the World 2026",
+ "box": [
+  168,
+  5380,
+  3382,
+  6050
+ ],
+ "pad": 66,
+ "words": "Global freedom declined for the 20th consecutive year in 2025.",
+ "marked_words": "for the 20th consecutive year",
+ "marks": [
+  [
+   2446,
+   106,
+   3098,
+   376
+  ],
+  [
+   116,
+   446,
+   2178,
+   716
+  ]
+ ],
+ "address": "https://freedomhouse.org/report/freedom-world/2026/growing-shadow-autocracy",
+ "page_sha256": "a52ff5a6146c369ad2f968201ebf55f6b9cb3884669836d54bb962028d74dccf",
+ "seen": "2026-12-22T21:29:40Z",
+ "how": "Whole lines, as an ordinary browser 380 points wide showed the page on December 22, 2026, with blank paper above and below, nothing set anew."
+}

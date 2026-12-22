@@ -1,0 +1,41 @@
+{
+ "card": {
+  "title": [],
+  "cut": "Freedom House, Freedom in the World 2026",
+  "reads": "Global freedom declined for the 20th consecutive year in 2025.",
+  "foot": [
+   "The 2026 report took no government money. Nothing here shows a cause."
+  ],
+  "tall": 600
+ },
+ "picture": {
+  "kind": "score",
+  "table": "ways_to_count",
+  "tables": [
+   "ways_to_count",
+   "by_year"
+  ],
+  "sum": "committed",
+  "high": 3150,
+  "whole": {
+   "where": {
+    "what_is_counted": "The category \"Democracy, Human Rights, and Governance\""
+   },
+   "said": [
+    "committed by USAID to democracy, human rights and",
+    "governance in other countries, fiscal 2001 to 2025"
+   ]
+  },
+  "part": {
+   "where": {
+    "what_is_counted": "Freedom House as the partner, inside the category"
+   },
+   "said": "of it for projects of Freedom House"
+  },
+  "row": {
+   "big": "20 years in a row",
+   "said": "freedom has gone down, by Freedom House's own score"
+  },
+  "years": "by_year"
+ }
+}

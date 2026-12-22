@@ -177,6 +177,14 @@ In fiscal years 2001 to 2025 USAID committed $2,075.2 million under the purpose 
 
 Folder: [figures/usaid_2_billion_for_other_countries_elections/](figures/usaid_2_billion_for_other_countries_elections/) (`LIMITS.md`).
 
+### USAID committed $35 billion to democracy, human rights and governance in other countries, $532 million of it for projects of Freedom House
+
+![Two large lines, $35 billion and 20 years in a row, over a cut from Freedom House's report](figures/usaid_35_billion_for_democracy_and_freedom_house/CARD.png)
+
+In fiscal years 2001 to 2025 USAID committed $35,204.9 million under the ledger's category for democracy, human rights and governance, $532.4 million of it for projects of Freedom House. Freedom House also publishes the yearly score of freedom in the world, which has gone down for 20 years in a row. The page gives every country and sector, and who paid for ten editions of the report. It does not say that the money failed.
+
+Folder: [figures/usaid_35_billion_for_democracy_and_freedom_house/](figures/usaid_35_billion_for_democracy_and_freedom_house/) (`LIMITS.md`).
+
 ## What the figures do not say
 USAID obligations, foundation commitments and reported subgrant amounts are separate measures. None establishes how much a recipient was paid or retained. A shared recipient does not show that one funder paid the other. Categories describe how an activity was filed. Each figure’s `LIMITS.md` explains its scope and open questions.
 
