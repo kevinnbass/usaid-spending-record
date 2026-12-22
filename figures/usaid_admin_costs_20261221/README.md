@@ -2,6 +2,12 @@
 
 USAID committed $51.65 billion in fiscal years 2001 to 2025 under the label "Direct Administrative Costs". Under "Water Supply and Sanitation" it committed $6.11 billion and under "Basic Education" $13.98 billion, together $20.09 billion. The administrative label has 2.57 times as much, and it is ahead in every one of the 25 years, the closest in 2009 with 1.49 times. By the international sectors in the same file it is ahead in every one of the 25 years too, the closest in 2009 with 1.18 times (`tables/by_year.tsv`). The labels in the first line are the government's own U.S. sectors on ForeignAssistance.gov.
 
+![The card: "Direct Administrative Costs" $51.7 billion against water, sanitation and basic education together $20.1 billion](card.png)
+
+[The comparison table (tables/comparison.tsv)](tables/comparison.tsv) · [What is inside the label (tables/inside.tsv)](tables/inside.tsv) · [The list of sources, with their addresses (sources.tsv)](sources.tsv) · [What this does not show](#what-this-does-not-show) · [How to check it](#check-it)
+
+Sources: ForeignAssistance.gov, the complete dataset, https://s3.amazonaws.com/files.explorer.devtechlab.com/us_foreign_aid_complete.csv, and its data dictionary; every source with its address and sha256 is in [sources.tsv](sources.tsv).
+
 | Way of counting | Administrative | Water and sanitation | Basic education | Together | Times |
 | --- | ---: | ---: | ---: | ---: | ---: |
 | U.S. sector, committed | $51.65 billion | $6.11 billion | $13.98 billion | $20.09 billion | 2.57 |
