@@ -1,9 +1,9 @@
 # usaid-spending-record
 
-Figures drawn from U.S. government spending records. Each folder under `figures/` includes its source addresses, dates and hashes, the record behind each mark, scripts, factual statements, checks and limits.
+Figures drawn from U.S. government spending records. Every folder under `figures/` has its sources, tables, scripts and limits. Most folders also have a list of factual statements and an audit.
 
 ## What the dollars are
-The six figures using the ForeignAssistance.gov file report USAID obligations, or money committed in the agency’s books. The government built that file on September 2, 2026. The three Gates Foundation comparisons also use USAspending.gov award files. Foundation amounts are commitments in the Committed Grants Database saved December 6, 2026.
+The figures using the ForeignAssistance.gov file report USAID obligations, or money committed in the agency’s books. The government built that file on September 2, 2026. The three Gates Foundation comparisons also use USAspending.gov award files. Foundation amounts are commitments in the Committed Grants Database saved December 6, 2026.
 
 The Ukraine agreement figure uses a different measure. It sums the Sub-Award Amount reported to USAspending once per distinct subgrant ID on one cooperative agreement. Keep that sum separate from prime obligations, outlays and payments.
 
@@ -19,7 +19,6 @@ USAID obligated $177.30 billion in fiscal years 2001 to 2025 to the 847 organisa
 Folder: [figures/usaid_gates_trace_map/](figures/usaid_gates_trace_map/) (`REPRODUCE.md`, `AUDIT.md`, `LIMITS.md`).
 
 ### USAID and the Gates Foundation: the 40 largest organisations on both lists, ranked
-Status: placed, not yet posted
 
 ![image 1](figures/usaid_gates_ranked_roster/ranked_roster_1.png)
 ![image 2](figures/usaid_gates_ranked_roster/ranked_roster_2.png)
@@ -28,7 +27,6 @@ The 40 organisations on both lists with the most USAID obligations hold 90.4% of
 Folder: [figures/usaid_gates_ranked_roster/](figures/usaid_gates_ranked_roster/) (`REPRODUCE.md`, `AUDIT.md`, `LIMITS.md`).
 
 ### Organizations in the USAID and Gates Foundation records
-Status: not yet posted
 
 ![summary](figures/usaid_gates_ranked_roster_20261219/summary/summary.png)
 ![image 1](figures/usaid_gates_ranked_roster_20261219/ranked_roster_1_of_4.png)
@@ -40,7 +38,6 @@ Of 847 ranked organizations, the first 40 by net USAID prime assistance obligati
 Folder: [figures/usaid_gates_ranked_roster_20261219/](figures/usaid_gates_ranked_roster_20261219/) (`REPRODUCE.md`, `AUDIT.md`, `LIMITS.md`, `FIGURE_NOTES.txt`); its one-picture summary has its own folder, [figures/usaid_gates_ranked_roster_20261219/summary/](figures/usaid_gates_ranked_roster_20261219/summary/) (`REPRODUCE.md`, `AUDIT.md`, `LIMITS.md`). Its factual sentences are in three tables: [claims.tsv](figures/usaid_gates_ranked_roster_20261219/claims.tsv) (the four roster pictures), [summary/claims.tsv](figures/usaid_gates_ranked_roster_20261219/summary/claims.tsv) (the summary) and [TEXT_CLAIMS.tsv](figures/usaid_gates_ranked_roster_20261219/TEXT_CLAIMS.tsv) (additional sentences). It is a new folder; the earlier roster above stays as it is.
 
 ### USAID's money under the government's media label, fiscal years 2001 to 2025
-Status: placed, not yet posted
 
 ![image 1](figures/usaid_media_label/figure_1.png)
 ![image 2](figures/usaid_media_label/figure_2.png)
@@ -49,7 +46,6 @@ USAID obligated $1.23 billion in fiscal years 2001 to 2025 under International P
 Folder: [figures/usaid_media_label/](figures/usaid_media_label/) (`REPRODUCE.md`, `AUDIT.md`, `LIMITS.md`).
 
 ### USAID's largest implementing partners, fiscal years 2001 to 2025
-Status: placed, not yet posted
 
 ![image 1](figures/usaid_largest_partners/figure_1.png)
 ![image 2](figures/usaid_largest_partners/figure_2.png)
@@ -58,7 +54,6 @@ Every dollar obligated for activities USAID managed in fiscal years 2001 to 2025
 Folder: [figures/usaid_largest_partners/](figures/usaid_largest_partners/) (`REPRODUCE.md`, `AUDIT.md`, `LIMITS.md`).
 
 ### USAID's money by the government's own categories, fiscal years 2001 to 2025
-Status: placed, not yet posted
 
 ![image 1](figures/usaid_by_category/figure.png)
 ![image 2](figures/usaid_by_category/figure_2.png)
@@ -67,7 +62,6 @@ USAID's obligations of fiscal years 2001 to 2025, $483.2 billion, by the governm
 Folder: [figures/usaid_by_category/](figures/usaid_by_category/) (`REPRODUCE.md`, `AUDIT.md`, `LIMITS.md`).
 
 ### Reported subgrants under USAID agreement 72012118CA00001
-Status: not yet posted
 
 ![All 129 saved subgrant IDs carry Ukraine’s code in both location fields.](figures/usaid_ukraine_subgrants_72012118ca00001/card.png)
 
@@ -77,7 +71,6 @@ USAspending lists a Washington, DC address for the generic prime recipient and U
 
 ### USAID's media money by year, and the names redacted on the spending record
 
-Status: not yet posted
 
 ![USAID money committed to media work, fiscal 2001 to 2024, named and redacted](figures/usaid_media_three_years_20261221/card.png)
 
@@ -87,7 +80,6 @@ Folder: [figures/usaid_media_three_years_20261221/](figures/usaid_media_three_ye
 
 ### Two media awards in Ukraine whose recipients the spending site does not name
 
-Status: not yet posted
 
 ![Two USAID awards in Ukraine: what USAspending.gov prints as the recipient, and the name](figures/usaid_spending_site_two_names_20261221/card.png)
 
@@ -97,7 +89,6 @@ Folder: [figures/usaid_spending_site_two_names_20261221/](figures/usaid_spending
 
 ### USAID's money by the home of the partner
 
-Status: not yet posted
 
 ![USAID money committed to American companies and to every foreign partner, fiscal 2001 to 2025](figures/usaid_american_partners_20261221/card.png)
 
@@ -107,7 +98,6 @@ Folder: [figures/usaid_american_partners_20261221/](figures/usaid_american_partn
 
 ### USAID's administrative costs beside water, sanitation and schools
 
-Status: not yet posted
 
 ![USAID money committed to Direct Administrative Costs and to water, sanitation and basic education, fiscal 2001 to 2025](figures/usaid_admin_costs_20261221/card.png)
 
