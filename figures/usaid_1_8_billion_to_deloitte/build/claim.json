@@ -1,0 +1,119 @@
+{
+ "folder": "figures/usaid_1_8_billion_to_deloitte",
+ "subject": "usaid",
+ "digits": [
+  "$1,008.6 million"
+ ],
+ "finding": "USAID committed {all} to Deloitte",
+ "numbers": {
+  "all": {
+   "table": "by_sector",
+   "add": "committed",
+   "show": "$0.0 billion"
+  },
+  "h": {
+   "table": "by_sector",
+   "add": "committed",
+   "show": "$ million",
+   "where": {
+    "sector": "HIV/AIDS"
+   }
+  },
+  "m": {
+   "table": "by_sector",
+   "add": "committed",
+   "show": "$ million",
+   "where": {
+    "sector": "Macroeconomic Foundation for Growth"
+   }
+  },
+  "p": {
+   "table": "by_sector",
+   "add": "committed",
+   "show": "$ million",
+   "where": {
+    "sector": "Private Sector Competitiveness"
+   }
+  },
+  "n": {
+   "table": "by_sector",
+   "count": "rows",
+   "show": "0"
+  }
+ },
+ "holds": [
+  [
+   "h",
+   ">",
+   "m"
+  ],
+  [
+   "m",
+   ">",
+   "p"
+  ]
+ ],
+ "card": {
+  "title": "USAID's money for Deloitte",
+  "big": [
+   {
+    "number": "all",
+    "under": "committed"
+   }
+  ],
+  "bars": [
+   {
+    "name": "HIV and AIDS",
+    "number": "h"
+   },
+   {
+    "name": "Economic policy",
+    "number": "m"
+   },
+   {
+    "name": "Private business",
+    "number": "p"
+   }
+  ],
+  "foot": "Committed, fiscal years 2001 to 2025. The three largest sectors. ForeignAssistance.gov, build of Sept. 2, 2026."
+ },
+ "page": {
+  "picture": "One large number, {all}, over three bars for HIV and AIDS, economic policy and private business",
+  "text": [
+   "In fiscal years 2001 to 2025 USAID committed {all:exact} to the partner \"Deloitte\". The ledger files it in {n} sectors. The largest is \"HIV/AIDS\" with {h:exact}, then \"Macroeconomic Foundation for Growth\" with {m:exact} and \"Private Sector Competitiveness\" with {p:exact}."
+  ],
+  "table": {
+   "from": "by_sector",
+   "columns": [
+    "sector",
+    "committed"
+   ],
+   "heads": [
+    "Sector on the ledger",
+    "Committed"
+   ],
+   "dollars": [
+    "committed"
+   ]
+  },
+  "tables": {
+   "by_sector": "the sums by sector",
+   "words": "the ledger's own name"
+  },
+  "not_shown": "what the work was worth.",
+  "limits": [
+   "Deloitte is a consulting firm as well as an accounting firm. USAID hired it to run programs and to advise ministries.",
+   "HIV/AIDS is the largest of {n} sectors and about a fifth of the whole. By the ledger's broader categories more than half, $1,008.6 million, is economic development.",
+   "Counted by the name of the partner on the ledger. Work that Deloitte did for another partner is not in it.",
+   "\"Committed\" is what the ledger calls obligations. \"Paid out\" is what it calls disbursements.",
+   "Congress voted for the money."
+  ],
+  "sources": [
+   {
+    "what": "ForeignAssistance.gov, the complete dataset, build of September 2, 2026",
+    "address": "https://s3.amazonaws.com/files.explorer.devtechlab.com/us_foreign_aid_complete.csv",
+    "sha256": "db909dd045e0cd4100a89bd0810d5b9aa4222c9d6a049c2261248ec56fd2ba11"
+   }
+  ]
+ }
+}

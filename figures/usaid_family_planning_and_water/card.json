@@ -1,0 +1,130 @@
+{
+ "bars": [],
+ "card": {
+  "bars": [],
+  "big": [
+   {
+    "name": "Family planning and reproductive health",
+    "tone": "accent",
+    "under": "committed",
+    "value": "$11.2 billion"
+   },
+   {
+    "name": "Water and sanitation",
+    "tone": "ink",
+    "under": "committed",
+    "value": "$6.1 billion"
+   }
+  ],
+  "columns": [],
+  "cut": null,
+  "foot": "Committed, fiscal years 2001 to 2025. ForeignAssistance.gov, build of Sept. 2, 2026.",
+  "line": "",
+  "note": "",
+  "stack": null,
+  "title": "Two things USAID committed money to"
+ },
+ "columns": [],
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    1679,
+    304
+   ],
+   "text": "Two things USAID"
+  },
+  {
+   "box": [
+    130,
+    365,
+    1910,
+    541
+   ],
+   "text": "committed money to"
+  },
+  {
+   "box": [
+    130,
+    687,
+    1540,
+    832
+   ],
+   "text": "Family planning and"
+  },
+  {
+   "box": [
+    130,
+    883,
+    1515,
+    1027
+   ],
+   "text": "reproductive health"
+  },
+  {
+   "box": [
+    130,
+    1084,
+    2851,
+    1491
+   ],
+   "text": "$11.2 billion"
+  },
+  {
+   "box": [
+    130,
+    1548,
+    683,
+    1636
+   ],
+   "text": "committed"
+  },
+  {
+   "box": [
+    130,
+    1810,
+    1595,
+    1925
+   ],
+   "text": "Water and sanitation"
+  },
+  {
+   "box": [
+    130,
+    1982,
+    2563,
+    2389
+   ],
+   "text": "$6.1 billion"
+  },
+  {
+   "box": [
+    130,
+    2446,
+    683,
+    2534
+   ],
+   "text": "committed"
+  },
+  {
+   "box": [
+    130,
+    2666,
+    1639,
+    2754
+   ],
+   "text": "Committed, fiscal years 2001 to 2025."
+  },
+  {
+   "box": [
+    130,
+    2784,
+    1944,
+    2873
+   ],
+   "text": "ForeignAssistance.gov, build of Sept. 2, 2026."
+  }
+ ],
+ "size": 1.42
+}

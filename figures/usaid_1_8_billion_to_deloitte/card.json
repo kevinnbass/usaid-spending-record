@@ -1,0 +1,174 @@
+{
+ "bars": [
+  {
+   "box": [
+    130,
+    1425,
+    1993,
+    1646
+   ],
+   "color": "#c96442",
+   "name": "HIV and AIDS"
+  },
+  {
+   "box": [
+    130,
+    1881,
+    1435,
+    2102
+   ],
+   "color": "#141413",
+   "name": "Economic policy"
+  },
+  {
+   "box": [
+    130,
+    2311,
+    1395,
+    2532
+   ],
+   "color": "#141413",
+   "name": "Private business"
+  }
+ ],
+ "card": {
+  "bars": [
+   {
+    "name": "HIV and AIDS",
+    "sum": "385351196",
+    "tone": "accent",
+    "value": "$385 million"
+   },
+   {
+    "name": "Economic policy",
+    "sum": "269903187",
+    "tone": "ink",
+    "value": "$270 million"
+   },
+   {
+    "name": "Private business",
+    "sum": "261754254",
+    "tone": "ink",
+    "value": "$262 million"
+   }
+  ],
+  "big": [
+   {
+    "name": "",
+    "tone": "accent",
+    "under": "committed",
+    "value": "$1.8 billion"
+   }
+  ],
+  "columns": [],
+  "cut": null,
+  "foot": "Committed, fiscal years 2001 to 2025. The three largest sectors. ForeignAssistance.gov, build of Sept. 2, 2026.",
+  "line": "",
+  "note": "",
+  "stack": null,
+  "title": "USAID’s money for Deloitte"
+ },
+ "columns": [],
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2546,
+    310
+   ],
+   "text": "USAID’s money for Deloitte"
+  },
+  {
+   "box": [
+    130,
+    458,
+    2851,
+    912
+   ],
+   "text": "$1.8 billion"
+  },
+  {
+   "box": [
+    130,
+    986,
+    790,
+    1091
+   ],
+   "text": "committed"
+  },
+  {
+   "box": [
+    130,
+    1284,
+    970,
+    1387
+   ],
+   "text": "HIV and AIDS"
+  },
+  {
+   "box": [
+    2034,
+    1468,
+    2870,
+    1603
+   ],
+   "text": "$385 million"
+  },
+  {
+   "box": [
+    130,
+    1715,
+    1159,
+    1843
+   ],
+   "text": "Economic policy"
+  },
+  {
+   "box": [
+    1476,
+    1924,
+    2312,
+    2059
+   ],
+   "text": "$270 million"
+  },
+  {
+   "box": [
+    130,
+    2171,
+    1165,
+    2273
+   ],
+   "text": "Private business"
+  },
+  {
+   "box": [
+    1436,
+    2354,
+    2272,
+    2489
+   ],
+   "text": "$262 million"
+  },
+  {
+   "box": [
+    130,
+    2666,
+    2340,
+    2755
+   ],
+   "text": "Committed, fiscal years 2001 to 2025. The three largest"
+  },
+  {
+   "box": [
+    130,
+    2784,
+    2280,
+    2873
+   ],
+   "text": "sectors. ForeignAssistance.gov, build of Sept. 2, 2026."
+  }
+ ],
+ "size": 1.48
+}

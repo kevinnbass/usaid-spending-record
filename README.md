@@ -193,6 +193,30 @@ In fiscal years 2001 to 2025 USAID committed 20.1% of its $483.2 billion in Sept
 
 Folder: [figures/usaid_one_dollar_in_five_in_september/](figures/usaid_one_dollar_in_five_in_september/) (`LIMITS.md`).
 
+### USAID committed $6.1 million to Vermont Law School for environmental law in China
+
+![USAID committed $6.1 million to Vermont Law School for environmental law in China](figures/usaid_vermont_law_school_and_china/CARD.png)
+
+USAID committed $6.1 million to Vermont Law School in fiscal years 2006 to 2012 for the "Partnership for Environmental Law in China". In the summer of 2012 the partnership organized a four-week study tour for 12 senior judges from China, the first two weeks in Vermont.
+
+Folder: [figures/usaid_vermont_law_school_and_china/](figures/usaid_vermont_law_school_and_china/) (`LIMITS.md`).
+
+### USAID committed $11.2 billion to family planning and reproductive health and $6.1 billion to water and sanitation
+
+![USAID committed $11.2 billion to family planning and reproductive health and $6.1 billion to water and sanitation](figures/usaid_family_planning_and_water/CARD.png)
+
+By the ledger's own sectors USAID committed $11,185.8 million to family planning and reproductive health in fiscal years 2001 to 2025 and $6,111.1 million to water supply and sanitation. The first was larger in every one of the 25 years.
+
+Folder: [figures/usaid_family_planning_and_water/](figures/usaid_family_planning_and_water/) (`LIMITS.md`).
+
+### USAID committed $1.8 billion to Deloitte
+
+![USAID committed $1.8 billion to Deloitte](figures/usaid_1_8_billion_to_deloitte/CARD.png)
+
+USAID committed $1,847.8 million to Deloitte in fiscal years 2001 to 2025. HIV and AIDS is the largest of 32 sectors with $385.4 million; by the ledger's broader categories more than half is economic development.
+
+Folder: [figures/usaid_1_8_billion_to_deloitte/](figures/usaid_1_8_billion_to_deloitte/) (`LIMITS.md`).
+
 ## What the figures do not say
 USAID obligations, foundation commitments and reported subgrant amounts are separate measures. None establishes how much a recipient was paid or retained. A shared recipient does not show that one funder paid the other. Categories describe how an activity was filed. Each figure’s `LIMITS.md` explains its scope and open questions.
 

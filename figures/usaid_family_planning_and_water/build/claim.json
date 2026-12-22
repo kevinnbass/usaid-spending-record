@@ -1,0 +1,150 @@
+{
+ "folder": "figures/usaid_family_planning_and_water",
+ "subject": "usaid",
+ "digits": [
+  "$55.8 million",
+  "$57.0 million",
+  "$9,640.2 million",
+  "1.58 times"
+ ],
+ "finding": "USAID committed {f} to family planning and reproductive health and {w} to water and sanitation",
+ "numbers": {
+  "f": {
+   "table": "by_year",
+   "add": "family_planning_and_reproductive_health",
+   "show": "$0.0 billion"
+  },
+  "w": {
+   "table": "by_year",
+   "add": "water_supply_and_sanitation",
+   "show": "$0.0 billion"
+  },
+  "fc": {
+   "table": "by_year",
+   "add": "family_planning_constant",
+   "show": "$0.0 billion"
+  },
+  "wc": {
+   "table": "by_year",
+   "add": "water_constant",
+   "show": "$0.0 billion"
+  },
+  "n": {
+   "table": "by_year",
+   "count": "rows",
+   "show": "0"
+  },
+  "f24": {
+   "table": "by_year",
+   "add": "family_planning_and_reproductive_health",
+   "show": "$0.0 million",
+   "where": {
+    "fiscal_year": "2024"
+   }
+  },
+  "w24": {
+   "table": "by_year",
+   "add": "water_supply_and_sanitation",
+   "show": "$0.0 million",
+   "where": {
+    "fiscal_year": "2024"
+   }
+  },
+  "w06": {
+   "table": "by_year",
+   "add": "water_supply_and_sanitation",
+   "show": "$0.0 million",
+   "where": {
+    "fiscal_year": "2006"
+   }
+  }
+ },
+ "holds": [
+  [
+   "f",
+   ">",
+   "w"
+  ],
+  [
+   "fc",
+   ">",
+   "wc"
+  ],
+  [
+   "f24",
+   ">",
+   "w24"
+  ]
+ ],
+ "card": {
+  "title": "Two things USAID committed money to",
+  "big": [
+   {
+    "name": "Family planning and reproductive health",
+    "number": "f",
+    "under": "committed"
+   },
+   {
+    "name": "Water and sanitation",
+    "number": "w",
+    "under": "committed"
+   }
+  ],
+  "foot": "Committed, fiscal years 2001 to 2025. ForeignAssistance.gov, build of Sept. 2, 2026."
+ },
+ "page": {
+  "picture": "Two large numbers side by side, {f} for family planning and reproductive health and {w} for water and sanitation",
+  "text": [
+   "By the ledger's own sectors, USAID committed {f:exact} to \"Family Planning and Reproductive Health\" in fiscal years 2001 to 2025 and {w:exact} to \"Water Supply and Sanitation\". In dollars of constant value it is {fc} against {wc}.",
+   "The first was larger in each of the {n} years. The closest was fiscal 2024, with {f24} against {w24}."
+  ],
+  "table": {
+   "from": "by_year",
+   "columns": [
+    "fiscal_year",
+    "family_planning_and_reproductive_health",
+    "water_supply_and_sanitation"
+   ],
+   "heads": [
+    "Fiscal year",
+    "Family planning and reproductive health",
+    "Water and sanitation"
+   ],
+   "dollars": [
+    "family_planning_and_reproductive_health",
+    "water_supply_and_sanitation"
+   ]
+  },
+  "tables": {
+   "by_year": "both sectors by year, also in constant dollars",
+   "words": "the ledger's own names"
+  },
+  "not_shown": "how many people either of them reached.",
+  "limits": [
+   "Congress sets a sum for both in its yearly laws, and the gap has become smaller since 2017.",
+   "Water in disasters is filed under emergency relief and is not in these numbers.",
+   "A law of 1973, the Helms Amendment, bars this money from paying for abortion as a method of family planning.",
+   "In fiscal 2006 only {w06} is left for water, because $55.8 million was taken back against $57.0 million newly committed.",
+   "The sectors are the ledger's own. By the narrower purpose \"Family planning\" alone it is $9,640.2 million, 1.58 times the water.",
+   "\"Committed\" is what the ledger calls obligations. \"Paid out\" is what it calls disbursements.",
+   "Congress voted for the money."
+  ],
+  "sources": [
+   {
+    "what": "ForeignAssistance.gov, the complete dataset, build of September 2, 2026",
+    "address": "https://s3.amazonaws.com/files.explorer.devtechlab.com/us_foreign_aid_complete.csv",
+    "sha256": "db909dd045e0cd4100a89bd0810d5b9aa4222c9d6a049c2261248ec56fd2ba11"
+   },
+   {
+    "what": "Further Consolidated Appropriations Act, 2024, Public Law 118-47, section 7060",
+    "address": "https://www.govinfo.gov/content/pkg/PLAW-118publ47/html/PLAW-118publ47.htm",
+    "sha256": "4a1f78da4e44c5f1c5ea358ad4a68913523df9f3fe305a22f3ee9c6bbb7cd52c"
+   },
+   {
+    "what": "KFF, the statutory requirements for American family planning aid, the Helms Amendment among them, read December 22, 2026",
+    "address": "https://www.kff.org/global-health-policy/fact-sheet/the-u-s-government-and-international-family-planning-reproductive-health-statutory-requirements-and-policies/",
+    "sha256": "e64f5e623d8283446d467041431f2eb3f792e3554eb83d5eab48a3dd3a9a4da8"
+   }
+  ]
+ }
+}

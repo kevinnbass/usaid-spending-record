@@ -1,0 +1,6 @@
+what	shown	exact	rule
+all	$1.8 billion	1847835315	sum of committed, 32 rows in tables/by_sector.tsv
+h	$385 million	385351196	sum of committed, 1 row in tables/by_sector.tsv, where sector is "HIV/AIDS"
+m	$270 million	269903187	sum of committed, 1 row in tables/by_sector.tsv, where sector is "Macroeconomic Foundation for Growth"
+p	$262 million	261754254	sum of committed, 1 row in tables/by_sector.tsv, where sector is "Private Sector Competitiveness"
+n	32	32	rows in tables/by_sector.tsv

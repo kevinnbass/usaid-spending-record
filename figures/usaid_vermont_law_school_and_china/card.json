@@ -1,0 +1,97 @@
+{
+ "bars": [],
+ "card": {
+  "bars": [],
+  "big": [
+   {
+    "name": "",
+    "tone": "accent",
+    "under": "committed to Vermont Law School",
+    "value": "$6.1 million"
+   }
+  ],
+  "columns": [],
+  "cut": null,
+  "foot": "Committed, fiscal years 2006 to 2012. ForeignAssistance.gov, build of Sept. 2, 2026. Vermont Law School, newsletter of fall 2012.",
+  "line": "The school brought twelve senior Chinese judges over.",
+  "note": "",
+  "stack": null,
+  "title": "Environmental law in China, from Vermont"
+ },
+ "columns": [],
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2153,
+    281
+   ],
+   "text": "Environmental law in"
+  },
+  {
+   "box": [
+    130,
+    393,
+    2141,
+    581
+   ],
+   "text": "China, from Vermont"
+  },
+  {
+   "box": [
+    130,
+    869,
+    2867,
+    1302
+   ],
+   "text": "$6.1 million"
+  },
+  {
+   "box": [
+    130,
+    1382,
+    2436,
+    1497
+   ],
+   "text": "committed to Vermont Law School"
+  },
+  {
+   "box": [
+    130,
+    1785,
+    2059,
+    1933
+   ],
+   "text": "The school brought twelve"
+  },
+  {
+   "box": [
+    130,
+    1985,
+    2111,
+    2134
+   ],
+   "text": "senior Chinese judges over."
+  },
+  {
+   "box": [
+    130,
+    2390,
+    2584,
+    2479
+   ],
+   "text": "Committed, fiscal years 2006 to 2012. ForeignAssistance.gov,"
+  },
+  {
+   "box": [
+    130,
+    2508,
+    2780,
+    2596
+   ],
+   "text": "build of Sept. 2, 2026. Vermont Law School, newsletter of fall 2012."
+  }
+ ],
+ "size": 1.6
+}

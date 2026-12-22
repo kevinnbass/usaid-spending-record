@@ -1,0 +1,85 @@
+{
+ "folder": "figures/usaid_vermont_law_school_and_china",
+ "subject": "usaid",
+ "finding": "USAID committed {all} to Vermont Law School for environmental law in China",
+ "numbers": {
+  "all": {
+   "table": "by_year",
+   "add": "committed",
+   "show": "$0.0 million"
+  },
+  "a": {
+   "table": "by_year",
+   "first": "fiscal_year",
+   "show": "year"
+  },
+  "b": {
+   "table": "by_year",
+   "last": "fiscal_year",
+   "show": "year"
+  }
+ },
+ "holds": [
+  [
+   "all",
+   ">",
+   6000000
+  ]
+ ],
+ "card": {
+  "title": "Environmental law in China, from Vermont",
+  "big": [
+   {
+    "number": "all",
+    "under": "committed to Vermont Law School"
+   }
+  ],
+  "line": "The school brought twelve senior Chinese judges over.",
+  "foot": "Committed, fiscal years {a} to {b}. ForeignAssistance.gov, build of Sept. 2, 2026. Vermont Law School, newsletter of fall 2012."
+ },
+ "page": {
+  "picture": "One large number, {all}, over a line on the twelve judges",
+  "text": [
+   "In fiscal years {a} to {b} USAID committed {all:exact} to Vermont Law School under the country China. The activity is called \"Partnership for Environmental Law in China\".",
+   "The school's newsletter of fall 2012 tells of a four-week study tour in the summer for \"12 senior judges from across China\" and three instructors of China's National Judges College. For the first two weeks they had classes in Vermont. Then they met judges and agencies in New York, Washington and San Francisco."
+  ],
+  "table": {
+   "from": "by_year",
+   "columns": [
+    "fiscal_year",
+    "committed"
+   ],
+   "heads": [
+    "Fiscal year",
+    "Committed"
+   ],
+   "dollars": [
+    "committed"
+   ]
+  },
+  "tables": {
+   "by_year": "the sums by year",
+   "words": "the words quoted here"
+  },
+  "not_shown": "which grant the study tour came from. The newsletter does not say.",
+  "limits": [
+   "The school also had money from the State Department for its work with China.",
+   "It is one small partnership, and it ended years ago.",
+   "A later sum for the same school is filed under Eastern Asia and is not in the number.",
+   "\"Committed\" is what the ledger calls obligations. \"Paid out\" is what it calls disbursements.",
+   "Congress voted for the money."
+  ],
+  "sources": [
+   {
+    "what": "ForeignAssistance.gov, the complete dataset, build of September 2, 2026",
+    "address": "https://s3.amazonaws.com/files.explorer.devtechlab.com/us_foreign_aid_complete.csv",
+    "sha256": "db909dd045e0cd4100a89bd0810d5b9aa4222c9d6a049c2261248ec56fd2ba11"
+   },
+   {
+    "what": "Vermont Law School, U.S.-China Partnership for Environmental Law, newsletter of fall 2012, page 1",
+    "address": "https://www.vermontlaw.edu/sites/default/files/Assets/us-asia-partnerships/newsletters/newsletter-fall-2012.pdf",
+    "sha256": "108da17365721778529d3b7668dd39219e054411280e48f94bea780cace40318"
+   }
+  ]
+ }
+}
