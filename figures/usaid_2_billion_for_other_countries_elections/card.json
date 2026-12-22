@@ -1,0 +1,207 @@
+{
+ "bars": [
+  {
+   "box": [
+    1015,
+    1309,
+    2229,
+    1467
+   ],
+   "color": "#c96442",
+   "name": "Afghanistan"
+  },
+  {
+   "box": [
+    1015,
+    1517,
+    1290,
+    1675
+   ],
+   "color": "#141413",
+   "name": "Sudan before 2011"
+  },
+  {
+   "box": [
+    1015,
+    1725,
+    1230,
+    1883
+   ],
+   "color": "#141413",
+   "name": "Iraq"
+  }
+ ],
+ "card": {
+  "bars": [
+   {
+    "name": "Afghanistan",
+    "sum": "559143893",
+    "tone": "accent",
+    "value": "$559 million"
+   },
+   {
+    "name": "Sudan before 2011",
+    "sum": "127245371",
+    "tone": "ink",
+    "value": "$127 million"
+   },
+   {
+    "name": "Iraq",
+    "sum": "99614197",
+    "tone": "ink",
+    "value": "$100 million"
+   }
+  ],
+  "big": [
+   {
+    "name": "",
+    "tone": "accent",
+    "under": "committed, fiscal years 2001 to 2025",
+    "value": "$2 billion"
+   }
+  ],
+  "cut": {
+   "caption": "On Afghanistan’s elections, the U.S. inspector general’s final report, December 2025, page 87",
+   "marks": [
+    [
+     1570,
+     194,
+     2140,
+     250
+    ],
+    [
+     23,
+     278,
+     494,
+     334
+    ]
+   ],
+   "words": "to keep the facade of democracy intact"
+  },
+  "foot": "Committed, not all paid. ForeignAssistance.gov, build of Sept. 2, 2026.",
+  "line": "",
+  "note": "",
+  "stack": null,
+  "title": "USAID’s money for other countries’ elections"
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    1707,
+    257
+   ],
+   "text": "USAID’s money for other"
+  },
+  {
+   "box": [
+    130,
+    304,
+    1396,
+    409
+   ],
+   "text": "countries’ elections"
+  },
+  {
+   "box": [
+    130,
+    538,
+    2431,
+    998
+   ],
+   "text": "$2 billion"
+  },
+  {
+   "box": [
+    130,
+    1051,
+    1763,
+    1148
+   ],
+   "text": "committed, fiscal years 2001 to 2025"
+  },
+  {
+   "box": [
+    130,
+    1341,
+    685,
+    1435
+   ],
+   "text": "Afghanistan"
+  },
+  {
+   "box": [
+    2270,
+    1340,
+    2870,
+    1437
+   ],
+   "text": "$559 million"
+  },
+  {
+   "box": [
+    130,
+    1559,
+    959,
+    1633
+   ],
+   "text": "Sudan before 2011"
+  },
+  {
+   "box": [
+    1331,
+    1548,
+    1931,
+    1645
+   ],
+   "text": "$127 million"
+  },
+  {
+   "box": [
+    130,
+    1758,
+    304,
+    1850
+   ],
+   "text": "Iraq"
+  },
+  {
+   "box": [
+    1271,
+    1756,
+    1871,
+    1853
+   ],
+   "text": "$100 million"
+  },
+  {
+   "box": [
+    130,
+    2024,
+    1753,
+    2104
+   ],
+   "text": "On Afghanistan’s elections, the U.S. inspector"
+  },
+  {
+   "box": [
+    130,
+    2130,
+    1811,
+    2210
+   ],
+   "text": "general’s final report, December 2025, page 87"
+  },
+  {
+   "box": [
+    130,
+    2797,
+    2576,
+    2875
+   ],
+   "text": "Committed, not all paid. ForeignAssistance.gov, build of Sept. 2, 2026."
+  }
+ ],
+ "size": 1.06
+}

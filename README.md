@@ -169,6 +169,14 @@ USAID committed $112,663,932 in eight activities named for tourism in Jordan, fi
 
 Folder: [figures/usaid_tourism_in_jordan/](figures/usaid_tourism_in_jordan/) (`LIMITS.md`).
 
+### USAID committed $2 billion to other countries' elections
+
+![USAID's money for other countries' elections: $2 billion, Afghanistan $559 million, Sudan before 2011 $127 million, Iraq $100 million](figures/usaid_2_billion_for_other_countries_elections/CARD.png)
+
+In fiscal years 2001 to 2025 USAID committed $2,075.2 million under the purpose "Elections", $559.1 million of it for Afghanistan, nearly all before the last vote there in 2019. Much of the money is for the running of elections. The page gives every country and what became of three of them, and it does not say that USAID picked a winner anywhere.
+
+Folder: [figures/usaid_2_billion_for_other_countries_elections/](figures/usaid_2_billion_for_other_countries_elections/) (`LIMITS.md`).
+
 ## What the figures do not say
 USAID obligations, foundation commitments and reported subgrant amounts are separate measures. None establishes how much a recipient was paid or retained. A shared recipient does not show that one funder paid the other. Categories describe how an activity was filed. Each figure’s `LIMITS.md` explains its scope and open questions.
 

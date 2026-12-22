@@ -1,0 +1,61 @@
+{
+ "numbers": {
+  "all": {
+   "table": "sums",
+   "add": "committed",
+   "where": {
+    "purpose": "Elections"
+   },
+   "show": "$ billion"
+  },
+  "afghanistan": {
+   "table": "by_place",
+   "add": "committed",
+   "where": {
+    "place": "Afghanistan"
+   },
+   "show": "$ million"
+  },
+  "sudan": {
+   "table": "by_place",
+   "add": "committed",
+   "where": {
+    "place": "Sudan (former)"
+   },
+   "show": "$ million"
+  },
+  "iraq": {
+   "table": "by_place",
+   "add": "committed",
+   "where": {
+    "place": "Iraq"
+   },
+   "show": "$ million"
+  }
+ },
+ "card": {
+  "title": "USAID's money for other countries' elections",
+  "big": [
+   {
+    "number": "all",
+    "under": "committed, fiscal years 2001 to 2025"
+   }
+  ],
+  "bars": [
+   {
+    "name": "Afghanistan",
+    "number": "afghanistan"
+   },
+   {
+    "name": "Sudan before 2011",
+    "number": "sudan"
+   },
+   {
+    "name": "Iraq",
+    "number": "iraq"
+   }
+  ],
+  "cut": "On Afghanistan's elections, the U.S. inspector general's final report, December 2025, page 87",
+  "foot": "Committed, not all paid. ForeignAssistance.gov, build of Sept. 2, 2026."
+ }
+}

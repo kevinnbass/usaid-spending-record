@@ -1,0 +1,30 @@
+{
+ "sha256": "ea62f77b41412cdd1749870fe877bbf26ab5beb1bc763cc4bdfe04f4307b1892",
+ "document": "Special Inspector General for Afghanistan Reconstruction, Final Report, December 2025, page 87",
+ "box": [
+  405,
+  3671,
+  2702,
+  4029
+ ],
+ "words": "by accusations of fraud, low turnout, corruption, and voter manipulation. Far from fostering genuine democracy, these electoral processes often ended with the United States stepping in to broker deals among rival candidates to keep the facade of democracy intact. 227",
+ "marked_words": "to keep the facade of democracy intact",
+ "marks": [
+  [
+   1570,
+   194,
+   2140,
+   250
+  ],
+  [
+   23,
+   278,
+   494,
+   334
+  ]
+ ],
+ "address": "https://mwi.westpoint.edu/wp-content/uploads/2026/02/sigar-final-report-1.pdf",
+ "page_sha256": "09b843eac7e6be73da1c5adddc5012c6c22c8e845b1dfdf478150d732c7616d2",
+ "page": 97,
+ "how": "Whole lines of page 97, rendered from the PDF at 432 dots an inch, nothing set anew."
+}
