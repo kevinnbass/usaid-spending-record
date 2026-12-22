@@ -95,6 +95,16 @@ USAspending.gov gives the recipient of a $95,125,000 award as "MISCELLANEOUS FOR
 
 Folder: [figures/usaid_spending_site_two_names_20261221/](figures/usaid_spending_site_two_names_20261221/) (`REPRODUCE.md`, `LIMITS.md`).
 
+### USAID's money by the home of the partner
+
+Status: not yet posted
+
+![USAID money committed to American companies and to every foreign partner, fiscal 2001 to 2025](figures/usaid_american_partners_20261221/card.png)
+
+Of $483,174,832,399 that USAID committed in fiscal years 2001 to 2025, $230,400,002,733 (47.7%) stands under labels that the government marks United States: companies, charities, church groups, universities and its own offices. $68,947,158,330 (14.3%) stands under foreign governments, charities, companies, church groups and universities. The rest went under UN bodies, the World Bank, other multilateral bodies and international charities. The home of a partner is not the place where the money was spent.
+
+Folder: [figures/usaid_american_partners_20261221/](figures/usaid_american_partners_20261221/) (`REPRODUCE.md`, `LIMITS.md`).
+
 ## What the figures do not say
 USAID obligations, foundation commitments and reported subgrant amounts are separate measures. None establishes how much a recipient was paid or retained. A shared recipient does not show that one funder paid the other. Categories describe how an activity was filed. Each figure’s `LIMITS.md` explains its scope and open questions.
 

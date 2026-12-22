@@ -1,0 +1,26 @@
+part	partner_subcategory	partner_ids	obligations_usd	share_pct	name_withheld_usd
+American partners	ALL	1248	230400002733	47.68	37722588645
+American partners	Enterprises - United States	621	93665995696	19.39	23997359840
+American partners	NGO - United States	373	67304667280	13.93	9886033799
+American partners	Government - United States	59	42784940392	8.85	0
+American partners	Universities and Research Institutes - United States	150	13367185184	2.77	907238075
+American partners	Church and Faith Based - United States	45	13277214181	2.75	2931956931
+UN bodies, the World Bank and other multilateral bodies	ALL	138	132323561986	27.39	10729367458
+UN bodies, the World Bank and other multilateral bodies	Multilateral - United Nations	38	69376823937	14.36	7600080769
+UN bodies, the World Bank and other multilateral bodies	Multilateral - World Bank Group	8	37192478751	7.70	2700299994
+UN bodies, the World Bank and other multilateral bodies	Multilateral - Other	79	25277851542	5.23	422316123
+UN bodies, the World Bank and other multilateral bodies	Multilateral - Regional Development Banks	7	449577262	0.09	6670572
+UN bodies, the World Bank and other multilateral bodies	Multilateral - European Commission	3	19372018	0.00	0
+UN bodies, the World Bank and other multilateral bodies	Multilateral - International Monetary Fund	1	5575874	0.00	0
+UN bodies, the World Bank and other multilateral bodies	Multilateral - World Trade Organization	2	1882602	0.00	0
+Foreign partners	ALL	2077	68947158330	14.27	13720316107
+Foreign partners	Government - Non United States	140	25954959725	5.37	0
+Foreign partners	NGO - Non United States	974	21196746258	4.39	8424605125
+Foreign partners	Enterprises - Non United States	765	18001722304	3.73	4798852457
+Foreign partners	Universities and Research Institutes - Non United States	147	2702055600	0.56	230715806
+Foreign partners	Church and Faith Based - Non United States	51	1091674443	0.23	266142719
+International charities, partnerships and networks	ALL	166	51504109350	10.66	24645882714
+International charities, partnerships and networks	NGO - International	120	49858463485	10.32	24333256767
+International charities, partnerships and networks	Public and Private Partnerships	14	1006550757	0.21	8258449
+International charities, partnerships and networks	Networks	32	639095108	0.13	304367498
+WHOLE	ALL	3629	483174832399	100.00	86818154924

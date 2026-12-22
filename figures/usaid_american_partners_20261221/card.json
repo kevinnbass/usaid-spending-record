@@ -1,0 +1,395 @@
+{
+ "labels": {
+  "bracket": "American:\n$230.4 billion, 47.7%",
+  "bracket_2": "UN, World Bank, int’l charities:\n$183.8 billion, 38.0%",
+  "limits": "Committed, not all paid. The home of a partner is not where the money was spent.",
+  "measure": "USAID money committed, fiscal 2001 to 2025, by home of the partner",
+  "pair": [
+   {
+    "label": "American companies",
+    "note": "companies alone",
+    "usd": 93665995696,
+    "value": "$93.7 billion"
+   },
+   {
+    "label": "Every foreign partner",
+    "note": "governments, charities, companies, universities",
+    "usd": 68947158330,
+    "value": "$68.9 billion"
+   }
+  ],
+  "parts": [
+   {
+    "label": "American companies",
+    "share": "19.4%",
+    "tone": "first",
+    "usd": 93665995696,
+    "value": "$93.7 billion"
+   },
+   {
+    "label": "American charities, universities, churches",
+    "share": "19.4%",
+    "tone": "first 2",
+    "usd": 93949066645,
+    "value": "$93.9 billion"
+   },
+   {
+    "label": "The U.S. government’s own offices",
+    "share": "8.9%",
+    "tone": "first 3",
+    "usd": 42784940392,
+    "value": "$42.8 billion"
+   },
+   {
+    "label": "UN, World Bank, other multilateral bodies",
+    "share": "27.4%",
+    "tone": "neither",
+    "usd": 132323561986,
+    "value": "$132.3 billion"
+   },
+   {
+    "label": "International charities and networks",
+    "share": "10.7%",
+    "tone": "neither 2",
+    "usd": 51504109350,
+    "value": "$51.5 billion"
+   },
+   {
+    "label": "Every foreign partner",
+    "share": "14.3%",
+    "tone": "second",
+    "usd": 68947158330,
+    "value": "$68.9 billion"
+   }
+  ],
+  "principle": "American means organizations in the United States, by the government’s own label.",
+  "source": "ForeignAssistance.gov, build of Sept. 2, 2026.",
+  "whole": "All of it: $483.2 billion"
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    130,
+    2842,
+    216
+   ],
+   "text": "USAID money committed, fiscal 2001 to 2025, by home of the partner"
+  },
+  {
+   "box": [
+    130,
+    300,
+    1344,
+    375
+   ],
+   "text": "AMERICAN COMPANIES"
+  },
+  {
+   "box": [
+    130,
+    421,
+    1429,
+    615
+   ],
+   "text": "$93.7 billion"
+  },
+  {
+   "box": [
+    130,
+    777,
+    749,
+    855
+   ],
+   "text": "companies alone"
+  },
+  {
+   "box": [
+    1565,
+    300,
+    2868,
+    373
+   ],
+   "text": "EVERY FOREIGN PARTNER"
+  },
+  {
+   "box": [
+    1565,
+    421,
+    2864,
+    615
+   ],
+   "text": "$68.9 billion"
+  },
+  {
+   "box": [
+    1565,
+    777,
+    2408,
+    856
+   ],
+   "text": "governments, charities,"
+  },
+  {
+   "box": [
+    1565,
+    885,
+    2414,
+    963
+   ],
+   "text": "companies, universities"
+  },
+  {
+   "box": [
+    130,
+    1079,
+    1250,
+    1185
+   ],
+   "text": "All of it: $483.2 billion"
+  },
+  {
+   "box": [
+    130,
+    1229,
+    527,
+    1292
+   ],
+   "text": "American:"
+  },
+  {
+   "box": [
+    130,
+    1328,
+    931,
+    1412
+   ],
+   "text": "$230.4 billion, 47.7%"
+  },
+  {
+   "box": [
+    1437,
+    1229,
+    2592,
+    1304
+   ],
+   "text": "UN, World Bank, int’l charities:"
+  },
+  {
+   "box": [
+    1437,
+    1328,
+    2237,
+    1412
+   ],
+   "text": "$183.8 billion, 38.0%"
+  },
+  {
+   "box": [
+    222,
+    1676,
+    1044,
+    1755
+   ],
+   "text": "American companies"
+  },
+  {
+   "box": [
+    2051,
+    1667,
+    2544,
+    1747
+   ],
+   "text": "$93.7 billion"
+  },
+  {
+   "box": [
+    2614,
+    1676,
+    2870,
+    1739
+   ],
+   "text": "19.4%"
+  },
+  {
+   "box": [
+    222,
+    1781,
+    1723,
+    1853
+   ],
+   "text": "American charities, universities, churches"
+  },
+  {
+   "box": [
+    2076,
+    1772,
+    2544,
+    1851
+   ],
+   "text": "$93.9 billion"
+  },
+  {
+   "box": [
+    2614,
+    1780,
+    2870,
+    1843
+   ],
+   "text": "19.4%"
+  },
+  {
+   "box": [
+    222,
+    1884,
+    1479,
+    1964
+   ],
+   "text": "The U.S. government’s own offices"
+  },
+  {
+   "box": [
+    2076,
+    1876,
+    2544,
+    1955
+   ],
+   "text": "$42.8 billion"
+  },
+  {
+   "box": [
+    2668,
+    1884,
+    2870,
+    1947
+   ],
+   "text": "8.9%"
+  },
+  {
+   "box": [
+    222,
+    1989,
+    1710,
+    2061
+   ],
+   "text": "UN, World Bank, other multilateral bodies"
+  },
+  {
+   "box": [
+    2022,
+    1980,
+    2544,
+    2059
+   ],
+   "text": "$132.3 billion"
+  },
+  {
+   "box": [
+    2614,
+    1988,
+    2870,
+    2051
+   ],
+   "text": "27.4%"
+  },
+  {
+   "box": [
+    222,
+    2093,
+    1513,
+    2155
+   ],
+   "text": "International charities and networks"
+  },
+  {
+   "box": [
+    2076,
+    2084,
+    2544,
+    2163
+   ],
+   "text": "$51.5 billion"
+  },
+  {
+   "box": [
+    2614,
+    2092,
+    2870,
+    2155
+   ],
+   "text": "10.7%"
+  },
+  {
+   "box": [
+    222,
+    2196,
+    1046,
+    2276
+   ],
+   "text": "Every foreign partner"
+  },
+  {
+   "box": [
+    2051,
+    2187,
+    2544,
+    2267
+   ],
+   "text": "$68.9 billion"
+  },
+  {
+   "box": [
+    2614,
+    2196,
+    2870,
+    2259
+   ],
+   "text": "14.3%"
+  },
+  {
+   "box": [
+    130,
+    2343,
+    1842,
+    2423
+   ],
+   "text": "American means organizations in the United"
+  },
+  {
+   "box": [
+    130,
+    2451,
+    1617,
+    2531
+   ],
+   "text": "States, by the government’s own label."
+  },
+  {
+   "box": [
+    130,
+    2567,
+    1538,
+    2646
+   ],
+   "text": "Committed, not all paid. The home of a"
+  },
+  {
+   "box": [
+    130,
+    2676,
+    1677,
+    2754
+   ],
+   "text": "partner is not where the money was spent."
+  },
+  {
+   "box": [
+    130,
+    2790,
+    1787,
+    2870
+   ],
+   "text": "ForeignAssistance.gov, build of Sept. 2, 2026."
+  }
+ ]
+}
