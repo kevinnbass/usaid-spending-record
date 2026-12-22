@@ -75,6 +75,16 @@ USAspending lists a Washington, DC address for the generic prime recipient and U
 
 [Records and open questions](figures/usaid_ukraine_subgrants_72012118ca00001/) · [Reproduce](figures/usaid_ukraine_subgrants_72012118ca00001/REPRODUCE.md) · [Checks](figures/usaid_ukraine_subgrants_72012118ca00001/AUDIT.md) · [Limits](figures/usaid_ukraine_subgrants_72012118ca00001/LIMITS.md)
 
+### USAID's media money by year, and the names redacted on the spending record
+
+Status: not yet posted
+
+![USAID money committed to media work, fiscal 2001 to 2024, named and redacted](figures/usaid_media_three_years_20261221/card.png)
+
+USAID committed $378,020,666 in fiscal years 2022 to 2024 under International Purpose 15153, "Media and free flow of information", the three largest years since 2001. For $149,649,618 of it the file prints "Redacted" in place of the partner's name. For Ukraine it does so for $72,650,000 of $76,581,118. Two of those Ukraine awards, $71.9 million, are named in other public places.
+
+Folder: [figures/usaid_media_three_years_20261221/](figures/usaid_media_three_years_20261221/) (`REPRODUCE.md`, `LIMITS.md`).
+
 ## What the figures do not say
 USAID obligations, foundation commitments and reported subgrant amounts are separate measures. None establishes how much a recipient was paid or retained. A shared recipient does not show that one funder paid the other. Categories describe how an activity was filed. Each figure’s `LIMITS.md` explains its scope and open questions.
 

@@ -1,0 +1,320 @@
+{
+ "labels": {
+  "bars": [
+   {
+    "all": 2471117,
+    "black": 0,
+    "year": 2001
+   },
+   {
+    "all": 10033700,
+    "black": 0,
+    "year": 2002
+   },
+   {
+    "all": 4149873,
+    "black": 0,
+    "year": 2003
+   },
+   {
+    "all": 4444050,
+    "black": 0,
+    "year": 2004
+   },
+   {
+    "all": 135567,
+    "black": 0,
+    "year": 2005
+   },
+   {
+    "all": 8118870,
+    "black": 0,
+    "year": 2006
+   },
+   {
+    "all": 41732773,
+    "black": 0,
+    "year": 2007
+   },
+   {
+    "all": 44880342,
+    "black": 2639395,
+    "year": 2008
+   },
+   {
+    "all": 41741917,
+    "black": 0,
+    "year": 2009
+   },
+   {
+    "all": 67074627,
+    "black": 0,
+    "year": 2010
+   },
+   {
+    "all": 81045901,
+    "black": 30281961,
+    "year": 2011
+   },
+   {
+    "all": 69353239,
+    "black": 10809613,
+    "year": 2012
+   },
+   {
+    "all": 54797273,
+    "black": 8812059,
+    "year": 2013
+   },
+   {
+    "all": 37154534,
+    "black": 1410914,
+    "year": 2014
+   },
+   {
+    "all": 30382119,
+    "black": 3654575,
+    "year": 2015
+   },
+   {
+    "all": 32381316,
+    "black": 4002370,
+    "year": 2016
+   },
+   {
+    "all": 38603773,
+    "black": 9030962,
+    "year": 2017
+   },
+   {
+    "all": 45841115,
+    "black": 15629293,
+    "year": 2018
+   },
+   {
+    "all": 49993991,
+    "black": 21730256,
+    "year": 2019
+   },
+   {
+    "all": 68373677,
+    "black": 27243251,
+    "year": 2020
+   },
+   {
+    "all": 71815032,
+    "black": 26826071,
+    "year": 2021
+   },
+   {
+    "all": 124201160,
+    "black": 51482189,
+    "year": 2022
+   },
+   {
+    "all": 111933591,
+    "black": 40386391,
+    "year": 2023
+   },
+   {
+    "all": 141885915,
+    "black": 57781038,
+    "year": 2024
+   }
+  ],
+  "black": "$150 million",
+  "black_label": "redacted",
+  "key_black": "Name redacted on\nthe spending record",
+  "key_grey": "Named",
+  "marked": 3,
+  "marked_years": "2022–24",
+  "measure": "USAID money committed to media work, fiscal 2001 to 2024",
+  "name": "$378 million for media abroad",
+  "place": "Ukraine in those years: 95 cents of every dollar redacted",
+  "principle": "Committed, not all paid.",
+  "source": "ForeignAssistance.gov, build of Sept. 2, 2026.",
+  "span_label": "Samantha Power’s three full years",
+  "ticks": [
+   2001,
+   2005,
+   2010,
+   2015,
+   2020
+  ],
+  "whole": "$378 million",
+  "whole_label": "committed"
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    130,
+    2859,
+    303
+   ],
+   "text": "$378 million for media abroad"
+  },
+  {
+   "box": [
+    130,
+    361,
+    2851,
+    459
+   ],
+   "text": "USAID money committed to media work, fiscal 2001 to 2024"
+  },
+  {
+   "box": [
+    130,
+    2397,
+    311,
+    2460
+   ],
+   "text": "2001"
+  },
+  {
+   "box": [
+    545,
+    2397,
+    744,
+    2460
+   ],
+   "text": "2005"
+  },
+  {
+   "box": [
+    1125,
+    2397,
+    1306,
+    2460
+   ],
+   "text": "2010"
+  },
+  {
+   "box": [
+    1696,
+    2397,
+    1874,
+    2460
+   ],
+   "text": "2015"
+  },
+  {
+   "box": [
+    2258,
+    2397,
+    2455,
+    2460
+   ],
+   "text": "2020"
+  },
+  {
+   "box": [
+    1243,
+    569,
+    2870,
+    667
+   ],
+   "text": "Samantha Power’s three full years"
+  },
+  {
+   "box": [
+    2518,
+    2397,
+    2870,
+    2460
+   ],
+   "text": "2022–24"
+  },
+  {
+   "box": [
+    698,
+    711,
+    1922,
+    893
+   ],
+   "text": "$378 million"
+  },
+  {
+   "box": [
+    1956,
+    800,
+    2444,
+    874
+   ],
+   "text": "committed"
+  },
+  {
+   "box": [
+    698,
+    937,
+    1922,
+    1119
+   ],
+   "text": "$150 million"
+  },
+  {
+   "box": [
+    1956,
+    1026,
+    2362,
+    1100
+   ],
+   "text": "redacted"
+  },
+  {
+   "box": [
+    238,
+    1184,
+    947,
+    1250
+   ],
+   "text": "Name redacted on"
+  },
+  {
+   "box": [
+    238,
+    1297,
+    1004,
+    1381
+   ],
+   "text": "the spending record"
+  },
+  {
+   "box": [
+    238,
+    1421,
+    517,
+    1487
+   ],
+   "text": "Named"
+  },
+  {
+   "box": [
+    130,
+    2520,
+    2867,
+    2621
+   ],
+   "text": "Ukraine in those years: 95 cents of every dollar redacted"
+  },
+  {
+   "box": [
+    130,
+    2679,
+    1042,
+    2758
+   ],
+   "text": "Committed, not all paid."
+  },
+  {
+   "box": [
+    130,
+    2790,
+    1787,
+    2870
+   ],
+   "text": "ForeignAssistance.gov, build of Sept. 2, 2026."
+  }
+ ]
+}
