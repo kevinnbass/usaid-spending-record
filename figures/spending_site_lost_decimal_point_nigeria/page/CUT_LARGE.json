@@ -1,0 +1,28 @@
+{
+ "sha256": "c0aa29ea3d27a5e8099419b2e9b7a5a87c500de9b0042c64339bac476d363333",
+ "document": "USAspending.gov, grant AID620A001000007, Award Amounts, as a browser showed it on December 22, 2026",
+ "box": [
+  35,
+  66,
+  827,
+  245
+ ],
+ "words": "$1.9 Billion",
+ "marked_words": "",
+ "marks": [],
+ "address": "https://www.usaspending.gov/award/ASST_NON_AID620A001000007_072",
+ "page_sha256": "e41ee17a82655d021ad78eb47b4a378a543fdd45c224ec5d75be3d16414149a1",
+ "picture_sha256": "31555ae955f3bfa810691d77a573f0b4397aaa132768c2a670cfab9212cfeac6",
+ "how": "A part of the page as a browser showed it, eight times enlarged, dot by dot, nothing set anew. page_sha256 is the hash of data/award.json, the site's own answer with the same record.",
+ "rows": [
+  [
+   0,
+   0,
+   792,
+   179
+  ]
+ ],
+ "row_words": [
+  "$1.9 Billion"
+ ]
+}

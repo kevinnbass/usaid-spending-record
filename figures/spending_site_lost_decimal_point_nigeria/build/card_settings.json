@@ -1,0 +1,80 @@
+{
+ "card": {
+  "title": [
+   "The government's spending site",
+   "is off by $1.86 billion"
+  ],
+  "foot": [
+   "The government's foreign aid ledger has $52 million for the whole",
+   "grant. The typo moved no money. Seen on December 22, 2026."
+  ],
+  "foot_size": 72
+ },
+ "picture": {
+  "kind": "papers",
+  "table": "quotations",
+  "tables": [
+   "quotations",
+   "entries"
+  ],
+  "words": "words",
+  "high": 3600,
+  "row_of": {
+   "CUT_NAME": [
+    "quotations",
+    "Q01"
+   ],
+   "CUT_LARGE": [
+    "quotations",
+    "Q17"
+   ],
+   "CUT_WHAT": [
+    "quotations",
+    "Q18"
+   ]
+  },
+  "twins": {
+   "label": "The entry of November 5, 2010",
+   "lead": "CUT_LEAD",
+   "small": 0.95,
+   "cuts": [
+    "CUT_SAYS",
+    "CUT_COUNTS"
+   ],
+   "scale": 2.6,
+   "said": [
+    [
+     "The words",
+     "of the entry"
+    ],
+    [
+     "What the",
+     "site counts"
+    ]
+   ],
+   "table": "entries",
+   "where": {
+    "entry": "0003"
+   },
+   "usd": "dollars",
+   "words": "words"
+  },
+  "blocks": [
+   {
+    "label": "One USAID grant, on its page",
+    "size": 88,
+    "scale": 9,
+    "scales": {
+     "CUT_NAME": 0.78,
+     "CUT_LARGE": 3.0,
+     "CUT_WHAT": 0.95
+    },
+    "cuts": [
+     "CUT_NAME",
+     "CUT_LARGE",
+     "CUT_WHAT"
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,97 @@
+{
+ "sha256": "49bb048204ba8cf2525c9988c1ebe7760fbf2e23916bf3a4dcf00903ad4e4283",
+ "document": "USAspending.gov, grant AID620A001000007, Transaction History, entry 0003 of November 5, 2010, its words, as a browser showed it on December 22, 2026",
+ "box": [
+  8778,
+  85,
+  9484,
+  217
+ ],
+ "words": "$18 796 483.78",
+ "marked_words": ".",
+ "marks": [
+  [
+   551,
+   5,
+   589,
+   127
+  ]
+ ],
+ "address": "https://www.usaspending.gov/award/ASST_NON_AID620A001000007_072",
+ "page_sha256": "548d75f4ce580312449e1e14c068c61f4e8109b1e279db6a0fd72ee7bf8c1a01",
+ "picture_sha256": "58d6d14bbb6f8f339e588e20784ce6090a803b9c9449694e9d0083c6e2d49ebb",
+ "how": "A part of the page as a browser showed it, eight times enlarged, dot by dot, nothing set anew. page_sha256 is the hash of data/entries.json, the site's own answer with the same record.",
+ "rows": [
+  [
+   0,
+   0,
+   706,
+   132
+  ]
+ ],
+ "row_words": [
+  "$18 796 483.78"
+ ],
+ "letters": [
+  [
+   "$",
+   10.1,
+   65.9
+  ],
+  [
+   "1",
+   65.8,
+   121.5
+  ],
+  [
+   "8",
+   121.4,
+   177.2
+  ],
+  [
+   "7",
+   199.5,
+   255.2
+  ],
+  [
+   "9",
+   255.1,
+   311.0
+  ],
+  [
+   "6",
+   310.9,
+   366.6
+  ],
+  [
+   "4",
+   388.9,
+   444.6
+  ],
+  [
+   "8",
+   444.5,
+   500.4
+  ],
+  [
+   "3",
+   500.2,
+   556.0
+  ],
+  [
+   ".",
+   555.9,
+   583.9
+  ],
+  [
+   "7",
+   583.8,
+   639.5
+  ],
+  [
+   "8",
+   639.4,
+   695.2
+  ]
+ ]
+}

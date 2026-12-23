@@ -1,0 +1,541 @@
+{
+ "card": {
+  "blocks": [
+   {
+    "bare": false,
+    "beside": [],
+    "big": "",
+    "cuts": [
+     {
+      "beside": [],
+      "cut": "CUT_NAME",
+      "ground": null,
+      "marks": [],
+      "pieces": [
+       [
+        0,
+        0,
+        2845,
+        114
+       ]
+      ],
+      "says": "ENHANCING THE CREDIBILITY OF NIGERIA’S 2011 ELECTIONS",
+      "source": ""
+     },
+     {
+      "beside": [],
+      "cut": "CUT_LARGE",
+      "ground": null,
+      "marks": [],
+      "pieces": [
+       [
+        0,
+        0,
+        792,
+        179
+       ]
+      ],
+      "says": "$1.9 Billion",
+      "source": ""
+     },
+     {
+      "beside": [],
+      "cut": "CUT_WHAT",
+      "ground": null,
+      "marks": [],
+      "pieces": [
+       [
+        0,
+        0,
+        997,
+        156
+       ]
+      ],
+      "says": "Obligated Amount",
+      "source": ""
+     }
+    ],
+    "label": "One USAID grant, on its page",
+    "own": {
+     "CUT_LARGE": 3.0,
+     "CUT_NAME": 0.78,
+     "CUT_WHAT": 0.95
+    },
+    "scale": 9,
+    "size": 88,
+    "then": []
+   }
+  ],
+  "foot": [
+   "The government’s foreign aid ledger has $52 million for the whole",
+   "grant. The typo moved no money. Seen on December 22, 2026."
+  ],
+  "foot_size": 72,
+  "high": 3600,
+  "kind": "papers",
+  "title": [
+   "The government’s spending site",
+   "is off by $1.86 billion"
+  ],
+  "twins": {
+   "digits": 10,
+   "label": "The entry of November 5, 2010",
+   "lead": {
+    "cut": "CUT_LEAD",
+    "says": "THIS IS INCREMENTAL FUNDING OF",
+    "scale": 0.95
+   },
+   "scale": 2.6,
+   "two": [
+    {
+     "cut": "CUT_SAYS",
+     "letters": [
+      [
+       "$",
+       10.1,
+       65.9
+      ],
+      [
+       "1",
+       65.8,
+       121.5
+      ],
+      [
+       "8",
+       121.4,
+       177.2
+      ],
+      [
+       "7",
+       199.5,
+       255.2
+      ],
+      [
+       "9",
+       255.1,
+       311.0
+      ],
+      [
+       "6",
+       310.9,
+       366.6
+      ],
+      [
+       "4",
+       388.9,
+       444.6
+      ],
+      [
+       "8",
+       444.5,
+       500.4
+      ],
+      [
+       "3",
+       500.2,
+       556.0
+      ],
+      [
+       ".",
+       555.9,
+       583.9
+      ],
+      [
+       "7",
+       583.8,
+       639.5
+      ],
+      [
+       "8",
+       639.4,
+       695.2
+      ]
+     ],
+     "marks": [
+      [
+       551,
+       5,
+       589,
+       127
+      ]
+     ],
+     "said": [
+      "The words",
+      "of the entry"
+     ],
+     "says": "$18 796 483.78"
+    },
+    {
+     "cut": "CUT_COUNTS",
+     "letters": [
+      [
+       "$",
+       10.5,
+       66.2
+      ],
+      [
+       "1",
+       66.1,
+       121.9
+      ],
+      [
+       ",",
+       121.8,
+       149.8
+      ],
+      [
+       "8",
+       149.6,
+       205.5
+      ],
+      [
+       "7",
+       205.4,
+       261.1
+      ],
+      [
+       "9",
+       261.0,
+       316.8
+      ],
+      [
+       ",",
+       316.6,
+       344.6
+      ],
+      [
+       "6",
+       344.5,
+       400.4
+      ],
+      [
+       "4",
+       400.2,
+       456
+      ],
+      [
+       "8",
+       455.9,
+       511.6
+      ],
+      [
+       ",",
+       511.5,
+       539.5
+      ],
+      [
+       "3",
+       539.4,
+       595.2
+      ],
+      [
+       "7",
+       595.1,
+       650.9
+      ],
+      [
+       "8",
+       650.8,
+       706.5
+      ]
+     ],
+     "marks": [],
+     "said": [
+      "What the",
+      "site counts"
+     ],
+     "says": "$1,879,648,378"
+    }
+   ]
+  },
+  "under": ""
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2193,
+    258
+   ],
+   "text": "The government’s spending site"
+  },
+  {
+   "box": [
+    130,
+    292,
+    1429,
+    438
+   ],
+   "text": "is off by $1.86 billion"
+  },
+  {
+   "box": [
+    130,
+    3417,
+    2113,
+    3485
+   ],
+   "text": "grant. The typo moved no money. Seen on December 22, 2026."
+  },
+  {
+   "box": [
+    130,
+    3316,
+    2166,
+    3391
+   ],
+   "text": "The government’s foreign aid ledger has $52 million for the whole"
+  },
+  {
+   "box": [
+    130,
+    1930,
+    1375,
+    2014
+   ],
+   "text": "The entry of November 5, 2010"
+  },
+  {
+   "box": [
+    2083,
+    2315,
+    2511,
+    2381
+   ],
+   "text": "The words"
+  },
+  {
+   "box": [
+    2083,
+    2419,
+    2554,
+    2502
+   ],
+   "text": "of the entry"
+  },
+  {
+   "box": [
+    2111,
+    2889,
+    2484,
+    2955
+   ],
+   "text": "What the"
+  },
+  {
+   "box": [
+    2111,
+    2993,
+    2560,
+    3060
+   ],
+   "text": "site counts"
+  },
+  {
+   "box": [
+    130,
+    641,
+    1299,
+    726
+   ],
+   "text": "One USAID grant, on its page"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    2054,
+    1780,
+    2199
+   ],
+   "name": "CUT_LEAD"
+  },
+  {
+   "box": [
+    130,
+    2222,
+    2033,
+    2604
+   ],
+   "name": "CUT_SAYS"
+  },
+  {
+   "box": [
+    130,
+    2787,
+    2061,
+    3187
+   ],
+   "name": "CUT_COUNTS"
+  },
+  {
+   "box": [
+    404,
+    2614,
+    412,
+    2777
+   ],
+   "digits": [
+    "1",
+    "1"
+   ],
+   "name": "a tie"
+  },
+  {
+   "box": [
+    549,
+    2614,
+    630,
+    2777
+   ],
+   "digits": [
+    "8",
+    "8"
+   ],
+   "name": "a tie"
+  },
+  {
+   "box": [
+    752,
+    2614,
+    774,
+    2777
+   ],
+   "digits": [
+    "7",
+    "7"
+   ],
+   "name": "a tie"
+  },
+  {
+   "box": [
+    897,
+    2614,
+    919,
+    2777
+   ],
+   "digits": [
+    "9",
+    "9"
+   ],
+   "name": "a tie"
+  },
+  {
+   "box": [
+    1042,
+    2614,
+    1136,
+    2777
+   ],
+   "digits": [
+    "6",
+    "6"
+   ],
+   "name": "a tie"
+  },
+  {
+   "box": [
+    1245,
+    2614,
+    1281,
+    2777
+   ],
+   "digits": [
+    "4",
+    "4"
+   ],
+   "name": "a tie"
+  },
+  {
+   "box": [
+    1389,
+    2614,
+    1426,
+    2777
+   ],
+   "digits": [
+    "8",
+    "8"
+   ],
+   "name": "a tie"
+  },
+  {
+   "box": [
+    1534,
+    2614,
+    1643,
+    2777
+   ],
+   "digits": [
+    "3",
+    "3"
+   ],
+   "name": "a tie"
+  },
+  {
+   "box": [
+    1751,
+    2614,
+    1788,
+    2777
+   ],
+   "digits": [
+    "7",
+    "7"
+   ],
+   "name": "a tie"
+  },
+  {
+   "box": [
+    1896,
+    2614,
+    1932,
+    2777
+   ],
+   "digits": [
+    "8",
+    "8"
+   ],
+   "name": "a tie"
+  },
+  {
+   "box": [
+    1625,
+    2650,
+    1667,
+    2692
+   ],
+   "name": "the point"
+  },
+  {
+   "box": [
+    130,
+    763,
+    2416,
+    891
+   ],
+   "name": "CUT_NAME"
+  },
+  {
+   "box": [
+    130,
+    914,
+    2573,
+    1490
+   ],
+   "name": "CUT_LARGE"
+  },
+  {
+   "box": [
+    130,
+    1513,
+    1144,
+    1700
+   ],
+   "name": "CUT_WHAT"
+  }
+ ],
+ "size": 1
+}

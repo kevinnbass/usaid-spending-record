@@ -1,0 +1,22 @@
+id	words	file	what	where_used
+Q01	ENHANCING THE CREDIBILITY OF NIGERIA'S 2011 ELECTIONS	data/entries.json	entry 0000	README.md
+Q02	INCREMENTAL FUNDING MODIFICATION IN THE AMOUNT OF $1 083 559.78	data/entries.json	entry 0001	README.md
+Q03	INCREMENTAL FUNDING OF $8.5M INTO THE AWARD	data/entries.json	entry 0002	README.md
+Q04	THIS IS INCREMENTAL FUNDING OF $18 796 483.78 INTO THE AWARD	data/entries.json	entry 0003	README.md
+Q05	ENHANCING THE CREDIBILITY OF NIGERIA'S 2011 ELECTIONS	data/entries.json	entry 0005	README.md
+Q06	ENHANCING THE CREDIBILITY OF NIGERIA''S 2011 ELECTIONS	data/entries.json	entry 0006	README.md
+Q07	USAID ASSISTANCE	data/entries.json	entry 0007	README.md
+Q08	ENHANCING CREDIBILITY OF NIGERIA S 2011 ELECTIONS	data/entries.json	entry 0008	README.md
+Q09	ENHANCING CREDIBILITY OF NIGERIA S 2011 ELECTIONS	data/entries.json	entry 0009	README.md
+Q10	STRENGTHENING AND ENHANCING THE CREDIBILITY OF THE 2011 ELECTORAL PROCESS	data/entries.json	entry 0010	README.md
+Q11	ENHANCING CREDIBILITY OF ELECTIONS IN NIGERIA	data/entries.json	entry 0011	README.md
+Q12	STRENGTHENING AND ENHANCING THE CREDIBILITY OF THE 2011	data/entries.json	entry 0012	README.md
+Q13	STRENGTHENING AND ENHANCING THE CREDIBILITY OF THE 2011	data/entries.json	entry 0013	README.md
+Q14	DE-OBLIGATION OF EXCESS FUNDS AND AWARD CLOSEOUT	data/entries.json	entry 0014	README.md
+Q15	ENHANCING THE CREDIBILITY OF NIGERIA'S 2011 ELECTIONS	data/entries.json	the title of the award	README.md
+Q16	THIS IS INCREMENTAL FUNDING OF $18 796 483.78 INTO THE AWARD	data/entries.json	entry 0003	README.md
+Q17	$1.9 Billion	pages/usaspending_nigeria_december_22_2026.png	the amount in large letters, read on the picture	README.md
+Q18	Obligated Amount	pages/usaspending_nigeria_december_22_2026.png	the words under it, read on the picture	README.md
+Q19	USAID provided over $14 million to support the 2011 elections	read at the address	Congressional Research Service, RL33964, January 19, 2012, read at the address	README.md
+Q20	INCREMENTAL FUNDING OF $123064 INTO THE AWARD	data/second_award_entries.json	entry 0008 of the second award	README.md
+Q21	United States	data/site_totals_in_millions.json	the name of the row in the site's list, printed there in capitals	LIMITS.md

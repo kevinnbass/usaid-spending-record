@@ -1,0 +1,9 @@
+source_id	what	address	file	sha256
+S01	USAspending.gov, the grant AID620A001000007	https://www.usaspending.gov/award/ASST_NON_AID620A001000007_072	data/award.json	e41ee17a82655d021ad78eb47b4a378a543fdd45c224ec5d75be3d16414149a1
+S01	USAspending.gov, the grant AID620A001000007, all entries	https://www.usaspending.gov/award/ASST_NON_AID620A001000007_072	data/entries.json	548d75f4ce580312449e1e14c068c61f4e8109b1e279db6a0fd72ee7bf8c1a01
+S02	USAspending.gov, the grant AID620A000700211, all entries	https://www.usaspending.gov/award/ASST_NON_AID620A000700211_072	data/second_award_entries.json	12ed048f8d27df5751593f43e64adf6d9291fdf98a86f3f0e71d85bbeddb8a6c
+S03	USAspending.gov, its own totals, asked on December 22, 2026	https://api.usaspending.gov/api/v2/search/spending_by_category/country/	data/site_totals_in_millions.json	e14d17efb82143e032797fbea77ab669b48d4090aa3b332db5db11cb81a474b2
+S04	ForeignAssistance.gov, the complete dataset, build of September 2, 2026 (sha256 begins db909dd045e0), the rows of award AID-620-A-00-10-00007	https://s3.amazonaws.com/files.explorer.devtechlab.com/us_foreign_aid_complete.csv	data/ledger_award.tsv	fe6afbf1555d59f8c2e346caa995462c2a643e85f7cd2bc543fed7540b0c3738
+S04	ForeignAssistance.gov, the same dataset, what was paid out on this award	https://s3.amazonaws.com/files.explorer.devtechlab.com/us_foreign_aid_complete.csv	data/ledger_award_paid.tsv	cddd09fa106106718414837a477cb40c82ade4cd5ad6dcb81dc6894f67a647f0
+S04	ForeignAssistance.gov, the same dataset, fiscal 2011	https://s3.amazonaws.com/files.explorer.devtechlab.com/us_foreign_aid_complete.csv	data/ledger_fiscal_2011.tsv	7d1f0f3c541c81635e24c471a8094b70847281694dfbd694eb6ea6691cb0fea7
+S05	Congressional Research Service, Nigeria: Current Issues and U.S. Policy, RL33964, January 19, 2012	https://www.everycrsreport.com/files/20120119_RL33964_0c9d5a67a1f1302dcddbfe0b073439f351f537b5.html	not kept here	-

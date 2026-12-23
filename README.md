@@ -235,6 +235,14 @@ From January 15 to 19, 2025, USAID signed 530 papers for $1,462.7 million. In th
 
 Folder: [figures/usaid_last_five_days_before_trump/](figures/usaid_last_five_days_before_trump/) (`LIMITS.md`).
 
+### The government's official spending site is off by $1.86 billion on one USAID grant, because of a lost decimal point
+
+![The page of one grant on USAspending.gov, $1.9 Billion Obligated Amount, over one entry of November 5, 2010, in its own words $18 796 483.78 and in the site's column $1,879,648,378](figures/spending_site_lost_decimal_point_nigeria/CARD.png)
+
+A USAID grant for Nigeria's 2011 elections stands on USAspending.gov with $1.9 billion. One entry of it, of November 5, 2010, names $18,796,483.78 in its own words and counts as $1,879,648,378. The government's foreign aid ledger has $52.3 million for the whole grant. Seen on December 22, 2026. It is a wrong number in a public record, and no money moved because of it. Who lost the point, the record does not say.
+
+Folder: [figures/spending_site_lost_decimal_point_nigeria/](figures/spending_site_lost_decimal_point_nigeria/) (`LIMITS.md`).
+
 ## What the figures do not say
 USAID obligations, foundation commitments and reported subgrant amounts are separate measures. None establishes how much a recipient was paid or retained. A shared recipient does not show that one funder paid the other. Categories describe how an activity was filed. Each figure’s `LIMITS.md` explains its scope and open questions.
 

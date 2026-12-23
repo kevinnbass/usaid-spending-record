@@ -1,0 +1,28 @@
+{
+ "sha256": "2107a89c753a097007a9bc64ed443f15ae076d72caed487935e6228a50f406d6",
+ "document": "USAspending.gov, grant AID620A001000007, its description, as a browser showed it on December 22, 2026",
+ "box": [
+  37,
+  71,
+  2882,
+  185
+ ],
+ "words": "ENHANCING THE CREDIBILITY OF NIGERIA'S 2011 ELECTIONS",
+ "marked_words": "",
+ "marks": [],
+ "address": "https://www.usaspending.gov/award/ASST_NON_AID620A001000007_072",
+ "page_sha256": "548d75f4ce580312449e1e14c068c61f4e8109b1e279db6a0fd72ee7bf8c1a01",
+ "picture_sha256": "c1d3b9e6caaabe4cad37b41b815ca8d87ed4ba5095e2111e4d2ec693d2eaf6ce",
+ "how": "A part of the page as a browser showed it, eight times enlarged, dot by dot, nothing set anew. page_sha256 is the hash of data/entries.json, the site's own answer with the same record.",
+ "rows": [
+  [
+   0,
+   0,
+   2845,
+   114
+  ]
+ ],
+ "row_words": [
+  "ENHANCING THE CREDIBILITY OF NIGERIA'S 2011 ELECTIONS"
+ ]
+}
