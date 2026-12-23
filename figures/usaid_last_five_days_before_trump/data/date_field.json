@@ -1,0 +1,32 @@
+[
+ {
+  "Element": "date_signed,\naction_date,\naction_date,\naction_date",
+  "Definition": "The date the action being reported was issued / signed by the Government or a binding agreement was reached.",
+  "FPDS Data Dictionary Element": "Date Signed",
+  "Grouping": "Award Attribute",
+  "Domain Values": null,
+  "Domain Values Code Description": null,
+  "Award File": "Assistance,\nContracts",
+  "Award Element": "obligation_action_date,\nsigneddate",
+  "Subaward File": "Contracts_Subawards.csv,\nAssistance_Subawards.csv",
+  "Subaward Element": "prime_award_date_signed",
+  "Account File": "FA_AccountBreakdownByAward.csv,\nTAS_AccountBreakdownByAward.csv",
+  "Account Element": "award_base_action_date",
+  "Table": "awards,\ntransaction_fpds,\ntransaction_fabs,\nbroker_subaward"
+ },
+ {
+  "Element": "sub_action_date",
+  "Definition": "The date the action being reported was issued / signed by the Government or a binding agreement was reached.",
+  "FPDS Data Dictionary Element": null,
+  "Grouping": "Sub-Award Attribute",
+  "Domain Values": null,
+  "Domain Values Code Description": null,
+  "Award File": null,
+  "Award Element": null,
+  "Subaward File": "Contracts_Subawards.csv,\nAssistance_Subawards.csv",
+  "Subaward Element": "subaward_date",
+  "Account File": null,
+  "Account Element": null,
+  "Table": "broker_subaward"
+ }
+]

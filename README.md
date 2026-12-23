@@ -5,6 +5,8 @@ Figures drawn from U.S. government spending records. Every folder under `figures
 ## What the dollars are
 The figures using the ForeignAssistance.gov file report USAID obligations, or money committed in the agency’s books. The government built that file on September 2, 2026. The three Gates Foundation comparisons also use USAspending.gov award files. Foundation amounts are commitments in the Committed Grants Database saved December 6, 2026.
 
+The figure on the last five days before President Trump came back uses USAspending.gov's own list of contract and grant actions, each on the day of its signature, new money less money taken back on the same days. Its sums are not the ledger's.
+
 The Ukraine agreement figure uses a different measure. It sums the Sub-Award Amount reported to USAspending once per distinct subgrant ID on one cooperative agreement. Keep that sum separate from prime obligations, outlays and payments.
 
 No amount here establishes the cost of an activity described in the USAID Files. Where the media label and trace map figures use an award number printed in those documents, the amount is the award’s obligations linked by that number alone. In the Ukraine figure, an activity sheet identifies the agreement and implementing partner. A program review supplies context about coverage. Neither document supplies the reported subgrant total. The document analysis is in [usaid-files-analysis](https://github.com/kevinnbass/usaid-files-analysis).
@@ -224,6 +226,14 @@ Folder: [figures/usaid_1_8_billion_to_deloitte/](figures/usaid_1_8_billion_to_de
 USAID committed $282.5 million for the West Bank and Gaza in fiscal 2023 and $917.6 million in fiscal 2024, which began six days before October 7. In fiscal 2024 the ledger redacts the partner's name for 71.1% of the money. Most of it was emergency relief in a war. By an audit of USAID's inspector general the staff of UN agencies were exempt from USAID's terrorism vetting. The page does not show that money reached anybody it should not have.
 
 Folder: [figures/usaid_west_bank_and_gaza_after_october_7/](figures/usaid_west_bank_and_gaza_after_october_7/) (`LIMITS.md`).
+
+### USAID signed for $1.5 billion in the last five days before President Trump came back
+
+![Eighteen bars, one for January 15 to 19 of each year from 2008 to 2025, the last one $1.5 billion and the highest before it $164 million, over two cuts from one contract, SCALING UP RENEWABLE ENERGY II and SCALING UP RESILIENT ENERGY II](figures/usaid_last_five_days_before_trump/CARD.png)
+
+From January 15 to 19, 2025, USAID signed 530 papers for $1,462.7 million. In the 17 years before, the same five days had between $21 million and $164 million, in dollars of each year. Nearly nine of ten dollars went to awards that were already running. One paper of Friday, January 17, 2025, changed the name of "Scaling Up Renewable Energy II" to "Scaling Up Resilient Energy II". No record says why, and none shows how much of the money was paid.
+
+Folder: [figures/usaid_last_five_days_before_trump/](figures/usaid_last_five_days_before_trump/) (`LIMITS.md`).
 
 ## What the figures do not say
 USAID obligations, foundation commitments and reported subgrant amounts are separate measures. None establishes how much a recipient was paid or retained. A shared recipient does not show that one funder paid the other. Categories describe how an activity was filed. Each figure’s `LIMITS.md` explains its scope and open questions.

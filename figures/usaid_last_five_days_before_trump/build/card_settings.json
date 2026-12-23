@@ -1,0 +1,72 @@
+{
+ "card": {
+  "title": [
+   "USAID's last five days before",
+   "President Trump came back"
+  ],
+  "foot": [
+   "Most of the money went to programs that were already running.",
+   "The record doesn't say why this program got a new name."
+  ],
+  "foot_size": 72
+ },
+ "picture": {
+  "kind": "papers",
+  "table": "quotations",
+  "tables": [
+   "quotations",
+   "same_five_days"
+  ],
+  "words": "words",
+  "high": 3600,
+  "row_of": {
+   "CUT_OLD": [
+    "quotations",
+    "Q05"
+   ],
+   "CUT_TO": [
+    "quotations",
+    "Q09"
+   ],
+   "CUT_NEW": [
+    "quotations",
+    "Q09"
+   ]
+  },
+  "years": {
+   "table": "same_five_days",
+   "by": "year",
+   "usd": "january_15_to_19",
+   "number": "$1.5 billion",
+   "said": "Signed for by USAID from January 15 to 19, 2025",
+   "same": "The same five days of each year, in dollars of each year",
+   "tall": 1150
+  },
+  "blocks": [
+   {
+    "label": "The name of one program since July 2020",
+    "size": 88,
+    "scale": 9,
+    "scales": {
+     "CUT_OLD": 1.36
+    },
+    "cuts": [
+     "CUT_OLD"
+    ]
+   },
+   {
+    "label": "The last Friday, January 17, 2025",
+    "size": 88,
+    "scale": 9,
+    "scales": {
+     "CUT_TO": 0.62,
+     "CUT_NEW": 1.36
+    },
+    "cuts": [
+     "CUT_TO",
+     "CUT_NEW"
+    ]
+   }
+  ]
+ }
+}

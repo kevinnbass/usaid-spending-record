@@ -1,0 +1,28 @@
+{
+ "sha256": "a2184825a1b07b3684911f56984ee818a660a52c07678b6357a6dba677f788e1",
+ "document": "USAspending.gov, contract 7200AA20F00013, table Transaction History, entry P00022 of January 17, 2025, as a browser showed it on December 22, 2026",
+ "box": [
+  96,
+  64,
+  4307,
+  224
+ ],
+ "words": "THE PURPOSES OF THIS MODIFICATION ARE TO: 1. CHANGE THE NAME OF THE AWARD TO",
+ "marked_words": "",
+ "marks": [],
+ "address": "https://www.usaspending.gov/award/CONT_AWD_7200AA20F00013_7200_7200AA19D00029_7200",
+ "page_sha256": "897f457471388490a65c45db581483743891dbed3531fc4367ba684d6e4d8d8f",
+ "picture_sha256": "58daeead12dabdd8ae967a12cdba42fb10996d30c688bc82ca3da6b7277fbdaa",
+ "how": "A part of the page as a browser showed it, eight times enlarged, dot by dot, nothing set anew. page_sha256 is the hash of data/renamed_energy_actions.json, the site's own answer with the same words.",
+ "rows": [
+  [
+   0,
+   0,
+   4211,
+   160
+  ]
+ ],
+ "row_words": [
+  "THE PURPOSES OF THIS MODIFICATION ARE TO: 1. CHANGE THE NAME OF THE AWARD TO"
+ ]
+}

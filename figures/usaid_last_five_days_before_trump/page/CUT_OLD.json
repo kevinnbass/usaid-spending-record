@@ -1,0 +1,35 @@
+{
+ "sha256": "5758063397009c29b9a123f8b5ff3b059fe5467ce038d5814e4bd436ab962c4f",
+ "document": "USAspending.gov, contract 7200AA20F00013, table Transaction History, entry 0 of July 17, 2020, as a browser showed it on December 22, 2026",
+ "box": [
+  96,
+  64,
+  1793,
+  224
+ ],
+ "words": "SCALING UP RENEWABLE ENERGY II",
+ "marked_words": "RENEWABLE",
+ "marks": [
+  [
+   615,
+   10,
+   1212,
+   150
+  ]
+ ],
+ "address": "https://www.usaspending.gov/award/CONT_AWD_7200AA20F00013_7200_7200AA19D00029_7200",
+ "page_sha256": "897f457471388490a65c45db581483743891dbed3531fc4367ba684d6e4d8d8f",
+ "picture_sha256": "3ca3041d24d0b78222932dc85d06ef52006cd74350a50a2574cdf44ad614f0ce",
+ "how": "A part of the page as a browser showed it, eight times enlarged, dot by dot, nothing set anew. page_sha256 is the hash of data/renamed_energy_actions.json, the site's own answer with the same words.",
+ "rows": [
+  [
+   0,
+   0,
+   1697,
+   160
+  ]
+ ],
+ "row_words": [
+  "SCALING UP RENEWABLE ENERGY II"
+ ]
+}
