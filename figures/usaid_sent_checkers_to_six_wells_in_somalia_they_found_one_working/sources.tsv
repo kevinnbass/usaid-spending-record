@@ -1,0 +1,14 @@
+file	what it is	address	sha256
+audit_4-649-15-005-P.pdf	USAID inspector general, audit 4-649-15-005-P, Sept. 23, 2015	https://oig.usaid.gov/sites/default/files/2018-06/4-649-15-005-p_0.pdf	23d0211424fdc4a0e1d36700195d1e357fa5f4fcfc9ecdf3343079737de486d6
+audit_2015.txt	its text, by pdftotext	https://oig.usaid.gov/sites/default/files/2018-06/4-649-15-005-p_0.pdf	d2303503c11f81688c0deb3c42355662f3b133d6d57451fcba6b368065ac12a5
+dsg_somalia_2025.pdf	USAID inspector general, evaluation E-649-25-001-M, July 2, 2025	https://oig.usaid.gov/sites/default/files/2025-07/Final%20Report%20-%20USAID%20Somalia%20DSG%20Portfolio%20-%20Insufficient%20System%20Use%20Financial%20Oversight%20and%20Monitoring%20Processes%20Limited%20Activity%20Assessments_0.pdf	c74acf2316e77c514f584f7a1c5ccdda3e489477c192758ccad4aac3d8f83e84
+evaluation_2025.txt	its text, by pdftotext, the right column of page 11 once more alone	https://oig.usaid.gov/sites/default/files/2025-07/Final%20Report%20-%20USAID%20Somalia%20DSG%20Portfolio%20-%20Insufficient%20System%20Use%20Financial%20Oversight%20and%20Monitoring%20Processes%20Limited%20Activity%20Assessments_0.pdf	71037da9599ee98821cd6e63ae11a016b48713f68427fbc1a4c7824aef34c63f
+socialimpact_elmi.html	Social Impact on its contract, Aug. 16, 2021	https://socialimpact.com/social-impact-wins-usaid-somalia-elmi/	69b88829f5596fbe8a877374c4511fb4e358471e6b48e3daa0793e0b0f92f598
+CONT_AWD_AID623TO1100002_7200_AIDRANI000900016_7200.json	USAspending, the contract with IBTCI	https://www.usaspending.gov/award/CONT_AWD_AID623TO1100002_7200_AIDRANI000900016_7200	8351000e215d12987b0d1e6df66b9d4caf4e8590fc880072d9cebd1871735fef
+CONT_AWD_72062322F00001_7200_72062321D00001_7200.json	USAspending, first task order to Social Impact	https://www.usaspending.gov/award/CONT_AWD_72062322F00001_7200_72062321D00001_7200	b7bc260fecfdda82d115f355506d44d5b09e0424f24384ad99333d7b4be0c56f
+deaths2022_1.html	UNICEF, March 2023, on 2022 in Somalia	https://www.unicef.org/press-releases/new-study-finds-43000-excess-deaths-may-have-occurred-2022-drought-somalia	bb268d2b25d7b0c7febdaf28383400bbf76284c2fc999f2f6353ce7a79caf48e
+the_sentences.tsv	table of this page	tables/the_sentences.tsv	e9630ed380149805f931f7b5de23850c4908d6f00829e58d49fb6440f5c628cb
+the_twelve_wells.tsv	table of this page	tables/the_twelve_wells.tsv	2c4674c20c54c6b29f91575ae9eb7b09856a712bcf9b74d5e52b537d24a33265
+the_two_counts.tsv	table of this page	tables/the_two_counts.tsv	9834763eeb36b16b4c869f5ea199781c02066b935ac3a7511903441f3b70ea56
+audit_page_8.png	marked cut-out of the paper	build/crops/audit_page_8.png	533c7010e6b7f25c404704256c87ea91cfa6ef2319bba07997eacd7bef930dc6
+evaluation_page_11.png	marked cut-out of the paper	build/crops/evaluation_page_11.png	61a1adf970f0ab23c7116c95f742213cfa230366d0c47b09bdd302be24905304
