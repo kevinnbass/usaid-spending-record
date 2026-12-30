@@ -1,0 +1,13 @@
+year	government grants, dollars	all revenue, dollars	cents of every dollar from governments	all spending, dollars	grants passed on to others, dollars	saved file	address
+2013	1058518	1337418	79	1463383	86291	irs990/201411549349300411.xml	https://gt990datalake-rawdata.s3.amazonaws.com/EfileData/XmlFiles/201411549349300411_public.xml
+2014	1035465	2073103	50	1468741	36946	irs990/201503029349300125.xml	https://gt990datalake-rawdata.s3.amazonaws.com/EfileData/XmlFiles/201503029349300125_public.xml
+2015	1350374	2763136	49	2055924	161323	irs990/201612729349300301.xml	https://gt990datalake-rawdata.s3.amazonaws.com/EfileData/XmlFiles/201612729349300301_public.xml
+2016	1695217	2026877	84	2418484	307325	irs990/201721009349300702.xml	https://gt990datalake-rawdata.s3.amazonaws.com/EfileData/XmlFiles/201721009349300702_public.xml
+2017	2068693	4271311	48	3547305	384252	irs990/201841569349300504.xml	https://gt990datalake-rawdata.s3.amazonaws.com/EfileData/XmlFiles/201841569349300504_public.xml
+2018	4560020	10543684	43	6331299	1529854	irs990/201921689349300217.xml	https://gt990datalake-rawdata.s3.amazonaws.com/EfileData/XmlFiles/201921689349300217_public.xml
+2019	7218094	12881487	56	8814732	1343761	irs990/202001159349300305.xml	https://gt990datalake-rawdata.s3.amazonaws.com/EfileData/XmlFiles/202001159349300305_public.xml
+2020	5513216	8390365	66	9922492	2119684	irs990/202101829349301005.xml	https://gt990datalake-rawdata.s3.amazonaws.com/EfileData/XmlFiles/202101829349301005_public.xml
+2021	7446565	14777135	50	10502231	1936382	irs990/202232139349300213.xml	https://gt990datalake-rawdata.s3.amazonaws.com/EfileData/XmlFiles/202232139349300213_public.xml
+2022	10767448	13739277	78	14495025	2326126	irs990/202302709349300120.xml	https://gt990datalake-rawdata.s3.amazonaws.com/EfileData/XmlFiles/202302709349300120_public.xml
+2023	12327448	31715117	39	22058202	2938036	irs990/202413049349301301.xml	https://gt990datalake-rawdata.s3.amazonaws.com/EfileData/XmlFiles/202413049349301301_public.xml
+2024	15647571	21467970	73	24052057	8646386	irs990/202543099349302029.xml	https://gt990datalake-rawdata.s3.amazonaws.com/EfileData/XmlFiles/202543099349302029_public.xml

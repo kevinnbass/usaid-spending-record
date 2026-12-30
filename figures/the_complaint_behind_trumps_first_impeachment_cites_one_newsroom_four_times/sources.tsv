@@ -1,0 +1,45 @@
+file	what it is	address	sha256
+irs990/201411549349300411.xml	tax return, Journalism Development Network, for 2013	https://gt990datalake-rawdata.s3.amazonaws.com/EfileData/XmlFiles/201411549349300411_public.xml	03c9286eea8668b5461c5bb29b2e01db07bd133a7a6037aed9788d534aa74bb2
+irs990/201503029349300125.xml	tax return, Journalism Development Network, for 2014	https://gt990datalake-rawdata.s3.amazonaws.com/EfileData/XmlFiles/201503029349300125_public.xml	a10da9948a70c1e0a407e6ab2916b598eb4a93d8b8fb4905862d952eb4d4ba5a
+irs990/201612729349300301.xml	tax return, Journalism Development Network, for 2015	https://gt990datalake-rawdata.s3.amazonaws.com/EfileData/XmlFiles/201612729349300301_public.xml	301c0c4764625231dc697d13d8043169c763a69de33e3ec697c7bb08533ddd19
+irs990/201721009349300702.xml	tax return, Journalism Development Network, for 2016	https://gt990datalake-rawdata.s3.amazonaws.com/EfileData/XmlFiles/201721009349300702_public.xml	77ac7a57f2cd95f2cd3c8396b48ad4705acb93331912763e1547aa4152f91c26
+irs990/201841569349300504.xml	tax return, Journalism Development Network, for 2017	https://gt990datalake-rawdata.s3.amazonaws.com/EfileData/XmlFiles/201841569349300504_public.xml	c3a04ddc92fbe77193a13d0fccee36725c6c8433e37d4e302656a28300c8024b
+irs990/201921689349300217.xml	tax return, Journalism Development Network, for 2018	https://gt990datalake-rawdata.s3.amazonaws.com/EfileData/XmlFiles/201921689349300217_public.xml	2a6d46ce62d4b96009bd606941aa75b750a139f2303fe88be4084bf1cca3c383
+irs990/202001159349300305.xml	tax return, Journalism Development Network, for 2019	https://gt990datalake-rawdata.s3.amazonaws.com/EfileData/XmlFiles/202001159349300305_public.xml	993b2f7bb70072711a86fa3a487494ad00749062707f5d1dfe21e2f82ee82bd1
+irs990/202101829349301005.xml	tax return, Journalism Development Network, for 2020	https://gt990datalake-rawdata.s3.amazonaws.com/EfileData/XmlFiles/202101829349301005_public.xml	b16a0e4bc763a0d2c379441397457989ffbdf26640e2e5e3ee20d1990d9278ae
+irs990/202232139349300213.xml	tax return, Journalism Development Network, for 2021	https://gt990datalake-rawdata.s3.amazonaws.com/EfileData/XmlFiles/202232139349300213_public.xml	2aa58d925f0c2ac6505663427c6d2036ccbdf491d13c9fafd07bd563e22fed44
+irs990/202302709349300120.xml	tax return, Journalism Development Network, for 2022	https://gt990datalake-rawdata.s3.amazonaws.com/EfileData/XmlFiles/202302709349300120_public.xml	cc3d819290753909aa05a22d5f51500525fc970dd035d47da1f8f1050906cab3
+irs990/202413049349301301.xml	tax return, Journalism Development Network, for 2023	https://gt990datalake-rawdata.s3.amazonaws.com/EfileData/XmlFiles/202413049349301301_public.xml	af8e3b8c6d195705ea7992e2a8a9ae2781da55f51b25c89e164c8f2215b309ea
+irs990/202543099349302029.xml	tax return, Journalism Development Network, for 2024	https://gt990datalake-rawdata.s3.amazonaws.com/EfileData/XmlFiles/202543099349302029_public.xml	1e0ad8d169a5e7546e5d4a19cff566d0e7a1a7dadc5ffbd5be985852e653d7c6
+aw_ASST_NON_AIDREEG000800029_072.json	the award, the first grant	https://api.usaspending.gov/api/v2/awards/ASST_NON_AIDREEG000800029_072/	c4ddfd8bb97315c02796c5c27454a8f67a1b32b854a6745a60f6f7cedcfa45e7
+tx_ASST_NON_AIDREEG000800029_072.json	its signatures, the first grant	https://api.usaspending.gov/api/v2/transactions/	893a3cb56e8706b35200ed8c0e7804636dbc8b5dd4c54949b0f651b2ed6da67e
+sub_ASST_NON_AIDREEG000800029_072.json	what was passed on, the first grant	https://api.usaspending.gov/api/v2/subawards/	87733b7dbdfb2a69cbb43af20190830d036c2da46cc8b6fb212d95e9a83e0a18
+aw_ASST_NON_AIDOAAA1100005_072.json	the award, the second agreement	https://api.usaspending.gov/api/v2/awards/ASST_NON_AIDOAAA1100005_072/	984489640165d1588aebabf6bbe4300781557893f9668838b97dafbcd9053782
+tx_ASST_NON_AIDOAAA1100005_072.json	its signatures, the second agreement	https://api.usaspending.gov/api/v2/transactions/	eb333722f9496f163053e26050f19bc1b0d57deb66f6aaf1d63c7c3242b0d698
+sub_ASST_NON_AIDOAAA1100005_072.json	what was passed on, the second agreement	https://api.usaspending.gov/api/v2/subawards/	243fbcf2edb3e443ad6e4bc9a9d4c15eb5ed9b84125e4c9b0134de39d23e6a30
+aw_ASST_NON_7200AA22CA00009_072.json	the award, the third agreement	https://api.usaspending.gov/api/v2/awards/ASST_NON_7200AA22CA00009_072/	0b9f9deac4269ccfdcda0cc68df70a46d72ef7241f2bd9c376a134674593bce3
+tx_ASST_NON_7200AA22CA00009_072.json	its signatures, the third agreement	https://api.usaspending.gov/api/v2/transactions/	0decd0d3d10cf547ce5257c8e3568167fcd7d0698714245d42db2762f82c0500
+sub_ASST_NON_7200AA22CA00009_072.json	what was passed on, the third agreement	https://api.usaspending.gov/api/v2/subawards/	87733b7dbdfb2a69cbb43af20190830d036c2da46cc8b6fb212d95e9a83e0a18
+whistleblower_complaint.pdf	the complaint of August 12, 2019, scan of the House Intelligence Committee	https://democrats-intelligence.house.gov/uploadedfiles/20190812_-_whistleblower_complaint_unclass.pdf	84ad7af15d040bb831a4b28c2d41c7ef09886072eb6c9c4911591cbbfd206162
+ECF86_amended_complaint.pdf	the lawsuit, amended complaint	https://www.citizen.org/wp-content/uploads/ECF-86-Amended-Complaint.pdf	37d922f6eacd6c2746ca0b82d40a63f5f82ef4c47b0551bedc6c48a4a75ed3a0
+yale_whistleblower.txt	the complaint, transcribed by YaleGlobal	https://archive-yaleglobal.yale.edu/content/us-whistleblowers-complaint-trump	bcbed1f29c34389d13a3c145bacf18a2a42ce37948edeb1783d05437f364442b
+house_report_116-335.txt	House Report 116-335	https://www.govinfo.gov/content/pkg/CRPT-116hrpt335/html/CRPT-116hrpt335.htm	2171fbdcb0c1d5ff3a71a15dcb1accdcc520148cd899d3c74d82552d8ae23ad5
+irs_i990.txt	IRS, instructions for the return	https://www.irs.gov/instructions/i990	c310db076d6a9be45ebdebc3666bbe3b104e42d44cd0a3a03f9e4eb33eec55a8
+occrp_faq_saved_20261125.txt	OCCRP on its funding, page saved November 25, 2026	https://www.occrp.org/en/frequently-asked-questions-on-occrps-funding-and-editorial-policies	717a78115b49060f0214c897b1be56d8b62ee64582c3bb034d12548955278403
+occrp_letter_house_20250919.txt	OCCRP’s letter of September 19, 2025	https://humanrightscommission.house.gov/sites/evo-subsites/humanrightscommission.house.gov/files/evo-media-document/20250919_occrp_letter.pdf	fcb8c91fd8cb8a35b13790134fd5ed8d29f2d1ffaf0f0bbfb7a608be169c1e9c
+hsgac_testimony_20250213.txt	Senate testimony, February 13, 2025	https://www.hsgac.senate.gov/hearings/eliminating-waste-by-the-foreign-aid-bureaucracy/	06dbee6db812f7aad01731fc0c1f54da6dd2d53305e2b3128fe341a2fa8d5ddf
+usaspending_recipient_network.json	awards of the State Department to the newsroom	https://api.usaspending.gov/api/v2/search/spending_by_award/	5eca55441674ccb2b9a5e6e9b049cc0c3fb550ea96db3084020c1a64d0fff592
+ECF86_amended_complaint.txt	text of the amended complaint	https://www.citizen.org/wp-content/uploads/ECF-86-Amended-Complaint.pdf	10456d57abb4e14b0f9e340bebb3b379f5edee4f734dd1223cfd532c0968a353
+clearinghouse_46099_mend.txt	the case, opened December 30, 2026	https://clearinghouse.net/case/46099/	0a7ef1033cb341c144b5b630f25ccb6725f19eb2a0e8f7896348a68dfdcfbd54
+scotus_25A269_20250926.txt	Supreme Court, No. 25A269	https://www.supremecourt.gov/opinions/24pdf/25a269_bp7c.pdf	8b0c79698a407c56e7ec040ad8b40ff3d61261bfd27f9d8b991cc4f6e8f9bfdd
+scotus_24A831_20250305.txt	Supreme Court, No. 24A831	https://www.supremecourt.gov/opinions/24pdf/24a831_3135.pdf	0b1b073a7948e8a443eec4b7ba304c72ea9335cf7119f163148a49235873f690
+vachristian_dailysignal_plain.txt	The Daily Signal, reposted	https://vachristian.org/usaid-and-george-soros-foundation-bankrolled-a-news-outlet-that-spurred-the-first-trump-impeachment/	bdd5288e1ac111618c79aceec3e3c300ea4778f9d4e5e0f9e8c9f308909e13b0
+ilfatto_occrp_20241203.txt	Il Fatto Quotidiano, December 3, 2024	https://ilfattoquotidiano.it/in-edicola/articoli/2024/12/03/the-close-relationship-between-occrp-and-the-u-s-government/7789620	bde57adcc2d048cf1ee619c818b49dfc5d97c931021cf2bf5b1bd9f7b5840674
+every_signature.tsv	table of this page	tables/every_signature.tsv	cdc22008ec731c70edb0b02c930d6ca48bfdc5e51fe3502975cc79efa049187d
+five_state_department_awards.tsv	table of this page	tables/five_state_department_awards.tsv	c793425955a53964a65a7219466a4c078bcfcb266a62c3ba0ca9d2b700726446
+news_outlets_in_the_12_footnotes.tsv	table of this page	tables/news_outlets_in_the_12_footnotes.tsv	9fbd63e4b2a8d8fa93b92b646409e7b564404965eeb3ae6166d2b540989bc5aa
+passed_on.tsv	table of this page	tables/passed_on.tsv	8f46a49344bf6063b8883362681828d71e3d7f6e105d5c350aff2985f1ee9515
+the_four_footnotes.tsv	table of this page	tables/the_four_footnotes.tsv	a556377868fc7c0a8770577d29fd67751a05372b153db7ee3c7629b4de1f4d12
+the_sentences.tsv	table of this page	tables/the_sentences.tsv	28d14f26909dd0dd73bdad74fe02be08862cc7ab05ec3fef48c60e14b5aae9da
+the_three_agreements.tsv	table of this page	tables/the_three_agreements.tsv	82b06912f49a039ade7e44f5801ed58c7b7633c90df14fb0084e5ded7971215c
+the_twelve_years.tsv	table of this page	tables/the_twelve_years.tsv	27cdea0b02ca9cfabe36e2d7f040b0f5f6875cdde18e57fe3740c8489ddf4aea
