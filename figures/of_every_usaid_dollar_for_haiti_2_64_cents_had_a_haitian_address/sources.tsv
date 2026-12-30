@@ -1,0 +1,10 @@
+file	what it is	address	sha256
+haiti_rows.csv	USAspending.gov award data, USAID as awarding agency (072), all actions with work in Haiti, budget years 2010 to 2019, selected columns; read from a database copy of the government files on Dec. 30, 2026	https://www.usaspending.gov/download_center/award_data_archive	231165c3d096241f8fcebac324058455c2b880d6d4cc84d37d4dacafc91ba45f
+six_rows.csv	the same for Haiti, Ethiopia, Bangladesh, Iraq, Ukraine and Afghanistan, a separate reading	https://www.usaspending.gov/download_center/award_data_archive	008695492f4bf68f86f2dc3c468d25242f6a118aee35fa54632ccfb4b5a4f5bf
+haiti_passed_on.json	USAspending.gov, sub-awards under the awards counted here with an address in Haiti, dated October 2009 to September 2019, selected columns; asked on Dec. 30, 2026	https://api.usaspending.gov/api/v2/search/spending_by_award/	f58f499d8500a13d32cb7b79cd0a143fcd05b4854668da9180d248a5eab79a50
+cemex.csv	the ten entries of CEMEX Haiti with the parent company that the file names	https://www.usaspending.gov/download_center/award_data_archive	a9e7c4e0726057093b14fec4b092a77f87bc01163cba2a34fac5910cc38da3d7
+award.json	USAspending.gov, order AIDOAATO1100021	https://api.usaspending.gov/api/v2/awards/CONT_AWD_AIDOAATO1100021_7200_AIDDOTI000800033_7200/	25be676a1dc91eb359bdaced8f6af389dedf9eb8ad8dd4beecd16013afe49aeb
+824.pdf	USAID Office of Inspector General, audit 1-521-12-009-P, Sept. 26, 2012	https://oig.usaid.gov/sites/default/files/2018-06/1-521-12-009-p.pdf	0ee970c5712d924a4391be1990df9fd447a1f3c2c2aeb70d6025993ee8a34ad4
+824.txt	the same as text	https://oig.usaid.gov/sites/default/files/2018-06/1-521-12-009-p.pdf	9d88c6d95602e347ed90533e9a2ca6b4b27282aabdc5b4fb7adbd034f01484b0
+nation.html.txt	Jake Johnston, The Nation, Jan. 21, 2015, as text	https://www.thenation.com/article/archive/usaid-helping-haiti-recover-or-us-contractors-make-millions/	fa8b855ab08b8b24656182ab52b5cd6fbf3f2a46b46f33ec43472db075e6ab78
+usagov.html.txt	USA.gov, General Services Administration, as text	https://www.usa.gov/agencies/general-services-administration	bf2edf34ece47fd7e2bdb21e7f6370306407315a6e725824e7be21eeef421560

@@ -1,0 +1,6 @@
+answer	comparison group, mean (1 completely likely, 4 completely unlikely)	its standard deviation	estimate as printed (minus means more likely)	standard error	estimate with other facts held equal	its standard error	drawn: more likely is plus	lower end of the 95% range	upper end of the 95% range	clear difference
+Contact the authorities	1.862	0.937	-0.166	0.043	-0.157	0.043	0.166	0.082	0.250	yes
+Ask a community leader	1.446	0.636	-0.096	0.072	-0.067	0.072	0.096	-0.045	0.237	no
+Ask a friend or family	1.343	0.555	-0.052	0.068	-0.016	0.069	0.052	-0.081	0.185	no
+Find out more about the offer	1.59	0.997	0.026	0.059	0.029	0.055	-0.026	-0.142	0.090	no
+Avoid the person	1.188	0.451	0.100	0.083	0.086	0.081	-0.100	-0.263	0.063	no
