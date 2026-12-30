@@ -1,0 +1,12 @@
+file	what it is	address	sha256
+4-668-12-009-p.pdf	the audit	https://oig.usaid.gov/sites/default/files/2018-06/4-668-12-009-p.pdf	1d41be6d28a0d3abf8f3f4fb6a48185031d1bce84eace0ee48e0e45f2539f2aa
+4-668-12-009-p.txt	the audit as text, made from the PDF	https://oig.usaid.gov/sites/default/files/2018-06/4-668-12-009-p.pdf	7ee47846eddc904c75f92a2fffcd9574e4f5620c511cfe61e42d36696d034046
+PDACR898.txt	Management Systems International for USAID, evaluation of the LINCS program, December 28, 2010	https://docs.aiddata.org/ad4/pdfs/usaid-archive/txt/PDACR898.txt	dbc934b587bb3382c0a80b2f5963183ac6f8a0c5265304ec17c34b858dd6105f
+mercycorps_prosperglobal.html	Prosper Global on its new name	https://www.mercycorps.org/prosperglobal	02424d5a39583d28628d84f6f0903bf08735eaa4efdc5965cf6ca8c53741b3bc
+oig_node851.html	the inspector general’s page of the audit	https://oig.usaid.gov/node/851	90e0db48e0bdf13772adbcf9ba7df99073d18b1183c4a1061668bf12c401870b
+usaid_mercy_corps_by_year_and_type.json	USAspending.gov, answers by year and type, asked on December 30, 2026	https://api.usaspending.gov/api/v2/search/spending_by_category/recipient/	5ffded9bab46a01c382d2e5261149d031d5fe3c3a0d633eed9c751a146832055
+mercy_corps_after_audit_transactions.json	USAspending.gov, every single action after the audit	https://api.usaspending.gov/api/v2/search/spending_by_transaction/	2557f34ff9198f8670d64fbcaa371ba8163c751cf90c802df83326c7ae6147cf
+mercy_corps_after_audit_other_types.json	the same, actions without a usual type code	https://api.usaspending.gov/api/v2/search/spending_by_transaction/	d774fbe59065b2397bb0cb371c74e872c6470e6a0882d04c2f8c7ba4251f66cb
+the_kinds.tsv	table of this page	tables/the_kinds.tsv	bf2ac888e969c94dbc968dff00cb3dd56dc957bf3ecaa8b43950c56875e6eb57
+the_sentences.tsv	table of this page	tables/the_sentences.tsv	f57c25bc275f693aae1a51b8ed38180940d25d5ba0beacd0f460423602a366b9
+the_years.tsv	table of this page	tables/the_years.tsv	8e7ec974cef32ca5a309db385a6da38bb83919277531ab81fe1acfafde6d82d5
