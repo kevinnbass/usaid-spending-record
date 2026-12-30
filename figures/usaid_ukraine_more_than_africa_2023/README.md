@@ -8,6 +8,12 @@ In fiscal year 2023 USAID committed $16.43 billion for Ukraine and $11.77 billio
 - **The source:** the complete dataset of [ForeignAssistance.gov](https://foreignassistance.gov/data), as built on September 2, 2026. Its address and hash are in [sources.tsv](sources.tsv).
 - **What it does not show:** where the $5.46 billion filed under "World" was used. Some of it was for Africa. If every dollar of it had gone to Africa, Africa would be ahead by 5%. See [LIMITS.md](LIMITS.md).
 
+## Ukraine in 2023 beside Afghanistan from 2001 to 2010
+
+![USAID committed 16.4 billion dollars for Ukraine in 2023 and 10.5 billion dollars for Afghanistan from 2001 to 2010](CARD_UKRAINE_AND_AFGHANISTAN.png)
+
+For Ukraine it was $16.4 billion in fiscal 2023 alone, for Afghanistan $10.5 billion in the ten years from 2001 to 2010. In other ten years Afghanistan had more: $16.7 billion from 2008 to 2017. Every country and every year: [countries_by_year.tsv](tables/countries_by_year.tsv).
+
 ## Committed and paid out
 
 | Fiscal 2023 | Ukraine | Africa | Times | Filed under "World" | Africa with all of "World" |
