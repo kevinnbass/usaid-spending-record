@@ -12,6 +12,19 @@ The Ukraine agreement figure uses a different measure. It sums the Sub-Award Amo
 No amount here establishes the cost of an activity described in the USAID Files. Where the media label and trace map figures use an award number printed in those documents, the amount is the award’s obligations linked by that number alone. In the Ukraine figure, an activity sheet identifies the agreement and implementing partner. A program review supplies context about coverage. Neither document supplies the reported subgrant total. The document analysis is in [usaid-files-analysis](https://github.com/kevinnbass/usaid-files-analysis).
 
 ## Figures
+### You could hire Rosa Martinez for 57 cents an hour.
+
+![Title: You could hire Rosa Martinez for 57 cents an hour. An ad to American clothing makers said so. USAID gave over $100 million to the foundation in El Salvador that placed the ad.
+1: one hour of work, to scale. 1990: the ad 57 cents, the American minimum wage $3.80. 1991: the ad 33 cents, the minimum wage $4.25. Beside it two cut-outs of the Congressional Record of Sept. 30, 1992 with the words of the ad: "You can hire her for 57 cents an hour." and "You can hire her for 33 cents an hour."
+2: USAID's fact sheet: "A.I.D. has provided over $100 million in support to FUSADES". Promotion was 6% of the foundation's programs, says USAID.
+3: USAID's answer: it "did not provide funds specifically for this ad nor did A.I.D. review or approve this ad." USAID and the foundation disavowed the ad, and it was canceled.
+4: sixteen days of 1992. Sept. 27, 60 Minutes. Sept. 30, the ad is quoted in Congress, the Senate votes for a ban. Oct. 6, the ban is law. Oct. 13, Al Gore and Dan Quayle argue about the program in the debate.
+Foot: the $100 million was for everything the foundation did.](figures/you_could_hire_rosa_martinez_for_57_cents_an_hour/CARD.png)
+
+An ad offered American clothing makers a seamstress in El Salvador for 57 cents an hour, and a year later for 33. The foundation that placed it had over $100 million from USAID, by USAID's own fact sheet of 1992. With the words of the ad out of the Congressional Record, an hour in the ad beside the American minimum wage, and the ban that was law nine days after 60 Minutes took up the program. What speaks against a big reading: USAID said that it did not pay for the ad or approve it, the ad was disavowed and canceled, the $100 million was for everything the foundation did, promotion was 6 percent of its programs, and no number of jobs moved is shown. These sums are from the Congressional Record, not from the spending files.
+
+Folder: [figures/you_could_hire_rosa_martinez_for_57_cents_an_hour/](figures/you_could_hire_rosa_martinez_for_57_cents_an_hour/) · [LIMITS](figures/you_could_hire_rosa_martinez_for_57_cents_an_hour/LIMITS.md)
+
 ### USAID offices on their "communication nightmares": they came from Americans
 
 ![Title: USAID offices on their "communication nightmares": they came from Americans. Panel 1, cut out of page 14 of USAID's report: "Some Missions reported that their communication nightmares actually came from certain corridors of the US and were tied to special interest groups and certain think tanks – this raises the question of how to incorporate and deal with US politics as part of the problem." Panel 2, 21 missions interviewed: all were interested in working with tech companies; 67% saw disinformation as a significant concern; most preferred not to respond; some named corridors of the US; one person wanted better links to American tech platforms. Panel 3: a line for staff only, struck out in red, and a footnote on the missing list of terms. Foot: one sentence in 21 pages, and nobody is named.](figures/usaid_offices_said_their_communication_nightmares_came_from_americans/CARD.png)
