@@ -173,7 +173,7 @@ def draw():
     y += 48
     d.line((L, y, RR, y), fill=INK, width=4)
     y += 14
-    for s, col, n in (('Water did come, once or twice a week, and some residents praised it. One round of tests, ten places. The city ran the system from April 2021. USAID said it was too early to judge the project, since the wastewater part wasn’t finished. The aid freeze came after the tests, in January 2025.', INK, 64),
+    for s, col, n in (('Water did come, once or twice a week, and some residents praised it. One round of tests, ten places. The city was responsible for the system from April 2021. USAID said it was too early to judge the project, since the wastewater part wasn’t finished. The aid freeze came after the tests, in January 2025.', INK, 64),
                       ('Sources: USAID inspector general, March 4, 2025; USAID fact sheet, Internet Archive; AFP. “All staff” by the word of city officials.', MUTE, 50)):
         y = para(L, y+n*1.14, s, n, RR-L, 520 if col == INK else 470, col, lh=1.22, serif=False)-n*1.22+18
     return im.crop((0, 0, W, int(y+56)))
