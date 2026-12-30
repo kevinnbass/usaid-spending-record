@@ -1,0 +1,21 @@
+place	where	laboratory	chlorine	total coliform	E. coli	conclusion
+House 1	Neighborhood A	1	N/A	N/A	N/A	N/A
+House 2	Neighborhood A	1	Unacceptable level	Unacceptable level	Unacceptable level	Unsafe for drinking
+House 3	Neighborhood B	1	Unacceptable level	Unacceptable level	Acceptable level	Unsafe for drinking
+House 4	Neighborhood B	1	Unacceptable level	Unacceptable level	Unacceptable level	Unsafe for drinking
+House 5	Neighborhood B	1	Unacceptable level	Unacceptable level	Unacceptable level	Unsafe for drinking
+House 6	Neighborhood C	1	Unacceptable level	Unacceptable level	Unacceptable level	Unsafe for drinking
+House 7	Neighborhood C	1	Unacceptable level	Unacceptable level	Unacceptable level	Unsafe for drinking
+Water Tank	Zone A	1	Unacceptable level	Unacceptable level	Unacceptable level	Unsafe for drinking
+Water Tank	Zone B	1	Unacceptable level	Unacceptable level	Unacceptable level	Unsafe for drinking
+Water Tank	Zone C	1	Unacceptable level	Unacceptable level	Unacceptable level	Unsafe for drinking
+House 1	Neighborhood A	2	Unacceptable level	Unacceptable level	Acceptable level	Unsafe for drinking
+House 2	Neighborhood A	2	Unacceptable level	Unacceptable level	Unacceptable level	Unsafe for drinking
+House 3	Neighborhood B	2	Unacceptable level	Unacceptable level	Acceptable level	Unsafe for drinking
+House 4	Neighborhood B	2	Unacceptable level	Unacceptable level	Unacceptable level	Unsafe for drinking
+House 5	Neighborhood B	2	Unacceptable level	Unacceptable level	Unacceptable level	Unsafe for drinking
+House 6	Neighborhood C	2	Unacceptable level	Unacceptable level	Acceptable level	Unsafe for drinking
+House 7	Neighborhood C	2	Unacceptable level	Unacceptable level	Unacceptable level	Unsafe for drinking
+Water Tank	Zone A	2	Unacceptable level	Unacceptable level	Unacceptable level	Unsafe for drinking
+Water Tank	Zone B	2	Unacceptable level	Unacceptable level	Unacceptable level	Unsafe for drinking
+Water Tank	Zone C	2	Unacceptable level	Unacceptable level	Unacceptable level	Unsafe for drinking
