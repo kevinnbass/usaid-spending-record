@@ -12,6 +12,14 @@ The Ukraine agreement figure uses a different measure. It sums the Sub-Award Amo
 No amount here establishes the cost of an activity described in the USAID Files. Where the media label and trace map figures use an award number printed in those documents, the amount is the award’s obligations linked by that number alone. In the Ukraine figure, an activity sheet identifies the agreement and implementing partner. A program review supplies context about coverage. Neither document supplies the reported subgrant total. The document analysis is in [usaid-files-analysis](https://github.com/kevinnbass/usaid-files-analysis).
 
 ## Figures
+### USAID offices on their "communication nightmares": they came from Americans
+
+![Title: USAID offices on their "communication nightmares": they came from Americans. Panel 1, cut out of page 14 of USAID's report: "Some Missions reported that their communication nightmares actually came from certain corridors of the US and were tied to special interest groups and certain think tanks – this raises the question of how to incorporate and deal with US politics as part of the problem." Panel 2, 21 missions interviewed: all were interested in working with tech companies; 67% saw disinformation as a significant concern; most preferred not to respond; some named corridors of the US; one person wanted better links to American tech platforms. Panel 3: a line for staff only, struck out in red, and a footnote on the missing list of terms. Foot: one sentence in 21 pages, and nobody is named.](figures/usaid_offices_said_their_communication_nightmares_came_from_americans/CARD.png)
+
+A USAID report of 2023 on disinformation says that some of its offices abroad traced their communication nightmares to certain corridors of the US, tied to special interest groups and certain think tanks, and asks how to deal with US politics as part of the problem. With every quotation, its page, and how many offices said what. Against it: (1) it is one sentence, and only some offices said it; (2) the report prefers to wait and see, and most missions preferred not to respond; (3) it doesn't name anybody; (4) it doesn't call the groups' words disinformation; (5) the line internal to USAID staff only is struck out in red in the published copy.
+
+Folder: [figures/usaid_offices_said_their_communication_nightmares_came_from_americans/](figures/usaid_offices_said_their_communication_nightmares_came_from_americans/) · [LIMITS](figures/usaid_offices_said_their_communication_nightmares_came_from_americans/LIMITS.md)
+
 ### USAID funded a radio soap opera in which an informant is hunted.
 
 ![Title: USAID funded a radio soap opera in which an informant is hunted. Researchers compared 132 villages and town districts in Burkina Faso; in 66 of them, drawn by lot, people were offered paid sessions to listen to it.
