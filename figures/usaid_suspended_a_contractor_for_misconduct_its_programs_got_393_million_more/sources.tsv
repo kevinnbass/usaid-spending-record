@@ -1,0 +1,25 @@
+file	what it is	address	sha256
+sar_2010_09.pdf	USAID inspector general, report to Congress, April to September 2010	https://oig.usaid.gov/sites/default/files/2018-06/sarc0910.pdf	c0647dc56c2c396150db3dd5667dcd67034bf394150e684c609db597f6398ed4
+sar_2010_09.txt	its text	the PDF above	99d897fbe27320b07bc1539f8a4a3ad532c8642857086405d5448a8024468af2
+sar_2011_03.pdf	USAID inspector general, report to Congress, October 2010 to March 2011	https://oig.usaid.gov/sites/default/files/2018-06/sarc0311.pdf	45bb80264f1d382c7f55c60aedd1a19ea8373f72da0862539d907e068ecca872
+sar_2011_03.txt	its text	the PDF above	3043855bb459c580d9f017b4415bf416caf6665215f36037838302a7960cbb62
+sar_2011_09.pdf	USAID inspector general, report to Congress, April to September 2011	https://oig.usaid.gov/sites/default/files/2018-06/sarc0911.pdf	1b9c50c2e0abb1ac5de3c4c0a8a0ac5a9425fbe1380e2bf12817341f1fef9f74
+sar_2011_09_columns.txt	its text, five pages, column by column	the PDF above	e22f71d3826903456ad095d8e24258bc4e0e7ba69955487a5c29f2a2372916f2
+oig_press_aed_20110630.pdf	Justice Department, June 30, 2011	https://oig.usaid.gov/node/85	3c78127d40e3aefa6f35133c2c7b52dd86e2644bf68759a337d7a965989da04d
+oig_press_aed_20110630.txt	its text	the PDF above	03fceb8b5f76d200f2f670a8bee8b558d4ba1f3368226ce8bc37cce5f5f5a0a1
+aedwatch.txt	settlement of June 30, 2011, copy on the blog AED watch	https://aedwatch.wordpress.com/2011/07/13/settlement-agreement-between-united-states-department-of-justice-and-the-academy-for-educational-development-aed/	32bb26c92765182e286cdcb6a417cc176f84b183d62d23628ee04354087c4bbf
+bever_20100323.pdf	USAID to Congress, statement dated March 16, 2010	https://oversight.house.gov/wp-content/uploads/2012/01/20100323Bever.pdf	2e797dec7054399614c18b0d3b762f59a1764744a5da8c0ab81d34c50e613104
+bever_20100323.txt	its text	the PDF above	0390660f873213c2eb81c620215b0e6e9937f079422d0379a835fc2b033309e1
+prn_aed.txt	FHI 360, July 6, 2011	https://www.prnewswire.com/news-releases/fhi-announces-comprehensive-effort-to-address-global-challenges-125076809.html	464d48e49b7ac4d8d541e918344736707346eeb5393b9828048ee83b2bb98c81
+fhi_ar2011.pdf	FHI 360, annual report 2011	https://www.fhi360.org/wp-content/uploads/drupal/documents/FHI360AnnualReport2011.pdf	a4c449c296e26996055efdfb8d7d37ff25c72cd78fbe5081b16ec25314cecade
+fhi_ar2011.txt	its text	the PDF above	fe3555eb44b0ee2ffdceb5b7ed8a518c9c30528dfe1bef294ccd8dc39d679cc3
+usaspending_aed_awards_all_receivers_20261229.csv	USAspending, every signature on every USAID award that the Academy held since October 2007, taken December 29, 2026	https://api.usaspending.gov/api/v2/search/spending_by_transaction/	ed5f19ee0620a1f21d918511caa0974ad802271155c93b9b9a84ac993d4ee101
+ledger_rows_of_the_awards.csv	ForeignAssistance.gov complete file, build of September 2, 2026, rows of these awards	https://s3.amazonaws.com/files.explorer.devtechlab.com/us_foreign_aid_complete.csv	297d03218d24954f366319b9b65653c3fdb56b7aff15acdccf8ed85ec167202f
+award_SAQMMA26CA0365.json	USAspending, State Department award	https://www.usaspending.gov/award/ASST_NON_SAQMMA26CA0365_019	e745b813f384beb48d32163edd7b6666e2ad827febb2f37d08aca0095ec2bffb
+every_signature.tsv	table of this page	tables/every_signature.tsv	92a42087bab10d2910e30bee3d4f408a18d5aebfedcf69d85f70d05bf52e2fb5
+the_68_awards.tsv	table of this page	tables/the_68_awards.tsv	1c820e3be8cc15cc059daafdd5f8b500b5df14c06131b7503716ce4683d68b5a
+the_sentences.tsv	table of this page	tables/the_sentences.tsv	c71340129934247759dbef74e8cc839a267d19af141d44838e3d69da5ed29068
+the_state_award.tsv	table of this page	tables/the_state_award.tsv	2dd21705d187b5f5fa8278da9bd07bf4f7d00071b4468353c3a6a432f39b2fef
+while_it_was_suspended.tsv	table of this page	tables/while_it_was_suspended.tsv	474a65ae5036a85a801ab63aa40c84f2e6b11c5a7b64f4bc8887dcf197e05dae
+year_by_year.tsv	table of this page	tables/year_by_year.tsv	c05c1bb4fc39bae2b0f4bcae8c85800c582197d807ec533d6c258b38c672f8f1
+oig_testimony_20110228.pdf	USAID’s inspector general, testimony to the Commission on Wartime Contracting, February 28, 2011	https://oig.usaid.gov/sites/default/files/2018-04/testimony_022811_CWC_SD_Hearing%5B1%5D.pdf	ca02155108852a884848ee89a35194bb25baf933f3279d3243cab851dfea6506
