@@ -1,5 +1,33 @@
 # A family of four's share of 25 years of USAID was $6,024.
 
+## The card with the post, Dec. 30, 2026
+
+![A family's share of USAID: $6,024. $641 of it was filed as overhead.](card_dec30/CARD.png)
+
+USAID committed $483,174,832,399 from 2001 to 2025. Split evenly among everybody in America, year by year, the share of a family of four is $6,024. Of that, $641 was filed as overhead ("Direct Administrative Costs") and $251 as water, sanitation and basic education together. Overhead was larger in each of the 25 years.
+
+- [card_dec30/EVIDENCE.tsv](card_dec30/EVIDENCE.tsv): every word and number on this card, the exact words of its source, the address and the place.
+- [card_dec30/tables/by_year.tsv](card_dec30/tables/by_year.tsv): all money, overhead, water and basic education for each budget year
+- [card_dec30/tables/people.tsv](card_dec30/tables/people.tsv): the people of the United States on July 1 of each year
+- [card_dec30/tables/sums.tsv](card_dec30/tables/sums.tsv): the sums on the card
+
+**What stands against it**
+
+- Emergency relief ($1,273) and HIV/AIDS ($905) are each larger than overhead.
+- The label holds all salaries of the staff, also of those who oversee projects, and $6.0 billion of it has the State Department as partner.
+- Some water and some classes, as in refugee camps, are filed under emergency relief. That's why the card says "filed as".
+- With higher education added, too, overhead is still larger in all 25 years.
+- Committed isn't the same as paid. It is an even split, no family got this bill.
+
+**Sources of this card**
+
+- ForeignAssistance.gov, complete dataset, version of Sept. 2, 2026: https://foreignassistance.gov/data
+- Census Bureau, population estimates: in people.tsv
+
+**Make it again.** `draw.py` draws from the three tables and stops when a number doesn't match its sentence. `recount_shares.py` counts the government's rows again.
+
+The earlier card of this page stays below as `CARD.png`.
+
 ![Three shares, drawn in weeks of groceries: 25 years of USAID, $6,024 or 25 weeks; the overhead in those years, $641 or 19 days; what was filed under water, $76 or two days. Below, bars for the share in each budget year, from $98 in 2001 to $504 in 2023 and $192 in 2025.](CARD.png)
 
 [The card in words](ALT.txt) · [What this page does not show](LIMITS.md) · [390 px](preview390.png) · [430 px](preview430.png) · [1000 px](preview1000.png)
