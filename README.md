@@ -20,6 +20,14 @@ On March 10, 2010, Bill Clinton told the Senate about America's policy of sellin
 
 Folder: [figures/bill_clinton_told_the_senate_americas_food_policy_abroad_was_a_mistake/](figures/bill_clinton_told_the_senate_americas_food_policy_abroad_was_a_mistake/) · [LIMITS](figures/bill_clinton_told_the_senate_americas_food_policy_abroad_was_a_mistake/LIMITS.md)
 
+### USAID said twice in 2023 that it was "not aware of any diversion of assistance". Its own inspector had written up three investigations in 2021.
+
+![The passage of the report of August 2025 with its key words marked yellow, and two bars: of 144 aid partners that the audit asked, 65 answered and 79 did not](figures/usaid_said_it_knew_of_no_diverted_aid_its_inspector_had_three_investigations/CARD.png)
+
+USAID gave that answer twice in 2023; the alert is of September 14, 2021. Of 144 aid partners that the audit of May 2024 asked, 79 didn't answer, and 38 reported at least $10.9 million to the Taliban-controlled government. Against it: those payments were lawful, the three investigations were into allegations, SIGAR wrote that USAID's oversight had improved, and in Syria USAID's own monitor found the case.
+
+Folder: [figures/usaid_said_it_knew_of_no_diverted_aid_its_inspector_had_three_investigations/](figures/usaid_said_it_knew_of_no_diverted_aid_its_inspector_had_three_investigations/) · [LIMITS](figures/usaid_said_it_knew_of_no_diverted_aid_its_inspector_had_three_investigations/LIMITS.md)
+
 ### You could hire Rosa Martinez for 57 cents an hour.
 
 ![Title: You could hire Rosa Martinez for 57 cents an hour. An ad to American clothing makers said so. USAID gave over $100 million to the foundation in El Salvador that placed the ad.
