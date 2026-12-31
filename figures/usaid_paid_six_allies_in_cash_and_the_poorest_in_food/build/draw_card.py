@@ -80,7 +80,7 @@ def main(out):
     y += H+120
     small = font(50, 500)
     for s in ('Per person, the poorest countries got more American aid than the others. This is about the kind of aid.',
-              'Under other labels: $25 billion for Ukraine through the World Bank, $1.4 billion for an Afghan trust fund.',
+              'Under other labels: $27 billion for Ukraine through the World Bank, $1.4 billion for an Afghan trust fund.',
               'Food: Title II. The 20 poorest of each year by income per person. Allies: the State Department\u2019s list of 2025.',
               'Of the cash bar, 86% is named “Cash Transfer”. Dollars of each year. Source: ForeignAssistance.gov.'):
         T(L, y, s, small, SEC)

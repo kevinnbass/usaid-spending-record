@@ -12,7 +12,7 @@ What speaks against a big reading comes first:
 
 - **The poorest get more American aid per person, not less.** From 2001 to 2024 all American agencies paid $14.77 a person each year in the 20 poorest countries and $3.27 in the others, in dollars of 2024, without military aid. This page is about the kind of aid, not the amount.
 - **HIV money went mostly to Africa.** $74.3 billion by country, 91 percent of it south of the Sahara.
-- **The label misses the largest cash of all.** USAID paid $25,099 million for Ukraine's budget through the World Bank, in 2022 to 2024, under another label. Ukraine isn't among the six and isn't among the 20 poorest. With it and other money of that kind, the six got 32.3 percent and the 20 poorest 3.5 percent.
+- **The label misses the largest cash of all.** USAID paid $26,799 million for Ukraine through the World Bank, in 2022 to 2024, under another label. Ukraine isn't among the six and isn't among the 20 poorest. With it and other money of that kind, the six got 31.1 percent and the 20 poorest 3.4 percent.
 - **Afghanistan was poor and useful.** At least $1,372 million went into the Afghanistan Reconstruction Trust Fund. Another $2,700 million went to the World Bank for Afghanistan, with the purpose struck out.
 - **Not every dollar under the label is cash.** 86 percent is named "Cash Transfer". Some of the rest is water plants and schools.
 - **There are fair reasons.** Weak treasuries lose money to theft. Jordan houses refugees, and USAID's own entry of 2022 names them.
@@ -50,14 +50,14 @@ Title II is the government's largest account for food aid. $40,838 million of it
 | --- | ---: | ---: | ---: | ---: |
 | USAID's label "Budget support" | 12,468 | 98.6% | 0.8% | 0.8% |
 | only what is named "cash transfer" | 10,699 | 99.6% | 0.1% | 0.1% |
-| the label, plus Ukraine through the World Bank, debts of the Palestinian Authority, other "Cash Transfer" to governments and the Afghan trust fund by name | 41,626 | 32.3% | 3.5% | 0.2% |
-| the same, plus $2.7 billion to the World Bank for Afghanistan, purpose struck out | 44,326 | 30.4% | 9.4% | 0.2% |
+| the label, plus Ukraine through the World Bank, debts of the Palestinian Authority, other "Cash Transfer" to governments and the Afghan trust fund by name | 43,326 | 31.1% | 3.4% | 0.2% |
+| the same, plus $2.7 billion to the World Bank for Afghanistan, purpose struck out | 46,026 | 29.3% | 9.1% | 0.2% |
 | everything paid to a foreign government | 23,828 | 80.5% | 4.0% | 2.3% |
 | Economic Support Fund, all of it | 115,394 | 29.5% | 20.9% | 5.0% |
 | food aid, Title II | 40,838 | 1.3% | 55.4% | 54.2% |
 | food aid and disaster accounts | 90,349 | 3.2% | 50.9% | 48.8% |
 
-Ukraine and the six together got 92.6 percent of the third row ($38.5 of $41.6 billion) and 87.0 percent of the fourth ($38.6 of $44.3 billion).
+Ukraine and the six together got 92.9 percent of the third row ($40.3 of $43.3 billion) and 87.5 percent of the fourth ($40.3 of $46.0 billion). Ukraine's money is $24,099 million "Macroeconomic Support", $1,000 million "Ukraine Budget Support" and $1,700 million of July 2022, "PIO Grant Agreement with World Bank on Ukraine".
 
 With food aid from every account, by purpose, the 20 poorest got 53 percent.
 
