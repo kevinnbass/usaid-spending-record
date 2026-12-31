@@ -1,0 +1,19 @@
+# What speaks against it, and what this page doesn't show
+
+- **No cause.** The page shows an order in time: a theft, more money, a theft. It doesn't show that the first theft led to more money, or that more money led to the second.
+- **Drought and war.** USAID told the Senate in July 2017 of "a severe drought last year" and a new one in southern Ethiopia. War broke out in the north in late 2020 and ended with an agreement in November 2022. The Congressional Research Service speaks of "overlapping humanitarian crises driven by conflict and drought".
+- **All aid, not only food.** The bars hold health, schools and everything else that USAID paid for. They are commitments, not cash paid out.
+- **The measure matters.** All in dollars of 2024: committed by USAID, 2022 was 2.9 times 2015. Paid out by USAID it was 2.2 times, and paid out by all agencies 1.6 times. The average of the three years after 2015 was up 35, 30 and 18 percent. In dollars of the day the commitments were 3.5 times.
+- **The money didn't rise every year.** What USAID committed fell in 2018, 2023 and 2024. What all agencies paid out was a little lower in 2020 ($948 million) than in 2015 ($964 million).
+- **2022 is the top year.** The average of 2016 to 2022 was 1.7 times 2015. The year 2015 itself was no low point: $767 million, and $764 million on average in 2012 to 2014.
+- **Washington did act.** The program of 2015 was ended. In 2023 food aid was paused for the whole country, "a measure of last resort". USAID then required new control of warehouses, distribution and lists of who gets food.
+- **The first theft is small beside the sums.** The inspector's office put the losses at $1.15 million, and said that they "may have been as high as $3.5 million". "Industrial scale" is its phrase for how it was done.
+- **No paper here gives a sum for 2023.** The Congressional Research Service quotes the World Food Program, which called the scale "huge", and one American official, who said that it could be the largest theft of humanitarian food aid ever. The official isn't named, and "could be" is the official's word.
+- **Power's words were a first look.** They were "preliminary indications", about Tigray, and Power said that it seemed to have started after the fighting ended. The nationwide finding came in June 2023.
+- **Who suffered.** Power said that the people in Tigray suffered because of the theft. That was in April 2023, before the nationwide stop.
+- **The stop had an exception.** Nearly 900,000 refugees could get food again from October 2023, the rest of the country from December. In Tigray the stop had begun in April.
+- **Who did it.** The mill isn't named in the hearing, and nobody is named here. No paper here shows that a thief of 2015 got anything later. The Congressional Research Service writes of reports that Ethiopian federal and state officials were involved in 2023. That is a report and no verdict.
+- **The staff.** Six of 16 extra positions requested for USAID's Office of Humanitarian Assistance in Ethiopia were filled. The statement doesn't say who asked for them, what each job was or why the others stayed empty. One lack that it names is a specialist for monitoring. The inspector's office says that with proper staff and monitoring officials "might have" found the theft sooner, not that they would have.
+- **The older warning.** In 1994 the General Accounting Office reported a UN estimate that 40 percent of the food in one large camp in Ethiopia was stolen. That was food of the World Food Program, to which the United States and others gave, and an estimate for one camp.
+- **Both parties.** The money rose in years under Presidents Obama, Trump and Biden.
+- **Not the world.** The count over nine countries shows no pattern. It is 3 up, 2 about the same and 4 down. "USAID got robbed in Ethiopia and came back with a bigger wallet" is an opinion on two facts, the theft of 2015 and the money after it.

@@ -20,6 +20,14 @@ USAID decided on $1.65 billion in costs that auditors had questioned, April 2009
 
 Folder: [figures/usaid_graded_its_own_homework/](figures/usaid_graded_its_own_homework/) · [LIMITS](figures/usaid_graded_its_own_homework/LIMITS.md)
 
+### USAID's money for Ethiopia grew between two food thefts
+
+![13 bars, 2012 to 2024, with 2015 and 2023 in red, over a cut of the hearing's page](figures/american_food_aid_in_ethiopia_was_stolen_on_an_industrial_scale_and_then_again/CARD.png)
+
+In July 2015 USAID's inspector told Congress of "theft on an industrial scale": American wheat for Ethiopia had gone to a flour mill. USAID's money for Ethiopia, in 2024 dollars, went from $767 million that year to $2,246 million in 2022, and in 2023 the food was being stolen again. With it nine countries with a large theft on paper, which show no pattern: up in three, about the same in two, down in four. Against it: drought and war drove the need, the losses shown in 2015 were $1.15 million, and Washington stopped the aid both times.
+
+Folder: [figures/american_food_aid_in_ethiopia_was_stolen_on_an_industrial_scale_and_then_again/](figures/american_food_aid_in_ethiopia_was_stolen_on_an_industrial_scale_and_then_again/) · [LIMITS](figures/american_food_aid_in_ethiopia_was_stolen_on_an_industrial_scale_and_then_again/LIMITS.md)
+
 ### Power Africa reported 9,500 megawatts in 2018. 2,393 of them were online.
 
 ![Two bars on one scale: in 2018 9,500 megawatts reported and 2,393 online, in 2023 14,300 reported and 7,600 online, with a dashed line at the 10,000 promised in 2013. Below, the passage of the audit with its key words marked yellow](figures/power_africa_reported_9500_megawatts_in_2018_and_2393_were_online/CARD.png)
