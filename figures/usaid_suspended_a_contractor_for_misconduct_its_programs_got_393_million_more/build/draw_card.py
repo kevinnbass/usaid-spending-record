@@ -99,7 +99,7 @@ def draw():
 
     # 1: the same 68 awards, year by year
     y += 94
-    t(L, y, '1  The same 68 awards went on under a new name', 84, 780, width=RR-L)
+    t(L, y, '1  The same 68 awards stand under both names', 84, 780, width=RR-L)
     t(L, y+76, 'What USAID signed on them, minus what it took back, in millions of dollars, by fiscal year (October to September)', 56, 500, SEC, width=RR-L)
     top, base = y+190, y+770
     under = 'of it while the Academy was suspended, December 8, 2010 to June 30, 2011, dollars'
@@ -162,7 +162,7 @@ def draw():
     more = [v for v in each[12:] if v > 0]
     none = [v for v in each if v <= 0]
     need(len(more)+len(none)+12 == 68, 'the rest')
-    t(L, y, f'{len(more)} other awards got {mil(sum(more))} together. The last {len(none)} got nothing new, and {mil(-sum(none))} was taken back.', 56, 520, SEC, width=RR-L)
+    t(L, y, f'{len(more)} other awards got {mil(sum(more))} together. The last {len(none)} lost {mil(-sum(none))} in total, net.', 56, 520, SEC, width=RR-L)
 
     # 3: the papers
     y += 46
@@ -193,7 +193,7 @@ def draw():
     y = max(a1+2, a2+2)+48
     d.line((L, y, RR, y), fill=INK, width=4)
     y += 10
-    for s, c, z in (('Signed isn’t paid. The Academy settled and admitted no liability. Somebody had to finish the programs, and no report I have read says that this money was misused.', INK, 68),
+    for s, c, z in (('Signed isn’t paid. The Academy settled and admitted no liability. Somebody had to finish the programs, and the records don’t show that this money was misused.', INK, 68),
                     ('Sources: USAspending, December 29, 2026; USAID’s inspector general. All addresses are on the page. The yellow is mine.', MUTE, 54)):
         y = para(L, y+z*1.14, s, z, RR-L, 540 if c == INK else 470, c, lh=1.2, serif=False)-z*1.2+16
     return im.crop((0, 0, W, int(y+50)))

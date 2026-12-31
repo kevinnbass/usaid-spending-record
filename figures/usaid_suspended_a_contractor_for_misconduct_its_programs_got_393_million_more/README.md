@@ -10,7 +10,7 @@
 
 [The card in words](ALT.txt) · [What this page does not show](LIMITS.md) · [390 px](preview390.png) · [430 px](preview430.png) · [1000 px](preview1000.png)
 
-In December 2010 USAID suspended the Academy for Educational Development (AED), a nonprofit. In 2011 another nonprofit, FHI, purchased its assets and programs and renamed itself FHI 360. **68 USAID awards of the Academy went on under the new owner's name, and from July 1, 2011 USAID signed $393,468,261 more on them**, after subtracting what it took back. 45 of the 68 got more. That is what USAID signed, not what it paid. FHI 360 didn't commit the Academy's misconduct.
+In December 2010 USAID suspended the Academy for Educational Development (AED), a nonprofit. In 2011 another nonprofit, FHI, purchased its assets and programs and renamed itself FHI 360. **68 USAID awards of the Academy stand under both names, the Academy's and the new owner's, and from July 1, 2011 USAID signed $393,468,261 more on them**, after subtracting what it took back. 45 of the 68 got more. That is what USAID signed, not what it paid. FHI 360 didn't commit the Academy's misconduct.
 
 **In between, from December 8, 2010 to June 30, 2011, USAID signed $31,085,246 more with the suspended Academy itself**, on 21 of the same awards. That sum isn't part of the $393 million.
 
@@ -38,7 +38,7 @@ The report doesn't name the award, and doesn't say what became of it.
 
 ## The road
 
-In March 2010 a USAID official told Congress that a USAID project in Pakistan was "building the strategic 22 km Barang Road" ([statement](https://oversight.house.gov/wp-content/uploads/2012/01/20100323Bever.pdf)). The government later alleged that "the road — which was known to be prone to flooding — was built materially out of specification and indeed was largely destroyed by flooding within months after the termination of the FATA-LDP cooperative agreement." The settlement also says: "AED does not admit, concede, or agree with either the general or specific contentions of the United States", "nor is it an admission of liability by AED." And: "AED accepts responsibility that: (1) it did not consistently maintain the level of internal controls and additional safeguards USAID expects in such risky contingency environments ...". I have the [settlement](https://aedwatch.wordpress.com/2011/07/13/settlement-agreement-between-united-states-department-of-justice-and-the-academy-for-educational-development-aed/) only as a copy on a critics' blog. The Justice Department [confirms](https://oig.usaid.gov/node/85) the settlement and doesn't mention the road. It covers two agreements, in Pakistan and in Afghanistan. By September 2011: "AED has already paid $5,635,000 toward these claims and could pay up to $10 million more over the next 3 years." ([page 20](https://oig.usaid.gov/sites/default/files/2018-06/sarc0911.pdf))
+In March 2010 a USAID official told Congress that a USAID project in Pakistan was "building the strategic 22 km Barang Road" ([statement](https://oversight.house.gov/wp-content/uploads/2012/01/20100323Bever.pdf)). The government later alleged that "the road — which was known to be prone to flooding — was built materially out of specification and indeed was largely destroyed by flooding within months after the termination of the FATA-LDP cooperative agreement." The settlement also says: "AED does not admit, concede, or agree with either the general or specific contentions of the United States", "nor is it an admission of liability by AED." And: "AED accepts responsibility that: (1) it did not consistently maintain the level of internal controls and additional safeguards USAID expects in such risky contingency environments ...". The [settlement](https://aedwatch.wordpress.com/2011/07/13/settlement-agreement-between-united-states-department-of-justice-and-the-academy-for-educational-development-aed/) is quoted from the copy on a critics' blog. The Justice Department [confirms](https://oig.usaid.gov/node/85) the settlement and doesn't mention the road. It covers two agreements, in Pakistan and in Afghanistan. By September 2011: "AED has already paid $5,635,000 toward these claims and could pay up to $10 million more over the next 3 years." ([page 20](https://oig.usaid.gov/sites/default/files/2018-06/sarc0911.pdf))
 
 ## Seven months under suspension
 
@@ -93,7 +93,7 @@ The twelve awards with the most new money:
 | Basic schools | Basic Education Program | Senegal | $22,390,000 | $10,294,537 | [AID685A000800072](https://www.usaspending.gov/award/ASST_NON_AID685A000800072_072) |
 | Building up local groups | Local Partners Capacity Building Program (LPCB) | Zambia | $11,825,396 | $9,803,103 | [AID611A000800005](https://www.usaspending.gov/award/ASST_NON_AID611A000800005_072) |
 
-45 of the 68 awards got new money, $398,123,788 together. The others got none, or USAID took money back ([all 68](tables/the_68_awards.tsv)).
+45 of the 68 awards got more on balance, $398,123,788 together. The last 23 lost $4,655,528 in total, net: five of them got $973,597 in new money, and USAID took $5,629,125 back ([all 68](tables/the_68_awards.tsv)).
 
 ## How it was counted
 
@@ -107,13 +107,13 @@ FHI 360's own word on it: "the teams of experts from Family Health International
 
 1. **FHI 360 didn't commit the misconduct.** It came in after the suspension.
 2. **Somebody had to finish the programs.** Moving them to a clean organization is a defensible answer.
-3. **No document I have says that the $393 million was misused.**
+3. **The records of the 68 awards don't show that the $393 million was misused.**
 4. **USAID did act on the two bad projects.** It ended the agreement in Pakistan, and "the implementer returned over $992,000 [figure corrected 12-10-2010] in previously disbursed funds." In the other country: "As a result of the ongoing investigation, USAID/Afghanistan cancelled a planned $9,900,000 extension of the project in December 2010."
 5. **The Academy paid for it.** "AED announced the retirement of its chief executive officer and required the departure of four other senior executives", and the Academy was dissolved.
 6. **The road is an allegation.** The Academy settled and didn't admit it.
 7. **Signed isn't paid.** The $393 million is what USAID signed, minus what it took back.
-8. **Much of it may have been planned from the start.** Some entries call themselves the next installment of a running award, and the sum fell every year after 2012. When USAID suspended the Academy, it had 65 active awards with it, valued at about $640 million, the inspector general told a commission of Congress ([testimony of February 28, 2011, page 6](https://oig.usaid.gov/sites/default/files/2018-04/testimony_022811_CWC_SD_Hearing%5B1%5D.pdf)). That is another count than our 68, and the whole value of those awards. What the 68 awards were planned to cost at the start isn't in my documents.
-9. **Not every award of the Academy went on, and not every one of the 68 got more.** The 68 are those that the file shows under both names. 23 of them got no new money, or lost some.
+8. **Much of it may have been planned from the start.** Some entries call themselves the next installment of a running award, and the sum fell every year after 2012. When USAID suspended the Academy, it had 65 active awards with it, valued at about $640 million, the inspector general told a commission of Congress ([testimony of February 28, 2011, page 6](https://oig.usaid.gov/sites/default/files/2018-04/testimony_022811_CWC_SD_Hearing%5B1%5D.pdf)). That is another count than our 68, and the whole value of those awards. The count here doesn't show what the 68 awards were planned to cost at the start.
+9. **Not every award of the Academy went on, and not every one of the 68 got more.** The 68 are those that the file shows under both names. 23 of them got nothing on balance, or lost money. Three had ended before the suspension ([their last days](tables/when_they_ended.tsv)).
 10. **The old $5 million settlement also covers the new owner.** "the United States hereby releases AED, Family Health International and FHI Development 360 LLC (collectively, FHI)". That says nothing against FHI 360.
 11. **The $31 million wasn't against the suspension.** The suspension was for new awards, and these were old ones. I don't say that USAID broke a rule.
 
@@ -124,6 +124,7 @@ On September 24, 2026 the State Department signed a new award with FHI 360, $323
 ## The tables
 
 - [The 68 awards](tables/the_68_awards.tsv)
+- [The last day of each of the 68](tables/when_they_ended.tsv)
 - [Year by year](tables/year_by_year.tsv)
 - [The 21 awards with money while the Academy was suspended](tables/while_it_was_suspended.tsv)
 - [Every signature on them](tables/every_signature.tsv)

@@ -66,7 +66,16 @@ def check(args):
     need(f'USAID signed {usd(s31)} more with the suspended Academy itself**, on {len(Z)} of the same awards' in page and f'USAID signed {usd(s31)} more with it' in page, 'the 31 million on the page')
     need('$31 million of the 2011 money' in alt, 'the 31 million in the description')
     more = sum(cents(r[LATE]) > 0 for r in A)
-    need(more == 45 and f'{more} of the 68 got more' in page and f'{more} of the 68 got more' in limits and f'the last {68-more} got nothing new' in alt, 'the 45 that got more')
+    need(more == 45 and f'{more} of the 68 got more' in page and f'{more} of the 68 got more' in limits and f'the last {68-more} lost $5 million in total, net' in alt, 'the 45 that got more')
+    low = {r['award number'] for r in A if cents(r[LATE]) <= 0}
+    moves = [(r['award number'], cents(r['dollars'])) for r in X if r['award number'] in low and r['counted as'] == 'FHI 360']
+    plus, minus = sum(v for _, v in moves if v > 0), sum(v for _, v in moves if v < 0)
+    need((len({a for a, v in moves if v > 0}), plus, minus) == (5, 97359700, -562912480), 'the new money of the last 23')
+    need(f'The last {len(low)} lost {usd(-plus-minus)} in total, net: five of them got {usd(plus)} in new money, and USAID took {usd(-minus)} back' in page, 'the last 23 on the page')
+    ends = {r['award number']: r['last day of the award, by USAspending on December 31, 2026'] for r in draw_card.table('when_they_ended')}
+    need(set(ends) == {r['award number'] for r in A} and sum(v < STOP for v in ends.values()) == 3 == sum(v < DAY for v in ends.values()), 'the three that had ended')
+    need('Three had ended before the suspension' in page and 'Three of the 68 awards had ended before the suspension' in limits, 'the three on the page')
+    need('stand under both names' in page and 'stand under both names' in alt, 'both names')
     eth = next(r[LATE] for r in A if r['award number'] == 'AID663C000900417')
     need(f'signed {usd(cents(eth))} more on it' in page, 'the schools in Ethiopia')
     for r in Y:

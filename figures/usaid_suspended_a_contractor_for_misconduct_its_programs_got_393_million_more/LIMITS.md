@@ -10,13 +10,13 @@
 
 **That USAID could simply have stopped the programs.** Some fought malaria or trained teachers.
 
-**That everything the Academy did went on.** The agreement in Pakistan was ended, and an extension in Afghanistan was canceled. Awards that never show FHI 360's name aren't counted.
+**That everything the Academy did went on.** The agreement in Pakistan was ended, and an extension in Afghanistan was canceled. Three of the 68 awards had ended before the suspension. Awards that never show FHI 360's name aren't counted.
 
 **That the money was a new decision each time.** Much of it may have been planned when the awards began.
 
-**Which award the $100 million was.** The inspector general doesn't name it. I don't know if it is one of the 68.
+**Which award the $100 million was.** The inspector general doesn't name it, and this page ties it to none of the 68.
 
-**That the charges on the road are proven.** They are the government's, in a settlement without an admission. I read the settlement only as a copy on a critics' blog.
+**That the charges on the road are proven.** They are the government's, in a settlement without an admission. The settlement is quoted from the copy on a critics' blog.
 
 **What was signed before October 2007.** The file begins there.
 
