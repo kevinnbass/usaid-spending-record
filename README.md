@@ -20,6 +20,14 @@ USAID decided on $1.65 billion in costs that auditors had questioned, April 2009
 
 Folder: [figures/usaid_graded_its_own_homework/](figures/usaid_graded_its_own_homework/) · [LIMITS](figures/usaid_graded_its_own_homework/LIMITS.md)
 
+### Power Africa reported 9,500 megawatts in 2018. 2,393 of them were online.
+
+![Two bars on one scale: in 2018 9,500 megawatts reported and 2,393 online, in 2023 14,300 reported and 7,600 online, with a dashed line at the 10,000 promised in 2013. Below, the passage of the audit with its key words marked yellow](figures/power_africa_reported_9500_megawatts_in_2018_and_2393_were_online/CARD.png)
+
+Power Africa, the electricity program that President Obama's White House launched in 2013, reported 9,500 megawatts in 2018; 2,393 of them were online by its own count. USAID's inspector general wrote that it counted "when deals were made, even though some of these projects were never built". With it the pairs of numbers by year and 22 flagship aid programs, which show no pattern: 6 for, 5 against. Against it: 7,600 megawatts were online by 2023, and closing the deal is a standard measure in the industry.
+
+Folder: [figures/power_africa_reported_9500_megawatts_in_2018_and_2393_were_online/](figures/power_africa_reported_9500_megawatts_in_2018_and_2393_were_online/) · [LIMITS](figures/power_africa_reported_9500_megawatts_in_2018_and_2393_were_online/LIMITS.md)
+
 ### Bill Clinton told the Senate America's food policy abroad was a mistake.
 
 ![Title: Bill Clinton told the Senate America's food policy abroad was a mistake. A column for each year from 1985 to 2025: of every 100 tons of rice eaten in Haiti, how many came from abroad. 6 in 1985. 1986: Haiti opens its market. 64 in 1994. 84 in 1995, when Haiti cuts its tariff to 3 percent. 80 in 2010, the one column in rust; over it Clinton's words of March 2010: "It was a mistake." 87 in 2025. The highest column, without a number on the card, is 2006. Under the columns: From abroad means every country. Haiti opened its market in 1986, before Clinton. From 2008 on, a year ends in June.](figures/bill_clinton_told_the_senate_americas_food_policy_abroad_was_a_mistake/CARD.png)
