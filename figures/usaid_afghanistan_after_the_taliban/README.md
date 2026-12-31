@@ -2,6 +2,12 @@
 
 ![The $2.5 billion in one bar, about two thirds of it with the partner's name redacted](CARD.png)
 
+**A second card, what the partners said they paid to the Taliban-controlled government:**
+
+![USAID's partners say they paid the Taliban-controlled government $8.24 million, partners of the State Department $2.18 million, of the U.S. Agency for Global Media $18,000](CARD__v2.png)
+
+[That card in words](ALT_V2.txt) · [the audit's numbers by agency, with its words and pages](build/card_v2/tables/by_agency.tsv) · [its total by kind](build/card_v2/tables/figure_1_by_kind.tsv). The source is the audit of May 2024 (S4 in [sources.tsv](sources.tsv)), pages 16, 23 and 24 of the file. The fourth bar is our subtraction from the audit's total. To draw it again: `python3 -IB build/card_v2/draw.py build/card_v2`.
+
 Kabul fell on August 15, 2021. In fiscal years 2022 to 2025, which began on October 1, 2021, USAID committed $2,490.2 million for Afghanistan. For $1,647.7 million of it, 66.2%, the government's own ledger does not print the partner's name. In its place it prints a label with the word "Redacted".
 
 | Fiscal 2022 to 2025 | Committed | Paid out |

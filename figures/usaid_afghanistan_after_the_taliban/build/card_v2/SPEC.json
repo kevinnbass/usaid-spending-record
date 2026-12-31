@@ -1,0 +1,76 @@
+{
+ "post": "YOUR_TAXES_PAID_TAXES",
+ "pictures": [
+  {
+   "n": 1,
+   "kind": "bars",
+   "source": {
+    "file": "tables/by_agency.tsv",
+    "address": "https://web.archive.org/web/20240626153439/https://www.sigar.mil/pdf/audits/SIGAR-24-22-AR.pdf",
+    "day": "May 2024"
+   },
+   "top": "USAID’s partners say they paid the Taliban-controlled government $8.24 million",
+   "below": "What aid groups and other partners told U.S. auditors they paid in taxes, fees, duties and utilities, August 2021 to May 2023, by the U.S. agency that funded them",
+   "rows": [
+    {
+     "label": "Partners of USAID",
+     "shown": "$8.24 million",
+     "point": true,
+     "value": {
+      "where": {
+       "agency": "USAID"
+      },
+      "column": "dollars"
+     }
+    },
+    {
+     "label": "Partners of the State Department",
+     "shown": "$2.18 million",
+     "value": {
+      "where": {
+       "agency": "State Department"
+      },
+      "column": "dollars"
+     }
+    },
+    {
+     "label": "Partners of the U.S. Agency for Global Media",
+     "shown": "$18,000",
+     "value": {
+      "where": {
+       "agency": "U.S. Agency for Global Media"
+      },
+      "column": "dollars"
+     }
+    },
+    {
+     "label": "The rest, not split by agency in the audit",
+     "shown": "$0.54 million",
+     "value": {
+      "rest": true
+     }
+    }
+   ],
+   "whole": {
+    "file": "tables/figure_1_by_kind.tsv",
+    "where": {},
+    "column": "dollars",
+    "do": "sum"
+   },
+   "foot": "The rest is our subtraction from the audit’s estimated total, $10,980,870. Of 144 partners asked across the three agencies, 65 answered and 38 reported paying. One could not fully separate U.S. money from other donors’ money. Source: Special Inspector General for Afghanistan Reconstruction, audit 24-22, May 2024."
+  }
+ ],
+ "ours": {
+  "$10,980,870": {
+   "is": "a",
+   "a": {
+    "file": "tables/figure_1_by_kind.tsv",
+    "where": {},
+    "column": "dollars",
+    "do": "sum"
+   },
+   "why": "the four kinds of Figure 1, page 7, added up; the figure prints the same total"
+  }
+ },
+ "folder": ""
+}
