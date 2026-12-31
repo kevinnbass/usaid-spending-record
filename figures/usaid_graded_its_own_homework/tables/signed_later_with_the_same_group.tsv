@@ -1,0 +1,4 @@
+budget year	net dollars signed by USAID	address	saved file
+2012	67963414.71	https://api.usaspending.gov/api/v2/search/spending_over_time/	usaspending_by_year.json
+2013	91466127.08	https://api.usaspending.gov/api/v2/search/spending_over_time/	usaspending_by_year.json
+2014	24043985.67	https://api.usaspending.gov/api/v2/search/spending_over_time/	usaspending_by_year.json
