@@ -12,6 +12,14 @@ The Ukraine agreement figure uses a different measure. It sums the Sub-Award Amo
 No amount here establishes the cost of an activity described in the USAID Files. Where the media label and trace map figures use an award number printed in those documents, the amount is the award’s obligations linked by that number alone. In the Ukraine figure, an activity sheet identifies the agreement and implementing partner. A program review supplies context about coverage. Neither document supplies the reported subgrant total. The document analysis is in [usaid-files-analysis](https://github.com/kevinnbass/usaid-files-analysis).
 
 ## Figures
+### Bill Clinton told the Senate America's food policy abroad was a mistake.
+
+![Title: Bill Clinton told the Senate America's food policy abroad was a mistake. A column for each year from 1985 to 2025: of every 100 tons of rice eaten in Haiti, how many came from abroad. 6 in 1985. 1986: Haiti opens its market. 64 in 1994. 84 in 1995, when Haiti cuts its tariff to 3 percent. 80 in 2010, the one column in rust; over it Clinton's words of March 2010: "It was a mistake." 87 in 2025. The highest column, without a number on the card, is 2006. Under the columns: From abroad means every country. Haiti opened its market in 1986, before Clinton. From 2008 on, a year ends in June.](figures/bill_clinton_told_the_senate_americas_food_policy_abroad_was_a_mistake/CARD.png)
+
+On March 10, 2010, Bill Clinton told the Senate about America's policy of selling food to poor countries: "It's maybe been good for some of my farmers in Arkansas, but it has not worked." Clinton called it a mistake and named the lost capacity to produce rice in Haiti. The page of the hearing, every year of Haiti's rice since 1985 from the database of the U.S. Department of Agriculture, and the price of Arkansas and Haitian rice in February 2010. When Clinton said it, 80 of every 100 tons of rice eaten in Haiti came from abroad; in the year to June 2025 it was 87. What speaks against a big reading: Haiti opened its market in 1986, before Clinton was president, 64 of 100 tons came from abroad by 1994, Haiti's own president cut the tariff, the harvest did not collapse, the cheaper rice gave people more to eat, single years swing, the American part of the rice shipped in fell from 95 of every 100 tons in 2010 to 72 in 2025, and it was reported in 2010. These numbers are about trade in rice and are not from the spending files.
+
+Folder: [figures/bill_clinton_told_the_senate_americas_food_policy_abroad_was_a_mistake/](figures/bill_clinton_told_the_senate_americas_food_policy_abroad_was_a_mistake/) · [LIMITS](figures/bill_clinton_told_the_senate_americas_food_policy_abroad_was_a_mistake/LIMITS.md)
+
 ### You could hire Rosa Martinez for 57 cents an hour.
 
 ![Title: You could hire Rosa Martinez for 57 cents an hour. An ad to American clothing makers said so. USAID gave over $100 million to the foundation in El Salvador that placed the ad.

@@ -1,0 +1,15 @@
+file	what it is	address	sha256
+chrg111_61631.pdf	the hearing as printed, S. Hrg. 111-627	https://www.govinfo.gov/content/pkg/CHRG-111shrg61631/pdf/CHRG-111shrg61631.pdf	49ddbb16df77db187bbcadd97d80f14a8e887ceac4f0739faef6d28b6704e4bd
+chrg111_61631_html.txt	the same hearing as text	https://www.govinfo.gov/content/pkg/CHRG-111shrg61631/html/CHRG-111shrg61631.htm	af4bfb2ab354e759b71013503b9f27a5b064e6b7e56e6b5fa7fa4cb7bc224e22
+ers_rcs16a01.pdf	USDA report, Haiti's U.S. Rice Imports, RCS-16A-01	https://ers.usda.gov/sites/default/files/_laserfiche/outlooks/39144/56601_rcs-16a-01.pdf	ebd35e2ce4d0a23130ef3bca5e31cf51f1abec6da0721ac6539c6c62b7e9275f
+ers_rcs16a01.txt	text of that report	https://ers.usda.gov/sites/default/files/_laserfiche/outlooks/39144/56601_rcs-16a-01.pdf	72a060b2752701618ba9e426d50fd261162626cadcf655502b8d8c9fe881176e
+ap_haiti_2010.pdf	Associated Press, March 20, 2010, copy of the Washington Post page	https://www.citizenstrade.org/ctc/wp-content/uploads/2011/05/20100320_haitcannotfeeditself_ap.pdf	e962542786e22f8c50b91d9cc6df39209e69e2b2d6f221943f4d0c88135d0127
+ap_haiti_2010.txt	text of that article	https://www.citizenstrade.org/ctc/wp-content/uploads/2011/05/20100320_haitcannotfeeditself_ap.pdf	1a0a0d6cb8c508a1f69abb06d387fb4c8b0cae4c0336d0ab15dcbb939d1003cf
+dn2010.txt	Democracy Now, April 1, 2010, text of the page	https://www.democracynow.org/2010/4/1/clinton_rice	a4b192b0b641b5d29346497f0108d808158d10f1ff7194e2b0f4e16d9af007e5
+psd_haiti_rice.csv	the rows for Haiti and rice of the USDA database, file of December 10, 2026	https://apps.fas.usda.gov/psdonline/downloads/psd_grains_pulses_csv.zip	ffdd7706173f9464714a33fc7583ee786e4bfb921495e60ac39e0b2bb420f513
+usda_grain_circular.pdf	USDA, Grain: World Markets and Trade, December 2026	https://apps.fas.usda.gov/psdonline/circulars/grain.pdf	084a8a2e993dc60aaf563e7f5675d8b7071ac263aa1ace574d82363f29d7b98a
+usda_grain_circular.txt	text of that circular	https://apps.fas.usda.gov/psdonline/circulars/grain.pdf	4a225d4102ca30300cfee5a2b0303f073247c6e5fdc856ce87a1e308169720b7
+wb_haiti_eerc_1996.txt	World Bank Report No. 16166, text	http://documents.worldbank.org/curated/en/305941468249658497/text/multi0page.txt	415cb6ba761bd37e0c01080a00cb87d2db13a7f3c0ad9fdd853aa513c4a6b72f
+rice_by_year.tsv	table of this entry	tables/rice_by_year.tsv	bbb935b896e4a3dedd7bb57b5615983bfc47428894c8d1aa7050ce65b2f6f65d
+six_pounds.tsv	table of this entry	tables/six_pounds.tsv	a0a876270a6762dc8c91933e513838efd258d5279fe7d66f287d5eb4a6df86a2
+the_sentences.tsv	table of this entry	tables/the_sentences.tsv	dade02858bb3e53d02c750566950c5d467c490254a65163f72b00b3105954938
