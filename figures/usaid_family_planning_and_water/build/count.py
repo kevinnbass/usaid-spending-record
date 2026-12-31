@@ -79,14 +79,14 @@ for name in S["numbers"]:
 listed = {r[0]: r for r in load("numbers")[1]}
 if list(listed) != list(S["numbers"]):
     wrong.append("tables/numbers.tsv lists other numbers")
-page = {n: (F / n).read_text(encoding="utf-8") for n in ("README.md", "ALT.txt", "LIMITS.md")}
+page = {n: (F / n).read_text(encoding="utf-8") for n in ("README.md", "ALT.txt", "LIMITS.md", "ALT__v2.txt")}
 used = lambda *texts: {m for t in texts for m in re.findall(r"\{([a-z][a-z0-9_]*)\}", json.dumps(t, ensure_ascii=False))}
 card, words = S["card"], S["page"]
 for name, n in S["numbers"].items():
     said = show(done[name], n["show"], n.get("down", False))
     if name in listed and (listed[name][1] != said or abs(Fraction(listed[name][2]) - done[name]) > Fraction(1, 10**4)):
         wrong.append(f"{name}: {said} here, {listed[name][1]} in tables/numbers.tsv")
-    places = {"README.md": name in used(S["finding"], words["text"], words["picture"], words["not_shown"], words["tables"], words["table"].get("lines", "")), "LIMITS.md": name in used(words["limits"]),
+    places = {"README.md": name in used(S["finding"], words["text"], words["picture"], words["not_shown"], words["tables"], words["table"].get("lines", ""), words["second"]["picture"], words["second"]["text"], words["sections"]), "ALT__v2.txt": name in used(words["second"]["alt"]), "LIMITS.md": name in used(words["limits"]),
               "ALT.txt": name in used(card) or name in [b["number"] for b in card["big"] + card.get("columns", [])]}
     for file, there in places.items():
         if there and said not in page[file]:
@@ -95,6 +95,27 @@ for a, sign, b in S.get("holds", []):
     x, y = (done[v] if v in done else Fraction(str(v)) for v in (a, b))
     if not {">": x > y, "<": x < y, "=": x == y}[sign]:
         wrong.append(f"does not hold: {a} {sign} {b}")
+head, body = load("by_year")                       # ahead in every year, in both kinds of dollars, and 2024 the closest
+years = [[int(x) for x in b] for b in body]
+if head != ["fiscal_year", "family_planning_and_reproductive_health", "water_supply_and_sanitation", "family_planning_constant", "water_constant"] or [y[0] for y in years] != list(range(2001, 2026)):
+    wrong.append("by_year.tsv has other columns or years")
+wrong += [f"not ahead in {y[0]}" for y in years if not (y[1] > y[2] and y[3] > y[4])]
+if min(years, key=lambda y: y[1] - y[2])[0] != 2024 or min(years, key=lambda y: Fraction(y[1], y[2]))[0] != 2024:
+    wrong.append("2024 is not the closest year")
+ten = [[f"{a} to {a + 4}", sector, str(sum(y[i] for y in years if a <= y[0] <= a + 4))] for a in range(2001, 2026, 5) for i, sector in ((1, "Family Planning and Reproductive Health"), (2, "Water Supply and Sanitation"))]
+if load("five_year_periods")[1] != ten:
+    wrong.append("five_year_periods.tsv is not the sum of by_year.tsv")
+second = json.loads((F / "build/card_v2/SPEC.json").read_text(encoding="utf-8"))
+if [r["shown"] for r in second["rows"]] != [show(Fraction(t[2]), "$0.00 billion", False) for t in ten] or [r["value"]["where"] for r in second["rows"]] != [{"fiscal_years": t[0], "sector": t[1]} for t in ten]:
+    wrong.append("the second card shows other sums")
+if [second["top"], second["below"], second["foot"]] != [page["ALT__v2.txt"].splitlines()[i] for i in (0, 1, -1)]:
+    wrong.append("ALT__v2.txt has other words than the second card")
+head, body = load("relief_water_names")            # each name has a water word, stands once, and its five periods add up
+for b in body:
+    if not re.search(r"\bwater|\bwash\b|sanitation|hygiene|\bwells\b|borehole|latrine", b[0], re.I) or (b[1] == "yes") != bool(re.search("health|food|shelter", b[0], re.I)) or sum(map(int, b[2:7])) != int(b[7]):
+        wrong.append(f"relief_water_names.tsv: {b[0]}")
+if len({b[0] for b in body}) != len(body):
+    wrong.append("relief_water_names.tsv has a name twice")
 if "--check" not in sys.argv:
     for name, n in S["numbers"].items():
         print(name, show(done[name], n["show"], n.get("down", False)), float(done[name]), sep="\t")

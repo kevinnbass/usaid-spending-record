@@ -7,3 +7,21 @@ n	25	25	rows in tables/by_year.tsv
 f24	$514.7 million	514687247	sum of family_planning_and_reproductive_health, 1 row in tables/by_year.tsv, where fiscal_year is "2024"
 w24	$446.5 million	446539445	sum of water_supply_and_sanitation, 1 row in tables/by_year.tsv, where fiscal_year is "2024"
 w06	$1.3 million	1257714	sum of water_supply_and_sanitation, 1 row in tables/by_year.tsv, where fiscal_year is "2006"
+f1	$1.52 billion	1516932435	sum of family_planning_and_reproductive_health, 5 rows in tables/by_year.tsv, where fiscal_year from 2001 and fiscal_year up to 2005
+w1	$0.76 billion	759400772	sum of water_supply_and_sanitation, 5 rows in tables/by_year.tsv, where fiscal_year from 2001 and fiscal_year up to 2005
+f2	$2.03 billion	2027513456	sum of family_planning_and_reproductive_health, 5 rows in tables/by_year.tsv, where fiscal_year from 2006 and fiscal_year up to 2010
+w2	$0.69 billion	693627661	sum of water_supply_and_sanitation, 5 rows in tables/by_year.tsv, where fiscal_year from 2006 and fiscal_year up to 2010
+f3	$2.67 billion	2666997966	sum of family_planning_and_reproductive_health, 5 rows in tables/by_year.tsv, where fiscal_year from 2011 and fiscal_year up to 2015
+w3	$1.17 billion	1174621534	sum of water_supply_and_sanitation, 5 rows in tables/by_year.tsv, where fiscal_year from 2011 and fiscal_year up to 2015
+f4	$2.62 billion	2622025861	sum of family_planning_and_reproductive_health, 5 rows in tables/by_year.tsv, where fiscal_year from 2016 and fiscal_year up to 2020
+w4	$1.75 billion	1753073499	sum of water_supply_and_sanitation, 5 rows in tables/by_year.tsv, where fiscal_year from 2016 and fiscal_year up to 2020
+f5	$2.35 billion	2352304937	sum of family_planning_and_reproductive_health, 5 rows in tables/by_year.tsv, where fiscal_year from 2021 and fiscal_year up to 2025
+w5	$1.73 billion	1730376049	sum of water_supply_and_sanitation, 5 rows in tables/by_year.tsv, where fiscal_year from 2021 and fiscal_year up to 2025
+t3	2.3	2.2705	f3 divided by w3
+t4	1.5	1.4957	f4 divided by w4
+t5	1.4	1.3594	f5 divided by w5
+r	$2.10 billion	2104195314	sum of committed_2001_to_2025, 253 rows in tables/relief_water_names.tsv
+rn	253	253	rows in tables/relief_water_names.tsv
+rm	143	143	rows in tables/relief_water_names.tsv, where health_food_or_shelter_in_name is "yes"
+r4	$1.34 billion	1336145698	sum of committed_2016_to_2020, 253 rows in tables/relief_water_names.tsv
+wr4	$3.09 billion	3089219197	w4 plus r4

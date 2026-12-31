@@ -1,12 +1,14 @@
 #!/usr/bin/env python3
-"""Make the numbers, the card and the page of this folder again and compare each with this folder's file.
+"""Make the numbers, both cards and the page of this folder again and compare each with this folder's file.
 
     python3 -IB build/redraw.py [--out NEW_FOLDER]"""
 import argparse
 from hashlib import sha256
 import json
 from pathlib import Path
+import subprocess
 import sys
+import tempfile
 
 sys.dont_write_bytecode = True
 HERE = Path(__file__).resolve().parent
@@ -28,6 +30,9 @@ def main():
     tables = {n: (FOLDER / f"tables/{n}.tsv").read_bytes() for n in settings["page"]["tables"]}
     pictures = {p.name: p.read_bytes() for p in sorted((FOLDER / "page").glob("*"))}
     made, wrong = claim.outputs(settings, tables, pictures, HERE / "fonts"), []
+    with tempfile.TemporaryDirectory() as t:
+        subprocess.run([sys.executable, "-IB", str(HERE / "card_v2/draw.py"), t + "/2.png"], check=True)
+        made["CARD__v2.png"] = Path(t, "2.png").read_bytes()
     for name, data in sorted(made.items()):
         same = (FOLDER / name).read_bytes() == data
         print("SAME " if same else "OTHER", name)

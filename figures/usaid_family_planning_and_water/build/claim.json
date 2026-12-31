@@ -5,7 +5,13 @@
   "$55.8 million",
   "$57.0 million",
   "$9,640.2 million",
-  "1.58 times"
+  "1.58 times",
+  "$575,000,000",
+  "$451,000,000",
+  "$225,500,000",
+  "$9,117,922,772",
+  "$451 million",
+  "10 percent"
  ],
  "finding": "USAID committed {f} to family planning and reproductive health and {w} to water and sanitation",
  "numbers": {
@@ -57,6 +63,167 @@
    "where": {
     "fiscal_year": "2006"
    }
+  },
+  "f1": {
+   "table": "by_year",
+   "add": "family_planning_and_reproductive_health",
+   "show": "$0.00 billion",
+   "where": {
+    "fiscal_year": {
+     "from": "2001",
+     "to": "2005"
+    }
+   }
+  },
+  "w1": {
+   "table": "by_year",
+   "add": "water_supply_and_sanitation",
+   "show": "$0.00 billion",
+   "where": {
+    "fiscal_year": {
+     "from": "2001",
+     "to": "2005"
+    }
+   }
+  },
+  "f2": {
+   "table": "by_year",
+   "add": "family_planning_and_reproductive_health",
+   "show": "$0.00 billion",
+   "where": {
+    "fiscal_year": {
+     "from": "2006",
+     "to": "2010"
+    }
+   }
+  },
+  "w2": {
+   "table": "by_year",
+   "add": "water_supply_and_sanitation",
+   "show": "$0.00 billion",
+   "where": {
+    "fiscal_year": {
+     "from": "2006",
+     "to": "2010"
+    }
+   }
+  },
+  "f3": {
+   "table": "by_year",
+   "add": "family_planning_and_reproductive_health",
+   "show": "$0.00 billion",
+   "where": {
+    "fiscal_year": {
+     "from": "2011",
+     "to": "2015"
+    }
+   }
+  },
+  "w3": {
+   "table": "by_year",
+   "add": "water_supply_and_sanitation",
+   "show": "$0.00 billion",
+   "where": {
+    "fiscal_year": {
+     "from": "2011",
+     "to": "2015"
+    }
+   }
+  },
+  "f4": {
+   "table": "by_year",
+   "add": "family_planning_and_reproductive_health",
+   "show": "$0.00 billion",
+   "where": {
+    "fiscal_year": {
+     "from": "2016",
+     "to": "2020"
+    }
+   }
+  },
+  "w4": {
+   "table": "by_year",
+   "add": "water_supply_and_sanitation",
+   "show": "$0.00 billion",
+   "where": {
+    "fiscal_year": {
+     "from": "2016",
+     "to": "2020"
+    }
+   }
+  },
+  "f5": {
+   "table": "by_year",
+   "add": "family_planning_and_reproductive_health",
+   "show": "$0.00 billion",
+   "where": {
+    "fiscal_year": {
+     "from": "2021",
+     "to": "2025"
+    }
+   }
+  },
+  "w5": {
+   "table": "by_year",
+   "add": "water_supply_and_sanitation",
+   "show": "$0.00 billion",
+   "where": {
+    "fiscal_year": {
+     "from": "2021",
+     "to": "2025"
+    }
+   }
+  },
+  "t3": {
+   "times": [
+    "f3",
+    "w3"
+   ],
+   "show": "0.0"
+  },
+  "t4": {
+   "times": [
+    "f4",
+    "w4"
+   ],
+   "show": "0.0"
+  },
+  "t5": {
+   "times": [
+    "f5",
+    "w5"
+   ],
+   "show": "0.0"
+  },
+  "r": {
+   "table": "relief_water_names",
+   "add": "committed_2001_to_2025",
+   "show": "$0.00 billion"
+  },
+  "rn": {
+   "table": "relief_water_names",
+   "count": "rows",
+   "show": "0"
+  },
+  "rm": {
+   "table": "relief_water_names",
+   "count": "rows",
+   "show": "0",
+   "where": {
+    "health_food_or_shelter_in_name": "yes"
+   }
+  },
+  "r4": {
+   "table": "relief_water_names",
+   "add": "committed_2016_to_2020",
+   "show": "$0.00 billion"
+  },
+  "wr4": {
+   "plus": [
+    "w4",
+    "r4"
+   ],
+   "show": "$0.00 billion"
   }
  },
  "holds": [
@@ -74,6 +241,46 @@
    "f24",
    ">",
    "w24"
+  ],
+  [
+   "f1",
+   ">",
+   "w1"
+  ],
+  [
+   "f2",
+   ">",
+   "w2"
+  ],
+  [
+   "f3",
+   ">",
+   "w3"
+  ],
+  [
+   "f4",
+   ">",
+   "w4"
+  ],
+  [
+   "f5",
+   ">",
+   "w5"
+  ],
+  [
+   "t3",
+   ">",
+   "t4"
+  ],
+  [
+   "t4",
+   ">",
+   "t5"
+  ],
+  [
+   "wr4",
+   ">",
+   "f4"
   ]
  ],
  "card": {
@@ -117,17 +324,23 @@
   },
   "tables": {
    "by_year": "both sectors by year, also in constant dollars",
+   "five_year_periods": "the ten sums of the second card",
+   "relief_water_names": "the emergency relief projects with a water word in their name",
    "words": "the ledger's own names"
   },
-  "not_shown": "how many people either of them reached.",
+  "not_shown": "how many people either of them reached, and how much of the emergency relief money went to water.",
   "limits": [
    "Congress sets a sum for both in its yearly laws, and the gap has become smaller since 2017.",
-   "Water in disasters is filed under emergency relief and is not in these numbers.",
+   "Water in disasters is filed under emergency relief and is not in the numbers of the two sectors.",
+   "The relief projects on the second card are counted by their names: water, WASH, sanitation, hygiene, wells, borehole or latrine. These are whole projects. The dataset does not say how much of each was water. With all of that money, water would be ahead in fiscal 2016 to 2020, {wr4} against {f4}.",
+   "Relief projects with such a word in their name or their description have $9,117,922,772 ([table](../usaid_water_one_cent/tables/water_words.tsv)). These are whole projects, too. With all of that money, water would be ahead over the 25 years, $15.2 billion against $11.2 billion.",
+   "The $451 million for water has an exception. Section 7060(j) of the same law lets the agencies go up to 10 percent below it, for \"unforeseen or exigent circumstances\".",
    "A law of 1973, the Helms Amendment, bars this money from paying for abortion as a method of family planning.",
    "In fiscal 2006 only {w06} is left for water, because $55.8 million was taken back against $57.0 million newly committed.",
-   "The sectors are the ledger's own. By the narrower purpose \"Family planning\" alone it is $9,640.2 million, 1.58 times the water.",
+   "The sectors are the ledger's own. By the narrower purpose \"Family planning\" inside the first sector it is $9,640.2 million, 1.58 times the water.",
    "\"Committed\" is what the ledger calls obligations. \"Paid out\" is what it calls disbursements.",
-   "Congress voted for the money."
+   "Congress voted for the money.",
+   "Both cards are in the dollars of each year."
   ],
   "sources": [
    {
@@ -136,14 +349,50 @@
     "sha256": "db909dd045e0cd4100a89bd0810d5b9aa4222c9d6a049c2261248ec56fd2ba11"
    },
    {
-    "what": "Further Consolidated Appropriations Act, 2024, Public Law 118-47, section 7060",
+    "what": "Further Consolidated Appropriations Act, 2024, Public Law 118-47 of March 23, 2024, sections 7058(a) and 7060(i)",
     "address": "https://www.govinfo.gov/content/pkg/PLAW-118publ47/html/PLAW-118publ47.htm",
     "sha256": "4a1f78da4e44c5f1c5ea358ad4a68913523df9f3fe305a22f3ee9c6bbb7cd52c"
+   },
+   {
+    "what": "The same law as printed, pages 836 and 840",
+    "address": "https://www.govinfo.gov/content/pkg/PLAW-118publ47/pdf/PLAW-118publ47.pdf",
+    "sha256": "0e6eef8689e407ceeff7c8cef3b9e3088daa9b8625d68b7005e6479d944c2e27"
    },
    {
     "what": "KFF, the statutory requirements for American family planning aid, the Helms Amendment among them, read December 22, 2026",
     "address": "https://www.kff.org/global-health-policy/fact-sheet/the-u-s-government-and-international-family-planning-reproductive-health-statutory-requirements-and-policies/",
     "sha256": "e64f5e623d8283446d467041431f2eb3f792e3554eb83d5eab48a3dd3a9a4da8"
+   }
+  ],
+  "second": {
+   "caption": "A second card: the same two sectors, five fiscal years at a time.",
+   "picture": "Ten bars. USAID's family planning and reproductive health sector is ahead of its water sector in each of five periods: 2001 to 2005 {f1} against {w1}, 2006 to 2010 {f2} against {w2}, 2011 to 2015 {f3} against {w3}, 2016 to 2020 {f4} against {w4}, 2021 to 2025 {f5} against {w5}",
+   "text": [
+    "The lead has shrunk. In fiscal years 2011 to 2015 USAID committed {t3} times as much to family planning and reproductive health as to its water sector, in 2016 to 2020 {t4} times, in 2021 to 2025 {t5} times.",
+    "Outside both sectors, {r} was committed over the 25 years to emergency relief projects with water, sanitation or hygiene in their name. There are {rn} such names, and {rm} of them have the word health, food or shelter, too."
+   ],
+   "alt": [
+    "USAID family planning and reproductive health beat its water sector every time",
+    "Money committed, added up over five fiscal years at a time. The lead has shrunk since 2015.",
+    "2001 to 2005: family planning and reproductive health {f1}, water and sanitation {w1}",
+    "2006 to 2010: family planning and reproductive health {f2}, water and sanitation {w2}",
+    "2011 to 2015: family planning and reproductive health {f3}, water and sanitation {w3}",
+    "2016 to 2020: family planning and reproductive health {f4}, water and sanitation {w4}",
+    "2021 to 2025: family planning and reproductive health {f5}, water and sanitation {w5}",
+    "Net of money taken back. Family planning and reproductive health was ahead in each single year, too. The closest was 2024: {f24} against {w24}. Not in here: {r} over the 25 years for emergency relief projects with water, sanitation or hygiene in their name, most of them together with health, food or shelter. Source: ForeignAssistance.gov, dataset of September 2, 2026."
+   ]
+  },
+  "sections": [
+   {
+    "head": "What Congress wrote for fiscal 2024",
+    "text": [
+     "Congress sets a sum for both. One law with foreign aid money for fiscal 2024, Public Law 118-47 of March 23, 2024, says \"should\" for the one and \"shall\" for the other:",
+     "> [...] of the funds appropriated under title III of this Act, not less than $575,000,000 should be made available for family planning/reproductive health, including in areas where population growth threatens biodiversity or endangered species.",
+     "Section 7058(a), page 836 of volume 138 of the Statutes at Large.",
+     "> Of the funds appropriated by this Act, not less than $451,000,000 shall be made available for water supply and sanitation projects pursuant to section 136 of the Foreign Assistance Act of 1961, of which not less than $225,500,000 shall be for programs in sub-Saharan Africa.",
+     "Section 7060(i), page 840.",
+     "These are sums that Congress set for one year of the 25. They are not what USAID committed."
+    ]
    }
   ]
  }

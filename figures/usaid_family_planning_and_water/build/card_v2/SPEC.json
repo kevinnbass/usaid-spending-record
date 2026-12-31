@@ -1,0 +1,134 @@
+{
+ "kind": "bars",
+ "source": {
+  "file": "tables/five_year_periods.tsv",
+  "address": "https://github.com/kevinnbass/usaid-spending-record/blob/main/figures/usaid_family_planning_and_water/tables/by_year.tsv",
+  "day": "September 2, 2026"
+ },
+ "top": "USAID family planning and reproductive health beat its water sector every time",
+ "below": "Money committed, added up over five fiscal years at a time. The lead has shrunk since 2015.",
+ "foot": "Net of money taken back. Family planning and reproductive health was ahead in each single year, too. The closest was 2024: $514.7 million against $446.5 million. Not in here: $2.10 billion over the 25 years for emergency relief projects with water, sanitation or hygiene in their name, most of them together with health, food or shelter. Source: ForeignAssistance.gov, dataset of September 2, 2026.",
+ "rows": [
+  {
+   "label": "2001 to 2005: family planning and reproductive health",
+   "shown": "$1.52 billion",
+   "point": true,
+   "value": {
+    "where": {
+     "fiscal_years": "2001 to 2005",
+     "sector": "Family Planning and Reproductive Health"
+    },
+    "column": "committed"
+   }
+  },
+  {
+   "label": "2001 to 2005: water and sanitation",
+   "shown": "$0.76 billion",
+   "point": false,
+   "value": {
+    "where": {
+     "fiscal_years": "2001 to 2005",
+     "sector": "Water Supply and Sanitation"
+    },
+    "column": "committed"
+   }
+  },
+  {
+   "label": "2006 to 2010: family planning and reproductive health",
+   "shown": "$2.03 billion",
+   "point": true,
+   "value": {
+    "where": {
+     "fiscal_years": "2006 to 2010",
+     "sector": "Family Planning and Reproductive Health"
+    },
+    "column": "committed"
+   }
+  },
+  {
+   "label": "2006 to 2010: water and sanitation",
+   "shown": "$0.69 billion",
+   "point": false,
+   "value": {
+    "where": {
+     "fiscal_years": "2006 to 2010",
+     "sector": "Water Supply and Sanitation"
+    },
+    "column": "committed"
+   }
+  },
+  {
+   "label": "2011 to 2015: family planning and reproductive health",
+   "shown": "$2.67 billion",
+   "point": true,
+   "value": {
+    "where": {
+     "fiscal_years": "2011 to 2015",
+     "sector": "Family Planning and Reproductive Health"
+    },
+    "column": "committed"
+   }
+  },
+  {
+   "label": "2011 to 2015: water and sanitation",
+   "shown": "$1.17 billion",
+   "point": false,
+   "value": {
+    "where": {
+     "fiscal_years": "2011 to 2015",
+     "sector": "Water Supply and Sanitation"
+    },
+    "column": "committed"
+   }
+  },
+  {
+   "label": "2016 to 2020: family planning and reproductive health",
+   "shown": "$2.62 billion",
+   "point": true,
+   "value": {
+    "where": {
+     "fiscal_years": "2016 to 2020",
+     "sector": "Family Planning and Reproductive Health"
+    },
+    "column": "committed"
+   }
+  },
+  {
+   "label": "2016 to 2020: water and sanitation",
+   "shown": "$1.75 billion",
+   "point": false,
+   "value": {
+    "where": {
+     "fiscal_years": "2016 to 2020",
+     "sector": "Water Supply and Sanitation"
+    },
+    "column": "committed"
+   }
+  },
+  {
+   "label": "2021 to 2025: family planning and reproductive health",
+   "shown": "$2.35 billion",
+   "point": true,
+   "value": {
+    "where": {
+     "fiscal_years": "2021 to 2025",
+     "sector": "Family Planning and Reproductive Health"
+    },
+    "column": "committed"
+   }
+  },
+  {
+   "label": "2021 to 2025: water and sanitation",
+   "shown": "$1.73 billion",
+   "point": false,
+   "value": {
+    "where": {
+     "fiscal_years": "2021 to 2025",
+     "sector": "Water Supply and Sanitation"
+    },
+    "column": "committed"
+   }
+  }
+ ],
+ "whole": 17296874170
+}
