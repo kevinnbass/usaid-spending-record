@@ -48,6 +48,11 @@ def budget(day):
     return int(day[:4])+(day[5:7] >= '10')
 
 
+def known_zero(rows, r):
+    """the guarantee stands among the actions, with an address in Haiti and no dollars"""
+    return [(x['day'], x['address of the recipient'], cents(x['dollars'])) for x in rows if x['award'] == r['award']] == [(r['day'], 'Haiti', 0)] and cents(r['committed, dollars']) == 0
+
+
 def check(args):
     T, A, K, Q, Y, V, S = [draw_card.table(n) for n in ('haiti_actions', 'by_address', 'ranking', 'six_countries', 'six_countries_by_year', 'the_order', 'passages')]
     page, limits, alt = [(ROOT/n).read_text(encoding='utf-8') for n in ('README.md', 'LIMITS.md', 'ALT.txt')]
@@ -72,7 +77,7 @@ def check(args):
         c = sums[r['recipient']]
         need(c == cents(r['dollars']) >= 5e9 and times[r['recipient']] == int(r['actions']), 'the list: '+r['recipient'])
         need(f"| {r['rank']} | {r['recipient']} | {r['address']} | {r['actions']} | {money(c)} |" in page, 'the list, on the page: '+r['recipient'])
-        need(f"{'all 79 names in Haiti together' if 'in Haiti' in r['recipient'] else r['recipient']} {c/1e8:.0f}" in alt, 'the list, in words: '+r['recipient'])
+        need(f"{'all 79 names in Haiti together' if 'in Haiti' in r['recipient'] else 'no name in the receiver field' if r['recipient'] == 'No name given' else r['recipient']} {c/1e8:.0f}" in alt, 'the list, in words: '+r['recipient'])
     haiti = sums['Everybody with an address in Haiti']
     need(sum(c > haiti for k, c in sums.items() if k != 'No name given') == 8 and f"{sums['Chemonics']/haiti:.2f} times" == '3.33 times' and '3.33 times' in page, 'eight above Haiti')
     need(len(Q) == 6, 'a country')
@@ -91,6 +96,8 @@ def check(args):
     for r in V:
         need((r['country of the work in the file'] == 'Haiti') == (r['transaction'] in known) and (r['transaction'] not in known or cents(known[r['transaction']]['dollars']) == cents(r['dollars'])), 'the order')
     need(sum(cents(r['dollars']) for r in V if r['country of the work in the file'] == 'Haiti') == 4100000000, 'the 41 million dollars')
+    order = sum(cents(r['dollars']) for r in V)
+    need(money(order) == '$65,681,017.74' and all(money(order) in w for w in (page, limits)) and all('65.7 million' in w for w in (page, alt)), 'the whole order')
     Z, E = draw_card.table('haiti_by_year'), draw_card.table('haitian_addresses_2010')
     need([r['budget year'] for r in Z] == [str(n) for n in range(2010, 2020)], 'the ten years')
     for r in Z:
@@ -104,6 +111,16 @@ def check(args):
     first = sorted((x['day'], x['award'], cents(x['dollars'])) for x in T if x['budget year'] == '2010' and x['address of the recipient'] == 'Haiti')
     need(first == sorted((r['day'], r['award'], cents(r['dollars'])) for r in E) and sum(x[2] for x in first) == 4375000, 'the entries of 2010')
     need(all(f"| {r['day']} | {r['recipient']} | {money(cents(r['dollars']))} |" in page for r in E), 'an entry of 2010 on the page')
+    G, D = draw_card.table('loan_guarantees'), draw_card.table('named_in_description')
+    cost = {n: sum(cents(r['estimated cost to the government, dollars']) for r in G if r['budget year'] in n) for n in (('2010',), tuple(str(n) for n in range(2010, 2020)))}
+    one, all_ten = cost.values()
+    need(len(G) == 6 and all(known_zero(T, r) for r in G) and sum(r['budget year'] == '2010' for r in G) == 2, 'the loan guarantees')
+    need(all(money(c) in w for c in (one, all_ten) for w in (page, limits)), 'the cost of the loan guarantees')
+    everything = sum(cents(x['dollars']) for x in T)
+    need(all(f'{100*(haiti+all_ten)/(everything+all_ten):.2f} cents of each dollar' in w for w in (page, limits)), 'the share with the loan guarantees')
+    need(sum(c > haiti+all_ten for k, c in sums.items() if k not in ('No name given', 'Everybody with an address in Haiti')) == 6 and 'six named recipients would stand above them' in page, 'six above Haiti with the loan guarantees')
+    need(len(D) == 5 and all((known[r['transaction']]['address of the recipient'], known[r['transaction']]['budget year'], known[r['transaction']]['day'], cents(known[r['transaction']]['dollars'])) == ('no name given', '2010', r['day'], cents(r['dollars'])) and r['company in the description'].upper() in r['first sentence of the description'] for r in D), 'a name in a description')
+    need(all(money(sum(cents(r['dollars']) for r in D)) in w for w in (page, limits)), 'the names in the descriptions')
     before = [x for x in T if x['day'] < '2010-01-12']
     need(money(sum(cents(x['dollars']) for x in before)) in page and not any(x['address of the recipient'] == 'Haiti' for x in before), 'before the earthquake')
     part = {(r['budget years'], r['address of the recipient']): cents(r['dollars']) for r in A}
@@ -126,7 +143,7 @@ def check(args):
         need(x in limits, 'missing in the limits: '+x)
     need(len(re.findall('died from lack of care', page)) == len(re.findall('from lack of', page)) == 2, 'the seedlings in the description of the picture or in the quotation')
     top = page.split('](CARD.png)')[0]
-    need(all(x in top for x in ('Chemonics 221', 'nobody named 217', 'CARE 136', 'DAI 130', 'together 66', '553 million', '43,750 dollars')), 'the description of the picture')
+    need(all(x in top for x in ('Chemonics 221', 'no name in the receiver field 217', 'CARE 136', 'DAI 130', 'together 66', '553 million', '43,750 dollars')), 'the description of the picture')
     said = plain(' '.join(r['words'] for r in S))
     for x in re.findall(r'"([^"]+)"', page+' '+alt):
         need(plain(x) in said, 'a quotation that is in no table: '+x)
@@ -142,6 +159,10 @@ def check(args):
             need(plain(r['words']) in plain((P/r['saved file']).read_text(encoding='utf-8', errors='replace')), 'not in the document: '+r['words'][:60])
         rows = {r['tx']: r for r in csv.DictReader((P/'haiti_rows.csv').open(newline=''))}
         need(rows.keys() == known.keys(), 'other actions')
+        saved = list(csv.DictReader((P/'loan_guarantees.csv').open(newline='')))
+        need(sorted((r['action_date'], r['assistance_award_unique_key'], cents(r['federal_action_obligation']), cents(r['original_loan_subsidy_cost']), cents(r['face_value_of_loan'])) for r in saved) == sorted((r['day'], r['award'], cents(r['committed, dollars']), cents(r['estimated cost to the government, dollars']), cents(r['value of the loans, dollars'])) for r in G), 'the saved loan guarantees')
+        saved = {r['tx']: r for r in csv.DictReader((P/'named_in_description.csv').open(newline=''))}
+        need(saved.keys() == {r['transaction'] for r in D} and all(saved[r['transaction']]['transaction_description'].startswith(r['first sentence of the description']) and cents(saved[r['transaction']]['usd']) == cents(r['dollars']) for r in D), 'the saved descriptions')
         saved = json.loads((P/'haiti_passed_on.json').read_text(encoding='utf-8'))
         need(sorted((r['day'], r['first_award'], cents(r['dollars'])) for r in saved) == sorted((r['day'], r['first award'], cents(r['dollars'])) for r in O), 'the saved sub-awards')
         need({r['first_award'] for r in saved} <= {r['award'].split('_')[2] for r in rows.values() if r['cc'] not in ('HTI', 'HAITI')}, 'a sub-award of another award')

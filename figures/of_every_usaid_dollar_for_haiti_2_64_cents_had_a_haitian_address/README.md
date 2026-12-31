@@ -1,12 +1,12 @@
 # Of every USAID dollar for Haiti, 2.64 cents had a Haitian address.
 
-![Bars for every recipient of $50 million or more for work in Haiti: Chemonics 221 million dollars, nobody named 217, CARE 136, DAI 130, and all 79 names with an address in Haiti together 66. Below, the ten budget years: in 2010, the budget year of the earthquake, 553 million dollars, of it 43,750 dollars with an address in Haiti. At the bottom, the inspector general's sentence on seedlings that died from lack of care.](CARD.png)
+![Bars for every recipient of $50 million or more for work in Haiti: Chemonics 221 million dollars, no name in the receiver field 217, CARE 136, DAI 130, and all 79 names with an address in Haiti together 66. Below, the ten budget years: in 2010, the budget year of the earthquake, 553 million dollars, of it 43,750 dollars with an address in Haiti. Then an order without a name that was for Chemonics, 41 million dollars in 2011 and 65.7 million in all. At the bottom, the inspector general's sentence on seedlings that died from lack of care.](CARD.png)
 
 [The card in words](ALT.txt) · [What this page does not show](LIMITS.md) · [390 px](preview390.png) · [430 px](preview430.png) · [1000 px](preview1000.png)
 
 In the budget years 2010 to 2019, USAID, America's foreign aid agency, committed $2,506,463,010.89 to work in Haiti: contracts, grants and other assistance. Recipients with an address in Haiti add up to $66,261,354.20. That is **2.64 cents of every dollar**. The address is the one the government's file gives for whoever got the award. It doesn't show where the money was spent.
 
-In the budget year 2010, the one of the earthquake, USAID committed $553,062,844.26. Recipients with an address in Haiti had **$43,750** of it. In the same year $81,659,104.73, almost 15 cents of each dollar, are listed without a name.
+In the budget year 2010, the one of the earthquake, USAID committed $553,062,844.26. Recipients with an address in Haiti had **$43,750** of it. In the same year the field for the receiver names nobody for $81,659,104.73, almost 15 cents of each dollar. Five of those entries, together $47,411,997.00, name a company in their description: Chemonics or DAI ([table](tables/named_in_description.tsv)). Loan guarantees are left out of all these sums ([the six of them](tables/loan_guarantees.tsv)).
 
 Jake Johnston of the Center for Economic and Policy Research wrote about this first. In [The Nation of January 21, 2015](https://www.thenation.com/article/archive/usaid-helping-haiti-recover-or-us-contractors-make-millions/), he put it at "less than one penny" for "Haitian organizations", named Chemonics as "The single largest recipient of USAID funding in Haiti", and told of the plants that died. This page adds the later years, the single years, the ranking, five other countries and the money without a name.
 
@@ -58,7 +58,7 @@ These are all the entries of the budget year 2010 with an address in Haiti:
 | 2010-09-29 | SOGE BANK | $0.00 |
 | 2010-09-29 | SOFIHDES BANK | $0.00 |
 
-The two banks are loan entries, booked at zero dollars. ([Table](tables/haitian_addresses_2010.tsv))
+The two banks are entries for partial loan guarantees, booked at zero dollars. In another column, the file estimates their long-term cost to the government: $2,301,000.00 and $828,500.00, together $3,129,500.00. The $43,750 leaves that out. ([Table](tables/haitian_addresses_2010.tsv), [the guarantees](tables/loan_guarantees.tsv))
 
 ## Everybody with $50 million or more
 
@@ -96,7 +96,7 @@ Read the two last columns together. For Ukraine and Afghanistan almost nobody is
 
 ## One order without a name
 
-On March 17 and September 22, 2011, USAID committed $20 million and $21 million to order AIDOAATO1100021, for work in Haiti. [The file](https://api.usaspending.gov/api/v2/awards/CONT_AWD_AIDOAATO1100021_7200_AIDDOTI000800033_7200/) gives the recipient as "DOMESTIC AWARDEES (UNDISCLOSED)", at "1800 F ST NW" in Washington. [USA.gov](https://www.usa.gov/agencies/general-services-administration) lists that as the main address of the General Services Administration, which manages federal property. The description of the order names Chemonics: "M/OAA IS REQUESTED TO NEGOTIATE A NEW SWIFT III RFTOP WITH CHEMONICS TO SUPPORT THE HAITI RECOVERY INITIATIVE II." Chemonics won the order in open competition, with four offers. No document here shows who chose to leave the name out of that field.
+On March 17 and September 22, 2011, USAID committed $20 million and $21 million to order AIDOAATO1100021, for work in Haiti. [The file](https://api.usaspending.gov/api/v2/awards/CONT_AWD_AIDOAATO1100021_7200_AIDDOTI000800033_7200/) gives the recipient as "DOMESTIC AWARDEES (UNDISCLOSED)", at "1800 F ST NW" in Washington. [USA.gov](https://www.usa.gov/agencies/general-services-administration) lists that as the main address of the General Services Administration, which manages federal property. The description of the order names Chemonics: "M/OAA IS REQUESTED TO NEGOTIATE A NEW SWIFT III RFTOP WITH CHEMONICS TO SUPPORT THE HAITI RECOVERY INITIATIVE II." Chemonics won the order in open competition, with four offers. The file doesn't say who chose to leave the name out of that field.
 
 [USAID's inspector general](https://oig.usaid.gov/sites/default/files/2018-06/1-521-12-009-p.pdf) looked at that program in 2012 and wrote:
 
@@ -108,12 +108,12 @@ On March 17 and September 22, 2011, USAID committed $20 million and $21 million 
 
 Johnston told of the benches, the plants and the mayor in 2015.
 
-Later bookings on the same order carry the United States as the place of work, so they are not in the count for Haiti ([all bookings](tables/the_order.tsv)). [All passages with their places](tables/passages.tsv).
+Later bookings on the same order carry the United States as the place of work, so they are not in the count for Haiti. With them, the whole order comes to $65,681,017.74 ([all bookings](tables/the_order.tsv)). [All passages with their places](tables/passages.tsv).
 
 ## What speaks against a big reading
 
-1. **An address isn't the place where the money was spent.** The groups on the list can hire Haitian staff, buy from Haitian firms and pass money on. For what they pass on there is a second list, of sub-awards, which the first recipients report themselves. On it are 320 lines with an address in Haiti for the awards counted here, from January 2011 to September 2019, together $79,975,761.36 ([table](tables/passed_on.tsv)). Some lines repeat or update an earlier one. With only the largest line of each sub-award it is $65,369,711.71. With all 320 lines, addresses in Haiti would come to 5.83 cents of each dollar. That list has no line before 2011, and nobody here checked whether it is complete. Wages are not on it.
-2. **8.64 cents of each dollar have no name.** If all of it were Haitian, the share would be 11.29 cents, and 14.48 cents with the sub-awards of point 1. Nothing says that it is. Two of the three labels say FOREIGN and come to $15,144,910.10. If all of that were Haitian, the share would be 3.25 cents.
+1. **An address isn't the place where the money was spent.** The groups on the list can hire Haitian staff, buy from Haitian firms and pass money on. For what they pass on there is a second list, of sub-awards, which the first recipients report themselves. On it are 320 lines with an address in Haiti for all the awards counted here, not only for the groups in the ranking, from January 2011 to September 2019, together $79,975,761.36 ([table](tables/passed_on.tsv)). Some lines repeat or update an earlier one. With only the largest line of each sub-award it is $65,369,711.71. With all 320 lines, addresses in Haiti would come to 5.83 cents of each dollar. That list has no line before 2011, and it may not be complete. Wages are not on it.
+2. **8.64 cents of each dollar have no name in the field for the receiver.** Some descriptions do name a company. If all of it were Haitian, the share would be 11.29 cents, and 14.48 cents with the sub-awards of point 1. Nothing says that it is. Two of the three labels say FOREIGN and come to $15,144,910.10. If all of that were Haitian, the share would be 3.25 cents.
 3. **The share rose,** from 1.17 cents in the budget years 2010 to 2014 to 4.74 cents in 2015 to 2019. In the same time the share without a name fell from 13.01 to 2.43 cents. If all of the nameless money were Haitian, it would be 14.18 cents in the first half and 7.17 in the second. So the files show a rise, and no cause for it.
 4. **The Haitian government may be missing.** No body of the Haitian government is among the names. If USAID had agreements with it that aren't in these files, they are not counted.
 5. **The work on the nameless order was in Haiti,** and the inspector general credits it with helping about 1,250 families and the parliament.
@@ -122,6 +122,7 @@ Later bookings on the same order carry the United States as the place of work, s
 8. **A Haitian address isn't Haitian ownership.** CEMEX Haiti, with $7.0 million, is counted as Haitian. The government's file names a foreign parent for it on some entries.
 9. **Not all of it is earthquake relief.** The budget year 2010 began on October 1, 2009. $37,217,574.00 of it was committed before the earthquake of January 12, 2010. None of that had an address in Haiti.
 10. **Haiti isn't the lowest of the six countries.** The best two of them have less than five cents.
+11. **Loan guarantees are left out.** Six times in the ten years USAID guaranteed part of the loans of a lender with an address in Haiti. The file books them at zero dollars and estimates their cost to the government at $8,324,991.00. With that on both sides, addresses in Haiti would come to 2.97 cents of each dollar, and six named recipients would stand above them, not eight ([table](tables/loan_guarantees.tsv)).
 
 ## Check it
 
@@ -134,4 +135,4 @@ sha256sum -c MANIFEST.sha256
 
 Success ends with `count: PASS`. The program adds up all 3,521 actions again. With the saved files, `--papers FOLDER` also counts from the government's rows and finds every quotation in its document. [Addresses and file hashes](sources.tsv).
 
-The rows are USAspending.gov's prime award transactions with USAID as the awarding agency and Haiti as the primary place of performance: contracts, grants, loans and other assistance. Each transaction counts once, though some yearly files hold it twice.
+The rows are USAspending.gov's prime award transactions with USAID as the awarding agency and Haiti as the primary place of performance: contracts, grants, loans and other assistance, each with the dollars in the column for the amount committed. Each transaction counts once, though some yearly files hold it twice.

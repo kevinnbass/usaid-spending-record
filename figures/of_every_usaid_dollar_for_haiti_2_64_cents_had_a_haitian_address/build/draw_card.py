@@ -102,7 +102,7 @@ def draw():
         v = float(r['dollars'])
         haiti, none = 'in Haiti' in r['recipient'], r['recipient'] == 'No name given'
         col = RUST if haiti else 'hatch' if none else SAND
-        name = f"All {r['name in the government file'].split()[0]} names in Haiti together" if haiti else 'No name given' if none else {'International Organization for Migration': 'Int. Organization for Migration'}.get(r['recipient'], r['recipient'])
+        name = f"All {r['name in the government file'].split()[0]} names in Haiti together" if haiti else 'No name in the receiver field' if none else {'International Organization for Migration': 'Int. Organization for Migration'}.get(r['recipient'], r['recipient'])
         if haiti:
             d.rectangle((L-40, y-8, RR+40, y+thick+8), fill='#f6e3d9')
         t(x0-36, y+58, name, 68, 800 if haiti else 600, RUST if haiti else INK, a='r')
@@ -121,10 +121,10 @@ def draw():
     amount = lambda v: f'${v:,.0f}' if v < 1e6 else f'${v/1e6:.1f} million'
     need(first['budget year'] == '2010' and len(Y) == 10, 'the years')
     t(L, y+112, f"In the budget year of the earthquake, it was {amount(float(first['address in Haiti, dollars']))} of ${float(first['dollars'])/1e6:.0f} million", 100, 780, width=RR-L)
-    t(L, y+196, f"Committed in each budget year. The earthquake was on Jan. 12, 2010. In 2010, {float(first['no name given, cents of each dollar']):.0f} cents of each dollar had no name.", 66, 500, SEC, width=RR-L)
+    t(L, y+196, f"Committed by budget year. Earthquake: Jan. 12, 2010. In 2010, {float(first['no name given, cents of each dollar']):.0f} cents of each dollar had no name in the receiver field.", 66, 500, SEC, width=RR-L)
     ky = y+284
     x = L
-    for kind, words in ((RUST, 'address in Haiti'), ('hatch', 'no name given'), (SAND, 'named, address elsewhere')):
+    for kind, words in ((RUST, 'address in Haiti'), ('hatch', 'no name in the receiver field'), (SAND, 'named, address elsewhere')):
         bar(x, ky-50, x+64, ky+8, kind)
         x += 64+22
         x += t(x, ky, words, 64, 520, SEC)+80
@@ -147,10 +147,12 @@ def draw():
     y += 14
     rule(y)
 
-    t(L, y+112, 'A $41 million order without a name was for Chemonics', 100, 780, width=RR-L)
+    t(L, y+112, 'An order without a name was for Chemonics: $41 million in 2011', 100, 780, width=RR-L)
     y += 192
     o = [r['words'] for r in table('passages') if r['saved file'] == 'award.json']
     need(sum(float(r['dollars']) for r in table('the_order') if r['country of the work in the file'] == 'Haiti') == 41e6, 'the order')
+    order = sum(float(r['dollars']) for r in table('the_order'))
+    t(RR, y, f'The whole order: ${order/1e6:.1f} million', 66, 520, SEC, a='r')
     n = t(L, y, 'Recipient: ', 66, 520, SEC)
     n += t(L+n, y, o[0], 66, 720)
     y += 80
@@ -167,7 +169,7 @@ def draw():
         y += 34+q.height
     y += 36
     rule(y)
-    y = para(L, y+76, 'An address never says where the money was spent: these groups can hire and buy in Haiti, and they reported passing on up to $80 million to Haitian addresses. This program helped move about 1,250 families out of two camps. Committed money, less what was taken back.', 64, RR-L, 500, SEC, 1.22, serif=False)
+    y = para(L, y+76, 'An address never says where the money was spent: these groups can hire and buy in Haiti, and across all awards, recipients reported passing on up to $80 million to Haitian addresses. This program helped move about 1,250 families out of two camps. Committed money, less what was taken back, without loan guarantees.', 64, RR-L, 500, SEC, 1.22, serif=False)
     y = para(L, y+4, 'Sources: USAspending.gov; USAID Office of Inspector General, Sept. 26, 2012, page 6. Jake Johnston wrote about this money first, in The Nation, Jan. 21, 2015.', 62, RR-L, 480, MUTE, 1.22, serif=False)
     return im.crop((0, 0, W, int(y-10)))
 
