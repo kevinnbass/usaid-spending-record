@@ -20,6 +20,14 @@ USAID decided on $1.65 billion in costs that auditors had questioned, April 2009
 
 Folder: [figures/usaid_graded_its_own_homework/](figures/usaid_graded_its_own_homework/) · [LIMITS](figures/usaid_graded_its_own_homework/LIMITS.md)
 
+### USAID paid six allies in cash, and the poorest got food
+
+![Two bars of equal length. Cash: Jordan, Israel, Pakistan and Egypt fill almost all of it, and the 20 poorest countries are a sliver of under 1 percent. Food: the 20 poorest countries fill 55 percent.](figures/usaid_paid_six_allies_in_cash_and_the_poorest_in_food/CARD.png)
+
+In budget years 2001 to 2024 USAID paid out $12.5 billion labeled "Budget support", money for a foreign government's own budget. Jordan, Israel, Pakistan, Egypt, Turkey and Tunisia got 98.6 percent of it, the 20 poorest countries 0.8 percent. Of the food aid under Title II the 20 poorest got 55.4 percent. With all 155 activities, the laws that name the cash, and every wider count. Against it: $25.1 billion for Ukraine's budget carries another label, and with every label the six got 32.3 percent, with Ukraine 92.6; per person the poorest countries got more American aid than the others.
+
+Folder: [figures/usaid_paid_six_allies_in_cash_and_the_poorest_in_food/](figures/usaid_paid_six_allies_in_cash_and_the_poorest_in_food/) · [LIMITS](figures/usaid_paid_six_allies_in_cash_and_the_poorest_in_food/LIMITS.md)
+
 ### USAID's money for Ethiopia grew between two food thefts
 
 ![13 bars, 2012 to 2024, with 2015 and 2023 in red, over a cut of the hearing's page](figures/american_food_aid_in_ethiopia_was_stolen_on_an_industrial_scale_and_then_again/CARD.png)

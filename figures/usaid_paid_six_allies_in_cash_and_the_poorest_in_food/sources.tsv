@@ -1,0 +1,19 @@
+id	paper	address	file	sha256
+S1	ForeignAssistance.gov, the government's complete spending file, rows managed by USAID, build of September 2, 2026	https://foreignassistance.gov/data		
+S2	Department of State, 22 CFR 120.23, April 1, 2025	https://www.govinfo.gov/content/pkg/CFR-2025-title22-vol1/xml/CFR-2025-title22-vol1-sec120-23.xml	cfr_2025_120_23.xml	3edcff03f132632ae816c0ad2aea16d4bd525ca69568ce163854548c6f7f38e6
+S3	World Bank, income per person, Atlas method, all years	https://api.worldbank.org/v2/country/all/indicator/NY.GNP.PCAP.CD?format=json	wb_gni_atlas.json	10ccd3b802610fec0095278a5b8a949e620e233ad501ff2f067f5077e1386fd5
+S4	Public Law 107-115, January 10, 2002	https://www.govinfo.gov/content/pkg/PLAW-107publ115/html/PLAW-107publ115.htm	law_107publ115.htm	a0d63523d93ae442dd8e5ecc0170f2835432c188dd677ffc7a73133030d3940a
+S5	Public Law 117-328, December 29, 2022	https://www.govinfo.gov/content/pkg/PLAW-117publ328/html/PLAW-117publ328.htm	law_117publ328.htm	a5f090f4e688ffb6d8642a0752d5f05bd63e3e4a0564056f4ae6eba2389cd204
+S6	Public Law 118-47, March 23, 2024	https://www.govinfo.gov/content/pkg/PLAW-118publ47/html/PLAW-118publ47.htm	law_118publ47.htm	4a1f78da4e44c5f1c5ea358ad4a68913523df9f3fe305a22f3ee9c6bbb7cd52c
+S7	Public Law 119-75, February 3, 2026	https://www.govinfo.gov/content/pkg/PLAW-119publ75/html/PLAW-119publ75.htm	law_119publ75.htm	19a5a1381da28fc6f7b69f60f69ab42ffeebdf333964225f53fcd667e89d36a1
+S8	Clerk of the House, roll call 244, July 15, 2026	https://clerk.house.gov/evs/2026/roll244.xml	clerk_2026_roll244.xml	226f898483fd7809ebeca38a305a92d1a98cf78a766d9e75c8e7b25a8f47a859
+S9	Congressional Research Service, R40213, January 10, 2022	https://www.everycrsreport.com/reports/R40213.html	crs_R40213.html	e943e6069403d5940e73f28babc36e0df332395c259da761ccb9879e09fb7e2b
+S10	OECD, table DAC2A, aid of the United States by country	https://data-explorer.oecd.org/	dac2a_usa.csv	931aee82cbe93067ca9a654828d84f67edb9b084c11ead7d44ea1e8554e5cdb6
+S11	OECD, Creditor Reporting System, HIV money of the United States by country	https://data-explorer.oecd.org/	crs_hiv.csv	b4178d73be64955f50a8450d8a1819afde991a7b77348fac2a185504c501218e
+S12	OECD, Creditor Reporting System, budget support of the United States by country	https://data-explorer.oecd.org/	crs_budget_support.csv	20dfa6d13db605a286e4c72b76846a96f7e04828308063294c249ec17acea6b2
+S13	World Bank, population	https://api.worldbank.org/v2/country/all/indicator/SP.POP.TOTL?format=json	wb_SP.POP.TOTL.json	9af01a1f8d55d87596cdef282401e700d3b59bda1a110f8a0c65f8c8f48385a9
+S14	World Bank, income per person in 2025, updated December 16, 2026	https://api.worldbank.org/v2/country/all/indicator/NY.GNP.PCAP.CD?format=json&date=2025	wb_gni_2025.json	c533c21397cd269c0cf5e634a28e89bd0ad48fe5b229e64915346a518c632a8f
+S15	Congressional Research Service, IF10183, December 18, 2026	https://www.everycrsreport.com/reports/IF10183.html	IF10183_20261218.html	17de8ce695e54d4d31ea80c7ee271d3244001c20f494e60205eaa172485d4181
+S16	KFF, on the American HIV program (26 million lives, the program's own figure)	https://www.kff.org/global-health-policy/the-u-s-presidents-emergency-plan-for-aids-relief-pepfar/	kff_pepfar.html	8c2905036ffca6b338f7bd6783523a47fb250a34807680bd8c6e6587b09b27db
+S17	Congressional Research Service, RL33546, "Jordan: Background and U.S. Relations", October 20, 2026	https://www.everycrsreport.com/reports/RL33546.html	RL33546.html	44c714dfc1be62bdeda0dd3135f9748e0cc93dfc0d3f57d04877049d5b909633
+S18	Clerk of the House, roll call 549, December 23, 2022	https://clerk.house.gov/evs/2022/roll549.xml	clerk_2022_roll549.xml	0399565d68014a253603840221aeefdef881c4fbeeb0a6e6f3dd2c25ce1c916a
