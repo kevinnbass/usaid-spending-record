@@ -2,12 +2,30 @@
 
 ![One large number, $2 billion, over bars for the three countries with the most, Afghanistan far ahead, and a cut from the inspector general's final report with the words "to keep the facade of democracy intact" marked](CARD.png)
 
+Also on this page: [the "Political Party Development Program" in Pakistan](#pakistans-political-parties-a-program-of-242-million).
+
 In fiscal years 2001 to 2025 USAID committed $2,075.2 million under the purpose "Elections" in the government's own ledger. $559.1 million of it, 26.9%, is for Afghanistan. The ledger names 95 countries and territories.
 
 | Purpose on the ledger | Committed | Paid out |
 | --- | ---: | ---: |
 | Elections | $2,075.2 million | $2,056.3 million |
 | Legislatures and political parties | $960.4 million | $952.6 million |
+
+## Pakistan's political parties: a program of $24.2 million
+
+![USAID paid $24.2 million for a 'Political Party Development Program' in Pakistan. One bar a fiscal year, payments less money booked back: 2011 $398,275, 2012 $2,872,535, 2013 $4,333,652, 2014 $3,308,406, 2015 $2,669,002, 2016 $3,578,140, 2017 $4,084,341, 2018 $3,344,539. In 2019 and 2020, $350,901 more was booked back than paid. $18.3 million is filed under legislatures and political parties, $5.9 million under elections. Source: ForeignAssistance.gov, dataset of September 2, 2026.](CARD__v2.png)
+
+USAID paid $24,237,989 for the "Political Party Development Program" in Pakistan, on the government's own ledger, payments less money booked back, fiscal 2011 to 2020. The partner is the National Democratic Institute. The aim, in the words of USAID's inspector general: "To help Pakistan's political parties become more effective and responsive to local concerns".
+
+![USAID on its Political Party Development Program in Pakistan, September 21, 2015. A cut from the page, with this sentence marked: 'PWGs have developed 62 policies, 40 of which have been incorporated into party platforms and five have been proposed as provincial legislation.' Under it: USAID's own count in 2015: 40 of the 62 policies that party members drafted in the program went into party platforms. Five were proposed as provincial laws. PWGs are the program's policy working groups, Pakistani party leaders and grassroots members. Source: USAID's answer in its inspector general's audit of October 26, 2015, page 24.](CARD__v3.png)
+
+What came of it, by USAID's own count of September 21, 2015: party members drafted 62 policies in the program's working groups. 40 went into party platforms, and five were proposed as provincial legislation. USAID gave this count in its answer to an audit by its inspector general. The audit itself says that "program activities largely stalled", and that at the midpoint it was "doubtful the program would achieve its objectives".
+
+- **The tables behind the chart:** [by year](tables/pakistan_by_year.tsv), [by purpose](tables/pakistan_by_purpose.tsv), [the sums](tables/pakistan_sums.tsv), [all 119 ledger rows of the program](tables/pakistan_rows.tsv).
+- **Two purposes:** $18.3 million is filed under "Legislatures and political parties", the part in the table of [the largest activities](tables/largest_activities.tsv). $5.9 million is filed under "Elections" and is in the $43.0 million for Pakistan below.
+- **The sources:** the dataset of [ForeignAssistance.gov](https://foreignassistance.gov/data) as built on September 2, 2026, and the [audit of October 26, 2015](https://oig.usaid.gov/sites/default/files/2018-06/g-391-16-001-p.pdf), pages 2, 3 and 24 (S1 and S12 in [sources.tsv](sources.tsv)).
+- **What it does not show:** that Americans wrote the parties' policies, or that USAID backed one party. See [LIMITS.md](LIMITS.md).
+- **The cards in words:** [the chart](ALT__v2.txt), [the marked page](ALT__v3.txt).
 
 ## The ten countries with the most, elections only
 
@@ -49,7 +67,7 @@ curl -sS --fail https://s3.amazonaws.com/files.explorer.devtechlab.com/us_foreig
 python3 -IB build/count.py --check
 ```
 
-`extract.py` prints the hash of the file it read and says whether the rows are the same. A later build can give slightly different numbers.
+`count.py` also adds up the 119 rows of the program in Pakistan. `extract.py` prints the hash of the file it read and says whether the rows are the same. A later build can give slightly different numbers.
 
 ## Draw the card again
 
@@ -59,3 +77,12 @@ python3 -IB build/draw_card.py
 ```
 
 It checks every file against `MANIFEST.sha256`, takes the numbers from the tables, draws the card and compares it with this one. The last line is `card: PASS`. It needs no other folder and no network. The card was drawn with Python 3.14.4 and pillow 12.1.1. With another version of pillow the picture may differ by a few pixels. `page/CUT.png` is a cut from Special Inspector General for Afghanistan Reconstruction, Final Report, December 2025, page 87, https://mwi.westpoint.edu/wp-content/uploads/2026/02/sigar-final-report-1.pdf. Whole lines of page 97, rendered from the PDF at 432 dots an inch, nothing set anew. The hash of the page and the place of the cut are in `page/CUT.json`.
+
+The two cards on Pakistan, from the tables here and a cut from page 24 of the audit:
+
+```sh
+python3 -IB build/pakistan/draw.py chart OUT.png
+python3 -IB build/pakistan/draw.py page OUT.png
+```
+
+Each says whether the picture is the same as the card here, pixel for pixel. `build/pakistan/passage.png` is the cut, drawn from the PDF at 400 dots an inch. The end of the sentence before is white in it. Its place on the page is in `build/pakistan/passage.json`.

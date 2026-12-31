@@ -13,3 +13,13 @@
 - "Sudan (former)" is the ledger's name for Sudan before South Sudan became a country of its own in 2011, and it stands beside Sudan and South Sudan.
 - "Committed" is what the ledger calls obligations. "Paid out" is what it calls disbursements. Money taken back is already subtracted.
 - Congress appropriated the money, under presidents of both parties.
+
+## The program in Pakistan
+
+- **Nothing here says that Americans wrote the policies of Pakistan's parties.** USAID says that the program's working groups "bring together party leadership and grassroots members to cooperatively draft policies based on research" (audit of October 26, 2015, page 24).
+- **40 of 62 is USAID's own count.** It stands in USAID's answer to the audit, not in the findings of the inspector general. The audit says that "program activities largely stalled, and it was doubtful the program would achieve its objectives based on its progress at the midpoint" (page 3). USAID answered that the auditors' field work came "just after a six month hiatus" caused by the elections of 2013 (page 24).
+- **Proposed is not passed.** USAID counts five policies as "proposed as provincial legislation". On page 25 it names policies "that went on to be incorporated into provincial legislation and policies", and does not say whether they are among the five.
+- **It was not a program for one party.** USAID says that it "worked with the 10 major political parties in Pakistan" (page 24). The audit counts 11 of 12 selected parties that took part by the end of the second year (page 4).
+- **The $24.2 million is what USAID paid for the whole program,** through the National Democratic Institute. The ledger does not show what reached any party.
+- **The years are net.** Each is payments less money booked back. In fiscal 2019 and 2020 $370,119 was booked back and $19,218 paid, so the bars of 2011 to 2018 add up to $24,588,890, and $24,237,989 remains.
+- **A check from outside:** the audit has $14.6 million obligated and $10.9 million disbursed as of September 2014 (page 2). The ledger's rows to September 30, 2014 add up to $14,628,143 and $10,912,868.
