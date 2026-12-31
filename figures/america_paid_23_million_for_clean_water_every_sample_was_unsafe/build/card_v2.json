@@ -1,0 +1,22 @@
+{
+ "title": "America paid $23 million for clean water. *Every sample was unsafe.*",
+ "sub": "USAID's water system in Jacobabad, Pakistan, tested for its inspector general in November 2024",
+ "passage": [
+  {
+   "crop": "crops_v2/inspectors.png",
+   "yellow": [
+    [
+     75,
+     211,
+     702,
+     300
+    ]
+   ],
+   "says": "OIG's independent water testing results indicated that water was ==unsafe for drinking.== ==All 18 water samples== that the independent laboratories tested had ==unacceptable levels of E-coli or coliform,== and the residual chlorine level was almost nonexistent."
+  }
+ ],
+ "foot": [
+  "One round of tests, at seven houses and three tanks. The report's text says 18 samples, its tables show 19 results, all unsafe. The city ran the system from April 2021. Some residents praised the water. USAID said it was too early to judge.",
+  "Source: audit of USAID's inspector general, March 4, 2025. The yellow is ours."
+ ]
+}

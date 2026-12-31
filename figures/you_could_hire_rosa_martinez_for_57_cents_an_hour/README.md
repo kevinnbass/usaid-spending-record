@@ -2,6 +2,12 @@
 
 ![Bars to scale: the ad asked 57 cents an hour in 1990 and 33 cents in 1991, the American minimum wage was $3.80 and then $4.25. Beside them two cut-outs of the Congressional Record with the words of the ad. Below, USAID's sentence on over $100 million for the foundation behind the ad, USAID's answer that it did not pay for the ad, and the sixteen days from 60 Minutes to the debate of 1992.](CARD.png)
 
+**A second card, one point only:**
+
+![A USAID-backed foundation advertised a seamstress for 57 cents an hour](CARD__v2.png)
+
+[That card in words](ALT__v2.txt). Draw it again: `python build/bigcard.py build/card_v2.json CARD__v2.png`.
+
 [The card in words](ALT.txt) · [What this page does not show](LIMITS.md) · [390 px](preview390.png) · [430 px](preview430.png) · [1000 px](preview1000.png)
 
 An ad offered American clothing makers a seamstress in El Salvador for 57 cents an hour. The foundation that placed it, FUSADES, had over $100 million from USAID. USAID said that it did not pay for the ad.

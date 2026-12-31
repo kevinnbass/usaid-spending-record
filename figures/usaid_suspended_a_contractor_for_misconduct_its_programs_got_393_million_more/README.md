@@ -2,6 +2,12 @@
 
 ![Bars by fiscal year for the same 68 awards: gray for what USAID signed with the Academy for Educational Development, black for what it signed with the Academy while it was suspended, $31 million, rust for what it signed with FHI 360, $393 million, 2010 to 2016. Below, the twelve awards with the most new money, a marked cut-out on the suspension, and the inspector general's words on the $100 million award and on the hired relatives.](CARD.png)
 
+**A second card, one point only:**
+
+![USAID suspended a contractor for misconduct. Its programs got $393 million more](CARD__v2.png)
+
+[That card in words](ALT__v2.txt). Draw it again: `python build/bigcard.py build/card_v2.json CARD__v2.png`.
+
 [The card in words](ALT.txt) · [What this page does not show](LIMITS.md) · [390 px](preview390.png) · [430 px](preview430.png) · [1000 px](preview1000.png)
 
 In December 2010 USAID suspended the Academy for Educational Development (AED), a nonprofit. In 2011 another nonprofit, FHI, purchased its assets and programs and renamed itself FHI 360. **68 USAID awards of the Academy went on under the new owner's name, and from July 1, 2011 USAID signed $393,468,261 more on them**, after subtracting what it took back. 45 of the 68 got more. That is what USAID signed, not what it paid. FHI 360 didn't commit the Academy's misconduct.

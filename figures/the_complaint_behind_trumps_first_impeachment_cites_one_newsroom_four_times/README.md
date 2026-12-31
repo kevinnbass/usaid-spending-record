@@ -2,6 +2,12 @@
 
 ![Left, a bar for each year from 2013 to 2024: the part of the newsroom's revenue that came from governments, from 39 cents of every dollar in 2023 to 84 cents in 2016, 56 cents over all twelve years. Below, three USAID agreements for its work: 2008, 2011 and 2022. Right, cut-outs of footnotes 4, 9, 10 and 11 of the whistleblower's letter with the newsroom's name marked, and of the lawsuit with the names Journalism Development Network and Donald Trump marked.](CARD.png)
 
+**A second card, one point only:**
+
+![The Trump impeachment complaint cites a newsroom your taxes helped pay for](CARD__v2.png)
+
+[That card in words](ALT__v2.txt). Draw it again: `python build/bigcard.py build/card_v2.json CARD__v2.png`.
+
 [The card in words](ALT.txt) · [What this page does not show](LIMITS.md) · [390 px](preview390.png) · [430 px](preview430.png) · [1000 px](preview1000.png)
 
 The newsroom is the Organized Crime and Corruption Reporting Project, OCCRP. Its legal body is Journalism Development Network, Inc., in Baltimore. From 2013 to 2024 it reported **$70,688,629 of government grants in $125,986,880 of revenue, 56 cents of every dollar**. After President Trump froze foreign aid in January 2025, it sued him.

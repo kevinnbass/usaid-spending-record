@@ -1,0 +1,22 @@
+{
+ "title": "A USAID-backed foundation advertised a seamstress for *57 cents an hour*",
+ "sub": "The ad to American clothing makers, as Congressman Slattery quoted it in the House on Sept. 30, 1992. USAID gave the foundation, FUSADES, over $100 million.",
+ "passage": [
+  {
+   "crop": "crops_v2/ad_57.png",
+   "yellow": [
+    [
+     300,
+     290,
+     301,
+     291
+    ]
+   ],
+   "says": "of the ads went like this: Rosa Martinez produced apparel for U.S. markets on her sewing machine in El Salvador. ==You can hire her for 57 cents an hour.== Rosa is more than just colorful. She and her co-workers are known for their industriousness. They make El Salvador one of the best buys. The ad was ==funded by FUSADES,== an El Savadoran export promotion group that is almost entirely funded by U.S. tax dollars,"
+  }
+ ],
+ "foot": [
+  "USAID said that it did not pay for this ad. It and the foundation disavowed it, and the ad was canceled. The $100 million was for everything the foundation did. No record here says that Rosa Martinez was a real person.",
+  "Congressional Record, page 29078. The yellow is ours."
+ ]
+}

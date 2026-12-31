@@ -2,6 +2,12 @@
 
 ![One large number, $6.1 million, over a line on the twelve judges](CARD.png)
 
+**A second card, one point only:**
+
+![USAID committed $6.1 million to Vermont Law School for Chinese environmental law](CARD__v2.png)
+
+[That card in words](ALT__v2.txt). Draw it again: `python build/bigcard.py build/card_v2.json CARD__v2.png`.
+
 In fiscal years 2006 to 2012 USAID committed $6,100,000 to Vermont Law School under the country China. The activity is called "Partnership for Environmental Law in China".
 
 The school's newsletter of fall 2012 tells of a four-week study tour in the summer for "12 senior judges from across China" and three instructors of China's National Judges College. For the first two weeks they had classes in Vermont. Then they met judges and agencies in New York, Washington and San Francisco.

@@ -2,6 +2,12 @@
 
 ![Two marked passages of the 2012 audit, on the chicken houses that never housed chickens and on the unfinished training center. Below, bars for what USAID signed with Mercy Corps in each budget year: $504 million in the 4 years and 8 months before the audit, $1.9 billion in the 14 years and 3 months after it, for work all over the world, $1.25 billion of that in cooperative agreements. Signed is not paid.](CARD.png)
 
+**A second card, one point only:**
+
+![USAID paid for four chicken houses. Mercy Corps forgot the water](CARD__v2.png)
+
+[That card in words](ALT__v2.txt). Draw it again: `python build/bigcard.py build/card_v2.json CARD__v2.png`.
+
 [The card in words](ALT.txt) · [What this page does not show](LIMITS.md) · [390 px](preview390.png) · [430 px](preview430.png) · [1000 px](preview1000.png)
 
 USAID paid the charity Mercy Corps for a project of $81,600 to build four chicken houses in Abyei, an area on the border of Sudan and South Sudan. USAID's inspector general wrote in [an audit of May 25, 2012](https://oig.usaid.gov/sites/default/files/2018-06/4-668-12-009-p.pdf) that they never housed chickens, "in part because Mercy Corps forgot to include a water source." After the audit, USAID signed **$1,914,318,664** more with Mercy Corps, for work all over the world: new money minus money taken back. Signed is not paid. **$1,249,547,144** of that was in cooperative agreements, the form that both programs in the audit had. In such an agreement USAID has less control than in a contract.

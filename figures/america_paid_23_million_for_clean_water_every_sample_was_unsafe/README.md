@@ -2,6 +2,12 @@
 
 ![The card: on top the fact sheet of USAID with "reliable, clean drinking water directly to the homes" marked. Left, the results of two laboratories for seven houses and three water tanks: UNSAFE in all 19 results, one field without enough water to test. Right, the report's words on the samples and its photo of a donkey pulling a cart of blue water jugs. Below: 1 of 4 engineers, 0 of 2 electricians, 1 percent of the costs covered by water bills, 33 percent planned.](CARD.png)
 
+**A second card, one point only:**
+
+![America paid $23 million for clean water. Every sample was unsafe.](CARD__v2.png)
+
+[That card in words](ALT__v2.txt). Draw it again: `python build/bigcard.py build/card_v2.json CARD__v2.png`.
+
 [The card in words](ALT.txt) · [What this page does not show](LIMITS.md) · [390 px](preview390.png) · [430 px](preview430.png) · [1000 px](preview1000.png)
 
 USAID built a water system for Jacobabad, Pakistan, at a cost to the U.S. government of $23 million. USAID's inspector general, its independent watchdog, had the water tested in November 2024. **All 19 results of the two laboratories say "Unsafe for drinking"** ([audit](https://oig.usaid.gov/sites/default/files/2025-03/Final%20Audit%20Report-Construction%20Sustainability%20USAIDPakistan%20Did%20Not%20Ensure%20That%20Recipients%20Could%20Use%20Operate%20and%20Maintain%20the%20Selected%20Water%20Supply%20System%20and%20Schools%20as%20Intended.pdf), March 4, 2025, pages 19 and 20 as printed).
