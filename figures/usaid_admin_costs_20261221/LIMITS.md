@@ -1,7 +1,7 @@
 # Limits
 
 - The amounts are obligations: money committed, net of money taken back. Paid out, the comparison is the same, 2.57 times.
-- The labels are the government's. No page we found defines "Direct Administrative Costs" in those words. The README quotes the two nearest official definitions.
+- The labels are the government's. No official definition of "Direct Administrative Costs" in those words is on record here. The README quotes the two nearest official definitions.
 - The label covers more than office work. The Congressional Research Service writes that all salaries of USAID's direct hires count as administrative, "including when those employees are working to oversee a project activity".
 - It holds USAID's operating expenses. By the international label "Operating Expenses" these are $46.61 billion.
 - It covers more than USAID's own staff. Of the $51.65 billion, $20.19 billion has USAID itself as the partner, $6.04 billion the State Department, $2.02 billion the Department of Agriculture and $1.76 billion the General Services Administration. The rest is companies, charities and others.

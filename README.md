@@ -61,6 +61,14 @@ In the budget years 2010 to 2019 USAID committed 2,506,463,010.89 dollars to wor
 
 Folder: [figures/of_every_usaid_dollar_for_haiti_2_64_cents_had_a_haitian_address/](figures/of_every_usaid_dollar_for_haiti_2_64_cents_had_a_haitian_address/) · [LIMITS](figures/of_every_usaid_dollar_for_haiti_2_64_cents_had_a_haitian_address/LIMITS.md)
 
+### The third-biggest thing USAID funded was USAID
+
+![Bars: what USAID committed from 2001 to 2025 by the government's own 40 labels. Emergency relief 103 billion dollars, HIV/AIDS 73, its own overhead 52, then all others; clean water is number 17 with 6.1](figures/the_third_biggest_thing_usaid_funded_was_usaid/CARD.png)
+
+$52 billion for "Direct Administrative Costs" from 2001 to 2025, more than for clean water, basic education and the health of mothers and children together. Against it: the overhead also pays staff who oversee projects, and it is 10.7 percent of the whole.
+
+Folder: [figures/the_third_biggest_thing_usaid_funded_was_usaid/](figures/the_third_biggest_thing_usaid_funded_was_usaid/) · [LIMITS](figures/the_third_biggest_thing_usaid_funded_was_usaid/LIMITS.md)
+
 ### A family of four's share of 25 years of USAID was $6,024.
 
 ![Title: A family of four's share of 25 years of USAID was $6,024. What USAID committed from 2001 to 2025, split evenly among everybody in America. One square is one week of groceries for a family of four, at the Department of Agriculture's price, $237.10. Panel 1, three shares: 25 years of USAID, $483 billion, $6,024, 25 weeks of groceries, one a year; overhead, $52 billion with the salaries of USAID's staff, label "Direct Administrative Costs", $641, almost 3 weeks of groceries (19 days); filed under water, $6 billion, label "Water Supply and Sanitation", $76, a third of a week of groceries (2 days). Overhead and water are parts of the $6,024. Of USAID's 40 labels only two are larger than overhead: emergency relief ($1,273) and HIV/AIDS ($905). Panel 2, bars for one year's share in dollars of each year: 2001 98, 2002 129, 2003 163, 2004 166, 2005 156, 2006 139, 2007 156, 2008 182, 2009 214, 2010 226, 2011 204, 2012 233, 2013 219, 2014 223, 2015 241, 2016 239, 2017 252, 2018 244, 2019 257, 2020 316, 2021 358, 2022 497, 2023 504, 2024 417, 2025 192. In 2025 dollars it rose from $169 in 2001 to $531 in 2023, and all 25 years come to $7,807. Foot: no real family got this bill, some pay far more in taxes and some far less; it is $241 a year; committed money, less what was taken back; paid out, the share is $5,857; overhead isn't waste, it also pays staff who oversee projects; some water, as in refugee camps, is filed under emergency relief; budget years; USAID was wound down in 2025.](figures/a_family_of_fours_share_of_25_years_of_usaid_was_6024_dollars/CARD.png)
