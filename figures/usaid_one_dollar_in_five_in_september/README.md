@@ -6,6 +6,14 @@ The government's budget year begins on October 1 and ends on September 30. In fi
 
 In 18 of USAID's last 20 years, fiscal 2006 to 2025, no month had more.
 
+**A second card, September alone, year by year:**
+
+![USAID committed over $3 billion every September, 14 years running. Fourteen bars, fiscal 2011 to 2024, from $3.3 billion in 2013 to $8.4 billion in 2024](CARD__v2.png)
+
+[That card in words](ALT__v2.txt) · [the numbers by year](tables/by_year.tsv) · [the numbers by month](tables/by_month_and_year.tsv). The least of the 14 is fiscal 2013 with $3,259.9 million, the most is fiscal 2024 with $8,439.9 million. July 2024 was the next largest month of that year, with $7,191.6 million. The source is the same file of ForeignAssistance.gov, as built on September 2, 2026 (S1 in [sources.tsv](sources.tsv)).
+
+**All 25 years, month by month:**
+
 | Month | Committed, lowest count | Committed, full count | Paid out, lowest count | Paid out, full count |
 | --- | ---: | ---: | ---: | ---: |
 | October | 3.4% | 3.4% | 6.9% | 7.0% |
@@ -89,3 +97,12 @@ python3 -IB build/draw_card.py
 ```
 
 It checks every file against `MANIFEST.sha256`, takes the numbers from the tables, draws the card and compares it with this one. The last line is `card: PASS`. It needs no other folder and no network. The card was drawn with Python 3.14.4 and pillow 12.1.1. With another version of pillow the picture may differ by a few pixels. `page/CUT.png` is a cut from page 4 of the inspector general's paper, https://oig.usaid.gov/sites/default/files/2021-03/Lessons%20from%20USAIDs%20FY%202019%20Budget%20Process.pdf . The sentence begins in the middle of a line, so the card shows it in two pieces at one scale, nothing set anew. The color under the words is ours. The hash of the paper and the place of the cut are in `page/CUT.json`. The columns come from `tables/by_month.tsv`, column `lowest_count_share_of_all_25_years_pct`.
+
+The second card is drawn from `tables/by_year.tsv` and `tables/by_month_and_year.tsv`:
+
+```sh
+python3 -IB build/card_v2/draw.py OUT.png
+python3 -IB build/card_v2/draw.py --check
+```
+
+The first line writes the picture to `OUT.png`. The second counts every number on that card and in the text under it again, draws the card and compares it with `CARD__v2.png`. Its last line is `card v2: PASS`.

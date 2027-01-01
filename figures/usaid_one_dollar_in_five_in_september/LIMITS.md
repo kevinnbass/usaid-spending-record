@@ -10,3 +10,10 @@
 - The ledger dates most entries by the first of the month. So weeks and days cannot be counted.
 - "Committed" is what the ledger calls obligations, "paid out" is what it calls disbursements. Money taken back is already subtracted, so a month can be below zero.
 - The government's file also has lines for USAID after fiscal 2025. They are not counted here.
+
+## The second card
+
+- **The 14 years are fiscal 2011 to 2024.** The run is longer: every September from fiscal 2006 to 2010 was over $3 billion too. It ended in fiscal 2025, when September was below zero.
+- **September was not always the largest month.** In fiscal 2022 July had $6,939.7 million and August $8,283.1 million, against $6,139.3 million in September.
+- **July 2024 was large too:** $7,191.6 million. The other ten months of that year, without July and September, averaged $1,980.7 million.
+- **The bars are dollars of each year,** so part of the growth is the price level. They do not show what the money was for.
