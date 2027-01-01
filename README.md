@@ -13,6 +13,14 @@ No amount here establishes the cost of an activity described in the USAID Files.
 
 ## Figures
 
+### USAID counted one lamp as electricity for five people
+
+![The passage of USAID's report with the yellow on: approximately 53 million people (each household has five people on average) have access to electricity. Below: USAID counted 10.6 million connections as 53 million people, five on average](figures/usaid_counted_one_lamp_as_electricity_for_five_people/CARD.png)
+
+In August 2017 USAID's Power Africa program reported 10.6 million new connections and counted them as about 53 million people with access to electricity, five for each. Solar lanterns were about two thirds of them by the report itself, 78 percent by the inspector general's audit of 2019. With a chart of the four ways of counting from 2014 to 2017. What speaks against a big reading: five is an average, USAID printed the share of lanterns itself, a lantern is the first step on a scale of the World Bank and the United Nations, and 2017 was the first count of actual connections.
+
+Folder: [figures/usaid_counted_one_lamp_as_electricity_for_five_people/](figures/usaid_counted_one_lamp_as_electricity_for_five_people/) · [LIMITS](figures/usaid_counted_one_lamp_as_electricity_for_five_people/LIMITS.md)
+
 ### America paid for a printing press in Kyrgyzstan, and the next government raided it
 
 ![The State Department's sentence on the raid of April 20, 2007: act of censorship by a government that has benefited from a free press](figures/america_paid_for_a_press_in_kyrgyzstan_the_next_government_raided_it/CARD.png)

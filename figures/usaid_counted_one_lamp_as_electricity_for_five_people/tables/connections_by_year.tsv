@@ -1,0 +1,5 @@
+year	reported_connections	method_as_printed	label_on_the_card
+2014	5584000	1 megawatt = 2,000 connections	each megawatt counted as 2,000 connections
+2015	5000000	Inferred calculation based on the average number of households that could be served by new on-grid megawatts financially closed and projected connections from off-grid solutions	homes that new megawatts could serve, plus projected off-grid
+2016	3500000	Counting projected connections from off-grid projects and partners	projected connections, off-grid only
+2017	10600000	Counting actual connections from on-grid and off-grid projects and partners	actual connections, on-grid and off-grid

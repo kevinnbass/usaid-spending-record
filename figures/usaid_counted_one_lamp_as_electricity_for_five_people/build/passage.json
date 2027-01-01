@@ -1,0 +1,31 @@
+{
+ "page": "printed page 4, sheet 6 of the PDF, at 400 dpi",
+ "box_on_the_page": [
+  1375,
+  3214,
+  3100,
+  4104
+ ],
+ "yellow": [
+  [
+   767,
+   457,
+   1540,
+   546
+  ],
+  [
+   52,
+   562,
+   1675,
+   652
+  ],
+  [
+   52,
+   668,
+   824,
+   757
+  ]
+ ],
+ "words_in_yellow": "approximately 53 million people (each household has five people on average) have access to electricity",
+ "all_words_in_the_cut": "CONNECTIONS RESULTS To date, Power Africa has supported private sector companies and utilities in connecting a total of 10.6 million homes and businesses to power solutions, which means approximately 53 million people (each household has five people on average) have access to electricity today who did not have access prior to Power Africa’s launch."
+}
