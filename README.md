@@ -12,6 +12,31 @@ The Ukraine agreement figure uses a different measure. It sums the Sub-Award Amo
 No amount here establishes the cost of an activity described in the USAID Files. Where the media label and trace map figures use an award number printed in those documents, the amount is the award’s obligations linked by that number alone. In the Ukraine figure, an activity sheet identifies the agreement and implementing partner. A program review supplies context about coverage. Neither document supplies the reported subgrant total. The document analysis is in [usaid-files-analysis](https://github.com/kevinnbass/usaid-files-analysis).
 
 ## Figures
+
+### At USAID, 207 people gave to the Biden, then Harris campaign. Four gave to Trump's
+
+![Dots and bars: 207 givers to Biden, then Harris and 4 to Trump at USAID in 2024, beside other years and employers](figures/usaid_staff_gave_207_to_biden_and_harris_4_to_trump_in_2024/CARD.png)
+
+In the 2024 election 207 people who wrote USAID as their employer gave to the Biden, then Harris campaign and 4 to Trump's, in 2020 it was 227 and 13, in 2016 it was 142 and 0; at the ten largest American groups in USAID's file 317 and 6. What speaks against a big reading: these are gifts and not votes, 211 givers at an agency of 4,675, most federal agencies lean the same way, all donors who named an employer were at about seven in ten, and at the Postal Service more people gave to Trump.
+
+Folder: [figures/usaid_staff_gave_207_to_biden_and_harris_4_to_trump_in_2024/](figures/usaid_staff_gave_207_to_biden_and_harris_4_to_trump_in_2024/) · [LIMITS](figures/usaid_staff_gave_207_to_biden_and_harris_4_to_trump_in_2024/LIMITS.md)
+
+### Kissinger asked Ford to slow births in poor countries: 13 came first
+
+![Two passages from the State Department's pages, a letter of December 1974 and Kissinger in April 1976, with the words on how it looks marked](figures/kissinger_asked_ford_to_slow_births_in_poor_countries_13_came_first/CARD.png)
+
+The papers behind a plan of 1974 to slow births in poor countries, 13 of them first, from Henry Kissinger's order for the study to the cable of the next President in 1977, out of the State Department's own documents, and what they say about how it should look. What speaks against a big reading: Ford's decision asked for free choice, the letter to him asked for more food aid and named no condition, and India's sterilizations were India's own program.
+
+Folder: [figures/kissinger_asked_ford_to_slow_births_in_poor_countries_13_came_first/](figures/kissinger_asked_ford_to_slow_births_in_poor_countries_13_came_first/) · [LIMITS](figures/kissinger_asked_ford_to_slow_births_in_poor_countries_13_came_first/LIMITS.md)
+
+### USAID suspended a contractor, then committed $30 million more to it
+
+![A passage of a court ruling with the words "were involved in a procurement misconduct scheme" marked, above a bar of $30.4 million: $24.4 million on contracts and orders Vistant already had, $6.0 million on 41 new orders](figures/usaid_suspended_a_contractor_then_committed_30_million_more_to_it/CARD.png)
+
+USAID published the suspension of its contractor Vistant on November 9, 2023, lifted it twelve weeks later and committed $30.4 million more to the company by January 19, 2025, $24.4 million of it on awards it already had and $6.0 million on 41 new orders; on June 12, 2025 the company admitted that it had been part of a conspiracy to bribe a USAID official. Every contract action is in the table. What speaks against a big reading: the owner had given up control and the company had signed an agreement with USAID, the awards are recorded as competed, and no paper says why the suspension was lifted.
+
+Folder: [figures/usaid_suspended_a_contractor_then_committed_30_million_more_to_it/](figures/usaid_suspended_a_contractor_then_committed_30_million_more_to_it/) · [LIMITS](figures/usaid_suspended_a_contractor_then_committed_30_million_more_to_it/LIMITS.md)
+
 ### USAID graded its own homework
 
 ![Title: USAID graded its own homework. Auditors questioned $1.65 billion in USAID spending. USAID itself decided, April 2009 to March 2022: $946 million let stand, $704 million rejected at first. Chart: 26 half-years, one bar each. In 19 of 26 USAID let more stand than it rejected. Largest let stand: $96.8 million, April to September 2016. Largest rejected: $205.0 million, October 2009 to March 2010. Note: $39.9 million of the $44.6 million rejected to March 2011 came from one group's bill in Iraq; only $2.6 million of it stayed rejected in June 2011. Note: $73.4 million of the $205.0 million was BearingPoint's bill in Iraq, of which only $6,632 stayed rejected in March 2011. Below, under the heading that USAID's managers decide, the inspector general, Fall 2023, marked yellow: "it is solely the prerogative of Agency managers to determine whether to allow or disallow such costs." Foot: a questioned cost is not proven wrong; $619 million of what was let stand had been questioned because documents were missing or too weak; other agencies decide under the same law.](figures/usaid_graded_its_own_homework/CARD.png)

@@ -1,0 +1,9 @@
+what	address	opened	sha256
+Court ruling, No. 24-79	https://ecf.cofc.uscourts.gov/cgi-bin/show_public_doc?2024cv0079-35-0	2026-12-31	e0ed40775551642b95a9d12772310763f13610f5cafba63a57726ef5c5f2ef4d
+The same ruling, second copy, used for the passage on the card	https://www.govinfo.gov/content/pkg/USCOURTS-cofc-1_24-cv-00079/pdf/USCOURTS-cofc-1_24-cv-00079-0.pdf	2026-12-31	614a9d17247cfd08f53a0fb55bdfc5268967b6d918e0a175465c62dd244ab151
+Justice release of June 12, 2025, reprinted by the inspector general of USAID	https://oig.usaid.gov/node/7746	2026-12-31	43fdbd993808f9cd7b0886675a83742889284b09c0ca3121d5e395713767d3fb
+Justice agreement with PM Consulting Group LLC	https://www.gibsondunn.com/wp-content/uploads/2026/01/Vistant-DPA.pdf	2026-12-31	bc834e997675ee4670bcf97f22af18e43e3cf089f2d2287f7f4c578b302f339d
+Contract of the joint venture, 72051924D00017	https://api.usaspending.gov/api/v2/awards/CONT_IDV_72051924D00017_7200/	2026-12-31	0c910c46759ae8d50cf182f7b148f6ca3e77618bc58ab2ae711b557cc6c7748a
+The Daily Wire, June 17, 2025	https://www.dailywire.com/news/usaid-800m-migration-feds-bribes	2026-12-31	26f1f6ccdd7934838b18763ff1970de084e73277e4c48a9ebebb9c1cf437d4ee
+Contract actions, yearly files and live service (sources/usaid_actions_with_vistant.tsv)	https://api.usaspending.gov/api/v2/search/spending_by_transaction/	2026-12-30, sum asked again 2026-12-31	c5a0cc749918568bccd78fcdf94fc0aaa0f0adf526bba14091c53eeef7bea0c2
+Contract actions of all agencies after June 12, 2025 (sources/all_agencies_after_june_12_2025.tsv)	https://api.usaspending.gov/api/v2/search/spending_by_transaction/	2026-12-30	9d69a0e3a6afe8b51c1752444653afbcf65af35bcdb0394b10f17dbaaa19854b
