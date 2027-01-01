@@ -13,6 +13,14 @@ No amount here establishes the cost of an activity described in the USAID Files.
 
 ## Figures
 
+### America paid for a printing press in Kyrgyzstan, and the next government raided it
+
+![The State Department's sentence on the raid of April 20, 2007: act of censorship by a government that has benefited from a free press](figures/america_paid_for_a_press_in_kyrgyzstan_the_next_government_raided_it/CARD.png)
+
+In 2003 a printing press that the State Department paid for opened in Kyrgyzstan, it printed the newspapers of the president's opponents, the president fled in 2005, and in 2007 the security officers of the next government raided it; every step with its source. What speaks against a big reading: Norway and the Open Society Institute helped to pay, the editors chose the stories, Washington denied that it had planned the fall, and the prime minister apologized for the raid.
+
+Folder: [figures/america_paid_for_a_press_in_kyrgyzstan_the_next_government_raided_it/](figures/america_paid_for_a_press_in_kyrgyzstan_the_next_government_raided_it/) · [LIMITS](figures/america_paid_for_a_press_in_kyrgyzstan_the_next_government_raided_it/LIMITS.md)
+
 ### At USAID, 207 people gave to the Biden, then Harris campaign. Four gave to Trump's
 
 ![Dots and bars: 207 givers to Biden, then Harris and 4 to Trump at USAID in 2024, beside other years and employers](figures/usaid_staff_gave_207_to_biden_and_harris_4_to_trump_in_2024/CARD.png)
