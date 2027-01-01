@@ -174,10 +174,10 @@ def draw():
     top = y+40
     y = crop4(top)-6
     e = para(L+1870, top+92, 'Written for the expansion of the project, January 2022, page 4.', 78, 1520, 600, SEC, 1.26, serif=False)
-    para(L+1870, e+22, 'It is a recommendation. No report I have says that it was done.', 78, 1520, 600, SEC, 1.26, serif=False)
+    para(L+1870, e+22, 'It is a recommendation. No report here says that it was done.', 78, 1520, 600, SEC, 1.26, serif=False)
     y += 30
     rule(y)
-    y = para(L, y+84, f"The report names no quota and no pay per sermon. Birth control was more common with the full program, {float(B[ON]):.0f}% against {float(B[OFF]):.0f}%, and the researchers call the program effective on birth control.", 74, RR-L, 560, SEC, 1.24, serif=False)
+    y = para(L, y+84, f"The report names no quota and no pay per sermon. Modern birth control was more common with the full program, {float(B[ON]):.0f}% against {float(B[OFF]):.0f}%, and the researchers call the program effective on birth control.", 74, RR-L, 560, SEC, 1.24, serif=False)
     y = para(L, y-2, 'Sources: Georgetown University and Tearfund, three project reports, 2020 to 2022. The yellow is mine.', 62, RR-L, 500, MUTE, 1.25, serif=False)
     return im.crop((0, 0, W, int(y+6)))
 
