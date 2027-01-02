@@ -1,0 +1,19 @@
+file	what it is	address	sha256
+plos_edgil_2011.txt	the plan, article in PLOS Medicine, Nov. 29, 2011, its text	https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1001128	989a072a19474ff4a53d691d893f0d8ec466b28b7ef6869ac0aff8d8e820f0da
+plos_edgil_2011.pdf	the same article, the PDF the passage on the card is cut from	https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1001128	7406011c830207df9f2ca28bc5935e99b4dd09c7d2ff4517e1e1c3e720c1f435
+who_2013_report.pdf	WHO Regional Office for Africa, report on male circumcision in 2012, published 2013	https://iris.who.int/handle/10665/204479	110d8f050ab6d961f2f25a14d74e8b08e5ef5d24c1e4a2777cd30a969a7fa527
+who_2013_pages_read.txt	the passages used from that report, typed from its pages	https://iris.who.int/handle/10665/204479	158b3773fd9be645634ef97c6ad981208cf5b6bf15e2c9435667859db4fbc23a
+who_2019_brief.pdf	WHO and UNAIDS brief of 2019	https://iris.who.int/server/api/core/bitstreams/cb6e6774-ad62-46ec-8bd2-6267f9f9c068/content	730c5c230467786c355fd4735152b2f882348bad0d7711d88a12952b95b333f8
+who_2019_brief.txt	the same brief, its text	https://iris.who.int/server/api/core/bitstreams/cb6e6774-ad62-46ec-8bd2-6267f9f9c068/content	fc2604ad1efd6909cf479fac5880bd8b78434e6d04490acfd3f3d5b8b2c9fc0d
+usaspending_award_api.json	the record of the award at USAspending	https://www.usaspending.gov/award/ASST_NON_AID674A001100005_072/	e4b6f2dd5b91431f47fc39bff9b83b3d34325a05b36aeee6dc951a163268b732
+usaspending_lake_2011.tsv	the award in the USAspending file for 2011	https://www.usaspending.gov/award/ASST_NON_AID674A001100005_072/	f0f67e120d18e0d8ac47b6ca8d3ad57f9b5d925ad99bfdd648185c42515caed9
+usaspending_lake_2012.tsv	the award in the USAspending file for 2012	https://www.usaspending.gov/award/ASST_NON_AID674A001100005_072/	761bcf6d3532293eb9065b1ca64f7d1656a3a57fb63ecab5ec39f0e5c257c658
+pbs_2012.txt	PBS NewsHour and GlobalPost, July 5, 2012	https://www.pbs.org/newshour/health/health-july-dec12-swaziaids_07-05	f3b7d12251894a21a5ee6645c3959d28b7efbe76dfccd9afc0d2bcff49966293
+mg_irin_2013.txt	IRIN in the Mail & Guardian, May 15, 2013	https://mg.co.za/article/2013-05-15-circumcision-plans-go-awry-in-swaziland/	3a6300e5ef237f9b9049256f72d951a776d044fc6d7075dafe4edfd36ce138df
+chaps_eswatini_masculinities.txt	Culture, Health & Sexuality, 2021, its text	https://chaps.org.za/wp-content/uploads/2021/07/Towards-a-context-specific-understanding-of-masculinities-in-Eswatini-within-voluntary-medical-male-circumcision-programming.pdf	5ba4779b9446933a055cb654bc3cafffb054067e4da5971eb5b0c22ca03c6346
+plosone_age_targeting_2016.txt	PLOS ONE, July 13, 2016, a study of the age groups in Swaziland, its text	https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0156776	1c227ab128447e76edc00652c1efd084f3fe0aec312ff624221b468f2ba32904
+ages_in_2012.tsv	table of this page	tables/ages_in_2012.tsv	c01430cfa99f59ef0b5566517f0e47e014c42990b1834397229a14fddcbdba3d
+the_plan_and_the_counts.tsv	table of this page	tables/the_plan_and_the_counts.tsv	fd15ead9720382cbc646907496b9f54c13f481b41ee62b50bb6614042ccfe779
+the_usaid_award.tsv	table of this page	tables/the_usaid_award.tsv	559f4c72196bd29b5c52943b31880bcdf9356c7fdfe0d5eb1ea82849db811605
+who_counted_by_year.tsv	table of this page	tables/who_counted_by_year.tsv	554ceea88db53478427f3b5944166e7d96ae628e2922dce6b03bb9c23fd8acac
+words_of_the_papers.tsv	table of this page	tables/words_of_the_papers.tsv	f7527ae67c1dddd264d711f1fe9c534cca6cb7572a6119f2ba82ad90feea75f4
